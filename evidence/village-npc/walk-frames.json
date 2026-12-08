@@ -1,0 +1,1828 @@
+{
+  "durationMs": 12177,
+  "sampleCount": 31,
+  "capturedFrames": 24,
+  "frames": [
+    {
+      "elapsedMs": 10,
+      "mapId": "village",
+      "x": 190.3,
+      "y": 697,
+      "moving": "true",
+      "npcs": {
+        "eda": {
+          "x": 475,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 0.23360000000000042,
+          "moving": false
+        },
+        "burt": {
+          "x": 645,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 0.23360000000000042,
+          "moving": false
+        },
+        "nell": {
+          "x": 1084.7333130229129,
+          "y": 743.7661997576594,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 0.23360000000000042,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "colin": {
+          "x": 299.1085975575126,
+          "y": 778.0003562516907,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 0.23360000000000042,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "may": {
+          "x": 756.7276799999999,
+          "y": 705.0457600000002,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 0.23360000000000042,
+          "moving": true,
+          "blockedFor": 0
+        }
+      },
+      "frame": "walk-000.png"
+    },
+    {
+      "elapsedMs": 458,
+      "mapId": "village",
+      "x": 313.2,
+      "y": 697,
+      "moving": "true",
+      "npcs": {
+        "eda": {
+          "x": 475,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 0.6174000000000006,
+          "moving": false
+        },
+        "burt": {
+          "x": 645,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 0.6174000000000006,
+          "moving": false
+        },
+        "nell": {
+          "x": 1100.7249463199755,
+          "y": 741.7390913115531,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 0.6174000000000006,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "colin": {
+          "x": 322.28873344181625,
+          "y": 774.7149826617892,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 0.6174000000000006,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "may": {
+          "x": 767.7811199999995,
+          "y": 713.3358400000005,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 0.6174000000000006,
+          "moving": true,
+          "blockedFor": 0
+        }
+      }
+    },
+    {
+      "elapsedMs": 564,
+      "mapId": "village",
+      "x": 350.5,
+      "y": 697,
+      "moving": "true",
+      "npcs": {
+        "eda": {
+          "x": 475,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 0.7341000000000004,
+          "moving": false
+        },
+        "burt": {
+          "x": 645,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 0.7341000000000004,
+          "moving": false
+        },
+        "nell": {
+          "x": 1105.5874361734595,
+          "y": 741.1227193582946,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 0.7341000000000004,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "colin": {
+          "x": 329.3369925812071,
+          "y": 773.7160167995135,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 0.7341000000000004,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "may": {
+          "x": 771.1420799999994,
+          "y": 715.8565600000006,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 0.7341000000000004,
+          "moving": true,
+          "blockedFor": 0
+        }
+      },
+      "frame": "walk-001.png"
+    },
+    {
+      "elapsedMs": 987,
+      "mapId": "village",
+      "x": 457.3,
+      "y": 697,
+      "moving": "true",
+      "npcs": {
+        "eda": {
+          "x": 475,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 1.0677000000000008,
+          "moving": false
+        },
+        "burt": {
+          "x": 645,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 1.0677000000000008,
+          "moving": false
+        },
+        "nell": {
+          "x": 1119.4874071685094,
+          "y": 739.3607512039928,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 1.0677000000000008,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "colin": {
+          "x": 349.4852295040931,
+          "y": 770.8603611726478,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 1.0677000000000008,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "may": {
+          "x": 780.7497599999991,
+          "y": 723.0623200000008,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 1.0677000000000008,
+          "moving": true,
+          "blockedFor": 0
+        }
+      }
+    },
+    {
+      "elapsedMs": 1102,
+      "mapId": "village",
+      "x": 505.3,
+      "y": 697,
+      "moving": "true",
+      "npcs": {
+        "eda": {
+          "x": 475,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 1.2179000000000004,
+          "moving": false
+        },
+        "burt": {
+          "x": 645,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 1.2179000000000004,
+          "moving": false
+        },
+        "nell": {
+          "x": 1125.7457274426597,
+          "y": 738.5674430002275,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 1.2179000000000004,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "colin": {
+          "x": 358.55676783088404,
+          "y": 769.5746313310553,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 1.2179000000000004,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "may": {
+          "x": 785.075519999999,
+          "y": 726.3066400000009,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 1.2179000000000004,
+          "moving": true,
+          "blockedFor": 0
+        }
+      },
+      "frame": "walk-002.png"
+    },
+    {
+      "elapsedMs": 1594,
+      "mapId": "village",
+      "x": 622.7,
+      "y": 697,
+      "moving": "true",
+      "npcs": {
+        "eda": {
+          "x": 475,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 1.5848000000000007,
+          "moving": false
+        },
+        "burt": {
+          "x": 645,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 1.5848000000000007,
+          "moving": false
+        },
+        "nell": {
+          "x": 1141.0331955424313,
+          "y": 736.6295949312424,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 1.5848000000000007,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "colin": {
+          "x": 380.71620466243934,
+          "y": 766.4339237486301,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 1.5848000000000007,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "may": {
+          "x": 795.6422399999987,
+          "y": 734.2316800000011,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 1.5848000000000007,
+          "moving": true,
+          "blockedFor": 0
+        }
+      },
+      "frame": "walk-003.png"
+    },
+    {
+      "elapsedMs": 2098,
+      "mapId": "village",
+      "x": 761.5,
+      "y": 697,
+      "moving": "true",
+      "npcs": {
+        "eda": {
+          "x": 475,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 2.0186,
+          "moving": false
+        },
+        "burt": {
+          "x": 645,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 2.0186,
+          "moving": false
+        },
+        "nell": {
+          "x": 1159.1081578255623,
+          "y": 734.3384025291554,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 2.0186,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "colin": {
+          "x": 406.91616022942964,
+          "y": 762.7205442194506,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 2.0186,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "may": {
+          "x": 808.1356799999985,
+          "y": 743.6017600000014,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 2.0186,
+          "moving": true,
+          "blockedFor": 0
+        }
+      },
+      "frame": "walk-004.png"
+    },
+    {
+      "elapsedMs": 2778,
+      "mapId": "village",
+      "x": 969.7,
+      "y": 697,
+      "moving": "true",
+      "npcs": {
+        "eda": {
+          "x": 475,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 2.669099999999998,
+          "moving": false
+        },
+        "burt": {
+          "x": 645,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 2.669099999999998,
+          "moving": false
+        },
+        "nell": {
+          "x": 1186.2122679343152,
+          "y": 730.9026702618489,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 2.669099999999998,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "colin": {
+          "x": 446.204014301184,
+          "y": 757.1521869494381,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 2.669099999999998,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "may": {
+          "x": 826.870079999999,
+          "y": 757.6525599999997,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 2.669099999999998,
+          "moving": true,
+          "blockedFor": 0
+        }
+      },
+      "frame": "walk-005.png"
+    },
+    {
+      "elapsedMs": 3653,
+      "mapId": "village",
+      "x": 1177.9,
+      "y": 702.4,
+      "moving": "true",
+      "npcs": {
+        "eda": {
+          "x": 475,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 3.3363999999999967,
+          "moving": false
+        },
+        "burt": {
+          "x": 645,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 3.3363999999999967,
+          "moving": false
+        },
+        "nell": {
+          "x": 1214.0163765823877,
+          "y": 727.378205785333,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 3.3363999999999967,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "colin": {
+          "x": 486.50652778632116,
+          "y": 751.4400196838282,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 3.3363999999999967,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "may": {
+          "x": 826.870079999999,
+          "y": 757.6525599999997,
+          "direction": "right",
+          "leg": 2,
+          "rest": 2.349400000000001,
+          "phase": 2.669099999999998,
+          "moving": false,
+          "blockedFor": 0,
+          "detour": null
+        }
+      },
+      "frame": "walk-006.png"
+    },
+    {
+      "elapsedMs": 4060,
+      "mapId": "village",
+      "x": 1177.9,
+      "y": 793,
+      "moving": "false",
+      "npcs": {
+        "eda": {
+          "x": 475,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 3.636399999999996,
+          "moving": false
+        },
+        "burt": {
+          "x": 645,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 3.636399999999996,
+          "moving": false
+        },
+        "nell": {
+          "x": 1226.5163504987995,
+          "y": 725.7937020494497,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 3.636399999999996,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "colin": {
+          "x": 504.6254458824416,
+          "y": 748.8719840481576,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 3.636399999999996,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "may": {
+          "x": 826.870079999999,
+          "y": 757.6525599999997,
+          "direction": "right",
+          "leg": 2,
+          "rest": 2.0494000000000017,
+          "phase": 2.669099999999998,
+          "moving": false,
+          "blockedFor": 0,
+          "detour": null
+        }
+      },
+      "frame": "walk-007.png"
+    },
+    {
+      "elapsedMs": 4459,
+      "mapId": "village",
+      "x": 1076.5,
+      "y": 793,
+      "moving": "true",
+      "npcs": {
+        "eda": {
+          "x": 475,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 3.9530999999999965,
+          "moving": false
+        },
+        "burt": {
+          "x": 645,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 3.9530999999999965,
+          "moving": false
+        },
+        "nell": {
+          "x": 1239.7121562965579,
+          "y": 724.1209942722688,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 3.9530999999999965,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "colin": {
+          "x": 523.7529837525796,
+          "y": 746.1609944287678,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 3.9530999999999965,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "may": {
+          "x": 826.870079999999,
+          "y": 757.6525599999997,
+          "direction": "right",
+          "leg": 2,
+          "rest": 1.7327000000000008,
+          "phase": 2.669099999999998,
+          "moving": false,
+          "blockedFor": 0,
+          "detour": null
+        }
+      },
+      "frame": "walk-008.png"
+    },
+    {
+      "elapsedMs": 4916,
+      "mapId": "village",
+      "x": 959.1,
+      "y": 793,
+      "moving": "true",
+      "npcs": {
+        "eda": {
+          "x": 475,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 4.319999999999998,
+          "moving": false
+        },
+        "burt": {
+          "x": 645,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 4.319999999999998,
+          "moving": false
+        },
+        "nell": {
+          "x": 1254.9996243963294,
+          "y": 722.1831462032836,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 4.319999999999998,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "colin": {
+          "x": 545.912420584135,
+          "y": 743.0202868463426,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 4.319999999999998,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "may": {
+          "x": 826.870079999999,
+          "y": 757.6525599999997,
+          "direction": "right",
+          "leg": 2,
+          "rest": 1.365800000000002,
+          "phase": 2.669099999999998,
+          "moving": false,
+          "blockedFor": 0,
+          "detour": null
+        }
+      },
+      "frame": "walk-009.png"
+    },
+    {
+      "elapsedMs": 5337,
+      "mapId": "village",
+      "x": 847,
+      "y": 793,
+      "moving": "true",
+      "npcs": {
+        "eda": {
+          "x": 475,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 4.670300000000003,
+          "moving": false
+        },
+        "burt": {
+          "x": 645,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 4.670300000000003,
+          "moving": false
+        },
+        "nell": {
+          "x": 1269.5954272727265,
+          "y": 720.3329740076836,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 4.670300000000003,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "colin": {
+          "x": 567.0692772810389,
+          "y": 740.0216772357576,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 4.670300000000003,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "may": {
+          "x": 826.870079999999,
+          "y": 757.6525599999997,
+          "direction": "right",
+          "leg": 2,
+          "rest": 1.0155000000000003,
+          "phase": 2.669099999999998,
+          "moving": false,
+          "blockedFor": 0,
+          "detour": null
+        }
+      },
+      "frame": "walk-010.png"
+    },
+    {
+      "elapsedMs": 5748,
+      "mapId": "village",
+      "x": 740.3,
+      "y": 793,
+      "moving": "true",
+      "npcs": {
+        "eda": {
+          "x": 475,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 5.003900000000007,
+          "moving": false
+        },
+        "burt": {
+          "x": 645,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 5.003900000000007,
+          "moving": false
+        },
+        "nell": {
+          "x": 1283.4953982677766,
+          "y": 718.5710058533812,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 5.003900000000007,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "colin": {
+          "x": 587.2175142039254,
+          "y": 737.1660216088916,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 5.003900000000007,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "may": {
+          "x": 826.870079999999,
+          "y": 757.6525599999997,
+          "direction": "right",
+          "leg": 2,
+          "rest": 0.6818999999999998,
+          "phase": 2.669099999999998,
+          "moving": false,
+          "blockedFor": 0,
+          "detour": null
+        }
+      },
+      "frame": "walk-011.png"
+    },
+    {
+      "elapsedMs": 6168,
+      "mapId": "village",
+      "x": 638.9,
+      "y": 793,
+      "moving": "true",
+      "npcs": {
+        "eda": {
+          "x": 475,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 5.320800000000011,
+          "moving": false
+        },
+        "burt": {
+          "x": 645,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 5.320800000000011,
+          "moving": false
+        },
+        "nell": {
+          "x": 1296.6995373814798,
+          "y": 716.8972417403764,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 5.320800000000011,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "colin": {
+          "x": 606.3571313527943,
+          "y": 734.4533199657448,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 5.320800000000011,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "may": {
+          "x": 826.870079999999,
+          "y": 757.6525599999997,
+          "direction": "right",
+          "leg": 2,
+          "rest": 0.3649999999999984,
+          "phase": 2.669099999999998,
+          "moving": false,
+          "blockedFor": 0,
+          "detour": null
+        }
+      },
+      "frame": "walk-012.png"
+    },
+    {
+      "elapsedMs": 6553,
+      "mapId": "village",
+      "x": 537.5,
+      "y": 793,
+      "moving": "true",
+      "npcs": {
+        "eda": {
+          "x": 475,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 5.6376000000000115,
+          "moving": false
+        },
+        "burt": {
+          "x": 645,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 5.6376000000000115,
+          "moving": false
+        },
+        "nell": {
+          "x": 1309.8995098372106,
+          "y": 715.2240057952837,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 5.6376000000000115,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "colin": {
+          "x": 625.4907088622977,
+          "y": 731.7414743344765,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 5.6376000000000115,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "may": {
+          "x": 826.870079999999,
+          "y": 757.6525599999997,
+          "direction": "right",
+          "leg": 2,
+          "rest": 0.04819999999999908,
+          "phase": 2.669099999999998,
+          "moving": false,
+          "blockedFor": 0,
+          "detour": null
+        }
+      },
+      "frame": "walk-013.png"
+    },
+    {
+      "elapsedMs": 6940,
+      "mapId": "village",
+      "x": 436.1,
+      "y": 793,
+      "moving": "true",
+      "npcs": {
+        "eda": {
+          "x": 475,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 5.954500000000014,
+          "moving": false
+        },
+        "burt": {
+          "x": 645,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 5.954500000000014,
+          "moving": false
+        },
+        "nell": {
+          "x": 1323.1036489509136,
+          "y": 713.550241682279,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 5.954500000000014,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "colin": {
+          "x": 644.6303260111665,
+          "y": 729.0287726913297,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 5.954500000000014,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "may": {
+          "x": 818.9282819520632,
+          "y": 763.0608124280764,
+          "direction": "left",
+          "leg": 2,
+          "rest": 0,
+          "phase": 2.9359999999999973,
+          "moving": true,
+          "blockedFor": 0,
+          "detour": null
+        }
+      }
+    },
+    {
+      "elapsedMs": 7074,
+      "mapId": "village",
+      "x": 409.4,
+      "y": 787.7,
+      "moving": "true",
+      "npcs": {
+        "eda": {
+          "x": 475,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 6.071300000000016,
+          "moving": false
+        },
+        "burt": {
+          "x": 645,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 6.071300000000016,
+          "moving": false
+        },
+        "nell": {
+          "x": 1327.9703054623699,
+          "y": 712.9333415611084,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 6.071300000000016,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "colin": {
+          "x": 651.684624789923,
+          "y": 728.0289508171752,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 6.071300000000016,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "may": {
+          "x": 815.4528154402652,
+          "y": 765.427556090869,
+          "direction": "left",
+          "leg": 2,
+          "rest": 0,
+          "phase": 3.052799999999998,
+          "moving": true,
+          "blockedFor": 0,
+          "detour": null
+        }
+      },
+      "frame": "walk-014.png"
+    },
+    {
+      "elapsedMs": 7570,
+      "mapId": "village",
+      "x": 420.1,
+      "y": 664.9,
+      "moving": "true",
+      "npcs": {
+        "eda": {
+          "x": 475,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 6.5050000000000185,
+          "moving": false
+        },
+        "burt": {
+          "x": 645,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 6.5050000000000185,
+          "moving": false
+        },
+        "nell": {
+          "x": 1346.0411010875287,
+          "y": 710.6426773269332,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 6.5050000000000185,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "colin": {
+          "x": 677.878540717548,
+          "y": 724.3164272998739,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 6.5050000000000185,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "may": {
+          "x": 802.5477655587,
+          "y": 774.2157129962899,
+          "direction": "left",
+          "leg": 2,
+          "rest": 0,
+          "phase": 3.486499999999999,
+          "moving": true,
+          "blockedFor": 0,
+          "detour": null
+        }
+      },
+      "frame": "walk-015.png"
+    },
+    {
+      "elapsedMs": 8031,
+      "mapId": "village",
+      "x": 537.6,
+      "y": 664.9,
+      "moving": "true",
+      "npcs": {
+        "eda": {
+          "x": 475,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 6.872200000000019,
+          "moving": false
+        },
+        "burt": {
+          "x": 645,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 6.872200000000019,
+          "moving": false
+        },
+        "nell": {
+          "x": 1361.3410691612166,
+          "y": 708.7032447542122,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 6.872200000000019,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "colin": {
+          "x": 700.0560964671997,
+          "y": 721.173151681813,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 6.872200000000019,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "may": {
+          "x": 791.6214701551704,
+          "y": 781.656366018357,
+          "direction": "left",
+          "leg": 2,
+          "rest": 0,
+          "phase": 3.8536999999999955,
+          "moving": true,
+          "blockedFor": 0,
+          "detour": null
+        }
+      },
+      "frame": "walk-016.png"
+    },
+    {
+      "elapsedMs": 8502,
+      "mapId": "village",
+      "x": 665.6,
+      "y": 664.9,
+      "moving": "true",
+      "npcs": {
+        "eda": {
+          "x": 475,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 7.272400000000022,
+          "moving": false
+        },
+        "burt": {
+          "x": 645,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 7.272400000000022,
+          "moving": false
+        },
+        "nell": {
+          "x": 1378.0160343657103,
+          "y": 706.5895167705439,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 7.272400000000022,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "colin": {
+          "x": 724.2267332074249,
+          "y": 717.7473921438283,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 7.272400000000022,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "may": {
+          "x": 779.7132364392322,
+          "y": 789.765705178028,
+          "direction": "left",
+          "leg": 2,
+          "rest": 0,
+          "phase": 4.253899999999996,
+          "moving": true,
+          "blockedFor": 0,
+          "detour": null
+        }
+      },
+      "frame": "walk-017.png"
+    },
+    {
+      "elapsedMs": 8957,
+      "mapId": "village",
+      "x": 788.5,
+      "y": 664.9,
+      "moving": "true",
+      "npcs": {
+        "eda": {
+          "x": 475,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 7.656300000000026,
+          "moving": false
+        },
+        "burt": {
+          "x": 645,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 7.656300000000026,
+          "moving": false
+        },
+        "nell": {
+          "x": 1394.0118343207453,
+          "y": 704.5618801565255,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 7.656300000000026,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "colin": {
+          "x": 747.412908731094,
+          "y": 714.4611625420486,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 7.656300000000026,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "may": {
+          "x": 768.2900207382108,
+          "y": 797.5447539121558,
+          "direction": "left",
+          "leg": 2,
+          "rest": 0,
+          "phase": 4.6377999999999995,
+          "moving": true,
+          "blockedFor": 0,
+          "detour": null
+        }
+      }
+    },
+    {
+      "elapsedMs": 9068,
+      "mapId": "village",
+      "x": 831.2,
+      "y": 664.9,
+      "moving": "true",
+      "npcs": {
+        "eda": {
+          "x": 475,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 7.789700000000029,
+          "moving": false
+        },
+        "burt": {
+          "x": 645,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 7.789700000000029,
+          "moving": false
+        },
+        "nell": {
+          "x": 1399.5701560555765,
+          "y": 703.8573041619692,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 7.789700000000029,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "colin": {
+          "x": 755.4697876445026,
+          "y": 713.3192426960535,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 7.789700000000029,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "may": {
+          "x": 764.3206094995649,
+          "y": 800.2478669653794,
+          "direction": "left",
+          "leg": 2,
+          "rest": 0,
+          "phase": 4.771200000000003,
+          "moving": true,
+          "blockedFor": 0,
+          "detour": null
+        }
+      },
+      "frame": "walk-018.png"
+    },
+    {
+      "elapsedMs": 9504,
+      "mapId": "village",
+      "x": 959.3,
+      "y": 664.9,
+      "moving": "true",
+      "npcs": {
+        "eda": {
+          "x": 475,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 8.190100000000031,
+          "moving": false
+        },
+        "burt": {
+          "x": 645,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 8.190100000000031,
+          "moving": false
+        },
+        "nell": {
+          "x": 1416.253454576014,
+          "y": 701.7425198424771,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 8.190100000000031,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "colin": {
+          "x": 779.6525036634584,
+          "y": 709.891771134312,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 8.190100000000031,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "may": {
+          "x": 752.9063205104748,
+          "y": 808.0208367346197,
+          "direction": "left",
+          "leg": 0,
+          "rest": 3,
+          "phase": 5.154800000000005,
+          "moving": false,
+          "blockedFor": 0,
+          "detour": null
+        }
+      },
+      "frame": "walk-019.png"
+    },
+    {
+      "elapsedMs": 9995,
+      "mapId": "village",
+      "x": 1076.7,
+      "y": 664.9,
+      "moving": "true",
+      "npcs": {
+        "eda": {
+          "x": 475,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 8.557100000000025,
+          "moving": false
+        },
+        "burt": {
+          "x": 645,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 8.557100000000025,
+          "moving": false
+        },
+        "nell": {
+          "x": 1427.3700980456763,
+          "y": 700.333367853365,
+          "direction": "right",
+          "leg": 0,
+          "rest": 2.1164,
+          "phase": 8.456900000000028,
+          "moving": false,
+          "blockedFor": 0,
+          "detour": null
+        },
+        "colin": {
+          "x": 801.8179801343795,
+          "y": 706.7502075400082,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 8.557100000000025,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "may": {
+          "x": 752.9063205104748,
+          "y": 808.0208367346197,
+          "direction": "left",
+          "leg": 0,
+          "rest": 2.6330000000000027,
+          "phase": 5.154800000000005,
+          "moving": false,
+          "blockedFor": 0,
+          "detour": null
+        }
+      }
+    },
+    {
+      "elapsedMs": 10109,
+      "mapId": "village",
+      "x": 1114.1,
+      "y": 664.9,
+      "moving": "true",
+      "npcs": {
+        "eda": {
+          "x": 475,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 8.673800000000027,
+          "moving": false
+        },
+        "burt": {
+          "x": 645,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 8.673800000000027,
+          "moving": false
+        },
+        "nell": {
+          "x": 1427.3700980456763,
+          "y": 700.333367853365,
+          "direction": "right",
+          "leg": 0,
+          "rest": 1.9996999999999987,
+          "phase": 8.456900000000028,
+          "moving": false,
+          "blockedFor": 0,
+          "detour": null
+        },
+        "colin": {
+          "x": 808.8662392737704,
+          "y": 705.7512416777324,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 8.673800000000027,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "may": {
+          "x": 752.9063205104748,
+          "y": 808.0208367346197,
+          "direction": "left",
+          "leg": 0,
+          "rest": 2.5163000000000015,
+          "phase": 5.154800000000005,
+          "moving": false,
+          "blockedFor": 0,
+          "detour": null
+        }
+      },
+      "frame": "walk-020.png"
+    },
+    {
+      "elapsedMs": 10510,
+      "mapId": "village",
+      "x": 1215.5,
+      "y": 664.9,
+      "moving": "true",
+      "npcs": {
+        "eda": {
+          "x": 475,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 8.990600000000029,
+          "moving": false
+        },
+        "burt": {
+          "x": 645,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 8.990600000000029,
+          "moving": false
+        },
+        "nell": {
+          "x": 1427.3700980456763,
+          "y": 700.333367853365,
+          "direction": "right",
+          "leg": 0,
+          "rest": 1.6828999999999974,
+          "phase": 8.456900000000028,
+          "moving": false,
+          "blockedFor": 0,
+          "detour": null
+        },
+        "colin": {
+          "x": 827.9998167832737,
+          "y": 703.0393960464643,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 8.990600000000029,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "may": {
+          "x": 752.9063205104748,
+          "y": 808.0208367346197,
+          "direction": "left",
+          "leg": 0,
+          "rest": 2.1995,
+          "phase": 5.154800000000005,
+          "moving": false,
+          "blockedFor": 0,
+          "detour": null
+        }
+      },
+      "frame": "walk-021.png"
+    },
+    {
+      "elapsedMs": 10910,
+      "mapId": "village",
+      "x": 1306.2,
+      "y": 664.9,
+      "moving": "true",
+      "npcs": {
+        "eda": {
+          "x": 475,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 9.307700000000024,
+          "moving": false
+        },
+        "burt": {
+          "x": 645,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 9.307700000000024,
+          "moving": false
+        },
+        "nell": {
+          "x": 1427.3700980456763,
+          "y": 700.333367853365,
+          "direction": "right",
+          "leg": 0,
+          "rest": 1.3657999999999988,
+          "phase": 8.456900000000028,
+          "moving": false,
+          "blockedFor": 0,
+          "detour": null
+        },
+        "colin": {
+          "x": 847.1515132108733,
+          "y": 700.3249823795607,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 9.307700000000024,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "may": {
+          "x": 752.9063205104748,
+          "y": 808.0208367346197,
+          "direction": "left",
+          "leg": 0,
+          "rest": 1.8824000000000014,
+          "phase": 5.154800000000005,
+          "moving": false,
+          "blockedFor": 0,
+          "detour": null
+        }
+      }
+    },
+    {
+      "elapsedMs": 11009,
+      "mapId": "village",
+      "x": 1268.9,
+      "y": 664.9,
+      "moving": "true",
+      "npcs": {
+        "eda": {
+          "x": 475,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 9.42440000000002,
+          "moving": false
+        },
+        "burt": {
+          "x": 645,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 9.42440000000002,
+          "moving": false
+        },
+        "nell": {
+          "x": 1427.3700980456763,
+          "y": 700.333367853365,
+          "direction": "right",
+          "leg": 0,
+          "rest": 1.2490999999999999,
+          "phase": 8.456900000000028,
+          "moving": false,
+          "blockedFor": 0,
+          "detour": null
+        },
+        "colin": {
+          "x": 854.1997723502643,
+          "y": 699.3260165172848,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 9.42440000000002,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "may": {
+          "x": 752.9063205104748,
+          "y": 808.0208367346197,
+          "direction": "left",
+          "leg": 0,
+          "rest": 1.7657000000000025,
+          "phase": 5.154800000000005,
+          "moving": false,
+          "blockedFor": 0,
+          "detour": null
+        }
+      },
+      "frame": "walk-022.png"
+    },
+    {
+      "elapsedMs": 11490,
+      "mapId": "village",
+      "x": 1151.5,
+      "y": 664.9,
+      "moving": "true",
+      "npcs": {
+        "eda": {
+          "x": 475,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 9.791300000000021,
+          "moving": false
+        },
+        "burt": {
+          "x": 645,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 9.791300000000021,
+          "moving": false
+        },
+        "nell": {
+          "x": 1427.3700980456763,
+          "y": 700.333367853365,
+          "direction": "right",
+          "leg": 0,
+          "rest": 0.8822000000000001,
+          "phase": 8.456900000000028,
+          "moving": false,
+          "blockedFor": 0,
+          "detour": null
+        },
+        "colin": {
+          "x": 876.3592091818197,
+          "y": 696.1853089348598,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 9.791300000000021,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "may": {
+          "x": 752.9063205104748,
+          "y": 808.0208367346197,
+          "direction": "left",
+          "leg": 0,
+          "rest": 1.3988000000000027,
+          "phase": 5.154800000000005,
+          "moving": false,
+          "blockedFor": 0,
+          "detour": null
+        }
+      }
+    },
+    {
+      "elapsedMs": 11600,
+      "mapId": "village",
+      "x": 1108.8,
+      "y": 664.9,
+      "moving": "true",
+      "npcs": {
+        "eda": {
+          "x": 475,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 9.92470000000002,
+          "moving": false
+        },
+        "burt": {
+          "x": 645,
+          "y": 620,
+          "direction": "down",
+          "leg": 1,
+          "rest": 0,
+          "phase": 9.92470000000002,
+          "moving": false
+        },
+        "nell": {
+          "x": 1427.3700980456763,
+          "y": 700.333367853365,
+          "direction": "right",
+          "leg": 0,
+          "rest": 0.7488000000000004,
+          "phase": 8.456900000000028,
+          "moving": false,
+          "blockedFor": 0,
+          "detour": null
+        },
+        "colin": {
+          "x": 884.416088095228,
+          "y": 695.043389088865,
+          "direction": "right",
+          "leg": 1,
+          "rest": 0,
+          "phase": 9.92470000000002,
+          "moving": true,
+          "blockedFor": 0
+        },
+        "may": {
+          "x": 752.9063205104748,
+          "y": 808.0208367346197,
+          "direction": "left",
+          "leg": 0,
+          "rest": 1.265400000000003,
+          "phase": 5.154800000000005,
+          "moving": false,
+          "blockedFor": 0,
+          "detour": null
+        }
+      },
+      "frame": "walk-023.png"
+    }
+  ]
+}

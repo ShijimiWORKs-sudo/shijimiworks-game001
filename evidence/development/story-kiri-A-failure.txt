@@ -1,0 +1,32 @@
+locator.waitFor: Timeout 12000ms exceeded.
+Call log:
+[2m  - waiting for locator('[data-ending="A"]') to be visible[22m
+
+    at run (C:\制作データ\24_GAME\001\scripts\story-qa.mjs:120:171)
+    at async file:///C:/%E5%88%B6%E4%BD%9C%E3%83%87%E3%83%BC%E3%82%BF/24_GAME/001/scripts/story-qa.mjs:128:36
+["playerId is not defined"]
+ShijimiWORKS
+忘れ物は、月の駅で
+灯り ヒント 3/3
+記録 セーブ
+手帳
+タイトル
+設定
+手動保存 19:50 ／ 自動保存 19:51
+第6章 ／ 朝支度駅
+朝の窓口・出発の引き出し
+返却 18/18
+新しい朝が、窓の向こうに届いています。
+人や目印へ近づく
+話す・調べる
+WASD / 矢印　Enter / Space
+近くの人・扉へ歩く
+ShijimiWORKS © 2026　小さなものから、物語を。
+今朝、キリが選ぶ列車
+
+他の誰かの届出ではない。キリは自分の足で来たホームから、行先を見上げる。
+
+窓辺へ
+橋詰へ
+船見台へ
+閉じて歩く

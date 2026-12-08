@@ -1,40 +1,40 @@
-# 探索RPG版の制作進捗
+# PROJECT_PROGRESS — 2026-12-08
 
-更新日：2026-12-08。改修ブランチ：`codex/exploration-rpg`。
+## 現在の本編
 
-## 開始時の実測
+`CODEX_STORY_ORDER.md` を最新仕様として適用。通常入口は `public/index.html` → `village-app.js`。
 
-この作業開始時点にPROJECT_PROGRESS.mdはなく、最新は鑑定版でした。既存のREADME・TEST_REPORT・実装・セーブ・制作資料を確認し、`npm.cmd test` は旧報告と同じ39件成功・失敗0を確認しました。Git管理はまだなかったため、指定GitHubの初期READMEコミットを取得して親にし、ローカルの全ファイルを維持して改修ブランチを作りました。
+- 夕景の主人公別序章、日本語POP体、チヨだけの待合室、本人への鈴返却による町の解放。
+- ハル宅・配達員宅の独立した室内。チヨ後は本題・受注・返却の順が自由。
+- 6章18件の鑑定・本人への返却、6枚の葉書、手帳。
+- 23人の会話、街路の座り2人・巡回3人、個別原画と歩行フレーム。
+- 第1〜4章の本題/返却順、最初の証言と現地物証、既知情報による追加質問。
+- 第4章末の本筋固定、A/B/Cの異なる第5〜6章調査と最終操作。
+- 同じ切符の履歴を保ち、全案で18人を助ける。Cの行先に応じて届く朝も変化。
+- 主人公/勤務別の順序保存、過去勤務と見た結末の保持、ヒント3回/2人で回復、手動保存。
+- 旧保存の原本・途中物証・完成葉書を維持。欠測の順序を捏造せず、明示的な再訪で復元。
 
-隔離したChromeで旧タイトル・鑑定・葉書と歩行見本を記録。`evidence/baseline/` の旧保存例と `tests/fixtures/legacy/` の元エンジンから採取した保存例を用意してから、移行を実装しました。普段のChromeプロファイルの勤務札は初期化していません。
+## 最新の検証
 
-## 今回の実装
+[TEST_REPORT.md](TEST_REPORT.md) に実測結果と証跡リンクを集約。改修前88件、現在139件の標準テスト。2,916組合せの分岐検算と、キリ/アサ各3結末の本編6完走は別に記録。
 
-- 通常の `public/` 入口に原画の勤務札、探索フィールド、近接会話、現地の観察、主人公固有の照会・絵札、鑑定、葉書を接続。
-- 第1駅の3区画、足元衝突、4方向歩行、経路移動、出入口、前景遮蔽。
-- 既存の物証判定1／2／2、誤答の観察保持、返却の一度だけの加算を継承。
-- v1原本を残したv2保存、途中鑑定の引き継ぎ、完走勤務札での散歩、別タブ競合の通知。
-- 第1駅完走後、一番ホーム右の乗車口から第2駅「雨どい通り駅」の序盤へ出発。原画に合わせた両岸と石橋、通れない低い橋、フミ・ヨシ・ノノ、水位印、6つの会話・観察記録、第1駅への帰り口を接続。
-- READMEにWindows・LAN・iPhone・操作・保存・再検証手順を追加。
+Chromeの通常入口で確認。狭幅・タッチ・移行、保存障害/競合、屋外全員の会話、Cの別行先、新勤務も独立したスクリプトで検証しています。巡回相互停止は `village-patrol.js` の迂回処理で修正し、600秒の再現テストを追加しました。
 
-## 使用素材
+## 次に着手する具体的な確認
 
-第1駅の `cast.png`、両主人公の歩行PNGと実測atlas、`townspeople.png`、`npc-before.png`、`npc-field.png`、`hall.png`、`waiting-room.png`、`platform.png`、`postcard.png` を `public/assets/rpg/` へ組込み。鑑定の物証は、既存の品ごとの専用SVGと正確な時刻・針穴のデータ描画を継承。
+依頼された全6章・三結末の実装は揃っています。次は実物のiPhoneで、同じWi-Fiから序章→チヨの会話→鈴の物証→町の扉→家の出入りを試し、Safariのタッチ、VoiceOverの読み順、スリープ復帰、長時間の描画/保存を確認します。エミュレーション結果だけで実機確認済みとはしていません。
 
-第2駅の新規背景 `production/art/rain-street.png` と住人 `production/art/rain-residents.png` を組込みimagegenで制作。背景は低い木橋の通行止めと高い石橋、川番小屋、パン屋を持ち、第1駅の色替えではありません。
+内容を追加する場合は、各章の依頼を他の依頼の完了で閉じないこと、返却は鑑定机でなく本人への手渡しで確定すること、`heard`/`return`イベントを一度だけ記録することを維持してください。終盤はA/B/Cを選ばせるメニューへ置き換えないでください。
 
-両PNGと実測した `rain-atlas.js` は `public/assets/rpg/` に適用済み。生成プロンプトと由来は `production/ART_GENERATION.md`、実行画面は `evidence/rain/`。NPCの方向別・手渡しなどの追加所作は未制作です。
+## 制作資料と変更場所
 
-## 検証の記録先
+- 指示：`CODEX_STORY_ORDER.md`、`CODEX_HINT_SAVE.md`、`moon-village/CODEX_VILLAGE.md`。
+- 台本・事件：`public/data/village-content.json`。元資料は `moon-village/` と `STORY.md`。
+- 状態・移行：`public/story-state.js`。旧 `engine.js` / `rpg-state.js` とテストは互換性のため残す。
+- 表示・鑑定：`public/village-app.js`、`village-appraisal.js`、`village-items.js`、`village.css`。
+- 地形・人物：`public/village-world.js`、`village-field.js`、`village-patrol.js`。
+- 使用画像：`public/assets/village/`。原画・追加制作・実測atlas・SHA256は `manifest.json`。
+- 生成記録：`production/village-generation/`、`production/village/POSTCARDS.md`。
+- 試遊：`scripts/story-qa.mjs`、`scripts/village-*-qa.mjs`、`evidence/story/`、`evidence/village-*/`。
 
-最終の実測結果は `TEST_REPORT.md`。実ブラウザーは `scripts/browser-qa.mjs`、タッチ入力は `scripts/touch-qa.mjs`、歩行連続記録は `scripts/record-walk.mjs` で再現します。通常のChrome記録を変更しない隔離コンテキストを使います。画像は `evidence/rpg/`、`evidence/touch/`、`evidence/walk/`。
-
-`npm.cmd test` は88件成功。Chromeで両主人公の第1駅3件・完成葉書・途中再開を確認。`scripts/rain-qa.mjs` で両主人公の雨駅探索、橋の横断、右岸での再開、元の報酬を保った帰還に成功しました。タイトルから同じ勤務札へ戻る保存順序と、橋の途中座標からの経路探索も回帰確認済み。320／390／430pxのタッチ入力、3件×3幅の鑑定、LAN起動の結果は検証記録に分けています。
-
-## 次の制作場面
-
-現在は雨駅の地形・住人・橋と水位印の観察まで遊べます。次は**フミの折り畳み傘の依頼**を完成させます。高い橋と柵の形を観察→キリは記録を照会／アサは描いた柵を見せる→傘の内側の二つ結びを指す→持ち手の半月の擦れと柵を照合→同じ傘の物証2点で返却→「橋詰」が灯り、新しい朝食葉書の1段階が開く、までをつなぎます。その後、折尺と配達帳へ続けます。
-
-着手ファイルは `station02.json` の新設、`public/rpg-state.js` の章別鑑定・報酬保存、`rpg-flow.js` と `app.js` の傘の進行、原画と鑑定操作です。現在の `rpg.appraisal` は第1駅専用なので上書き流用しません。v1原本と現行v2の第1駅完成記録・雨駅6フラグを保つ移行例を先に採取し、駅別の状態へ移してください。新しい傘候補・内側と持ち手の差分・柵の照合図・葉書を制作し、未完成の絵を仮キャラや色替えで埋めないこと。
-
-第2～6駅15件と終章は、第1駅の完成をそのまま全編完成と扱わず、個別の地形・物証・人物・返却後の朝を制作する。詳細は `production/NEXT_STATIONS.md` と `STORY.md`。NPCの振り向き・手渡しや主人公の絵札を掲げる追加原画は制作課題として追跡する。iPhone Safari・VoiceOver実機と初見プレイヤー試験も別途必要。
+制作資料は `public/` の外に保持。開発サーバーは通常本編に必要な素材だけを配信します。日常用ブラウザーの勤務札を初期化する移行手順は使いません。

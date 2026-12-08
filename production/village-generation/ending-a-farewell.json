@@ -1,0 +1,12 @@
+{
+  "id": "ending-a-farewell",
+  "generatedOriginal": "exec-fd0ac15e-7bfd-479f-86c0-4f6c4b74ce8f.png",
+  "method": "image_gen.imagegen",
+  "outputFile": "public/assets/village/ending-a-farewell.png",
+  "referenceImages": [
+    "public/assets/village/cast/chapter-01.png",
+    "public/assets/village/postcards.png"
+  ],
+  "transparentBackground": false,
+  "prompt": "Use case: illustration-story. Asset type: one final narrative illustration for ending A of a quiet Japanese mystery RPG, landscape 1536x1024. Input image 1 is the character identity reference: use ONLY Chiyo, the elderly woman on the LEFT, preserving her silver hair in a soft bun, gentle lined face, plum-purple fringed shawl, lavender dress and oval brooch. Input image 2 is the style and continuity reference: match the warm, finely detailed hand-painted storybook morning illustration and Chiyo's small round glasses in its TOP LEFT scene. Create a NEW SINGLE SCENE, not an atlas, collage or variation of that scene. Viewpoint from INSIDE a departing old wooden railway carriage, looking out through a beautifully worn dark wooden window frame clearly visible around the view. Outside, on the stone station platform in the morning, Chiyo stands in three-quarter to full view, looks directly toward the departing passenger with a peaceful affectionate smile, and gently RAISES ONE EMPTY OPEN HAND to wave goodbye. Her raised hand and face must be clear and unobscured; natural relaxed fingers. Her other hand rests lightly against her shawl. The wave is the story's central action. Show the honey-stone station wall, wrought iron platform roof and a little soft morning countryside behind her. Warm low morning sunlight, quiet bittersweet hope, plum and cream accents. Keep her recognizably the same elderly woman, not youthful. No bell, no gloves in her hands, no lost object, no second character, no train conductor, no visible player, no words, lettering, numbers, captions, UI, watermark or text. No motion blur. This is a distinct farewell through the train window, not a return-of-an-item scene."
+}

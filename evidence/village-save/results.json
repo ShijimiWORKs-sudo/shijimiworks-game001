@@ -1,0 +1,37 @@
+{
+  "browser": "158.0.8127.108",
+  "passed": true,
+  "results": [
+    {
+      "scenario": "write-failure-and-retry",
+      "passed": true,
+      "originalManualSavedAt": "2026-12-08T11:01:10.045Z",
+      "retriedManualSavedAt": "2026-12-08T11:01:10.977Z",
+      "failedWritePreservesBytes": true,
+      "titleRetainsUnsavedProgress": true,
+      "normalReloadRetainsRetry": true
+    },
+    {
+      "scenario": "concurrent-tab-conflict",
+      "passed": true,
+      "staleWriteRejected": true,
+      "newerManualSavedAt": "2026-12-08T11:01:13.497Z",
+      "explicitReloadUsesNewerPosition": true
+    },
+    {
+      "scenario": "synthetic-missing-order-revisit",
+      "passed": true,
+      "syntheticFixture": true,
+      "route": "B",
+      "restorationEventCount": 1,
+      "ordinaryReturnEvents": 0,
+      "completedCases": 12,
+      "hintsBefore": 1,
+      "hintsAfter": 1,
+      "nextChapter": 5,
+      "routeInvestigationStillRequired": true
+    }
+  ],
+  "errors": [],
+  "scope": "Isolated Chromium normal game entry with explicitly injected Storage.setItem failures; simultaneous real pages share localStorage. Missing-order chapter-five snapshot is synthetic, not a historical playthrough."
+}

@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-08",
+  "command": "npm.cmd run dev:lan",
+  "pcStatus": 200,
+  "lanStatus": 200,
+  "lanAddress": "http://192.168.10.106:5173/",
+  "fontStatus": 200,
+  "fontMime": [
+    "font/ttf"
+  ],
+  "entryModule": true,
+  "testedFrom": "Windows host",
+  "iPhonePhysicalTest": false
+}

@@ -1,0 +1,117 @@
+{
+  "browser": "158.0.8127.108",
+  "passed": true,
+  "entry": "Real browser-captured v1 completed Asa fixture, migrated via normal title; entered town by walking through its door",
+  "results": [
+    {
+      "scenario": "continuous-walk-and-five-residents",
+      "passed": true,
+      "durationMs": 12177,
+      "capturedFrames": 24,
+      "movement": {
+        "eda": {
+          "rangeWorldPx": 0,
+          "legTransitions": 1
+        },
+        "burt": {
+          "rangeWorldPx": 0,
+          "legTransitions": 1
+        },
+        "nell": {
+          "rangeWorldPx": 345.38,
+          "legTransitions": 2
+        },
+        "colin": {
+          "rangeWorldPx": 591.16,
+          "legTransitions": 1
+        },
+        "may": {
+          "rangeWorldPx": 103.05,
+          "legTransitions": 3
+        }
+      }
+    },
+    {
+      "scenario": "conversation-nell",
+      "passed": true,
+      "pausedPosition": {
+        "x": 1370.3702169868382,
+        "y": 707.5587048889918
+      },
+      "preservedLeg": 0,
+      "faces": "down",
+      "otherMovingResidents": [
+        "colin",
+        "may"
+      ],
+      "resumedMovementWorldPx": 10.516800000000295
+    },
+    {
+      "scenario": "conversation-colin",
+      "passed": true,
+      "pausedPosition": {
+        "x": 1140.3795322018404,
+        "y": 775.0257215719614
+      },
+      "preservedLeg": 2,
+      "faces": "left",
+      "otherMovingResidents": [
+        "nell",
+        "may"
+      ],
+      "resumedMovementWorldPx": 10.193100000000117
+    },
+    {
+      "scenario": "conversation-may",
+      "passed": true,
+      "pausedPosition": {
+        "x": 813.3791322341241,
+        "y": 748.2594807980676
+      },
+      "preservedLeg": 1,
+      "faces": "down",
+      "otherMovingResidents": [
+        "nell",
+        "colin"
+      ],
+      "resumedMovementWorldPx": 6.012000000000008
+    },
+    {
+      "scenario": "conversation-eda",
+      "passed": true,
+      "pausedPosition": {
+        "x": 475,
+        "y": 620
+      },
+      "preservedLeg": 1,
+      "faces": "down",
+      "otherMovingResidents": [
+        "nell",
+        "colin"
+      ],
+      "resumedMovementWorldPx": 0
+    },
+    {
+      "scenario": "conversation-burt",
+      "passed": true,
+      "pausedPosition": {
+        "x": 645,
+        "y": 620
+      },
+      "preservedLeg": 1,
+      "faces": "down",
+      "otherMovingResidents": [
+        "nell",
+        "colin",
+        "may"
+      ],
+      "resumedMovementWorldPx": 0
+    }
+  ],
+  "errors": [],
+  "notTested": [
+    "Physical device motion smoothness",
+    "iOS Safari"
+  ],
+  "video": "village-npc.webm"
+}

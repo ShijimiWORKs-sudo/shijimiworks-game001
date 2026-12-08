@@ -1,0 +1,1057 @@
+{
+  "schemaVersion": 1,
+  "selectedStoryId": null,
+  "baselineCaseOrder": [
+    "bell",
+    "glove",
+    "timetable"
+  ],
+  "castCount": {
+    "quest": 18,
+    "ambient": 5
+  },
+  "placementNote": "anchorKey は実装側のマップに割り当てる論理名。await_story_selection は正式な本筋と章の配置表がそろうまで出現・受注・目的地表示を保留する。 entryRequiresResolved は入室・対面に要る解決済み事件。questRequiresResolved は事件を受けられる条件。配達員の家にはチヨへの返却後から入り、ハルへの返却まではお茶の雑談ができる。",
+  "residents": [
+    {
+      "id": "chiyo",
+      "name": "チヨ",
+      "kind": "quest",
+      "role": "ハルの祖母",
+      "chapter": 1,
+      "caseOrder": 1,
+      "caseId": "bell",
+      "lostItem": "鳴らない鈴",
+      "designSheet": "art/cast/chapter-01.png",
+      "panelFromLeft": 1,
+      "appearance": "小柄で背を少し丸め、銀の髪を結う。葡萄色のショールを片手でつまむ。",
+      "idle": "窓向かいに目を送り、挨拶をする高さで手を止める。",
+      "arrivalBeat": "窓ガラスの向こうに人影を探し、空の手を少し持ち上げる。",
+      "sceneIdea": "駅の待合室・窓際",
+      "questionTopic": "鈴を鳴らす手つきなのに、どうして窓を見るのか。",
+      "placement": {
+        "mode": "baseline",
+        "anchorKey": "station_waiting_window",
+        "entryRequiresResolved": [],
+        "questRequiresResolved": []
+      },
+      "faceFocus": {
+        "u": 0.17,
+        "v": 0.184
+      }
+    },
+    {
+      "id": "haru",
+      "name": "ハル",
+      "kind": "quest",
+      "role": "成人したチヨの孫",
+      "chapter": 1,
+      "caseOrder": 2,
+      "caseId": "glove",
+      "lostItem": "左手の手袋",
+      "designSheet": "art/cast/chapter-01.png",
+      "panelFromLeft": 2,
+      "appearance": "背が高く、輪に結んだ青い髪ひも。煉瓦色の上着と深緑の細長いスカート。",
+      "idle": "何かを包むくらいの隙間を残し、左手をゆっくり握る。",
+      "arrivalBeat": "糸くずを払って、こちらに椅子を引く。",
+      "sceneIdea": "ハルの家・仕立て机のそば",
+      "questionTopic": "祖母から習った繕い方を、どんな時に思い出すか。",
+      "placement": {
+        "mode": "baseline",
+        "anchorKey": "haru_home_sewing",
+        "entryRequiresResolved": [
+          "bell"
+        ],
+        "questRequiresResolved": [
+          "bell"
+        ]
+      },
+      "faceFocus": {
+        "u": 0.49,
+        "v": 0.076
+      }
+    },
+    {
+      "id": "courier",
+      "name": "配達員",
+      "kind": "quest",
+      "role": "駅の配達員",
+      "chapter": 1,
+      "caseOrder": 3,
+      "caseId": "timetable",
+      "lostItem": "冬の時刻表",
+      "designSheet": "art/cast/chapter-01.png",
+      "panelFromLeft": 3,
+      "appearance": "細身で前に出る肩。黄土色の丸い制帽、オリーブの制服、大きな革の鞄。",
+      "idle": "戸口で立ち止まり、鞄の重さを肩で直す。",
+      "arrivalBeat": "肩から鞄を下ろし、届出を書けるよう場所を空ける。",
+      "sceneIdea": "配達員の家・郵便仕分け室",
+      "questionTopic": "届け物を渡す前に、なぜひと息待ったのか。",
+      "placement": {
+        "mode": "baseline",
+        "anchorKey": "courier_home_sorting",
+        "entryRequiresResolved": [
+          "bell"
+        ],
+        "questRequiresResolved": [
+          "bell",
+          "glove"
+        ]
+      },
+      "faceFocus": {
+        "u": 0.808,
+        "v": 0.078
+      }
+    },
+    {
+      "id": "fumi",
+      "name": "フミ",
+      "kind": "quest",
+      "role": "橋の見回り係",
+      "chapter": 2,
+      "caseOrder": 4,
+      "caseId": "folding_umbrella",
+      "lostItem": "折り畳み傘",
+      "designSheet": "art/cast/chapter-02.png",
+      "panelFromLeft": 1,
+      "appearance": "がっしりした肩、短くまとめた編み髪、黄土色の三角の雨外套。",
+      "idle": "足を踏ん張り、風の向きに顔を向ける。",
+      "arrivalBeat": "戸のすき間に耳を寄せて風を聞く。",
+      "sceneIdea": "橋詰の家・道具掛け",
+      "questionTopic": "見回りが終わった朝には、傘をどこに掛けるか。",
+      "placement": {
+        "mode": "await_story_selection",
+        "anchorKey": null,
+        "entryRequiresResolved": null,
+        "questRequiresResolved": null
+      },
+      "conversationDraft": {
+        "status": "pending_story_selection",
+        "opening": "戸のすき間から風が入るね。昨日はこれより強かったよ。",
+        "choices": [
+          {
+            "id": "ask_need",
+            "question": "風が強い日の見回りは、どうしているんですか？",
+            "asaDrawing": "風を受ける外套と、柵に掛かる持ち手を絵にする。",
+            "reply": "柵に傘を掛けて、両手を空けるの。今朝はいつもの傘が見当たらなくてね。",
+            "effect": "learn_need"
+          },
+          {
+            "id": "ask_daily",
+            "question": "見回りが終わると、最初に何をしますか？",
+            "reply": "泥靴を落とすよ。そうしないと台所まで川べりになっちまう。",
+            "effect": "return_to_questions"
+          },
+          {
+            "id": "later",
+            "label": "またあとで",
+            "effect": "leave_without_penalty"
+          }
+        ],
+        "afterReturn": "傘を乾かしたら、明日の朝いちばんに橋を見てくるよ。"
+      },
+      "faceFocus": {
+        "u": 0.19,
+        "v": 0.124
+      }
+    },
+    {
+      "id": "yoshi",
+      "name": "ヨシ",
+      "kind": "quest",
+      "role": "水位を写す川番",
+      "chapter": 2,
+      "caseOrder": 5,
+      "caseId": "river_rule",
+      "lostItem": "川番の折尺",
+      "designSheet": "art/cast/chapter-02.png",
+      "panelFromLeft": 2,
+      "appearance": "痩身長身に短い灰色のあご髭、青い毛糸帽、胸までの防水作業着。",
+      "idle": "視線を水平にし、小さく腰を落として目盛りを読む。",
+      "arrivalBeat": "窓枠に指を当てて水面の上がり下がりを比べる。",
+      "sceneIdea": "川番の家・水位窓",
+      "questionTopic": "水位を測るとき、いつも同じ位置に尺を当てる理由。",
+      "placement": {
+        "mode": "await_story_selection",
+        "anchorKey": null,
+        "entryRequiresResolved": null,
+        "questRequiresResolved": null
+      },
+      "conversationDraft": {
+        "status": "pending_story_selection",
+        "opening": "今朝は水がどこまで来たか、板に書くのが遅れちまった。",
+        "choices": [
+          {
+            "id": "ask_need",
+            "question": "今朝は何が足りなかったんですか？",
+            "asaDrawing": "水面と柱、その間を測る手を描く。",
+            "reply": "柱に合わせてきた折尺だ。予備はあるが、あれならいつも同じ場所で測れる。",
+            "effect": "learn_need"
+          },
+          {
+            "id": "ask_daily",
+            "question": "ここに立つと水車も見えますか？",
+            "reply": "柳が伸びてね。冬になれば、すき間から羽根まで見える。",
+            "effect": "return_to_questions"
+          },
+          {
+            "id": "later",
+            "label": "またあとで",
+            "effect": "leave_without_penalty"
+          }
+        ],
+        "afterReturn": "朝からずっと空けていた欄が、やっと埋まったね。"
+      },
+      "faceFocus": {
+        "u": 0.506,
+        "v": 0.082
+      }
+    },
+    {
+      "id": "nono",
+      "name": "ノノ",
+      "kind": "quest",
+      "role": "パン屋",
+      "chapter": 2,
+      "caseOrder": 6,
+      "caseId": "bread_ledger",
+      "lostItem": "パンの配達帳",
+      "designSheet": "art/cast/chapter-02.png",
+      "panelFromLeft": 3,
+      "appearance": "丸い輪郭、赤い頭布、粉のついた広い生成りの前掛け。",
+      "idle": "腰に手を置き、反対の手では掌の粉をぱっと払う。",
+      "arrivalBeat": "戸を開けると袖で粉を払い、空いた腰掛けを指す。",
+      "sceneIdea": "石窯のあるパン屋兼住居",
+      "questionTopic": "増水の朝にも、まだ熱いうちにパンが届いた道。",
+      "placement": {
+        "mode": "await_story_selection",
+        "anchorKey": null,
+        "entryRequiresResolved": null,
+        "questRequiresResolved": null
+      },
+      "conversationDraft": {
+        "status": "pending_story_selection",
+        "opening": "あの日の届け先を聞かれても、口じゃ道順を間違えそうで。",
+        "choices": [
+          {
+            "id": "ask_need",
+            "question": "届けた道をどこかに書きましたか？",
+            "asaDrawing": "湯気の立つ包みと、二つの橋を描く。",
+            "reply": "パンの配達帳に。水が出た日は、橋をひとつ余計に回ったの。あの帳面が要るわ。",
+            "effect": "learn_need"
+          },
+          {
+            "id": "ask_daily",
+            "question": "今日は何が焼けていますか？",
+            "reply": "小さい丸パン。ひとつだけ胡桃を多めにしてあるわ。",
+            "effect": "return_to_questions"
+          },
+          {
+            "id": "later",
+            "label": "またあとで",
+            "effect": "leave_without_penalty"
+          }
+        ],
+        "afterReturn": "この一包み、川番さんに。今日は橋の上で渡せるわね。"
+      },
+      "faceFocus": {
+        "u": 0.798,
+        "v": 0.17
+      }
+    },
+    {
+      "id": "kana",
+      "name": "カナ",
+      "kind": "quest",
+      "role": "セイの師匠である縫い手",
+      "chapter": 3,
+      "caseOrder": 7,
+      "caseId": "brass_thimble",
+      "lostItem": "真鍮の指ぬき",
+      "designSheet": "art/cast/chapter-03.png",
+      "panelFromLeft": 1,
+      "appearance": "銀髪を高く巻き、べっ甲の眼鏡を下げる。深い松葉色の長衣。",
+      "idle": "片手の中指を軽く曲げ、ひと針押すところで止める。",
+      "arrivalBeat": "針をしまってから、こちらをまっすぐ見る。",
+      "sceneIdea": "針町・師匠の家の縫い台",
+      "questionTopic": "次に縫う人のために、糸をどれだけ残すか。",
+      "placement": {
+        "mode": "await_story_selection",
+        "anchorKey": null,
+        "entryRequiresResolved": null,
+        "questRequiresResolved": null
+      },
+      "conversationDraft": {
+        "status": "pending_story_selection",
+        "opening": "あとひと針。こんな小さな仕事なのに、手が待ってるね。",
+        "choices": [
+          {
+            "id": "ask_need",
+            "question": "止めているその指、いつも何を当てるんですか？",
+            "asaDrawing": "針の後ろを押す中指と、指を包む輪を描く。",
+            "reply": "真鍮の指ぬきをね。私のは指に金気が触れなくて、もう何十年も使ってる。",
+            "effect": "learn_need"
+          },
+          {
+            "id": "ask_daily",
+            "question": "窓辺に布を置くんですか？",
+            "reply": "朝はここが一番明るいの。糸を通す時だけ場所を借りるんだよ。",
+            "effect": "return_to_questions"
+          },
+          {
+            "id": "later",
+            "label": "またあとで",
+            "effect": "leave_without_penalty"
+          }
+        ],
+        "afterReturn": "通った。糸は切らずにおくわ、次の子がつかめるように。"
+      },
+      "faceFocus": {
+        "u": 0.189,
+        "v": 0.08
+      }
+    },
+    {
+      "id": "sei",
+      "name": "セイ",
+      "kind": "quest",
+      "role": "ナオの母である裁ち手",
+      "chapter": 3,
+      "caseOrder": 8,
+      "caseId": "sleeve_pattern",
+      "lostItem": "袖の型紙",
+      "designSheet": "art/cast/chapter-03.png",
+      "panelFromLeft": 2,
+      "appearance": "赤褐色の角ばったボブ、紺の仕立てベスト、腕まくりした白い袖。",
+      "idle": "指の腹を布に滑らせ、折り返した線でぴたりと止める。",
+      "arrivalBeat": "窓際で袖を一つ折り、次の一つには手を付けない。",
+      "sceneIdea": "白布坂・裁ち台の家",
+      "questionTopic": "子どもが背を伸ばした時、袖のどこをほどくつもりだったか。",
+      "placement": {
+        "mode": "await_story_selection",
+        "anchorKey": null,
+        "entryRequiresResolved": null,
+        "questRequiresResolved": null
+      },
+      "conversationDraft": {
+        "status": "pending_story_selection",
+        "opening": "去年の袖ならすぐ出せると思っていたのに。",
+        "choices": [
+          {
+            "id": "ask_need",
+            "question": "あの袖をもう一度作るために、何を探していますか？",
+            "asaDrawing": "袖口を折って伸ばした二枚の小さな絵を見せる。",
+            "reply": "型紙。来年もその次も着られるように、折り返せる線を引いたの。",
+            "effect": "learn_need"
+          },
+          {
+            "id": "ask_daily",
+            "question": "その裁ち台はずいぶん低いですね。",
+            "reply": "子どもが隣に立てる高さにしたの。今は私のほうが腰を曲げてる。",
+            "effect": "return_to_questions"
+          },
+          {
+            "id": "later",
+            "label": "またあとで",
+            "effect": "leave_without_penalty"
+          }
+        ],
+        "afterReturn": "次に伸びたら、ここをほどくのね。うん、ちゃんと残してある。"
+      },
+      "faceFocus": {
+        "u": 0.499,
+        "v": 0.089
+      }
+    },
+    {
+      "id": "nao",
+      "name": "ナオ",
+      "kind": "quest",
+      "role": "セイの子。自分で晴れ着を直す若者",
+      "chapter": 3,
+      "caseOrder": 9,
+      "caseId": "festival_dress",
+      "lostItem": "仕立て直した晴れ着",
+      "designSheet": "art/cast/chapter-03.png",
+      "panelFromLeft": 3,
+      "appearance": "跳ねた短い黒髪、黄色い短丈上着。格子柄の膝丈ズボンと長い靴下。",
+      "idle": "裾に見立てた上着の端を引き、足踏みをひとつする。",
+      "arrivalBeat": "外から聞こえる足拍子に、そっと靴を合わせている。",
+      "sceneIdea": "祭り小路・住居の鏡前",
+      "questionTopic": "母と師匠が残した箇所のうち、自分では何を直したいか。",
+      "placement": {
+        "mode": "await_story_selection",
+        "anchorKey": null,
+        "entryRequiresResolved": null,
+        "questRequiresResolved": null
+      },
+      "conversationDraft": {
+        "status": "pending_story_selection",
+        "opening": "祭りの服、たたんでおいたのがどれだったかな。",
+        "choices": [
+          {
+            "id": "ask_need",
+            "question": "晴れ着は自分でも縫ったんですか？",
+            "asaDrawing": "袖の中に、三人の大きさの違う手を描く。",
+            "reply": "最後の裾をね。先生の針と母さんの折り返しも、まだ袖の中にあるはず。",
+            "effect": "learn_need"
+          },
+          {
+            "id": "ask_daily",
+            "question": "祭りで一番楽しみなのは？",
+            "reply": "最初の太鼓！　鳴ってから走るんじゃ間に合わないんだ。",
+            "effect": "return_to_questions"
+          },
+          {
+            "id": "later",
+            "label": "またあとで",
+            "effect": "leave_without_penalty"
+          }
+        ],
+        "afterReturn": "ふたりがそろったら出よう。今日は私が先に行く。"
+      },
+      "faceFocus": {
+        "u": 0.836,
+        "v": 0.1
+      }
+    },
+    {
+      "id": "en",
+      "name": "エン",
+      "kind": "quest",
+      "role": "船員",
+      "chapter": 4,
+      "caseOrder": 10,
+      "caseId": "binoculars",
+      "lostItem": "小ぶりの双眼鏡",
+      "designSheet": "art/cast/chapter-04.png",
+      "panelFromLeft": 1,
+      "appearance": "幅のある肩と濃いあご髭、縄目模様の生成りセーター、広い紺のズボン。",
+      "idle": "足幅を開き、片目を細めて遠くに視線を置く。",
+      "arrivalBeat": "潮のにおいの残った袖口を直して、岸の方に向き直る。",
+      "sceneIdea": "船見台・船員の家",
+      "questionTopic": "船から港を見るとき、目印にするのはどの灯か。",
+      "placement": {
+        "mode": "await_story_selection",
+        "anchorKey": null,
+        "entryRequiresResolved": null,
+        "questRequiresResolved": null
+      },
+      "conversationDraft": {
+        "status": "pending_story_selection",
+        "opening": "岸の灯りが増えたろう。ひとつだけ見分けたい窓があってな。",
+        "choices": [
+          {
+            "id": "ask_need",
+            "question": "いつも、その窓をどうやって見つけるんですか？",
+            "asaDrawing": "船上の目線と、遠くの四角い窓を描く。",
+            "reply": "小さな双眼鏡を使う。あれが見当たらなくてね。手に取れば自分のは分かるんだが。",
+            "effect": "learn_need"
+          },
+          {
+            "id": "ask_daily",
+            "question": "ここで風待ちですか？",
+            "reply": "そうさ。風は頼めば早くなるもんでもないからな。",
+            "effect": "return_to_questions"
+          },
+          {
+            "id": "later",
+            "label": "またあとで",
+            "effect": "leave_without_penalty"
+          }
+        ],
+        "afterReturn": "ほら。灯台の横、灯りが四角くなったところ。見てみるかい。"
+      },
+      "faceFocus": {
+        "u": 0.19,
+        "v": 0.104
+      }
+    },
+    {
+      "id": "maki",
+      "name": "マキ",
+      "kind": "quest",
+      "role": "魚箱の受取係",
+      "chapter": 4,
+      "caseOrder": 11,
+      "caseId": "crate_tag",
+      "lostItem": "魚箱の荷札",
+      "designSheet": "art/cast/chapter-04.png",
+      "panelFromLeft": 2,
+      "appearance": "長身で編み髪を錆色のターバンに収める。まっすぐ落ちる革前掛け。",
+      "idle": "掌を水平にして、荷を受ける人に高さを示す。",
+      "arrivalBeat": "戸口の掛け金に触れ、入港の時間を思い返す。",
+      "sceneIdea": "網干し場・荷受け人の家の窓口",
+      "questionTopic": "荷を受ける前に、なぜ自宅の窓の明かりをつけるか。",
+      "placement": {
+        "mode": "await_story_selection",
+        "anchorKey": null,
+        "entryRequiresResolved": null,
+        "questRequiresResolved": null
+      },
+      "conversationDraft": {
+        "status": "pending_story_selection",
+        "opening": "箱が届く時刻、札に書き直したのは覚えてるんだけど。",
+        "choices": [
+          {
+            "id": "ask_need",
+            "question": "書き直した札に、何の時刻を残しましたか？",
+            "asaDrawing": "魚箱に結んだ札と、折れ目の中に隠れる時計を描く。",
+            "reply": "船が入る時刻よ。折って箱に結んだの。あの札があれば、何時に窓を開けるか思い出せる。",
+            "effect": "learn_need"
+          },
+          {
+            "id": "ask_daily",
+            "question": "窓は片手で開きますか？",
+            "reply": "うん。もう片方には大抵、荷物が載っているからね。",
+            "effect": "return_to_questions"
+          },
+          {
+            "id": "later",
+            "label": "またあとで",
+            "effect": "leave_without_penalty"
+          }
+        ],
+        "afterReturn": "今日は船より先に、向こうからこっちが見えるよ。"
+      },
+      "faceFocus": {
+        "u": 0.51,
+        "v": 0.088
+      }
+    },
+    {
+      "id": "rii",
+      "name": "リイ",
+      "kind": "quest",
+      "role": "港を描く画家",
+      "chapter": 4,
+      "caseOrder": 12,
+      "caseId": "harbor_sketch",
+      "lostItem": "港の夜景スケッチ",
+      "designSheet": "art/cast/chapter-04.png",
+      "panelFromLeft": 3,
+      "appearance": "小柄で大きな藤色のベレー帽。絵具のにじむ短いスモックと脚絆。",
+      "idle": "空中に小さな額縁を作り、半歩横にずれる。",
+      "arrivalBeat": "窓辺から一歩ずつ位置を変えて景色を測る。",
+      "sceneIdea": "灯守小路・絵描きの屋根裏部屋",
+      "questionTopic": "船の上から描くと、桟橋は窓のどちらに見えるか。",
+      "placement": {
+        "mode": "await_story_selection",
+        "anchorKey": null,
+        "entryRequiresResolved": null,
+        "questRequiresResolved": null
+      },
+      "conversationDraft": {
+        "status": "pending_story_selection",
+        "opening": "岸に立って描き直すと、窓の並びがどうしても違ってしまう。",
+        "choices": [
+          {
+            "id": "ask_need",
+            "question": "なくした絵は、どこから描きましたか？",
+            "asaDrawing": "岸と船を並べ、船の舷から窓へ指を伸ばす絵を見せる。",
+            "reply": "港に入る船からだよ。同じ窓なのに、帰る人の目で見ると違うんだ。",
+            "effect": "learn_need"
+          },
+          {
+            "id": "ask_daily",
+            "question": "その帽子、風で飛びませんか？",
+            "reply": "少し飛ぶ。それで港の風が何色か、やっと思いつくこともあるよ。",
+            "effect": "return_to_questions"
+          },
+          {
+            "id": "later",
+            "label": "またあとで",
+            "effect": "leave_without_penalty"
+          }
+        ],
+        "afterReturn": "そう、それだ。水の上では、どっちの灯も一緒に揺れる。"
+      },
+      "faceFocus": {
+        "u": 0.826,
+        "v": 0.133
+      }
+    },
+    {
+      "id": "towa",
+      "name": "トワ",
+      "kind": "quest",
+      "role": "写真好きなユイの父",
+      "chapter": 5,
+      "caseOrder": 13,
+      "caseId": "father_camera",
+      "lostItem": "父のカメラ",
+      "designSheet": "art/cast/chapter-05.png",
+      "panelFromLeft": 1,
+      "appearance": "がっしりした体、下向きの口髭と短い波打つ髪。灰色ベストに格子のズボン。",
+      "idle": "自分が立つ一歩分を数えてから家族に手を振る。",
+      "arrivalBeat": "椅子の並びを見て一歩下がり、もう一歩と数える。",
+      "sceneIdea": "写真坂・写真好きの家の庭口",
+      "questionTopic": "家族を椅子に座らせるとき、自分はいつもどちら側にいるか。",
+      "placement": {
+        "mode": "await_story_selection",
+        "anchorKey": null,
+        "entryRequiresResolved": null,
+        "questRequiresResolved": null
+      },
+      "conversationDraft": {
+        "status": "pending_story_selection",
+        "opening": "椅子は出した。家族も呼んだ。あとひとつ足りなくてね。",
+        "choices": [
+          {
+            "id": "ask_need",
+            "question": "椅子を並べたら、いつも次に何をしますか？",
+            "asaDrawing": "並んだ椅子をのぞき込む三脚と、その上の空白を描く。",
+            "reply": "カメラを三脚に据える。ところがそのカメラが見つからない。底に癖が出るほど使ったのにな。",
+            "effect": "learn_need"
+          },
+          {
+            "id": "ask_daily",
+            "question": "その椅子、全部ばらばらなんですね。",
+            "reply": "家じゅう駆け回って集めたからね。一番小さいのが私のだよ。",
+            "effect": "return_to_questions"
+          },
+          {
+            "id": "later",
+            "label": "またあとで",
+            "effect": "leave_without_penalty"
+          }
+        ],
+        "afterReturn": "まだ場所はあるかい？　カメラの後ろからじゃ分からなくてね。"
+      },
+      "faceFocus": {
+        "u": 0.208,
+        "v": 0.093
+      }
+    },
+    {
+      "id": "yui",
+      "name": "ユイ",
+      "kind": "quest",
+      "role": "トワの娘",
+      "chapter": 5,
+      "caseOrder": 14,
+      "caseId": "family_photo",
+      "lostItem": "角の欠けた家族写真",
+      "designSheet": "art/cast/chapter-05.png",
+      "panelFromLeft": 2,
+      "appearance": "二本のおさげに赤い格子リボン。青い胸当てワンピースの小学生。",
+      "idle": "片手を背に隠し、椅子の右端を空けるよう横歩きする。",
+      "arrivalBeat": "椅子を寄せたり戻したりして、ちょうど一席だけ空ける。",
+      "sceneIdea": "同家・暗室の手前の小部屋",
+      "questionTopic": "写真に家族全員を収めるなら、どこに席を作っておくか。",
+      "placement": {
+        "mode": "await_story_selection",
+        "anchorKey": null,
+        "entryRequiresResolved": null,
+        "questRequiresResolved": null
+      },
+      "conversationDraft": {
+        "status": "pending_story_selection",
+        "opening": "ここを空けると、前の写真と同じくらい。たぶんね。",
+        "choices": [
+          {
+            "id": "ask_need",
+            "question": "前の写真にも、空けておいた場所があるの？",
+            "asaDrawing": "小さな椅子を並べて、右端の一脚に丸をつける。",
+            "reply": "あるよ。右のはし。角がちょっと欠けてて、指でなぞって探せる写真なの。",
+            "effect": "learn_need"
+          },
+          {
+            "id": "ask_daily",
+            "question": "いつもそこに座るの？",
+            "reply": "そこは内緒の席。私は背が低いから、いちばん前だよ。",
+            "effect": "return_to_questions"
+          },
+          {
+            "id": "later",
+            "label": "またあとで",
+            "effect": "leave_without_penalty"
+          }
+        ],
+        "afterReturn": "見て。お父さんの分、前からちゃんと空いてたんだよ。"
+      },
+      "faceFocus": {
+        "u": 0.499,
+        "v": 0.254
+      }
+    },
+    {
+      "id": "hoto",
+      "name": "ホト",
+      "kind": "quest",
+      "role": "計器を直す職人",
+      "chapter": 5,
+      "caseOrder": 15,
+      "caseId": "timer_receipt",
+      "lostItem": "セルフタイマーの修理票",
+      "designSheet": "art/cast/chapter-05.png",
+      "panelFromLeft": 3,
+      "appearance": "細身の年配者、短い鉄灰色の髪、額に上げたルーペ、斜め掛けの葡萄色の革前掛け。",
+      "idle": "指先を順に曲げ、時計の代わりに秒を数える。",
+      "arrivalBeat": "ねじを布の上に置き、両手を開いて話を待つ。",
+      "sceneIdea": "集合写真坂・時計修理の家",
+      "questionTopic": "お客のために、仕上げの時間を少しだけ変えた理由。",
+      "placement": {
+        "mode": "await_story_selection",
+        "anchorKey": null,
+        "entryRequiresResolved": null,
+        "questRequiresResolved": null
+      },
+      "conversationDraft": {
+        "status": "pending_story_selection",
+        "opening": "同じ機械でも、持ち主が走る速さまでは帳面に載らないよ。",
+        "choices": [
+          {
+            "id": "ask_need",
+            "question": "走る人に合わせて何を直したんですか？",
+            "asaDrawing": "シャッターから椅子まで走る人と秒針を描く。",
+            "reply": "カメラのセルフタイマーを少し長くした。試した秒数は修理票に書いたんだが、見つからなくてね。",
+            "effect": "learn_need"
+          },
+          {
+            "id": "ask_daily",
+            "question": "時計の音はずっとしているんですか？",
+            "reply": "お昼だけ少し静かだよ。私がねじを巻き忘れた分だけね。",
+            "effect": "return_to_questions"
+          },
+          {
+            "id": "later",
+            "label": "またあとで",
+            "effect": "leave_without_penalty"
+          }
+        ],
+        "afterReturn": "あとは走ってみるだけ。帽子を押さえる手も空けておいで。"
+      },
+      "faceFocus": {
+        "u": 0.768,
+        "v": 0.118
+      }
+    },
+    {
+      "id": "fuku",
+      "name": "フク",
+      "kind": "quest",
+      "role": "駅の清掃係",
+      "chapter": 6,
+      "caseOrder": 16,
+      "caseId": "platform_broom",
+      "lostItem": "ホームのほうき",
+      "designSheet": "art/cast/chapter-06.png",
+      "panelFromLeft": 1,
+      "appearance": "小柄で頑丈な体、山吹色の結び頭巾、縞の仕事前掛けと黒い木靴。",
+      "idle": "足先で段差を確かめ、人が通る側に体を向ける。",
+      "arrivalBeat": "玄関口の小石をつまみ、通りやすい脇にどける。",
+      "sceneIdea": "駅裏の家・勝手口",
+      "questionTopic": "始発の客がつまずきやすいのは、どの段差か。",
+      "placement": {
+        "mode": "await_story_selection",
+        "anchorKey": null,
+        "entryRequiresResolved": null,
+        "questRequiresResolved": null
+      },
+      "conversationDraft": {
+        "status": "pending_story_selection",
+        "opening": "階段は乾いてる。でも、今朝は端っこだけ、どうも気になるの。",
+        "choices": [
+          {
+            "id": "ask_need",
+            "question": "いつもの階段は、どんなほうきで掃くんですか？",
+            "asaDrawing": "石段の縁と、そこをなぞる穂先を描く。",
+            "reply": "段に合わせて穂の形が変わった一本でね。あれが見当たらないの。",
+            "effect": "learn_need"
+          },
+          {
+            "id": "ask_daily",
+            "question": "朝の改札には、何時ごろ人が来ますか？",
+            "reply": "窓明かりが消えたころだね。いちばん先は大抵、パンの人。",
+            "effect": "return_to_questions"
+          },
+          {
+            "id": "later",
+            "label": "またあとで",
+            "effect": "leave_without_penalty"
+          }
+        ],
+        "afterReturn": "これなら石の縁まで届くよ。さあ、最初のお客が来るね。"
+      },
+      "faceFocus": {
+        "u": 0.195,
+        "v": 0.168
+      }
+    },
+    {
+      "id": "michi",
+      "name": "ミチ",
+      "kind": "quest",
+      "role": "列車の運転士",
+      "chapter": 6,
+      "caseOrder": 17,
+      "caseId": "destination_board",
+      "lostItem": "古い行先板",
+      "designSheet": "art/cast/chapter-06.png",
+      "panelFromLeft": 2,
+      "appearance": "角ばった紺の制帽、細い口髭と頬髭、真鍮ボタンの炭色の長上着。",
+      "idle": "背後で手を組み、頭ひとつぶん視線を上げる。",
+      "arrivalBeat": "表札の少し上、昔の板が掛かっていた場所を見る。",
+      "sceneIdea": "旧改札そばの鉄道宿舎",
+      "questionTopic": "町の年寄りと乗客では、同じ改札をどう呼び分けるか。",
+      "placement": {
+        "mode": "await_story_selection",
+        "anchorKey": null,
+        "entryRequiresResolved": null,
+        "questRequiresResolved": null
+      },
+      "conversationDraft": {
+        "status": "pending_story_selection",
+        "opening": "昔の呼び名を教えたら、その名の板を見たいと言われたよ。",
+        "choices": [
+          {
+            "id": "ask_need",
+            "question": "その板のどこに、昔の駅名が残っていますか？",
+            "asaDrawing": "くるりと返る板の裏に、駅名の最後のひと字を描く。",
+            "reply": "裏にね。掛け替えながら使った古い行先板だ。まだどこかにあるはずなんだ。",
+            "effect": "learn_need"
+          },
+          {
+            "id": "ask_daily",
+            "question": "始発の前はいつもこう静かですか？",
+            "reply": "そうでもないよ。向こうの家がやかんを掛ければ、一番笛が先に鳴る。",
+            "effect": "return_to_questions"
+          },
+          {
+            "id": "later",
+            "label": "またあとで",
+            "effect": "leave_without_penalty"
+          }
+        ],
+        "afterReturn": "新しい名前を読む人にも、裏の文字を見せてやれるな。"
+      },
+      "faceFocus": {
+        "u": 0.502,
+        "v": 0.092
+      }
+    },
+    {
+      "id": "mine",
+      "name": "ミネ",
+      "kind": "quest",
+      "role": "元夜勤係",
+      "chapter": 6,
+      "caseOrder": 18,
+      "caseId": "night_log",
+      "lostItem": "夜勤の引継簿",
+      "designSheet": "art/cast/chapter-06.png",
+      "panelFromLeft": 3,
+      "appearance": "白髪を横に分け、夜紺の細長い上着に太い桑色の襟巻き。木の杖をつく。",
+      "idle": "戸口で杖を止め、次に入る人へ一歩分空ける。",
+      "arrivalBeat": "手の甲で机の隅をひと撫でして、こちらに席を譲る。",
+      "sceneIdea": "明け方小路・元夜勤係の家",
+      "questionTopic": "後任が最初の朝に迷わないため、何を残しておいたか。",
+      "placement": {
+        "mode": "await_story_selection",
+        "anchorKey": null,
+        "entryRequiresResolved": null,
+        "questRequiresResolved": null
+      },
+      "conversationDraft": {
+        "status": "pending_story_selection",
+        "opening": "朝の人に一言きちんと残したはずなんですがね。",
+        "choices": [
+          {
+            "id": "ask_need",
+            "question": "その言葉、どこに書き置きましたか？",
+            "asaDrawing": "机の隅と、書きかけの頁を照らす明かりを描く。",
+            "reply": "夜勤の引継簿です。机の隅で朱肉を置いたままでしたから、跡を覚えています。",
+            "effect": "learn_need"
+          },
+          {
+            "id": "ask_daily",
+            "question": "夜の駅で一番好きだった音は？",
+            "reply": "最初の靴音です。ああ、今日も窓口を開けられると分かる音。",
+            "effect": "return_to_questions"
+          },
+          {
+            "id": "later",
+            "label": "またあとで",
+            "effect": "leave_without_penalty"
+          }
+        ],
+        "afterReturn": "自分の字は案外読めないものですね。後任の字なら、一目ですよ。"
+      },
+      "faceFocus": {
+        "u": 0.834,
+        "v": 0.147
+      }
+    },
+    {
+      "id": "eda",
+      "name": "エダ",
+      "kind": "ambient",
+      "role": "籠を繕う人",
+      "caseId": null,
+      "designSheet": "art/cast/ambient.png",
+      "panelFromLeft": 1,
+      "appearance": "白い短髪と小さな丸い背、木苺色のカーディガン。膝に柳の籠。",
+      "idle": "籠の縁の飛び出た一筋を指で戻す。",
+      "fieldActivity": "座る・ベンチ左席",
+      "sceneIdea": "広場のベンチ左席",
+      "routeLandmarks": [],
+      "sampleChat": {
+        "question": "座ると川の音がよく聞こえますね。",
+        "answer": "雨のあとだと、あの水の音がここまでくるの。"
+      },
+      "placement": {
+        "mode": "baseline",
+        "anchorKey": "bench_left",
+        "entryRequiresResolved": [
+          "bell"
+        ],
+        "questRequiresResolved": null
+      },
+      "faceFocus": {
+        "u": 0.09,
+        "v": 0.312
+      },
+      "actionReference": "art/cast/ambient-actions.png"
+    },
+    {
+      "id": "burt",
+      "name": "バート",
+      "kind": "ambient",
+      "role": "木彫り好きの元職人",
+      "caseId": null,
+      "designSheet": "art/cast/ambient.png",
+      "panelFromLeft": 2,
+      "appearance": "大柄で長い灰色の頬髭、青緑の毛糸ベスト、格子のズボン。",
+      "idle": "木片をひざで半回転させ、彫った面を眺める。",
+      "fieldActivity": "座る・ベンチ右席",
+      "sceneIdea": "広場のベンチ右席",
+      "routeLandmarks": [],
+      "sampleChat": {
+        "question": "何を彫っているんですか？",
+        "answer": "小鳥のつもり。くちばしを削るたびに、だんだん雀になる。"
+      },
+      "placement": {
+        "mode": "baseline",
+        "anchorKey": "bench_right",
+        "entryRequiresResolved": [
+          "bell"
+        ],
+        "questRequiresResolved": null
+      },
+      "faceFocus": {
+        "u": 0.243,
+        "v": 0.291
+      },
+      "actionReference": "art/cast/ambient-actions.png"
+    },
+    {
+      "id": "nell",
+      "name": "ネル",
+      "kind": "ambient",
+      "role": "乳を運ぶ人",
+      "caseId": null,
+      "designSheet": "art/cast/ambient.png",
+      "panelFromLeft": 3,
+      "appearance": "長身に高いまとめ髪。桑色の格子ベスト、白い長前掛け、手提げのミルク缶。",
+      "idle": "缶を振らないよう、曲がり角で歩幅を縮める。",
+      "fieldActivity": "歩く・短く重い足運び",
+      "sceneIdea": "乳屋前から橋のたもと",
+      "routeLandmarks": [
+        "乳屋の門",
+        "石畳の角",
+        "橋手前の待避所",
+        "石畳の角"
+      ],
+      "sampleChat": {
+        "question": "その缶、重いですか？",
+        "answer": "行きは両手で、帰りは片手で。橋の坂だけはいつも両手です。"
+      },
+      "placement": {
+        "mode": "baseline",
+        "anchorKey": "dairy_route",
+        "entryRequiresResolved": [
+          "bell"
+        ],
+        "questRequiresResolved": null
+      },
+      "faceFocus": {
+        "u": 0.471,
+        "v": 0.092
+      },
+      "actionReference": "art/cast/ambient-actions.png"
+    },
+    {
+      "id": "colin",
+      "name": "コリン",
+      "kind": "ambient",
+      "role": "新聞を配る人",
+      "caseId": null,
+      "designSheet": "art/cast/ambient.png",
+      "panelFromLeft": 4,
+      "appearance": "細長い体と赤毛。浅い平帽、薄緑の丈長上着。小脇に新聞の束。",
+      "idle": "折った新聞を抱え、長い一歩のあと戸口で一拍おく。",
+      "fieldActivity": "歩く・長い歩幅",
+      "sceneIdea": "駅前から郵便の辻",
+      "routeLandmarks": [
+        "駅前の柵",
+        "広場の手前",
+        "郵便の辻",
+        "広場の手前"
+      ],
+      "sampleChat": {
+        "question": "一番に新聞を開くのは誰？",
+        "answer": "角の家の犬ですよ。僕が着く前に郵便口がぱたぱたいうんです。"
+      },
+      "placement": {
+        "mode": "baseline",
+        "anchorKey": "paper_route",
+        "entryRequiresResolved": [
+          "bell"
+        ],
+        "questRequiresResolved": null
+      },
+      "faceFocus": {
+        "u": 0.719,
+        "v": 0.09
+      },
+      "actionReference": "art/cast/ambient-actions.png"
+    },
+    {
+      "id": "may",
+      "name": "メイ",
+      "kind": "ambient",
+      "role": "庭を手入れする人",
+      "caseId": null,
+      "designSheet": "art/cast/ambient.png",
+      "panelFromLeft": 5,
+      "appearance": "低い二つ編みと小柄な体、檸檬色の仕事着、赤茶の幅広ズボン。小さな植木鉢。",
+      "idle": "花に顔を近づけ、鉢を抱き直して歩き出す。",
+      "fieldActivity": "歩く・こまめな立ち止まり",
+      "sceneIdea": "川沿いの花壇の周回",
+      "routeLandmarks": [
+        "花屋の門柱",
+        "下流の花壇",
+        "庭の小門",
+        "上流の花壇"
+      ],
+      "sampleChat": {
+        "question": "その花はどこに植えるんですか？",
+        "answer": "ここの石を触ってみて。夕方までぬくいでしょう。ここにします。"
+      },
+      "placement": {
+        "mode": "baseline",
+        "anchorKey": "garden_route",
+        "entryRequiresResolved": [
+          "bell"
+        ],
+        "questRequiresResolved": null
+      },
+      "faceFocus": {
+        "u": 0.902,
+        "v": 0.182
+      },
+      "actionReference": "art/cast/ambient-actions.png"
+    }
+  ],
+  "artNote": "panelFromLeft は1始まり。faceFocus は原画全体の左上を (0, 0)、右下を (1, 1) とした顔の付近の座標。会話に使う胸像はこの位置と各人の体格を見て余白を調整する。"
+}

@@ -1,0 +1,2168 @@
+{
+  "schemaVersion": 3,
+  "playerId": "asa",
+  "shift": 1,
+  "revision": 948,
+  "writeId": "b92f601e-613c-4f35-81d6-9c474f034439",
+  "chapter": 6,
+  "heard": [
+    "bell",
+    "glove",
+    "timetable",
+    "bread_ledger",
+    "folding_umbrella",
+    "river_rule",
+    "festival_dress",
+    "brass_thimble",
+    "sleeve_pattern",
+    "crate_tag",
+    "binoculars",
+    "harbor_sketch",
+    "father_camera",
+    "family_photo",
+    "timer_receipt",
+    "platform_broom",
+    "destination_board",
+    "night_log"
+  ],
+  "accepted": [
+    "bell",
+    "glove",
+    "timetable",
+    "bread_ledger",
+    "folding_umbrella",
+    "river_rule",
+    "festival_dress",
+    "brass_thimble",
+    "sleeve_pattern",
+    "crate_tag",
+    "binoculars",
+    "harbor_sketch",
+    "father_camera",
+    "family_photo",
+    "timer_receipt",
+    "platform_broom",
+    "destination_board",
+    "night_log"
+  ],
+  "resolved": [
+    "bell",
+    "timetable",
+    "glove",
+    "bread_ledger",
+    "folding_umbrella",
+    "river_rule",
+    "festival_dress",
+    "brass_thimble",
+    "sleeve_pattern",
+    "crate_tag",
+    "binoculars",
+    "harbor_sketch",
+    "father_camera",
+    "family_photo",
+    "timer_receipt",
+    "platform_broom",
+    "destination_board",
+    "night_log"
+  ],
+  "events": [
+    {
+      "id": "shift:1:heard:bell",
+      "seq": 1,
+      "type": "heard",
+      "chapter": 1,
+      "caseId": "bell",
+      "personId": "chiyo"
+    },
+    {
+      "id": "shift:1:return:bell",
+      "seq": 2,
+      "type": "return",
+      "chapter": 1,
+      "caseId": "bell",
+      "personId": "chiyo"
+    },
+    {
+      "id": "shift:1:heard:glove",
+      "seq": 3,
+      "type": "heard",
+      "chapter": 1,
+      "caseId": "glove",
+      "personId": "haru"
+    },
+    {
+      "id": "shift:1:heard:timetable",
+      "seq": 4,
+      "type": "heard",
+      "chapter": 1,
+      "caseId": "timetable",
+      "personId": "courier"
+    },
+    {
+      "id": "shift:1:return:timetable",
+      "seq": 5,
+      "type": "return",
+      "chapter": 1,
+      "caseId": "timetable",
+      "personId": "courier"
+    },
+    {
+      "id": "shift:1:return:glove",
+      "seq": 6,
+      "type": "return",
+      "chapter": 1,
+      "caseId": "glove",
+      "personId": "haru"
+    },
+    {
+      "id": "shift:1:heard:bread_ledger",
+      "seq": 7,
+      "type": "heard",
+      "chapter": 2,
+      "caseId": "bread_ledger",
+      "personId": "nono"
+    },
+    {
+      "id": "shift:1:return:bread_ledger",
+      "seq": 8,
+      "type": "return",
+      "chapter": 2,
+      "caseId": "bread_ledger",
+      "personId": "nono"
+    },
+    {
+      "id": "shift:1:heard:folding_umbrella",
+      "seq": 9,
+      "type": "heard",
+      "chapter": 2,
+      "caseId": "folding_umbrella",
+      "personId": "fumi"
+    },
+    {
+      "id": "shift:1:return:folding_umbrella",
+      "seq": 10,
+      "type": "return",
+      "chapter": 2,
+      "caseId": "folding_umbrella",
+      "personId": "fumi"
+    },
+    {
+      "id": "shift:1:heard:river_rule",
+      "seq": 11,
+      "type": "heard",
+      "chapter": 2,
+      "caseId": "river_rule",
+      "personId": "yoshi"
+    },
+    {
+      "id": "shift:1:return:river_rule",
+      "seq": 12,
+      "type": "return",
+      "chapter": 2,
+      "caseId": "river_rule",
+      "personId": "yoshi"
+    },
+    {
+      "id": "shift:1:heard:festival_dress",
+      "seq": 13,
+      "type": "heard",
+      "chapter": 3,
+      "caseId": "festival_dress",
+      "personId": "nao"
+    },
+    {
+      "id": "shift:1:return:festival_dress",
+      "seq": 14,
+      "type": "return",
+      "chapter": 3,
+      "caseId": "festival_dress",
+      "personId": "nao"
+    },
+    {
+      "id": "shift:1:heard:brass_thimble",
+      "seq": 15,
+      "type": "heard",
+      "chapter": 3,
+      "caseId": "brass_thimble",
+      "personId": "kana"
+    },
+    {
+      "id": "shift:1:return:brass_thimble",
+      "seq": 16,
+      "type": "return",
+      "chapter": 3,
+      "caseId": "brass_thimble",
+      "personId": "kana"
+    },
+    {
+      "id": "shift:1:heard:sleeve_pattern",
+      "seq": 17,
+      "type": "heard",
+      "chapter": 3,
+      "caseId": "sleeve_pattern",
+      "personId": "sei"
+    },
+    {
+      "id": "shift:1:return:sleeve_pattern",
+      "seq": 18,
+      "type": "return",
+      "chapter": 3,
+      "caseId": "sleeve_pattern",
+      "personId": "sei"
+    },
+    {
+      "id": "shift:1:heard:crate_tag",
+      "seq": 19,
+      "type": "heard",
+      "chapter": 4,
+      "caseId": "crate_tag",
+      "personId": "maki"
+    },
+    {
+      "id": "shift:1:return:crate_tag",
+      "seq": 20,
+      "type": "return",
+      "chapter": 4,
+      "caseId": "crate_tag",
+      "personId": "maki"
+    },
+    {
+      "id": "shift:1:heard:binoculars",
+      "seq": 21,
+      "type": "heard",
+      "chapter": 4,
+      "caseId": "binoculars",
+      "personId": "en"
+    },
+    {
+      "id": "shift:1:return:binoculars",
+      "seq": 22,
+      "type": "return",
+      "chapter": 4,
+      "caseId": "binoculars",
+      "personId": "en"
+    },
+    {
+      "id": "shift:1:heard:harbor_sketch",
+      "seq": 23,
+      "type": "heard",
+      "chapter": 4,
+      "caseId": "harbor_sketch",
+      "personId": "rii"
+    },
+    {
+      "id": "shift:1:return:harbor_sketch",
+      "seq": 24,
+      "type": "return",
+      "chapter": 4,
+      "caseId": "harbor_sketch",
+      "personId": "rii"
+    },
+    {
+      "id": "shift:1:heard:father_camera",
+      "seq": 25,
+      "type": "heard",
+      "chapter": 5,
+      "caseId": "father_camera",
+      "personId": "towa"
+    },
+    {
+      "id": "shift:1:return:father_camera",
+      "seq": 26,
+      "type": "return",
+      "chapter": 5,
+      "caseId": "father_camera",
+      "personId": "towa"
+    },
+    {
+      "id": "shift:1:heard:family_photo",
+      "seq": 27,
+      "type": "heard",
+      "chapter": 5,
+      "caseId": "family_photo",
+      "personId": "yui"
+    },
+    {
+      "id": "shift:1:return:family_photo",
+      "seq": 28,
+      "type": "return",
+      "chapter": 5,
+      "caseId": "family_photo",
+      "personId": "yui"
+    },
+    {
+      "id": "shift:1:heard:timer_receipt",
+      "seq": 29,
+      "type": "heard",
+      "chapter": 5,
+      "caseId": "timer_receipt",
+      "personId": "hoto"
+    },
+    {
+      "id": "shift:1:return:timer_receipt",
+      "seq": 30,
+      "type": "return",
+      "chapter": 5,
+      "caseId": "timer_receipt",
+      "personId": "hoto"
+    },
+    {
+      "id": "shift:1:heard:platform_broom",
+      "seq": 31,
+      "type": "heard",
+      "chapter": 6,
+      "caseId": "platform_broom",
+      "personId": "fuku"
+    },
+    {
+      "id": "shift:1:return:platform_broom",
+      "seq": 32,
+      "type": "return",
+      "chapter": 6,
+      "caseId": "platform_broom",
+      "personId": "fuku"
+    },
+    {
+      "id": "shift:1:heard:destination_board",
+      "seq": 33,
+      "type": "heard",
+      "chapter": 6,
+      "caseId": "destination_board",
+      "personId": "michi"
+    },
+    {
+      "id": "shift:1:return:destination_board",
+      "seq": 34,
+      "type": "return",
+      "chapter": 6,
+      "caseId": "destination_board",
+      "personId": "michi"
+    },
+    {
+      "id": "shift:1:heard:night_log",
+      "seq": 35,
+      "type": "heard",
+      "chapter": 6,
+      "caseId": "night_log",
+      "personId": "mine"
+    },
+    {
+      "id": "shift:1:return:night_log",
+      "seq": 36,
+      "type": "return",
+      "chapter": 6,
+      "caseId": "night_log",
+      "personId": "mine"
+    }
+  ],
+  "seq": 36,
+  "proofs": [
+    {
+      "id": "bell.request",
+      "kind": "request",
+      "seq": 0
+    },
+    {
+      "id": "testimony.chiyo",
+      "text": "鈴は音を出すためでなく、離れた窓から見えるように持ち上げていたの。あれは、ハルに会いに来た冬の朝よ。",
+      "caseId": "bell",
+      "kind": "testimony",
+      "seq": 1
+    },
+    {
+      "id": "bell.silent",
+      "kind": "request",
+      "seq": 1
+    },
+    {
+      "id": "glove.request",
+      "kind": "request",
+      "seq": 2
+    },
+    {
+      "id": "testimony.haru",
+      "text": "あの冬の朝、おばあちゃんの手は、すぐには下がらなかった。向こうの窓に返事を待っていたの。",
+      "caseId": "glove",
+      "kind": "testimony",
+      "seq": 3
+    },
+    {
+      "id": "glove.thumb",
+      "kind": "request",
+      "seq": 3
+    },
+    {
+      "id": "timetable.request",
+      "kind": "request",
+      "seq": 3
+    },
+    {
+      "id": "testimony.courier",
+      "text": "古い配達図の端に「あと七歩」とあるんです。今の通りを七歩進むと、家の壁に着いてしまう。",
+      "caseId": "timetable",
+      "kind": "testimony",
+      "seq": 4
+    },
+    {
+      "id": "timetable.meeting",
+      "kind": "request",
+      "seq": 4
+    },
+    {
+      "id": "bread_ledger.request",
+      "kind": "request",
+      "seq": 6
+    },
+    {
+      "id": "testimony.nono",
+      "text": "明朝のパン籠の引換票があるの。届けるのは川番小屋だけど、受取人の名前をまだ書けていないわ。",
+      "caseId": "bread_ledger",
+      "kind": "testimony",
+      "seq": 7
+    },
+    {
+      "id": "bread_ledger.description",
+      "kind": "request",
+      "seq": 7
+    },
+    {
+      "id": "trace.nono",
+      "caseId": "bread_ledger",
+      "kind": "field",
+      "text": "昔の帳面は4:30に高い橋を渡った記録。別の紙には翌朝のパン籠と川番小屋、空いた受取人欄がある。同じ日と取り違えず、二枚を控えた。",
+      "seq": 8
+    },
+    {
+      "id": "folding_umbrella.request",
+      "kind": "request",
+      "seq": 8
+    },
+    {
+      "id": "folding_umbrella.description",
+      "kind": "request",
+      "seq": 9
+    },
+    {
+      "id": "context.basket_recipient",
+      "kind": "conversation",
+      "text": "高い橋が使えるよ。受け取るのは私だと、本人にも伝えておく。昔の水位と明朝の予定は、別々に書いてくれ。",
+      "seq": 10
+    },
+    {
+      "id": "river_rule.request",
+      "kind": "request",
+      "seq": 10
+    },
+    {
+      "id": "river_rule.description",
+      "kind": "request",
+      "seq": 11
+    },
+    {
+      "id": "festival_dress.request",
+      "kind": "request",
+      "seq": 12
+    },
+    {
+      "id": "testimony.nao",
+      "text": "明日は小さい子に晴れ着を貸すつもり。短い袖の控えもあるけど、今日の私の袖とは別の約束だよ。",
+      "caseId": "festival_dress",
+      "kind": "testimony",
+      "seq": 13
+    },
+    {
+      "id": "festival_dress.description",
+      "kind": "request",
+      "seq": 13
+    },
+    {
+      "id": "trace.nao",
+      "caseId": "festival_dress",
+      "kind": "field",
+      "text": "今日返した袖はまだ長い。翌朝の控えには短い袖と、貸し出す予定の欄がある。誰に貸すかは空白だ。間違いと決めず、ナオに尋ねる印を付けた。",
+      "seq": 14
+    },
+    {
+      "id": "context.sleeve_choice",
+      "kind": "conversation",
+      "text": "着る人の腕に合わせる仕事だもの。誰に貸すのかはナオに聞いておくれ。私が先に決めることじゃないよ。",
+      "seq": 14
+    },
+    {
+      "id": "brass_thimble.request",
+      "kind": "request",
+      "seq": 14
+    },
+    {
+      "id": "brass_thimble.description",
+      "kind": "request",
+      "seq": 15
+    },
+    {
+      "id": "sleeve_pattern.request",
+      "kind": "request",
+      "seq": 16
+    },
+    {
+      "id": "sleeve_pattern.description",
+      "kind": "request",
+      "seq": 17
+    },
+    {
+      "id": "crate_tag.request",
+      "kind": "request",
+      "seq": 18
+    },
+    {
+      "id": "testimony.maki",
+      "text": "明朝の荷札にも同じ箱の番号があるの。窓を開ける時刻は、今日の船だけで決められないね。",
+      "caseId": "crate_tag",
+      "kind": "testimony",
+      "seq": 19
+    },
+    {
+      "id": "crate_tag.description",
+      "kind": "request",
+      "seq": 19
+    },
+    {
+      "id": "trace.maki",
+      "caseId": "crate_tag",
+      "kind": "field",
+      "text": "今日の札は初回5:00から4:40への訂正。翌朝の紙は同じ箱番号で受取時刻が空いている。今日の訂正を明日の約束と決めつけないよう、別の欄に写した。",
+      "seq": 20
+    },
+    {
+      "id": "context.window_owner",
+      "kind": "conversation",
+      "text": "窓を開ければ見える。だが開ける時刻はマキが決めることだ。今日の船の訂正時刻を、明日の約束にはできない。",
+      "seq": 20
+    },
+    {
+      "id": "binoculars.request",
+      "kind": "request",
+      "seq": 20
+    },
+    {
+      "id": "binoculars.description",
+      "kind": "request",
+      "seq": 21
+    },
+    {
+      "id": "harbor_sketch.request",
+      "kind": "request",
+      "seq": 22
+    },
+    {
+      "id": "harbor_sketch.description",
+      "kind": "request",
+      "seq": 23
+    },
+    {
+      "id": "father_camera.request",
+      "kind": "request",
+      "seq": 24
+    },
+    {
+      "id": "testimony.towa",
+      "text": "古い試し撮りも、庭の写った写真も、ここにある。返ったカメラがあれば、同じ場所から確かめ直せるよ。",
+      "caseId": "father_camera",
+      "kind": "testimony",
+      "seq": 25
+    },
+    {
+      "id": "father_camera.description",
+      "kind": "request",
+      "seq": 25
+    },
+    {
+      "id": "family_photo.request",
+      "kind": "request",
+      "seq": 26
+    },
+    {
+      "id": "testimony.yui",
+      "text": "空けた席は、お父さんの分だよ。お父さんは今もカメラの後ろにいる。勝手に誰かを座らせないでね。",
+      "caseId": "family_photo",
+      "kind": "testimony",
+      "seq": 27
+    },
+    {
+      "id": "family_photo.description",
+      "kind": "request",
+      "seq": 27
+    },
+    {
+      "id": "timer_receipt.request",
+      "kind": "request",
+      "seq": 28
+    },
+    {
+      "id": "testimony.hoto",
+      "text": "十二秒あれば、走る前に息をつける。押してからどこへ行くかは、写る人が決めればいいよ。",
+      "caseId": "timer_receipt",
+      "kind": "testimony",
+      "seq": 29
+    },
+    {
+      "id": "timer_receipt.description",
+      "kind": "request",
+      "seq": 29
+    },
+    {
+      "id": "platform_broom.request",
+      "kind": "request",
+      "seq": 30
+    },
+    {
+      "id": "testimony.fuku",
+      "text": "石段は今も暮らしの道。端をきれいにしておくと、扉を開ける人も歩く人も足を置けるの。",
+      "caseId": "platform_broom",
+      "kind": "testimony",
+      "seq": 31
+    },
+    {
+      "id": "platform_broom.description",
+      "kind": "request",
+      "seq": 31
+    },
+    {
+      "id": "destination_board.request",
+      "kind": "request",
+      "seq": 32
+    },
+    {
+      "id": "testimony.michi",
+      "text": "古い名前の板は、使わなくなっても捨てなかった。呼び名だけでは、今通れる道までは分からないからね。",
+      "caseId": "destination_board",
+      "kind": "testimony",
+      "seq": 33
+    },
+    {
+      "id": "destination_board.description",
+      "kind": "request",
+      "seq": 33
+    },
+    {
+      "id": "night_log.request",
+      "kind": "request",
+      "seq": 34
+    },
+    {
+      "id": "testimony.mine",
+      "text": "引継簿には過去の仕事を書く。下の引き出しの翌朝の紙とは、日付も役目も違いますよ。",
+      "caseId": "night_log",
+      "kind": "testimony",
+      "seq": 35
+    },
+    {
+      "id": "night_log.description",
+      "kind": "request",
+      "seq": 35
+    }
+  ],
+  "orderMissing": [],
+  "chapterStarts": {
+    "1": {
+      "heard": "shift:1:heard:bell",
+      "return": "shift:1:return:bell"
+    },
+    "2": {
+      "heard": "shift:1:heard:bread_ledger",
+      "return": "shift:1:return:bread_ledger"
+    },
+    "3": {
+      "heard": "shift:1:heard:festival_dress",
+      "return": "shift:1:return:festival_dress"
+    },
+    "4": {
+      "heard": "shift:1:heard:crate_tag",
+      "return": "shift:1:return:crate_tag"
+    },
+    "5": {
+      "heard": "shift:1:heard:father_camera",
+      "return": "shift:1:return:father_camera"
+    },
+    "6": {
+      "heard": "shift:1:heard:platform_broom",
+      "return": "shift:1:return:platform_broom"
+    }
+  },
+  "chapterClues": {
+    "1": {
+      "route": "C"
+    }
+  },
+  "route": "C",
+  "routeRecovery": null,
+  "tracked": "night_log",
+  "hints": {
+    "remaining": 3,
+    "max": 3,
+    "used": [
+      "bell:question"
+    ],
+    "active": null,
+    "visible": false,
+    "completed": [
+      "bell:question"
+    ],
+    "returnRemainder": 0
+  },
+  "position": {
+    "mapId": "ending-c",
+    "x": 1250,
+    "y": 710,
+    "direction": "up"
+  },
+  "mode": "ending",
+  "appraisalWork": {
+    "bell": {
+      "order": [
+        "bell_a",
+        "bell_b"
+      ],
+      "selectedItemId": "bell_a",
+      "placedItemId": "bell_a",
+      "observations": {
+        "bell_a": [
+          "flip"
+        ],
+        "bell_b": [
+          "flip"
+        ]
+      },
+      "rowObservations": {},
+      "pins": [
+        {
+          "itemId": "bell_a",
+          "clueId": "bare_loop",
+          "subjectId": "bell_a"
+        }
+      ],
+      "hintLevel": 0,
+      "undo": [
+        {
+          "selectedItemId": "bell_a",
+          "placedItemId": null,
+          "pins": []
+        },
+        {
+          "selectedItemId": "bell_a",
+          "placedItemId": null,
+          "pins": [
+            {
+              "itemId": "bell_a",
+              "clueId": "bare_loop",
+              "subjectId": "bell_a"
+            }
+          ]
+        }
+      ]
+    },
+    "timetable": {
+      "order": [
+        "table_b",
+        "table_a"
+      ],
+      "selectedItemId": "table_a",
+      "placedItemId": "table_a",
+      "observations": {
+        "table_a": [
+          "unfold"
+        ]
+      },
+      "rowObservations": {
+        "table_a": {
+          "up_1": [
+            "compare_depart",
+            "compare_arrive"
+          ]
+        }
+      },
+      "pins": [
+        {
+          "itemId": "table_a",
+          "clueId": "depart_stamp",
+          "subjectId": "up_1"
+        },
+        {
+          "itemId": "table_a",
+          "clueId": "arrival_note",
+          "subjectId": "up_1"
+        }
+      ],
+      "hintLevel": 0,
+      "undo": [
+        {
+          "selectedItemId": "table_a",
+          "placedItemId": null,
+          "pins": []
+        },
+        {
+          "selectedItemId": "table_a",
+          "placedItemId": null,
+          "pins": [
+            {
+              "itemId": "table_a",
+              "clueId": "depart_stamp",
+              "subjectId": "up_1"
+            }
+          ]
+        },
+        {
+          "selectedItemId": "table_a",
+          "placedItemId": null,
+          "pins": [
+            {
+              "itemId": "table_a",
+              "clueId": "depart_stamp",
+              "subjectId": "up_1"
+            },
+            {
+              "itemId": "table_a",
+              "clueId": "arrival_note",
+              "subjectId": "up_1"
+            }
+          ]
+        }
+      ]
+    },
+    "glove": {
+      "order": [
+        "glove_b",
+        "glove_a"
+      ],
+      "selectedItemId": "glove_a",
+      "placedItemId": "glove_a",
+      "observations": {
+        "glove_a": [
+          "pull_cuff",
+          "overlay_drawing"
+        ]
+      },
+      "rowObservations": {},
+      "pins": [
+        {
+          "itemId": "glove_a",
+          "clueId": "palm_mend",
+          "subjectId": "glove_a"
+        },
+        {
+          "itemId": "glove_a",
+          "clueId": "matching_gap",
+          "subjectId": "glove_a"
+        }
+      ],
+      "hintLevel": 0,
+      "undo": [
+        {
+          "selectedItemId": "glove_a",
+          "placedItemId": null,
+          "pins": []
+        },
+        {
+          "selectedItemId": "glove_a",
+          "placedItemId": null,
+          "pins": [
+            {
+              "itemId": "glove_a",
+              "clueId": "palm_mend",
+              "subjectId": "glove_a"
+            }
+          ]
+        },
+        {
+          "selectedItemId": "glove_a",
+          "placedItemId": null,
+          "pins": [
+            {
+              "itemId": "glove_a",
+              "clueId": "palm_mend",
+              "subjectId": "glove_a"
+            },
+            {
+              "itemId": "glove_a",
+              "clueId": "matching_gap",
+              "subjectId": "glove_a"
+            }
+          ]
+        }
+      ]
+    },
+    "bread_ledger": {
+      "order": [
+        "bread_ledger_b",
+        "bread_ledger_a"
+      ],
+      "selectedItemId": "bread_ledger_a",
+      "placedItemId": "bread_ledger_a",
+      "observations": {
+        "bread_ledger_a": [
+          "open",
+          "trace"
+        ],
+        "bread_ledger_b": [
+          "open",
+          "trace"
+        ]
+      },
+      "rowObservations": {},
+      "pins": [
+        {
+          "itemId": "bread_ledger_a",
+          "clueId": "closure_notice",
+          "subjectId": "bread_ledger_a"
+        },
+        {
+          "itemId": "bread_ledger_a",
+          "clueId": "high_route_receipt",
+          "subjectId": "bread_ledger_a"
+        }
+      ],
+      "hintLevel": 0,
+      "undo": [
+        {
+          "selectedItemId": "bread_ledger_a",
+          "placedItemId": null,
+          "pins": []
+        },
+        {
+          "selectedItemId": "bread_ledger_a",
+          "placedItemId": null,
+          "pins": [
+            {
+              "itemId": "bread_ledger_a",
+              "clueId": "closure_notice",
+              "subjectId": "bread_ledger_a"
+            }
+          ]
+        },
+        {
+          "selectedItemId": "bread_ledger_a",
+          "placedItemId": null,
+          "pins": [
+            {
+              "itemId": "bread_ledger_a",
+              "clueId": "closure_notice",
+              "subjectId": "bread_ledger_a"
+            },
+            {
+              "itemId": "bread_ledger_a",
+              "clueId": "high_route_receipt",
+              "subjectId": "bread_ledger_a"
+            }
+          ]
+        }
+      ]
+    },
+    "folding_umbrella": {
+      "order": [
+        "folding_umbrella_a",
+        "folding_umbrella_b"
+      ],
+      "selectedItemId": "folding_umbrella_a",
+      "placedItemId": "folding_umbrella_a",
+      "observations": {
+        "folding_umbrella_a": [
+          "open",
+          "overlay"
+        ]
+      },
+      "rowObservations": {},
+      "pins": [
+        {
+          "itemId": "folding_umbrella_a",
+          "clueId": "double_knot",
+          "subjectId": "folding_umbrella_a"
+        },
+        {
+          "itemId": "folding_umbrella_a",
+          "clueId": "halfmoon_wear",
+          "subjectId": "folding_umbrella_a"
+        }
+      ],
+      "hintLevel": 0,
+      "undo": [
+        {
+          "selectedItemId": "folding_umbrella_a",
+          "placedItemId": null,
+          "pins": []
+        },
+        {
+          "selectedItemId": "folding_umbrella_a",
+          "placedItemId": null,
+          "pins": [
+            {
+              "itemId": "folding_umbrella_a",
+              "clueId": "double_knot",
+              "subjectId": "folding_umbrella_a"
+            }
+          ]
+        },
+        {
+          "selectedItemId": "folding_umbrella_a",
+          "placedItemId": null,
+          "pins": [
+            {
+              "itemId": "folding_umbrella_a",
+              "clueId": "double_knot",
+              "subjectId": "folding_umbrella_a"
+            },
+            {
+              "itemId": "folding_umbrella_a",
+              "clueId": "halfmoon_wear",
+              "subjectId": "folding_umbrella_a"
+            }
+          ]
+        }
+      ]
+    },
+    "river_rule": {
+      "order": [
+        "river_rule_a",
+        "river_rule_b"
+      ],
+      "selectedItemId": "river_rule_a",
+      "placedItemId": "river_rule_a",
+      "observations": {
+        "river_rule_a": [
+          "unfold",
+          "overlay"
+        ]
+      },
+      "rowObservations": {},
+      "pins": [
+        {
+          "itemId": "river_rule_a",
+          "clueId": "zero_notches",
+          "subjectId": "river_rule_a"
+        },
+        {
+          "itemId": "river_rule_a",
+          "clueId": "wave_mark",
+          "subjectId": "river_rule_a"
+        }
+      ],
+      "hintLevel": 0,
+      "undo": [
+        {
+          "selectedItemId": "river_rule_a",
+          "placedItemId": null,
+          "pins": []
+        },
+        {
+          "selectedItemId": "river_rule_a",
+          "placedItemId": null,
+          "pins": [
+            {
+              "itemId": "river_rule_a",
+              "clueId": "zero_notches",
+              "subjectId": "river_rule_a"
+            }
+          ]
+        },
+        {
+          "selectedItemId": "river_rule_a",
+          "placedItemId": null,
+          "pins": [
+            {
+              "itemId": "river_rule_a",
+              "clueId": "zero_notches",
+              "subjectId": "river_rule_a"
+            },
+            {
+              "itemId": "river_rule_a",
+              "clueId": "wave_mark",
+              "subjectId": "river_rule_a"
+            }
+          ]
+        }
+      ]
+    },
+    "festival_dress": {
+      "order": [
+        "festival_dress_a",
+        "festival_dress_b"
+      ],
+      "selectedItemId": "festival_dress_a",
+      "placedItemId": "festival_dress_a",
+      "observations": {
+        "festival_dress_a": [
+          "open_sleeve",
+          "lift_layer"
+        ]
+      },
+      "rowObservations": {},
+      "pins": [
+        {
+          "itemId": "festival_dress_a",
+          "clueId": "inner_triangle",
+          "subjectId": "festival_dress_a"
+        },
+        {
+          "itemId": "festival_dress_a",
+          "clueId": "outer_folds",
+          "subjectId": "festival_dress_a"
+        }
+      ],
+      "hintLevel": 0,
+      "undo": [
+        {
+          "selectedItemId": "festival_dress_a",
+          "placedItemId": null,
+          "pins": []
+        },
+        {
+          "selectedItemId": "festival_dress_a",
+          "placedItemId": null,
+          "pins": [
+            {
+              "itemId": "festival_dress_a",
+              "clueId": "inner_triangle",
+              "subjectId": "festival_dress_a"
+            }
+          ]
+        },
+        {
+          "selectedItemId": "festival_dress_a",
+          "placedItemId": null,
+          "pins": [
+            {
+              "itemId": "festival_dress_a",
+              "clueId": "inner_triangle",
+              "subjectId": "festival_dress_a"
+            },
+            {
+              "itemId": "festival_dress_a",
+              "clueId": "outer_folds",
+              "subjectId": "festival_dress_a"
+            }
+          ]
+        }
+      ]
+    },
+    "brass_thimble": {
+      "order": [
+        "brass_thimble_b",
+        "brass_thimble_a"
+      ],
+      "selectedItemId": "brass_thimble_a",
+      "placedItemId": "brass_thimble_a",
+      "observations": {
+        "brass_thimble_a": [
+          "turn",
+          "peel"
+        ]
+      },
+      "rowObservations": {},
+      "pins": [
+        {
+          "itemId": "brass_thimble_a",
+          "clueId": "lining_seam",
+          "subjectId": "brass_thimble_a"
+        },
+        {
+          "itemId": "brass_thimble_a",
+          "clueId": "rim_dents",
+          "subjectId": "brass_thimble_a"
+        }
+      ],
+      "hintLevel": 0,
+      "undo": [
+        {
+          "selectedItemId": "brass_thimble_a",
+          "placedItemId": null,
+          "pins": []
+        },
+        {
+          "selectedItemId": "brass_thimble_a",
+          "placedItemId": null,
+          "pins": [
+            {
+              "itemId": "brass_thimble_a",
+              "clueId": "lining_seam",
+              "subjectId": "brass_thimble_a"
+            }
+          ]
+        },
+        {
+          "selectedItemId": "brass_thimble_a",
+          "placedItemId": null,
+          "pins": [
+            {
+              "itemId": "brass_thimble_a",
+              "clueId": "lining_seam",
+              "subjectId": "brass_thimble_a"
+            },
+            {
+              "itemId": "brass_thimble_a",
+              "clueId": "rim_dents",
+              "subjectId": "brass_thimble_a"
+            }
+          ]
+        }
+      ]
+    },
+    "sleeve_pattern": {
+      "order": [
+        "sleeve_pattern_a",
+        "sleeve_pattern_b"
+      ],
+      "selectedItemId": "sleeve_pattern_a",
+      "placedItemId": "sleeve_pattern_a",
+      "observations": {
+        "sleeve_pattern_a": [
+          "unfold",
+          "overlay"
+        ]
+      },
+      "rowObservations": {},
+      "pins": [
+        {
+          "itemId": "sleeve_pattern_a",
+          "clueId": "unequal_folds",
+          "subjectId": "sleeve_pattern_a"
+        },
+        {
+          "itemId": "sleeve_pattern_a",
+          "clueId": "short_triangle",
+          "subjectId": "sleeve_pattern_a"
+        }
+      ],
+      "hintLevel": 0,
+      "undo": [
+        {
+          "selectedItemId": "sleeve_pattern_a",
+          "placedItemId": null,
+          "pins": []
+        },
+        {
+          "selectedItemId": "sleeve_pattern_a",
+          "placedItemId": null,
+          "pins": [
+            {
+              "itemId": "sleeve_pattern_a",
+              "clueId": "unequal_folds",
+              "subjectId": "sleeve_pattern_a"
+            }
+          ]
+        },
+        {
+          "selectedItemId": "sleeve_pattern_a",
+          "placedItemId": null,
+          "pins": [
+            {
+              "itemId": "sleeve_pattern_a",
+              "clueId": "unequal_folds",
+              "subjectId": "sleeve_pattern_a"
+            },
+            {
+              "itemId": "sleeve_pattern_a",
+              "clueId": "short_triangle",
+              "subjectId": "sleeve_pattern_a"
+            }
+          ]
+        }
+      ]
+    },
+    "crate_tag": {
+      "order": [
+        "crate_tag_a",
+        "crate_tag_b"
+      ],
+      "selectedItemId": "crate_tag_a",
+      "placedItemId": "crate_tag_a",
+      "observations": {
+        "crate_tag_a": [
+          "unfold",
+          "compare"
+        ]
+      },
+      "rowObservations": {},
+      "pins": [
+        {
+          "itemId": "crate_tag_a",
+          "clueId": "old_five",
+          "subjectId": "crate_tag_a"
+        },
+        {
+          "itemId": "crate_tag_a",
+          "clueId": "new_four_forty",
+          "subjectId": "crate_tag_a"
+        }
+      ],
+      "hintLevel": 0,
+      "undo": [
+        {
+          "selectedItemId": "crate_tag_a",
+          "placedItemId": null,
+          "pins": []
+        },
+        {
+          "selectedItemId": "crate_tag_a",
+          "placedItemId": null,
+          "pins": [
+            {
+              "itemId": "crate_tag_a",
+              "clueId": "old_five",
+              "subjectId": "crate_tag_a"
+            }
+          ]
+        },
+        {
+          "selectedItemId": "crate_tag_a",
+          "placedItemId": null,
+          "pins": [
+            {
+              "itemId": "crate_tag_a",
+              "clueId": "old_five",
+              "subjectId": "crate_tag_a"
+            },
+            {
+              "itemId": "crate_tag_a",
+              "clueId": "new_four_forty",
+              "subjectId": "crate_tag_a"
+            }
+          ]
+        }
+      ]
+    },
+    "binoculars": {
+      "order": [
+        "binoculars_b",
+        "binoculars_a"
+      ],
+      "selectedItemId": "binoculars_a",
+      "placedItemId": "binoculars_a",
+      "observations": {
+        "binoculars_a": [
+          "flip",
+          "raise"
+        ]
+      },
+      "rowObservations": {},
+      "pins": [
+        {
+          "itemId": "binoculars_a",
+          "clueId": "left_eyecup",
+          "subjectId": "binoculars_a"
+        },
+        {
+          "itemId": "binoculars_a",
+          "clueId": "thumb_salt",
+          "subjectId": "binoculars_a"
+        }
+      ],
+      "hintLevel": 0,
+      "undo": [
+        {
+          "selectedItemId": "binoculars_a",
+          "placedItemId": null,
+          "pins": []
+        },
+        {
+          "selectedItemId": "binoculars_a",
+          "placedItemId": null,
+          "pins": [
+            {
+              "itemId": "binoculars_a",
+              "clueId": "left_eyecup",
+              "subjectId": "binoculars_a"
+            }
+          ]
+        },
+        {
+          "selectedItemId": "binoculars_a",
+          "placedItemId": null,
+          "pins": [
+            {
+              "itemId": "binoculars_a",
+              "clueId": "left_eyecup",
+              "subjectId": "binoculars_a"
+            },
+            {
+              "itemId": "binoculars_a",
+              "clueId": "thumb_salt",
+              "subjectId": "binoculars_a"
+            }
+          ]
+        }
+      ]
+    },
+    "harbor_sketch": {
+      "order": [
+        "harbor_sketch_a",
+        "harbor_sketch_b"
+      ],
+      "selectedItemId": "harbor_sketch_a",
+      "placedItemId": "harbor_sketch_a",
+      "observations": {
+        "harbor_sketch_a": [
+          "unfold",
+          "overlay"
+        ]
+      },
+      "rowObservations": {},
+      "pins": [
+        {
+          "itemId": "harbor_sketch_a",
+          "clueId": "left_pier",
+          "subjectId": "harbor_sketch_a"
+        },
+        {
+          "itemId": "harbor_sketch_a",
+          "clueId": "gapped_windows",
+          "subjectId": "harbor_sketch_a"
+        }
+      ],
+      "hintLevel": 0,
+      "undo": [
+        {
+          "selectedItemId": "harbor_sketch_a",
+          "placedItemId": null,
+          "pins": []
+        },
+        {
+          "selectedItemId": "harbor_sketch_a",
+          "placedItemId": null,
+          "pins": [
+            {
+              "itemId": "harbor_sketch_a",
+              "clueId": "left_pier",
+              "subjectId": "harbor_sketch_a"
+            }
+          ]
+        },
+        {
+          "selectedItemId": "harbor_sketch_a",
+          "placedItemId": null,
+          "pins": [
+            {
+              "itemId": "harbor_sketch_a",
+              "clueId": "left_pier",
+              "subjectId": "harbor_sketch_a"
+            },
+            {
+              "itemId": "harbor_sketch_a",
+              "clueId": "gapped_windows",
+              "subjectId": "harbor_sketch_a"
+            }
+          ]
+        }
+      ]
+    },
+    "father_camera": {
+      "order": [
+        "father_camera_a",
+        "father_camera_b"
+      ],
+      "selectedItemId": "father_camera_a",
+      "placedItemId": "father_camera_a",
+      "observations": {
+        "father_camera_a": [
+          "flip",
+          "lift_strap"
+        ]
+      },
+      "rowObservations": {},
+      "pins": [
+        {
+          "itemId": "father_camera_a",
+          "clueId": "left_arc",
+          "subjectId": "father_camera_a"
+        },
+        {
+          "itemId": "father_camera_a",
+          "clueId": "square_marks",
+          "subjectId": "father_camera_a"
+        }
+      ],
+      "hintLevel": 0,
+      "undo": [
+        {
+          "selectedItemId": "father_camera_a",
+          "placedItemId": null,
+          "pins": []
+        },
+        {
+          "selectedItemId": "father_camera_a",
+          "placedItemId": null,
+          "pins": [
+            {
+              "itemId": "father_camera_a",
+              "clueId": "left_arc",
+              "subjectId": "father_camera_a"
+            }
+          ]
+        },
+        {
+          "selectedItemId": "father_camera_a",
+          "placedItemId": null,
+          "pins": [
+            {
+              "itemId": "father_camera_a",
+              "clueId": "left_arc",
+              "subjectId": "father_camera_a"
+            },
+            {
+              "itemId": "father_camera_a",
+              "clueId": "square_marks",
+              "subjectId": "father_camera_a"
+            }
+          ]
+        }
+      ]
+    },
+    "family_photo": {
+      "order": [
+        "family_photo_b",
+        "family_photo_a"
+      ],
+      "selectedItemId": "family_photo_a",
+      "placedItemId": "family_photo_a",
+      "observations": {
+        "family_photo_a": [
+          "turn",
+          "overlay"
+        ]
+      },
+      "rowObservations": {},
+      "pins": [
+        {
+          "itemId": "family_photo_a",
+          "clueId": "matching_notch",
+          "subjectId": "family_photo_a"
+        },
+        {
+          "itemId": "family_photo_a",
+          "clueId": "empty_right_chair",
+          "subjectId": "family_photo_a"
+        }
+      ],
+      "hintLevel": 0,
+      "undo": [
+        {
+          "selectedItemId": "family_photo_a",
+          "placedItemId": null,
+          "pins": []
+        },
+        {
+          "selectedItemId": "family_photo_a",
+          "placedItemId": null,
+          "pins": [
+            {
+              "itemId": "family_photo_a",
+              "clueId": "matching_notch",
+              "subjectId": "family_photo_a"
+            }
+          ]
+        },
+        {
+          "selectedItemId": "family_photo_a",
+          "placedItemId": null,
+          "pins": [
+            {
+              "itemId": "family_photo_a",
+              "clueId": "matching_notch",
+              "subjectId": "family_photo_a"
+            },
+            {
+              "itemId": "family_photo_a",
+              "clueId": "empty_right_chair",
+              "subjectId": "family_photo_a"
+            }
+          ]
+        }
+      ]
+    },
+    "timer_receipt": {
+      "order": [
+        "timer_receipt_a",
+        "timer_receipt_b"
+      ],
+      "selectedItemId": "timer_receipt_a",
+      "placedItemId": "timer_receipt_a",
+      "observations": {
+        "timer_receipt_a": [
+          "unfold",
+          "compare"
+        ]
+      },
+      "rowObservations": {},
+      "pins": [
+        {
+          "itemId": "timer_receipt_a",
+          "clueId": "serial_seventeen",
+          "subjectId": "timer_receipt_a"
+        },
+        {
+          "itemId": "timer_receipt_a",
+          "clueId": "tested_twelve",
+          "subjectId": "timer_receipt_a"
+        }
+      ],
+      "hintLevel": 0,
+      "undo": [
+        {
+          "selectedItemId": "timer_receipt_a",
+          "placedItemId": null,
+          "pins": []
+        },
+        {
+          "selectedItemId": "timer_receipt_a",
+          "placedItemId": null,
+          "pins": [
+            {
+              "itemId": "timer_receipt_a",
+              "clueId": "serial_seventeen",
+              "subjectId": "timer_receipt_a"
+            }
+          ]
+        },
+        {
+          "selectedItemId": "timer_receipt_a",
+          "placedItemId": null,
+          "pins": [
+            {
+              "itemId": "timer_receipt_a",
+              "clueId": "serial_seventeen",
+              "subjectId": "timer_receipt_a"
+            },
+            {
+              "itemId": "timer_receipt_a",
+              "clueId": "tested_twelve",
+              "subjectId": "timer_receipt_a"
+            }
+          ]
+        }
+      ]
+    },
+    "platform_broom": {
+      "order": [
+        "platform_broom_a",
+        "platform_broom_b"
+      ],
+      "selectedItemId": "platform_broom_a",
+      "placedItemId": "platform_broom_a",
+      "observations": {
+        "platform_broom_a": [
+          "flip",
+          "pull"
+        ]
+      },
+      "rowObservations": {},
+      "pins": [
+        {
+          "itemId": "platform_broom_a",
+          "clueId": "right_round",
+          "subjectId": "platform_broom_a"
+        },
+        {
+          "itemId": "platform_broom_a",
+          "clueId": "two_grip_lines",
+          "subjectId": "platform_broom_a"
+        }
+      ],
+      "hintLevel": 0,
+      "undo": [
+        {
+          "selectedItemId": "platform_broom_a",
+          "placedItemId": null,
+          "pins": []
+        },
+        {
+          "selectedItemId": "platform_broom_a",
+          "placedItemId": null,
+          "pins": [
+            {
+              "itemId": "platform_broom_a",
+              "clueId": "right_round",
+              "subjectId": "platform_broom_a"
+            }
+          ]
+        },
+        {
+          "selectedItemId": "platform_broom_a",
+          "placedItemId": null,
+          "pins": [
+            {
+              "itemId": "platform_broom_a",
+              "clueId": "right_round",
+              "subjectId": "platform_broom_a"
+            },
+            {
+              "itemId": "platform_broom_a",
+              "clueId": "two_grip_lines",
+              "subjectId": "platform_broom_a"
+            }
+          ]
+        }
+      ]
+    },
+    "destination_board": {
+      "order": [
+        "destination_board_b",
+        "destination_board_a"
+      ],
+      "selectedItemId": "destination_board_a",
+      "placedItemId": "destination_board_a",
+      "observations": {
+        "destination_board_a": [
+          "flip",
+          "overlay"
+        ]
+      },
+      "rowObservations": {},
+      "pins": [
+        {
+          "itemId": "destination_board_a",
+          "clueId": "old_kuchi",
+          "subjectId": "destination_board_a"
+        },
+        {
+          "itemId": "destination_board_a",
+          "clueId": "right_oval",
+          "subjectId": "destination_board_a"
+        }
+      ],
+      "hintLevel": 0,
+      "undo": [
+        {
+          "selectedItemId": "destination_board_a",
+          "placedItemId": null,
+          "pins": []
+        },
+        {
+          "selectedItemId": "destination_board_a",
+          "placedItemId": null,
+          "pins": [
+            {
+              "itemId": "destination_board_a",
+              "clueId": "old_kuchi",
+              "subjectId": "destination_board_a"
+            }
+          ]
+        },
+        {
+          "selectedItemId": "destination_board_a",
+          "placedItemId": null,
+          "pins": [
+            {
+              "itemId": "destination_board_a",
+              "clueId": "old_kuchi",
+              "subjectId": "destination_board_a"
+            },
+            {
+              "itemId": "destination_board_a",
+              "clueId": "right_oval",
+              "subjectId": "destination_board_a"
+            }
+          ]
+        }
+      ]
+    },
+    "night_log": {
+      "order": [
+        "night_log_b",
+        "night_log_a"
+      ],
+      "selectedItemId": "night_log_a",
+      "placedItemId": "night_log_a",
+      "observations": {
+        "night_log_a": [
+          "open",
+          "backlight"
+        ]
+      },
+      "rowObservations": {},
+      "pins": [
+        {
+          "itemId": "night_log_a",
+          "clueId": "broken_ink_circle",
+          "subjectId": "night_log_a"
+        },
+        {
+          "itemId": "night_log_a",
+          "clueId": "ticket_corner_right",
+          "subjectId": "night_log_a"
+        }
+      ],
+      "hintLevel": 0,
+      "undo": [
+        {
+          "selectedItemId": "night_log_a",
+          "placedItemId": null,
+          "pins": []
+        },
+        {
+          "selectedItemId": "night_log_a",
+          "placedItemId": null,
+          "pins": [
+            {
+              "itemId": "night_log_a",
+              "clueId": "broken_ink_circle",
+              "subjectId": "night_log_a"
+            }
+          ]
+        },
+        {
+          "selectedItemId": "night_log_a",
+          "placedItemId": null,
+          "pins": [
+            {
+              "itemId": "night_log_a",
+              "clueId": "broken_ink_circle",
+              "subjectId": "night_log_a"
+            },
+            {
+              "itemId": "night_log_a",
+              "clueId": "ticket_corner_right",
+              "subjectId": "night_log_a"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "inspections": {},
+  "readyReturns": [],
+  "npcRuntime": {
+    "waiting-room": {
+      "chiyo": {
+        "x": 568,
+        "y": 625,
+        "direction": "right",
+        "leg": 1,
+        "rest": 0,
+        "phase": 6.606900000000018,
+        "moving": false
+      }
+    },
+    "hall": {},
+    "village": {
+      "eda": {
+        "x": 475,
+        "y": 620,
+        "direction": "down",
+        "leg": 1,
+        "rest": 0,
+        "phase": 6.723900000000014,
+        "moving": false
+      },
+      "burt": {
+        "x": 645,
+        "y": 620,
+        "direction": "down",
+        "leg": 1,
+        "rest": 0,
+        "phase": 6.723900000000014,
+        "moving": false
+      },
+      "nell": {
+        "x": 1349.5994269957328,
+        "y": 710.1916219301193,
+        "direction": "right",
+        "leg": 1,
+        "rest": 0,
+        "phase": 6.590400000000014,
+        "moving": true,
+        "blockedFor": 0
+      },
+      "colin": {
+        "x": 691.0993112883498,
+        "y": 722.442617297714,
+        "direction": "right",
+        "leg": 1,
+        "rest": 0,
+        "phase": 6.723900000000014,
+        "moving": true,
+        "blockedFor": 0
+      },
+      "may": {
+        "x": 796.0992268655913,
+        "y": 778.6169614696778,
+        "direction": "left",
+        "leg": 2,
+        "rest": 0,
+        "phase": 3.7039000000000057,
+        "moving": true,
+        "blockedFor": 0,
+        "detour": null
+      }
+    },
+    "haru-home": {
+      "haru": {
+        "x": 1000,
+        "y": 790,
+        "direction": "down",
+        "leg": 1,
+        "rest": 0,
+        "phase": 13.028734000000021,
+        "moving": false
+      }
+    },
+    "courier-home": {
+      "courier": {
+        "x": 845,
+        "y": 700,
+        "direction": "down",
+        "leg": 1,
+        "rest": 0,
+        "phase": 6.173534000000006,
+        "moving": false
+      }
+    },
+    "chapter2": {
+      "fumi": {
+        "x": 270,
+        "y": 710,
+        "direction": "down",
+        "leg": 1,
+        "rest": 0,
+        "phase": 21.23936800000006,
+        "moving": false
+      },
+      "yoshi": {
+        "x": 1380,
+        "y": 455,
+        "direction": "down",
+        "leg": 1,
+        "rest": 0,
+        "phase": 21.156468000000054,
+        "moving": false
+      },
+      "nono": {
+        "x": 290,
+        "y": 455,
+        "direction": "down",
+        "leg": 1,
+        "rest": 0,
+        "phase": 21.20566800000006,
+        "moving": false
+      }
+    },
+    "chapter3": {
+      "kana": {
+        "x": 385,
+        "y": 715,
+        "direction": "down",
+        "leg": 1,
+        "rest": 0,
+        "phase": 14.264067999999899,
+        "moving": false
+      },
+      "sei": {
+        "x": 820,
+        "y": 665,
+        "direction": "down",
+        "leg": 1,
+        "rest": 0,
+        "phase": 14.347267999999913,
+        "moving": false
+      },
+      "nao": {
+        "x": 1240,
+        "y": 725,
+        "direction": "down",
+        "leg": 1,
+        "rest": 0,
+        "phase": 14.39766799999993,
+        "moving": false
+      }
+    },
+    "chapter4": {
+      "en": {
+        "x": 280,
+        "y": 650,
+        "direction": "down",
+        "leg": 1,
+        "rest": 0,
+        "phase": 15.63423400000002,
+        "moving": false
+      },
+      "maki": {
+        "x": 930,
+        "y": 625,
+        "direction": "down",
+        "leg": 1,
+        "rest": 0,
+        "phase": 15.683734000000024,
+        "moving": false
+      },
+      "rii": {
+        "x": 1240,
+        "y": 680,
+        "direction": "down",
+        "leg": 1,
+        "rest": 0,
+        "phase": 15.66823400000004,
+        "moving": false
+      }
+    },
+    "chapter5": {
+      "towa": {
+        "x": 350,
+        "y": 700,
+        "direction": "down",
+        "leg": 1,
+        "rest": 0,
+        "phase": 13.531235999999998,
+        "moving": false
+      },
+      "yui": {
+        "x": 780,
+        "y": 640,
+        "direction": "down",
+        "leg": 1,
+        "rest": 0,
+        "phase": 13.414235999999997,
+        "moving": false
+      },
+      "hoto": {
+        "x": 1290,
+        "y": 695,
+        "direction": "down",
+        "leg": 1,
+        "rest": 0,
+        "phase": 13.514435999999995,
+        "moving": false
+      }
+    },
+    "chapter6": {
+      "fuku": {
+        "x": 350,
+        "y": 715,
+        "direction": "down",
+        "leg": 1,
+        "rest": 0,
+        "phase": 12.547934000000025,
+        "moving": false
+      },
+      "michi": {
+        "x": 760,
+        "y": 680,
+        "direction": "down",
+        "leg": 1,
+        "rest": 0,
+        "phase": 12.514234000000029,
+        "moving": false
+      },
+      "mine": {
+        "x": 1240,
+        "y": 710,
+        "direction": "down",
+        "leg": 1,
+        "rest": 0,
+        "phase": 12.58133400000002,
+        "moving": false
+      }
+    },
+    "ending-c": {}
+  },
+  "activeNpc": "mine",
+  "activeCase": "night_log",
+  "puzzleWork": {
+    "C.chapter5": {
+      "seen": true
+    },
+    "C.chapter6": {
+      "open": true
+    },
+    "train": {
+      "destination": 0
+    }
+  },
+  "seenEndings": [
+    "C"
+  ],
+  "archives": [],
+  "ending": {
+    "route": "C",
+    "shift": 1,
+    "atSeq": 36
+  },
+  "dialogueProgress": {
+    "chiyo": {
+      "node": "accepted"
+    },
+    "haru": {
+      "node": "accepted"
+    },
+    "courier": {
+      "node": "accepted"
+    },
+    "nono": {
+      "node": "accepted"
+    },
+    "fumi": {
+      "node": "accepted"
+    },
+    "yoshi": {
+      "node": "accepted"
+    },
+    "nao": {
+      "node": "accepted"
+    },
+    "kana": {
+      "node": "accepted"
+    },
+    "sei": {
+      "node": "accepted"
+    },
+    "maki": {
+      "node": "accepted"
+    },
+    "en": {
+      "node": "accepted"
+    },
+    "rii": {
+      "node": "accepted"
+    },
+    "towa": {
+      "node": "accepted"
+    },
+    "yui": {
+      "node": "returned",
+      "reply": "ユイ「お父さんにも座ってほしい。十二秒なら、あの戸口から走らなくても来られるの。席は自分たちで決めたいな。」",
+      "question": "空いた椅子と家族を描いて尋ねた。",
+      "next": null
+    },
+    "hoto": {
+      "node": "accepted"
+    },
+    "fuku": {
+      "node": "accepted"
+    },
+    "michi": {
+      "node": "accepted"
+    },
+    "mine": {
+      "node": "accepted"
+    }
+  },
+  "flags": [
+    "C.photo",
+    "C.family",
+    "route:C:chapter5",
+    "route:C:chapter6",
+    "C.tomorrow",
+    "ticket-found"
+  ],
+  "manualSavedAt": "2026-12-08T11:23:18.278Z",
+  "autoSavedAt": "2026-12-08T11:23:59.823Z",
+  "postcards": {
+    "1": 3,
+    "2": 3,
+    "3": 3,
+    "4": 3,
+    "5": 3,
+    "6": 3
+  },
+  "routeLockedAt": 24,
+  "routeScore": {
+    "A": 0,
+    "B": 0,
+    "C": 10
+  }
+}

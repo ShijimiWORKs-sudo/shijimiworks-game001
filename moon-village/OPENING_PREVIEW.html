@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#162331">
+<title>忘れ物は、月の駅で｜序章</title>
+<style>
+@font-face{font-family:MoonPOP;src:url("fonts/MochiyPopOne-Regular.ttf") format("truetype");font-style:normal;font-weight:400;font-display:swap}
+:root{color-scheme:dark;font-family:MoonPOP,sans-serif;color:#fff4d9;background:#14212a}*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;}body{font:400 16px/1.8 MoonPOP,sans-serif}button,p,h1,h2{font:inherit;margin:0}button{min-height:44px;border:1px solid #e8ca9c99;border-radius:8px;color:#fff4dd;background:#172128ef;padding:9px 18px;cursor:pointer}button:hover,button:focus-visible{color:#fff4cd;background:#384134;outline:2px solid #f5d199;outline-offset:2px}button.main{background:#f0d6a0;color:#2c3029;border-color:#ffe8b6}
+[hidden]{display:none!important}
+#book{position:relative;isolation:isolate;width:100%;min-height:620px;height:100svh;overflow:hidden;background:#19283a}
+#picture{position:absolute;z-index:-4;inset:0;overflow:hidden}
+#artboard{position:absolute;left:50%;top:50%;width:max(100%,150svh);height:auto;aspect-ratio:3/2;transform:translate(-50%,-50%);background-image:url("art/places/town-panorama.png");background-size:100% 100%}
+#book.waiting #artboard{background-image:url("art/places/waiting-room.png")}
+#book.waiting .window{display:none}
+.window{position:absolute;border-radius:2px;background:#171e2ce6;box-shadow:0 0 3px #efb36450;animation:lamp var(--period) ease-in-out var(--delay) infinite;transform:translate(-50%,-50%)}@keyframes lamp{0%,100%{opacity:.10}42%{opacity:.80}72%{opacity:.33}}
+#book:after{content:"";position:absolute;z-index:-2;inset:0;pointer-events:none;background:linear-gradient(90deg,#12202de8 0%,#17212bbd 29%,#15212c69 50%,transparent 75%),linear-gradient(0deg,#10202aca,transparent 26%);}
+#book.waiting:after{background:linear-gradient(0deg,#111b26ed,transparent 72%)}
+#start{position:absolute;left:clamp(22px,7vw,120px);right:7vw;bottom:13%}h1{font-size:clamp(26px,4.1vw,66px);line-height:1.55;letter-spacing:.035em;text-shadow:0 3px 14px #141a22}
+#start p{margin:16px 0 9px;font-size:clamp(14px,1.65vw,21px)}.choices{display:flex;gap:12px;flex-wrap:wrap}#start button{min-width:148px}
+#film{position:absolute;inset:0}#mask{position:absolute;left:clamp(20px,6.3vw,115px);top:7%;height:75%;width:min(52vw,670px);overflow:hidden;mask-image:linear-gradient(transparent,#000 8%,#000 91%,transparent)}#scroll{will-change:transform;font-size:clamp(18px,2vw,31px);text-shadow:0 2px 5px #0a141f,0 0 16px #14212bed;line-height:2.05}
+#scroll p{margin:0 0 1.5em;white-space:pre-line}
+#tools{position:absolute;bottom:max(20px,env(safe-area-inset-bottom));right:clamp(12px,4vw,70px);display:flex;gap:8px}
+#mask.static{overflow-y:auto;mask-image:none;background:#17232dbb;border-radius:8px;padding:16px;}#mask.static #scroll{transform:none!important;will-change:auto}
+#book.still .window{animation:none;opacity:.23}
+#talk{position:absolute;inset:auto 0 0;width:100%;max-height:85%;padding:0 clamp(12px,4vw,65px) max(18px,env(safe-area-inset-bottom));overflow:auto}
+.card{display:grid;grid-template-columns:minmax(120px,200px) minmax(0,1fr);gap:clamp(13px,2.5vw,40px);max-width:970px;padding:clamp(13px,2vw,24px);margin:auto;background:#19232beb;border:1px solid #cfb785;border-radius:11px;box-shadow:0 10px 32px #1420328c}
+#portrait{border-radius:5px;aspect-ratio:3/4;align-self:center;background-image:url("art/cast/chapter-01.png");background-size:300% auto;background-position:left 4%;background-color:#cfc1a2;}
+#speaker{font-size:17px;color:#f1ce8a}#line{font-size:clamp(15px,1.45vw,22px);line-height:1.85;min-height:3.7em;margin:4px 0 10px}
+#options{display:flex;flex-direction:column;align-items:flex-start;gap:7px}#options button{font-size:clamp(13px,1.2vw,17px);text-align:left;padding:7px 13px}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:680px){#book{min-height:510px}#artboard{width:max(100%,92svh);height:100%;aspect-ratio:auto;background-size:cover;background-position:center}.window{display:none}#book:not(.waiting) #artboard{height:auto;aspect-ratio:3/2;width:max(100%,150svh);background-size:100% 100%}#book:not(.waiting) .window{display:block}#mask{width:calc(100% - 36px);left:18px;height:72%;top:8%}#book:after{background:linear-gradient(90deg,#13202bd4,#12243268 88%)}.card{grid-template-columns:74px 1fr}#start{left:18px;right:18px}#start button{min-width:0}#tools{left:12px;right:12px;justify-content:flex-end}#tools button{font-size:13px;padding:7px 12px}#portrait{align-self:start}#line{font-size:15px}#options button{font-size:14px}}
+@media(prefers-reduced-motion:reduce){.window{animation:none}}
+/* Give embedded browsers the same panorama and controls when viewport units or insets are unavailable. */
+#picture,#film,#book:after{top:0;right:0;bottom:0;left:0}
+#talk{left:0;right:0;bottom:0}
+@supports not (height:100svh){
+ #book{height:100vh}
+ #artboard{width:max(100vw,150vh);height:max(66.6667vw,100vh)}
+ #portrait{height:190px}
+ @media(max-width:680px){
+  #book:not(.waiting) #artboard{width:100vw;height:66.6667vw!important}
+  #book.waiting #artboard{width:max(100vw,150vh);height:max(66.6667vw,100vh)}
+  #portrait{height:98px}
+ }
+}
+
+@media(max-width:680px){
+ #book:not(.waiting){background:linear-gradient(165deg,#25323a,#15212b 63%);}
+ #book:not(.waiting) #artboard{top:0;left:0;width:100%;height:auto;aspect-ratio:3/2;transform:none}
+ #book:not(.waiting):after{background:linear-gradient(to bottom,transparent 0%,transparent min(51vw,28vh),#1c2932 min(70vw,45vh),transparent 68%)}
+ #mask{top:min(64vw,39%);height:calc(88% - min(64vw,39%));}
+ #start{top:min(70vw,47%);bottom:auto}#start h1{font-size:clamp(22px,6.4vw,39px)}
+ #tools {bottom:max(12px,env(safe-area-inset-bottom))}
+}
+</style>
+<main id="book"><div id="picture" aria-hidden="true"><div id="artboard"></div></div>
+<section id="start"><h1>忘れ物は、月の駅で</h1><p>今夜、誰の目で町を訪れますか？</p><div class="choices"><button data-hero="kiri" class="main">駅員キリで始める</button><button data-hero="asa">旅客アサで始める</button></div></section>
+<section id="film" hidden aria-label="物語のはじまり"><div id="mask" tabindex="-1"><div id="scroll"></div></div><div id="tools"><button id="pause">一時停止</button><button id="read">全文を読む</button><button id="skip">待合室へ進む</button></div></section>
+<section id="talk" hidden aria-label="チヨとの会話"><div class="card"><div id="portrait" role="img" aria-label="葡萄色のショールを着たチヨの人物画"></div><div><h2 id="speaker">チヨ</h2><p id="line" aria-live="polite"></p><div id="options"></div></div></div></section></main>
+<script type="application/json" id="content">{"opening":["遠い国の、川沿いの小さな町。\n蜂蜜色の家々に、夕べの灯りがともります。","ふたつの石橋を渡った先、\n町はずれに、小さな駅がひとつあります。",{"kiri":"今夜は、あなたがこの駅に配属されて、\n初めて窓口を開ける晩です。","asa":"今夜は、旅の途中のあなたが、\n駅の窓口を初めて任される晩です。"},"終列車は、もう丘の向こう。\nそれでも待合室には、ひとりのお客が残っています。","窓ぎわのおばあさんが、空っぽの手を\n誰かに見えるように、そっと振りました。","その手が何を探しているのか、\n尋ねてみるところから始めましょう。","忘れ物がひとつ、持ち主に帰るたび、\n時刻表の空欄に、この町が忘れていた行先が戻ります。"],"lamps":[{"x":184,"y":487,"w":9,"h":14,"period":12,"phase":3},{"x":489,"y":552,"w":9,"h":17,"period":15,"phase":9},{"x":713,"y":507,"w":11,"h":16,"period":13,"phase":1},{"x":885,"y":550,"w":13,"h":14,"period":16,"phase":6},{"x":1394,"y":504,"w":9,"h":12,"period":17,"phase":12}],"conversation":{"person":"チヨ","kind":"request","case":"bell","location":"waiting_room","requires":[],"entry":{"initial":"approach","active":"accepted","resolved":"returned"},"nodes":{"approach":{"narration":"チヨは腰を上げかけ、コートのポケットをもう一度探った。","choices":[{"id":"offer","kiri":"何かお手伝いできますか？","asa":"空の手のひらの絵を差し出す（お手伝いしましょうか？）。","reply":"あら。ここに鈴をひとつ、届けてくださった方、いらっしゃらないかしら。","next":"description","effects":["fact:bell.request"]},{"id":"waiting","kiri":"誰かをお待ちですか？","asa":"空いた隣の席を指し、二人の絵を見せる。","reply":"迎えが来るわけじゃないの。家の鍵もお財布もあるのに、ひとつだけ、ポケットが軽くって。","next":"approach","effects":[]},{"id":"leave","kiri":"では、またあとで。","asa":"手を振って、いったん離れる。","reply":"ええ。もう少し、ここで待ってみるわ。","next":null,"effects":[]}]},"description":{"narration":"チヨの親指と人差し指が、短い房をつまむように近づいた。","choices":[{"id":"identify","kiri":"よく似た鈴が届いています。見分ける手掛かりはありますか？","asa":"二つ並べた鈴と、小さな耳の絵を見せる。","reply":"鳴らしても鳴らないのが、うちのです。直してくださらなくていいのよ。あれで用を足してきたんですもの。","next":"promise","effects":["fact:bell.silent"]},{"id":"when","kiri":"どこで最後に見かけましたか？","asa":"駅のベンチと玄関を順に指す。","reply":"さっき、この椅子で手袋を外したときには、指に房が触れたの。窓口に届いていないかしら。","next":"description","effects":[]},{"id":"leave","kiri":"では、またあとで。","asa":"手を振って、いったん離れる。","reply":"見つかったら、教えてちょうだい。","next":null,"effects":[]}]},"promise":{"narration":"チヨは窓のほうを向き、何かを振るように片手を上げた。","choices":[{"id":"take","kiri":"分かりました。鳴らないままでお返しします。","asa":"直す道具を描かず、鈴を手渡す絵を見せる。","reply":"ええ、そのままで。ありがとう。ここから窓口までは、ゆっくり歩けばすぐだから。","next":null,"effects":["accept:bell"]},{"id":"repair","kiri":"音を直さずに使っていたんですか？","asa":"鈴と、窓辺で手を振る人を描く。","reply":"房がちょうど指になじむの。ほら、こうやって持つと、いつも同じ向きで握れるでしょう。","next":"promise","effects":[]},{"id":"leave","kiri":"では、またあとで。","asa":"手を振って、いったん離れる。","reply":"ええ、落ち着いたらお願いね。","next":null,"effects":[]}]},"accepted":{"narration":"チヨは膝で手を組んでいる。呼び掛けると顔を上げた。","choices":[{"id":"remind","kiri":"もう一度、どんな鈴か教えてもらえますか？","asa":"届出の鈴を指し、首をかしげる。","reply":"真鍮の、小さな鈴。房をつまんで振っても、音がひとつもしないの。","next":null,"effects":[]},{"id":"leave","kiri":"では、またあとで。","asa":"手を振って、いったん離れる。","reply":"窓口のそばで待っているわ。","next":null,"effects":[]}]},"returned":{"narration":"チヨが、返してもらった鈴の房を掌に収めた。","choices":[{"id":"town","kiri":"町へは、この扉から出られますか？","asa":"扉の向こうを指し、家の絵を見せる。","reply":"ええ、押すとすっと開くでしょう。木の梁が見える家に、赤茶色の扉があるでしょう。そこが孫のハルの家。いつも誰かのほつれを見つけては直しているの。","next":null,"effects":[]},{"id":"window","kiri":"鈴を振ったら、向かいからも返事が来たんですか？","asa":"向かい合う窓を描き、片方に手の形を添える。","reply":"ええ、孫は五本の指を、いっぺんにぱっと開くの。それですぐ、ああハルだ、って。","next":null,"effects":[]},{"id":"leave","kiri":"では、またあとで。","asa":"手を振って、いったん離れる。","reply":"また窓辺で会えるといいわね。","next":null,"effects":[]}]}}}}</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const data=JSON.parse($('content').textContent);
+let resumeQuestion=null;
+let hero='kiri',mode='start',position=0,elapsed=0,paused=false,staticText=false,last=null,anim=0;
+const lines=()=>data.opening.map(p=>typeof p==='string'?p:p[hero]);
+for(const l of data.lamps){const e=document.createElement('span');e.className='window';e.style.left=l.x*100/1536+'%';e.style.top=l.y*100/1024+'%';e.style.width=l.w*100/1536+'%';e.style.height=l.h*100/1024+'%';e.style.setProperty('--period',l.period+'s');e.style.setProperty('--delay',-l.phase+'s');$('artboard').append(e);}
+const motion=window.matchMedia('(prefers-reduced-motion: reduce)');
+function stop(){if(anim)cancelAnimationFrame(anim);anim=0;last=null;}
+function draw(t){anim=0;if(mode!=='film'||staticText)return;if(!paused&&!document.hidden){if(last!==null)elapsed+=Math.min(100,t-last);const h=$('mask').clientHeight;position=h*.83-elapsed*(window.innerWidth<681?.029:.034);$('scroll').style.transform='translateY('+position+'px)';if(position+$('scroll').offsetHeight<0){room();return;}}last=t;anim=requestAnimationFrame(draw);}
+function full(){stop();staticText=true;paused=false;$('mask').classList.add('static');$('book').classList.add('still');$('mask').scrollTop=0;$('pause').hidden=true;$('read').hidden=true;$('mask').focus();}
+function start(h){resumeQuestion=null;hero=h;mode='film';elapsed=0;paused=false;staticText=false;stop();$('book').className='';$('mask').className='';$('scroll').style.transform='translateY(90vh)';$('start').hidden=true;$('talk').hidden=true;$('film').hidden=false;$('pause').hidden=false;$('read').hidden=false;$('pause').textContent='一時停止';fill($('scroll'),...lines().map(s=>{const p=document.createElement('p');p.textContent=s;return p;}));document.querySelectorAll('.window').forEach(e=>e.style.animationPlayState='running');if(motion.matches)full();else{$('pause').focus();anim=requestAnimationFrame(draw);}}
+function room(){stop();mode='talk';$('film').hidden=true;$('start').hidden=true;$('talk').hidden=false;$('book').className='waiting';const c=data.conversation;node(resumeQuestion||c.entry.initial);}
+function button(label,fn){let b=document.createElement('button');b.textContent=label;b.addEventListener('click',fn);return b;}
+function askFocus(){const b=$('options').querySelector('button');if(b)b.focus({preventScroll:true});}
+function fill(el,...items){if(el.replaceChildren){el.replaceChildren(...items);return;}while(el.firstChild)el.removeChild(el.firstChild);el.append(...items);}
+function node(id){resumeQuestion=id;const n=data.conversation.nodes[id];$('speaker').textContent='待合室のチヨ';$('line').textContent=n.narration||'チヨは、あなたの次の問いを待っている。';fill($('options'),...n.choices.map(c=>button(c[hero],()=>answer(c))));askFocus();}
+function answer(c){$('speaker').textContent='チヨ';$('line').textContent=c.reply;fill($('options'));const accepted=(c.effects||[]).includes('accept:bell');if(accepted){$('options').append(button('手帳に記す',finish));}else if(c.next){$('options').append(button('会話を続ける',()=>node(c.next)));}else{$('options').append(button('もう一度話す',()=>node(resumeQuestion||data.conversation.entry.initial)));}askFocus();}
+function finish(){$('speaker').textContent='依頼「鳴らない鈴」';$('line').textContent='チヨの話を手帳に記しました。ここまでが序章と聞き込みの見本です。本編では、これから二つの鈴を調べます。';fill($('options'),button('主人公選択へ',reset));askFocus();}
+function reset(){mode='start';stop();$('book').className='';$('talk').hidden=true;$('film').hidden=true;$('start').hidden=false;document.querySelector('[data-hero]').focus();}
+let choosing=false;
+document.querySelectorAll('[data-hero]').forEach(b=>b.addEventListener('click',async()=>{
+ if(choosing||mode!=='start')return;
+ choosing=true;
+ try { if(document.fonts) await document.fonts.load('16px MoonPOP','月の駅'); }
+ finally { choosing=false;start(b.dataset.hero); }
+}));
+$('skip').addEventListener('click',room);$('read').addEventListener('click',full);$('pause').addEventListener('click',()=>{paused=!paused;last=null;$('pause').textContent=paused?'再開':'一時停止';$('book').classList.toggle('still',paused);document.querySelectorAll('.window').forEach(e=>e.style.animationPlayState=paused?'paused':'running');});
+document.addEventListener('visibilitychange',()=>{last=null;});
+motion.addEventListener?.('change',e=>{if(e.matches&&mode==='film')full();});
+</script></html>

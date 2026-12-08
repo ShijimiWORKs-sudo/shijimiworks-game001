@@ -1,0 +1,30 @@
+Error: walk next-chapter: {"map":"village","ready":"true","x":"1260.0","y":"710.0","direction":"right","moving":"false","npcs":"{\"eda\":{\"x\":475,\"y\":620,\"direction\":\"down\",\"leg\":1,\"rest\":0,\"phase\":23.973699999999738,\"moving\":false},\"burt\":{\"x\":645,\"y\":620,\"direction\":\"down\",\"leg\":1,\"rest\":0,\"phase\":23.973699999999738,\"moving\":false},\"nell\":{\"x\":1237.6538272583234,\"y\":724.3819092207767,\"direction\":\"right\",\"leg\":1,\"rest\":0,\"phase\":3.903700000000005,\"moving\":false},\"colin\":{\"x\":835.7841826861444,\"y\":785.3928141557556,\"direction\":\"left\",\"leg\":0,\"rest\":-0.0012999999999949684,\"phase\":20.60309999999981,\"moving\":false},\"may\":{\"x\":790.7700136595796,\"y\":782.4833306154452,\"direction\":\"left\",\"leg\":2,\"rest\":-0.0029999999999980598,\"phase\":11.894900000000025,\"moving\":true}}"}; 人や目印へ近づく
+    at walk (file:///C:/%E5%88%B6%E4%BD%9C%E3%83%87%E3%83%BC%E3%82%BF/24_GAME/001/scripts/story-qa.mjs:21:17)
+    at async use (file:///C:/%E5%88%B6%E4%BD%9C%E3%83%87%E3%83%BC%E3%82%BF/24_GAME/001/scripts/story-qa.mjs:23:26)
+    at async next (file:///C:/%E5%88%B6%E4%BD%9C%E3%83%87%E3%83%BC%E3%82%BF/24_GAME/001/scripts/story-qa.mjs:74:32)
+    at async run (file:///C:/%E5%88%B6%E4%BD%9C%E3%83%87%E3%83%BC%E3%82%BF/24_GAME/001/scripts/story-qa.mjs:100:115)
+    at async Promise.all (index 1)
+    at async file:///C:/%E5%88%B6%E4%BD%9C%E3%83%87%E3%83%BC%E3%82%BF/24_GAME/001/scripts/story-qa.mjs:128:36
+[]
+ShijimiWORKS
+忘れ物は、月の駅で
+ヒント 3/3
+セーブ
+手帳
+タイトル
+設定
+手動保存 まだありません ／ 自動保存 19:57
+第1章 ／ 向かい窓駅
+窓辺の町・駅前通り
+返却 3/18
+この章の葉書が完成。出発口から次の町へ進めます。
+人や目印へ近づく
+話す・調べる
+WASD / 矢印　Enter / Space
+近くの人・扉へ歩く
+
+赤茶の扉：ハルの繕い机　／　青い扉：配達員の仕分け室
+どちらのお宅からでも、困りごとを尋ねられます。
+
+ShijimiWORKS © 2026　小さなものから、物語を。
+チヨに近づき、困っていることを尋ねる。

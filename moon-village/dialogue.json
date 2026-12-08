@@ -1,0 +1,714 @@
+{
+  "schemaVersion": 1,
+  "language": "ja",
+  "storySelection": null,
+  "conversations": {
+    "chiyo": {
+      "person": "チヨ",
+      "kind": "request",
+      "case": "bell",
+      "location": "waiting_room",
+      "requires": [],
+      "entry": {
+        "initial": "approach",
+        "active": "accepted",
+        "resolved": "returned"
+      },
+      "nodes": {
+        "approach": {
+          "narration": "チヨは腰を上げかけ、コートのポケットをもう一度探った。",
+          "choices": [
+            {
+              "id": "offer",
+              "kiri": "何かお手伝いできますか？",
+              "asa": "空の手のひらの絵を差し出す（お手伝いしましょうか？）。",
+              "reply": "あら。ここに鈴をひとつ、届けてくださった方、いらっしゃらないかしら。",
+              "next": "description",
+              "effects": [
+                "fact:bell.request"
+              ]
+            },
+            {
+              "id": "waiting",
+              "kiri": "誰かをお待ちですか？",
+              "asa": "空いた隣の席を指し、二人の絵を見せる。",
+              "reply": "迎えが来るわけじゃないの。家の鍵もお財布もあるのに、ひとつだけ、ポケットが軽くって。",
+              "next": "approach",
+              "effects": []
+            },
+            {
+              "id": "leave",
+              "kiri": "では、またあとで。",
+              "asa": "手を振って、いったん離れる。",
+              "reply": "ええ。もう少し、ここで待ってみるわ。",
+              "next": null,
+              "effects": []
+            }
+          ]
+        },
+        "description": {
+          "narration": "チヨの親指と人差し指が、短い房をつまむように近づいた。",
+          "choices": [
+            {
+              "id": "identify",
+              "kiri": "よく似た鈴が届いています。見分ける手掛かりはありますか？",
+              "asa": "二つ並べた鈴と、小さな耳の絵を見せる。",
+              "reply": "鳴らしても鳴らないのが、うちのです。直してくださらなくていいのよ。あれで用を足してきたんですもの。",
+              "next": "promise",
+              "effects": [
+                "fact:bell.silent"
+              ]
+            },
+            {
+              "id": "when",
+              "kiri": "どこで最後に見かけましたか？",
+              "asa": "駅のベンチと玄関を順に指す。",
+              "reply": "さっき、この椅子で手袋を外したときには、指に房が触れたの。窓口に届いていないかしら。",
+              "next": "description",
+              "effects": []
+            },
+            {
+              "id": "leave",
+              "kiri": "では、またあとで。",
+              "asa": "手を振って、いったん離れる。",
+              "reply": "見つかったら、教えてちょうだい。",
+              "next": null,
+              "effects": []
+            }
+          ]
+        },
+        "promise": {
+          "narration": "チヨは窓のほうを向き、何かを振るように片手を上げた。",
+          "choices": [
+            {
+              "id": "take",
+              "kiri": "分かりました。鳴らないままでお返しします。",
+              "asa": "直す道具を描かず、鈴を手渡す絵を見せる。",
+              "reply": "ええ、そのままで。ありがとう。ここから窓口までは、ゆっくり歩けばすぐだから。",
+              "next": null,
+              "effects": [
+                "accept:bell"
+              ]
+            },
+            {
+              "id": "repair",
+              "kiri": "音を直さずに使っていたんですか？",
+              "asa": "鈴と、窓辺で手を振る人を描く。",
+              "reply": "房がちょうど指になじむの。ほら、こうやって持つと、いつも同じ向きで握れるでしょう。",
+              "next": "promise",
+              "effects": []
+            },
+            {
+              "id": "leave",
+              "kiri": "では、またあとで。",
+              "asa": "手を振って、いったん離れる。",
+              "reply": "ええ、落ち着いたらお願いね。",
+              "next": null,
+              "effects": []
+            }
+          ]
+        },
+        "accepted": {
+          "narration": "チヨは膝で手を組んでいる。呼び掛けると顔を上げた。",
+          "choices": [
+            {
+              "id": "remind",
+              "kiri": "もう一度、どんな鈴か教えてもらえますか？",
+              "asa": "届出の鈴を指し、首をかしげる。",
+              "reply": "真鍮の、小さな鈴。房をつまんで振っても、音がひとつもしないの。",
+              "next": null,
+              "effects": []
+            },
+            {
+              "id": "leave",
+              "kiri": "では、またあとで。",
+              "asa": "手を振って、いったん離れる。",
+              "reply": "窓口のそばで待っているわ。",
+              "next": null,
+              "effects": []
+            }
+          ]
+        },
+        "returned": {
+          "narration": "チヨが、返してもらった鈴の房を掌に収めた。",
+          "choices": [
+            {
+              "id": "town",
+              "kiri": "町へは、この扉から出られますか？",
+              "asa": "扉の向こうを指し、家の絵を見せる。",
+              "reply": "ええ、押すとすっと開くでしょう。木の梁が見える家に、赤茶色の扉があるでしょう。そこが孫のハルの家。いつも誰かのほつれを見つけては直しているの。",
+              "next": null,
+              "effects": []
+            },
+            {
+              "id": "window",
+              "kiri": "鈴を振ったら、向かいからも返事が来たんですか？",
+              "asa": "向かい合う窓を描き、片方に手の形を添える。",
+              "reply": "ええ、孫は五本の指を、いっぺんにぱっと開くの。それですぐ、ああハルだ、って。",
+              "next": null,
+              "effects": []
+            },
+            {
+              "id": "leave",
+              "kiri": "では、またあとで。",
+              "asa": "手を振って、いったん離れる。",
+              "reply": "また窓辺で会えるといいわね。",
+              "next": null,
+              "effects": []
+            }
+          ]
+        }
+      }
+    },
+    "haru": {
+      "person": "ハル",
+      "kind": "request",
+      "case": "glove",
+      "location": "haru_home",
+      "requires": [
+        "returned:bell"
+      ],
+      "entry": {
+        "initial": "approach",
+        "active": "accepted",
+        "resolved": "returned"
+      },
+      "nodes": {
+        "approach": {
+          "narration": "ハルが縫いかけの布から、針を針山に戻した。右手には手袋。左の手だけ、何度も袖の中に引っ込む。",
+          "choices": [
+            {
+              "id": "help",
+              "kiri": "その手、どうかしましたか？",
+              "asa": "左右の手を描き、ハルの左手を指す。",
+              "reply": "けがじゃないんです。片方だけ手袋が見つからなくて。右だけだと、戸のかんぬきを外すほうの手が冷たくって。",
+              "next": "detail",
+              "effects": [
+                "fact:glove.request"
+              ]
+            },
+            {
+              "id": "sewing",
+              "kiri": "何を縫っているんですか？",
+              "asa": "針山のそばの布を指し、出来上がりを示すしぐさをする。",
+              "reply": "川向こうの子の上着です。袖は少し余らせておくと春までもつんですよ。私は自分の手袋のことで困っているのにね。",
+              "next": "approach",
+              "effects": []
+            },
+            {
+              "id": "leave",
+              "kiri": "では、またあとで。",
+              "asa": "手を振って、いったん離れる。",
+              "reply": "ええ。戸を引くときだけ、ちょっと持ち上げてくださいね。",
+              "next": null,
+              "effects": []
+            }
+          ]
+        },
+        "detail": {
+          "narration": "ハルは左の親指を掌へ折り込んだ。",
+          "choices": [
+            {
+              "id": "mend",
+              "kiri": "手にはめたとき、何か目印はありますか？",
+              "asa": "手袋の輪郭を描き、親指を曲げる。",
+              "reply": "親指の付け根に、ちくっとするところがあります。縫い直した目なんです。薄紙があるから、覚えている形を描けますよ。",
+              "next": "promise",
+              "effects": [
+                "fact:glove.thumb"
+              ]
+            },
+            {
+              "id": "colour",
+              "kiri": "毛糸は何色ですか？",
+              "asa": "灰色と生成りの糸巻きを並べてみせる。",
+              "reply": "灰色です。このあたりじゃ同じ冬糸を使う家が多いから、色だけだと、どれも私のに見えそう。",
+              "next": "detail",
+              "effects": []
+            },
+            {
+              "id": "leave",
+              "kiri": "では、またあとで。",
+              "asa": "手を振って、いったん離れる。",
+              "reply": "針を片付けておきますね。",
+              "next": null,
+              "effects": []
+            }
+          ]
+        },
+        "promise": {
+          "narration": "ハルは薄紙を伸ばし、三つの針穴を描いた。ひと針だけ糸の線が途切れている。",
+          "choices": [
+            {
+              "id": "take",
+              "kiri": "その図を借りて、実物と見比べてもいいですか？",
+              "asa": "紙と二つの手袋を並べる絵を見せる。",
+              "reply": "どうぞ。机の窓側なら、薄紙の下の毛糸もよく見えます。",
+              "next": null,
+              "effects": [
+                "accept:glove"
+              ]
+            },
+            {
+              "id": "learn",
+              "kiri": "縫い方には癖が出ますか？",
+              "asa": "糸の線を指でたどり、縫った人を示す。",
+              "reply": "出ますよ。私は三目めで針を返すの。手に教わったことって、なかなか忘れないんですね。",
+              "next": "promise",
+              "effects": []
+            },
+            {
+              "id": "leave",
+              "kiri": "では、またあとで。",
+              "asa": "手を振って、いったん離れる。",
+              "reply": "その紙は机のここに置いておきます。",
+              "next": null,
+              "effects": []
+            }
+          ]
+        },
+        "accepted": {
+          "narration": "ハルは家の繕い机の端に、薄紙を広げたままにしている。",
+          "choices": [
+            {
+              "id": "repeat",
+              "kiri": "どこで図を合わせると見やすいですか？",
+              "asa": "窓と繕い机を指してみせる。",
+              "reply": "こっちの窓のそば。親指の向きをそろえて重ねてみてください。",
+              "next": null,
+              "effects": []
+            },
+            {
+              "id": "leave",
+              "kiri": "では、またあとで。",
+              "asa": "手を振って、いったん離れる。",
+              "reply": "糸巻きは脇へよけておきますね。",
+              "next": null,
+              "effects": []
+            }
+          ]
+        },
+        "returned": {
+          "narration": "ハルが手袋をはめ、こわばっていた左手で戸のかんぬきを持ち上げた。",
+          "choices": [
+            {
+              "id": "origin",
+              "kiri": "その縫い方、どなたに教わったんですか？",
+              "asa": "二組の手と一本の針を描く。",
+              "reply": "祖母のチヨです。「糸を引きすぎると、手が握れないよ」って。縫ったあとには、必ず二人で拳を作りました。",
+              "next": null,
+              "effects": []
+            },
+            {
+              "id": "courier",
+              "kiri": "ほかに、お困りの方はいませんか？",
+              "asa": "助けを求める手の絵を見せ、家並みを指す。",
+              "reply": "配達員さんがね、昔の時刻表のことで困っているんですって。橋の手前の、郵便受けが二つある家ですよ。",
+              "next": null,
+              "effects": []
+            },
+            {
+              "id": "leave",
+              "kiri": "では、またあとで。",
+              "asa": "手を振って、いったん離れる。",
+              "reply": "次は、ちゃんと両方はめて出掛けます。",
+              "next": null,
+              "effects": []
+            }
+          ]
+        }
+      }
+    },
+    "courier": {
+      "person": "配達員",
+      "kind": "request",
+      "case": "timetable",
+      "location": "courier_home",
+      "requires": [
+        "returned:glove"
+      ],
+      "entry": {
+        "initial": "approach",
+        "active": "accepted",
+        "resolved": "returned",
+        "beforePrerequisites": "early"
+      },
+      "nodes": {
+        "approach": {
+          "narration": "配達員は古い控えをそろえた。机の端に、紙一枚ぶんの空きがある。",
+          "choices": [
+            {
+              "id": "gap",
+              "kiri": "そこには何を置いていたんです？",
+              "asa": "紙束の横に空いた四角を描く。",
+              "reply": "冬の時刻表です。同じ表紙が二冊あって、あの朝に使ったほうを残したいんですが、すっかり分からなくなって。",
+              "next": "detail",
+              "effects": [
+                "fact:timetable.request"
+              ]
+            },
+            {
+              "id": "parcel",
+              "kiri": "今日はどんな荷物を運びました？",
+              "asa": "縛った包みを示し、荷車の絵を添える。",
+              "reply": "毛糸に、パンの型に、窓金具。ひとつずつは小さくても、帰りの袋が軽いと気分がいいもんです。",
+              "next": "approach",
+              "effects": []
+            },
+            {
+              "id": "leave",
+              "kiri": "では、またあとで。",
+              "asa": "手を振って、いったん離れる。",
+              "reply": "気をつけて。橋に出る角は、風がよく通るんです。",
+              "next": null,
+              "effects": []
+            }
+          ]
+        },
+        "detail": {
+          "narration": "配達員は懐から、消印のある控えと小さな手帳を別々に出した。",
+          "choices": [
+            {
+              "id": "appointment",
+              "kiri": "その朝、何時に、どこで渡す約束でしたか？",
+              "asa": "時計とホームを描き、空いたところを指す。",
+              "reply": "「六時、窓辺駅のホーム」。手帳にはそう書いてあります。こっちの控えは、私が乗った便の発車印です。",
+              "next": "promise",
+              "effects": [
+                "fact:timetable.meeting"
+              ]
+            },
+            {
+              "id": "owner",
+              "kiri": "時刻表は配達先の方のものですか？",
+              "asa": "人に手帳を返す絵を描き、持ち主をたずねる。",
+              "reply": "私のですよ。荷物を渡した日の風まで覚えているのに、上りだったか下りだったか、それだけ出てこない。",
+              "next": "detail",
+              "effects": []
+            },
+            {
+              "id": "leave",
+              "kiri": "では、またあとで。",
+              "asa": "手を振って、いったん離れる。",
+              "reply": "控えは取っておきます。",
+              "next": null,
+              "effects": []
+            }
+          ]
+        },
+        "promise": {
+          "narration": "控えに「5時40分発」。手帳には「6時、窓辺駅ホーム」。配達員が二つ折りの紙を机に広げた。",
+          "choices": [
+            {
+              "id": "take",
+              "kiri": "一本の列車で両方に合うか、確かめてもいいですか？",
+              "asa": "一本の線を引き、その両端に消印と待ち合わせを置く。",
+              "reply": "助かります。同じ朝の、私が乗った一本ですからね。",
+              "next": null,
+              "effects": [
+                "accept:timetable"
+              ]
+            },
+            {
+              "id": "today",
+              "kiri": "今夜の列車の話でしょうか？",
+              "asa": "きょうの日付と古い手帳を並べる。",
+              "reply": "冬の朝です。今夜を見ても分かりません。あの日の紙に、線を引いてみましょう。",
+              "next": "promise",
+              "effects": []
+            },
+            {
+              "id": "leave",
+              "kiri": "では、またあとで。",
+              "asa": "手を振って、いったん離れる。",
+              "reply": "このまま机に置いておきますね。",
+              "next": null,
+              "effects": []
+            }
+          ]
+        },
+        "accepted": {
+          "narration": "配達員は古い手帳を押さえ、二つ折りの紙の端を開けてくれた。",
+          "choices": [
+            {
+              "id": "repeat",
+              "kiri": "照合する時刻を、もう一度いいですか？",
+              "asa": "消印と手帳を交互に指す。",
+              "reply": "始発駅を出たのが五時四十分。六時には、窓辺駅のホームに立っていました。",
+              "next": null,
+              "effects": []
+            },
+            {
+              "id": "leave",
+              "kiri": "では、またあとで。",
+              "asa": "手を振って、いったん離れる。",
+              "reply": "手帳の頁に、しおりを挟んでおきます。",
+              "next": null,
+              "effects": []
+            }
+          ]
+        },
+        "returned": {
+          "narration": "配達員は返された時刻表をゆっくり畳み直した。",
+          "choices": [
+            {
+              "id": "meeting",
+              "kiri": "五分早く着いて、何が見えましたか？",
+              "asa": "五分の隙間に、二人の手を描く。",
+              "reply": "鈴が揺れて、手袋が上がったんです。二人が顔を合わせるまで、私は小包を抱えたまま待ちました。",
+              "next": null,
+              "effects": []
+            },
+            {
+              "id": "keep",
+              "kiri": "その紙を残したかったのは、なぜですか？",
+              "asa": "時刻表の角を大切にしまうしぐさをする。",
+              "reply": "荷物を届けるのが、あんなに惜しかったことはありません。もう少し見ていたかったんですよ。",
+              "next": null,
+              "effects": []
+            },
+            {
+              "id": "leave",
+              "kiri": "では、またあとで。",
+              "asa": "手を振って、いったん離れる。",
+              "reply": "朝の窓辺へ行くことがあったら、時計の下で待つといいですよ。",
+              "next": null,
+              "effects": []
+            }
+          ]
+        },
+        "early": {
+          "narration": "配達員が椅子の背に鞄を掛け、湯気の立つカップを両手で包んでいる。",
+          "choices": [
+            {
+              "id": "tea",
+              "kiri": "何のお茶ですか？",
+              "asa": "鼻先に渦巻く湯気と、茶の葉を描く。",
+              "reply": "りんごの皮を干したものです。帰って来たとき、家じゅうがこの匂いだとうれしくて。",
+              "next": null,
+              "effects": []
+            },
+            {
+              "id": "leave",
+              "kiri": "では、またあとで。",
+              "asa": "手を振って、いったん離れる。",
+              "reply": "戸は開けておきますよ。",
+              "next": null,
+              "effects": []
+            }
+          ]
+        }
+      }
+    },
+    "eda": {
+      "person": "エダ",
+      "kind": "ambient",
+      "location": "village_bench_left",
+      "requires": [
+        "returned:bell"
+      ],
+      "entry": {
+        "initial": "greeting"
+      },
+      "nodes": {
+        "greeting": {
+          "narration": "エダはベンチの端で、柳かごの縁から出た小枝を指先で編み込んでいる。",
+          "choices": [
+            {
+              "id": "basket",
+              "kiri": "そのかご、ご自分で編んだんですか？",
+              "asa": "かごと、編む手の絵を見せる。",
+              "reply": "左の取っ手だけは孫の作。ほら、少し上を向いてるでしょう。そこに親指を置くと、ちょうどいいの。",
+              "next": null,
+              "effects": []
+            },
+            {
+              "id": "seat",
+              "kiri": "いつもこの席に？",
+              "asa": "日なたとベンチを描いて首をかしげる。",
+              "reply": "冬はこっち。石垣が昼のぬくもりを取っといてくれるの。座ってごらん。",
+              "next": null,
+              "effects": []
+            },
+            {
+              "id": "leave",
+              "kiri": "では、またあとで。",
+              "asa": "手を振って、いったん離れる。",
+              "reply": "また窓に灯りがともる頃にね。",
+              "next": null,
+              "effects": []
+            }
+          ]
+        }
+      }
+    },
+    "burt": {
+      "person": "バート",
+      "kind": "ambient",
+      "location": "village_bench_right",
+      "requires": [
+        "returned:bell"
+      ],
+      "entry": {
+        "initial": "greeting"
+      },
+      "nodes": {
+        "greeting": {
+          "narration": "バートは膝の上に布を広げて、削った木のくずを丁寧に集めている。",
+          "choices": [
+            {
+              "id": "wood",
+              "kiri": "何を作っているんです？",
+              "asa": "小さな木片に、鳥のような尾を描き足す。",
+              "reply": "笛だよ。鳥みたいに鳴れば上等、やかんみたいに鳴っても、それはそれで上等。",
+              "next": null,
+              "effects": []
+            },
+            {
+              "id": "shavings",
+              "kiri": "削りくずも取っておくんですか？",
+              "asa": "くずが積もる様子と空の箱を描く。",
+              "reply": "火をおこすのにちょうどいい。ポケットに入れると、晩まで林の匂いがする。",
+              "next": null,
+              "effects": []
+            },
+            {
+              "id": "leave",
+              "kiri": "では、またあとで。",
+              "asa": "手を振って、いったん離れる。",
+              "reply": "さあて、この木はなんて鳴くかな。",
+              "next": null,
+              "effects": []
+            }
+          ]
+        }
+      }
+    },
+    "nell": {
+      "person": "ネル",
+      "kind": "ambient",
+      "location": "dairy_bridge_walk",
+      "requires": [
+        "returned:bell"
+      ],
+      "entry": {
+        "initial": "greeting"
+      },
+      "nodes": {
+        "greeting": {
+          "narration": "ネルはミルク缶をもう片方の手に持ち替える。",
+          "choices": [
+            {
+              "id": "milk",
+              "kiri": "こぼさずに運ぶこつは？",
+              "asa": "缶の縁に波を描き、その下に足跡を描く。",
+              "reply": "石を一個おきに踏むの。ほら、ここだけ欠けてるでしょう。そこを跨ぐときだけ、よいしょってね。",
+              "next": null,
+              "effects": []
+            },
+            {
+              "id": "break",
+              "kiri": "どこで一休みしますか？",
+              "asa": "橋の欄干とミルク缶に、小さな腰掛けを添える。",
+              "reply": "橋の手前。水の音を聞いてると、腕も少しは休めた気になるんです。",
+              "next": null,
+              "effects": []
+            },
+            {
+              "id": "leave",
+              "kiri": "では、またあとで。",
+              "asa": "手を振って、いったん離れる。",
+              "reply": "帰りは軽いから、もう少し速く歩けるわ。",
+              "next": null,
+              "effects": []
+            }
+          ]
+        }
+      }
+    },
+    "colin": {
+      "person": "コリン",
+      "kind": "ambient",
+      "location": "station_post_walk",
+      "requires": [
+        "returned:bell"
+      ],
+      "entry": {
+        "initial": "greeting"
+      },
+      "nodes": {
+        "greeting": {
+          "narration": "コリンは外套の下に収めた新聞の角をそろえている。",
+          "choices": [
+            {
+              "id": "fold",
+              "kiri": "一軒ずつ、違う折り方を？",
+              "asa": "細長い紙と四角い紙、その横に二つの戸を描く。",
+              "reply": "そう。郵便受けの幅がね、みんな少しずつ違うんだ。最後の一部はうちの分。これは丸めていい。",
+              "next": null,
+              "effects": []
+            },
+            {
+              "id": "rain",
+              "kiri": "雨の日は、新聞をどうやって運ぶの？",
+              "asa": "新聞の上に雨粒を描き、両手で覆う。",
+              "reply": "外套の、ここの内側。僕の背中はびしょぬれだけど、見出しだけは濡らさないよ。",
+              "next": null,
+              "effects": []
+            },
+            {
+              "id": "leave",
+              "kiri": "では、またあとで。",
+              "asa": "手を振って、いったん離れる。",
+              "reply": "じゃ、もう一軒。",
+              "next": null,
+              "effects": []
+            }
+          ]
+        }
+      }
+    },
+    "may": {
+      "person": "メイ",
+      "kind": "ambient",
+      "location": "riverside_garden_walk",
+      "requires": [
+        "returned:bell"
+      ],
+      "entry": {
+        "initial": "greeting"
+      },
+      "nodes": {
+        "greeting": {
+          "narration": "メイは腕の中の鉢を半回転させ、片側だけに繁った葉を見る。",
+          "choices": [
+            {
+              "id": "plant",
+              "kiri": "鉢を回すのはどうして？",
+              "asa": "鉢の周りに小さな丸い矢印を描く。",
+              "reply": "窓に置いておくと、みんな光の方を向くでしょう。川辺では、こっちの葉にも日を当てるの。",
+              "next": null,
+              "effects": []
+            },
+            {
+              "id": "night",
+              "kiri": "夕方になると、家に戻すんですか？",
+              "asa": "鉢を抱いて、戸をくぐる絵を描く。",
+              "reply": "ええ。これ、夜は私より寒がりなの。いちばん風の来ない席を取られちゃった。",
+              "next": null,
+              "effects": []
+            },
+            {
+              "id": "leave",
+              "kiri": "では、またあとで。",
+              "asa": "手を振って、いったん離れる。",
+              "reply": "帰ろうか。あ、いまのはこの子にね。",
+              "next": null,
+              "effects": []
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,333 @@
+{
+  "browser": "158.0.8127.108",
+  "passed": true,
+  "results": [
+    {
+      "width": 320,
+      "height": 568,
+      "passed": true,
+      "input": "All gameplay choices and travel-assist controls tapped in Chromium touch mode",
+      "entry": "Actual captured v1 completed Asa save",
+      "doorRoundTrips": [
+        {
+          "target": "to-hall",
+          "before": {
+            "mapId": "waiting-room",
+            "x": 737,
+            "y": 819
+          },
+          "arrived": {
+            "mapId": "waiting-room",
+            "x": 201.6,
+            "y": 944.6
+          },
+          "distanceWorldPx": 549.935014342604,
+          "destination": "hall"
+        },
+        {
+          "target": "to-waiting",
+          "before": {
+            "mapId": "hall",
+            "x": 1310,
+            "y": 770
+          },
+          "arrived": {
+            "mapId": "hall",
+            "x": 1379.5,
+            "y": 720.4
+          },
+          "distanceWorldPx": 85.38389777938228,
+          "destination": "waiting-room"
+        },
+        {
+          "target": "to-village",
+          "before": {
+            "mapId": "waiting-room",
+            "x": 260,
+            "y": 870
+          },
+          "arrived": {
+            "mapId": "waiting-room",
+            "x": 1245,
+            "y": 590
+          },
+          "distanceWorldPx": 1024.0239255017434,
+          "destination": "village"
+        },
+        {
+          "target": "to-waiting",
+          "before": {
+            "mapId": "village",
+            "x": 185,
+            "y": 697
+          },
+          "arrived": {
+            "mapId": "village",
+            "x": 110,
+            "y": 640
+          },
+          "distanceWorldPx": 94.2019108086455,
+          "destination": "waiting-room"
+        },
+        {
+          "target": "to-village",
+          "before": {
+            "mapId": "waiting-room",
+            "x": 1240,
+            "y": 700
+          },
+          "arrived": {
+            "mapId": "waiting-room",
+            "x": 1245,
+            "y": 590
+          },
+          "distanceWorldPx": 110.1135777277262,
+          "destination": "village"
+        }
+      ],
+      "chapter": 2,
+      "heardBeforeReturn": [
+        "fumi"
+      ],
+      "firstReturn": "fumi",
+      "physicalActions": [
+        "open",
+        "overlay"
+      ],
+      "evidence": [
+        "double_knot",
+        "halfmoon_wear"
+      ],
+      "hintSequence": [
+        3,
+        2,
+        3
+      ],
+      "completedCases": 4,
+      "returnEvents": 1,
+      "reloadPreservesFullHintState": true,
+      "originalV1BytesUnchanged": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "passed": true,
+      "input": "All gameplay choices and travel-assist controls tapped in Chromium touch mode",
+      "entry": "Actual captured v1 completed Asa save",
+      "doorRoundTrips": [
+        {
+          "target": "to-hall",
+          "before": {
+            "mapId": "waiting-room",
+            "x": 737,
+            "y": 819
+          },
+          "arrived": {
+            "mapId": "waiting-room",
+            "x": 201.7,
+            "y": 944.6
+          },
+          "distanceWorldPx": 549.8376578591175,
+          "destination": "hall"
+        },
+        {
+          "target": "to-waiting",
+          "before": {
+            "mapId": "hall",
+            "x": 1310,
+            "y": 770
+          },
+          "arrived": {
+            "mapId": "hall",
+            "x": 1379.5,
+            "y": 720.3
+          },
+          "distanceWorldPx": 85.44202712951048,
+          "destination": "waiting-room"
+        },
+        {
+          "target": "to-village",
+          "before": {
+            "mapId": "waiting-room",
+            "x": 260,
+            "y": 870
+          },
+          "arrived": {
+            "mapId": "waiting-room",
+            "x": 1245,
+            "y": 590
+          },
+          "distanceWorldPx": 1024.0239255017434,
+          "destination": "village"
+        },
+        {
+          "target": "to-waiting",
+          "before": {
+            "mapId": "village",
+            "x": 185,
+            "y": 697
+          },
+          "arrived": {
+            "mapId": "village",
+            "x": 110,
+            "y": 640
+          },
+          "distanceWorldPx": 94.2019108086455,
+          "destination": "waiting-room"
+        },
+        {
+          "target": "to-village",
+          "before": {
+            "mapId": "waiting-room",
+            "x": 1240,
+            "y": 700
+          },
+          "arrived": {
+            "mapId": "waiting-room",
+            "x": 1245,
+            "y": 590
+          },
+          "distanceWorldPx": 110.1135777277262,
+          "destination": "village"
+        }
+      ],
+      "chapter": 2,
+      "heardBeforeReturn": [
+        "fumi"
+      ],
+      "firstReturn": "fumi",
+      "physicalActions": [
+        "open",
+        "overlay"
+      ],
+      "evidence": [
+        "double_knot",
+        "halfmoon_wear"
+      ],
+      "hintSequence": [
+        3,
+        2,
+        3
+      ],
+      "completedCases": 4,
+      "returnEvents": 1,
+      "reloadPreservesFullHintState": true,
+      "originalV1BytesUnchanged": true
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "passed": true,
+      "input": "All gameplay choices and travel-assist controls tapped in Chromium touch mode",
+      "entry": "Actual captured v1 completed Asa save",
+      "doorRoundTrips": [
+        {
+          "target": "to-hall",
+          "before": {
+            "mapId": "waiting-room",
+            "x": 737,
+            "y": 819
+          },
+          "arrived": {
+            "mapId": "waiting-room",
+            "x": 201.6,
+            "y": 944.6
+          },
+          "distanceWorldPx": 549.935014342604,
+          "destination": "hall"
+        },
+        {
+          "target": "to-waiting",
+          "before": {
+            "mapId": "hall",
+            "x": 1310,
+            "y": 770
+          },
+          "arrived": {
+            "mapId": "hall",
+            "x": 1379.5,
+            "y": 720.4
+          },
+          "distanceWorldPx": 85.38389777938228,
+          "destination": "waiting-room"
+        },
+        {
+          "target": "to-village",
+          "before": {
+            "mapId": "waiting-room",
+            "x": 260,
+            "y": 870
+          },
+          "arrived": {
+            "mapId": "waiting-room",
+            "x": 1245,
+            "y": 590
+          },
+          "distanceWorldPx": 1024.0239255017434,
+          "destination": "village"
+        },
+        {
+          "target": "to-waiting",
+          "before": {
+            "mapId": "village",
+            "x": 185,
+            "y": 697
+          },
+          "arrived": {
+            "mapId": "village",
+            "x": 110,
+            "y": 640
+          },
+          "distanceWorldPx": 94.2019108086455,
+          "destination": "waiting-room"
+        },
+        {
+          "target": "to-village",
+          "before": {
+            "mapId": "waiting-room",
+            "x": 1240,
+            "y": 700
+          },
+          "arrived": {
+            "mapId": "waiting-room",
+            "x": 1245,
+            "y": 590
+          },
+          "distanceWorldPx": 110.1135777277262,
+          "destination": "village"
+        }
+      ],
+      "chapter": 2,
+      "heardBeforeReturn": [
+        "fumi",
+        "yoshi",
+        "nono"
+      ],
+      "firstReturn": "yoshi",
+      "physicalActions": [
+        "unfold",
+        "overlay"
+      ],
+      "evidence": [
+        "zero_notches",
+        "wave_mark"
+      ],
+      "hintSequence": [
+        3,
+        2,
+        3
+      ],
+      "completedCases": 4,
+      "returnEvents": 1,
+      "reloadPreservesFullHintState": true,
+      "originalV1BytesUnchanged": true
+    }
+  ],
+  "errors": [],
+  "notTested": [
+    "Physical iPhone",
+    "Safari",
+    "VoiceOver"
+  ],
+  "scope": "Continuation from a real v1 complete save; three mobile widths, physical travel, two observed same-item clues, owner delivery and hint recovery. Not a fresh eighteen-case playthrough."
+}

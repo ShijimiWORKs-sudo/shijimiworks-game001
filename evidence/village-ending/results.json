@@ -1,0 +1,170 @@
+{
+  "browser": "158.0.8127.108",
+  "passed": true,
+  "entry": "Replayed the actual browser-completed Kiri C capture; retained the actual Asa A capture in the same isolated context as an independence sentinel.",
+  "sourceFiles": {
+    "kiri": "evidence/story/kiri-C-browser.json",
+    "asa": "evidence/story/asa-A-browser.json"
+  },
+  "results": [
+    {
+      "scenario": "six-completed-postcards",
+      "passed": true,
+      "completedChapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "scenario": "C-destination-bridge",
+      "passed": true,
+      "drawerWalk": {
+        "target": "drawer",
+        "before": {
+          "mapId": "ending-c",
+          "x": 1250,
+          "y": 710
+        },
+        "after": {
+          "mapId": "ending-c",
+          "x": 502.1,
+          "y": 834.6
+        },
+        "distanceWorldPx": 758.2081310563743
+      },
+      "boardingWalk": {
+        "target": "boarding",
+        "before": {
+          "mapId": "ending-c",
+          "x": 502.1,
+          "y": 834.6
+        },
+        "after": {
+          "mapId": "ending-c",
+          "x": 1249.9,
+          "y": 710
+        },
+        "distanceWorldPx": 758.1094907729358
+      },
+      "destination": "bridge",
+      "index": 1,
+      "morning": "川番小屋でヨシがパン籠を受け取る。ノノが空いた取っ手を片手で揺らす。",
+      "postcardScene": 2,
+      "artSha256": "57978ddac68e41c7d4d354aa7b78c5ccf0d7e6a1c3e60a8e314e4172f90f8629",
+      "whitePaper": {
+        "text": "",
+        "background": "rgb(255, 253, 240)",
+        "width": 411.625,
+        "height": 180
+      }
+    },
+    {
+      "scenario": "C-destination-harbor",
+      "passed": true,
+      "drawerWalk": {
+        "target": "drawer",
+        "before": {
+          "mapId": "ending-c",
+          "x": 1249.9,
+          "y": 710
+        },
+        "after": {
+          "mapId": "ending-c",
+          "x": 502.1,
+          "y": 834.6
+        },
+        "distanceWorldPx": 758.1094907729358
+      },
+      "boardingWalk": {
+        "target": "boarding",
+        "before": {
+          "mapId": "ending-c",
+          "x": 502.1,
+          "y": 834.6
+        },
+        "after": {
+          "mapId": "ending-c",
+          "x": 1249.9,
+          "y": 710
+        },
+        "distanceWorldPx": 758.1094907729358
+      },
+      "destination": "harbor",
+      "index": 2,
+      "morning": "マキが窓を開け、魚箱へ手を伸ばす。船のエンが帽子を上げ、岸の朝へ返事を送る。",
+      "postcardScene": 4,
+      "artSha256": "d709c4fbb9135e8b74995ee868deb0b9309d2ecac05c5b991a44416613b0c87e",
+      "whitePaper": {
+        "text": "",
+        "background": "rgb(255, 253, 240)",
+        "width": 411.625,
+        "height": 180
+      }
+    },
+    {
+      "scenario": "new-shift-retains-completion",
+      "passed": true,
+      "newShift": 2,
+      "archiveCount": 1,
+      "archivedRoute": "C",
+      "archivedCases": 18,
+      "seenEndings": [
+        "C"
+      ],
+      "scores": {
+        "A": 0,
+        "B": 0,
+        "C": 0
+      },
+      "hints": 3,
+      "otherProtagonistUnchanged": true
+    }
+  ],
+  "endingViews": [
+    {
+      "destination": "window",
+      "index": 0,
+      "morning": "ハルが窓を開ける。チヨの上げた手に、今度は列車の窓から手が返る。",
+      "postcardScene": 1,
+      "artSha256": "ebb187360a3820fc37a7a02cb4a83756ae28d0a3ab07fc869457cac8071f9265",
+      "whitePaper": {
+        "text": "",
+        "background": "rgb(255, 253, 240)",
+        "width": 411.625,
+        "height": 180
+      }
+    },
+    {
+      "destination": "bridge",
+      "index": 1,
+      "morning": "川番小屋でヨシがパン籠を受け取る。ノノが空いた取っ手を片手で揺らす。",
+      "postcardScene": 2,
+      "artSha256": "57978ddac68e41c7d4d354aa7b78c5ccf0d7e6a1c3e60a8e314e4172f90f8629",
+      "whitePaper": {
+        "text": "",
+        "background": "rgb(255, 253, 240)",
+        "width": 411.625,
+        "height": 180
+      }
+    },
+    {
+      "destination": "harbor",
+      "index": 2,
+      "morning": "マキが窓を開け、魚箱へ手を伸ばす。船のエンが帽子を上げ、岸の朝へ返事を送る。",
+      "postcardScene": 4,
+      "artSha256": "d709c4fbb9135e8b74995ee868deb0b9309d2ecac05c5b991a44416613b0c87e",
+      "whitePaper": {
+        "text": "",
+        "background": "rgb(255, 253, 240)",
+        "width": 411.625,
+        "height": 180
+      }
+    }
+  ],
+  "errors": [],
+  "notCountedAs": "Additional fresh eighteen-case playthroughs"
+}

@@ -1,0 +1,38 @@
+resume-real-C
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
++ actual - expected
+
++ 0
+- -0
+
+    at captureEnding (file:///C:/%E5%88%B6%E4%BD%9C%E3%83%87%E3%83%BC%E3%82%BF/24_GAME/001/scripts/village-ending-qa.mjs:50:10)
+    at async file:///C:/%E5%88%B6%E4%BD%9C%E3%83%87%E3%83%BC%E3%82%BF/24_GAME/001/scripts/village-ending-qa.mjs:69:3
+
+ShijimiWORKS
+忘れ物は、月の駅で
+ヒント 3/3
+セーブ
+手帳
+タイトル
+設定
+手動保存 20:06 ／ 自動保存 20:12
+18人の手へ、忘れ物を返した朝
+明日から届く忘れ物
+下の引き出し
+
+行先の予告はもう書かれていない。
+
+キリが自分で選んだ列車に乗ると、下の引き出しの紙は白くなった。予告が決めた朝ではない。選んだ行先の朝に、その返事が届く。
+
+ハルが窓を開ける。チヨの上げた手に、今度は列車の窓から手が返る。
+
+窓辺駅へ行こう。今度は、客として窓のそばに座りたい。
+
+キリは行先の欄に自分の字を書き、切符を胸の内側にしまった。
+
+増水の夜、七番の待避所、翌朝の控え。町にはまだ、別の一晩で気づく顔がある。
+
+六枚の葉書を見返す
+勤務札へ
+この勤務を残して、新しい一晩
+ShijimiWORKS © 2026　小さなものから、物語を。
