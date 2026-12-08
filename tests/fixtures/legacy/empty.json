@@ -1,0 +1,6 @@
+{
+  "profileId": "isolated-cli-legacy-empty",
+  "origin": "http://127.0.0.1:5173",
+  "description": "勤務札が一つもない隔離ストレージ",
+  "storage": {}
+}

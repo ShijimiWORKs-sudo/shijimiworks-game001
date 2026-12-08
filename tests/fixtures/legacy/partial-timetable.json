@@ -1,0 +1,8 @@
+{
+  "profileId": "isolated-cli-legacy-partial-timetable",
+  "origin": "http://127.0.0.1:5173",
+  "description": "アサ：2件返却済み、下り次発の発車欄のみ照合・物証・仮置き済み",
+  "storage": {
+    "moon-station:v1:asa": "{\"schemaVersion\":1,\"playerId\":\"asa\",\"scene\":\"desk\",\"caseId\":\"timetable\",\"work\":{\"bell\":{\"order\":[\"bell_a\",\"bell_b\"],\"selectedItemId\":\"bell_a\",\"placedItemId\":\"bell_a\",\"observations\":{\"bell_a\":[\"flip\"]},\"rowObservations\":{},\"pins\":[{\"itemId\":\"bell_a\",\"clueId\":\"bare_loop\",\"subjectId\":\"bell_a\"}],\"hintLevel\":0,\"undo\":[]},\"glove\":{\"order\":[\"glove_a\",\"glove_b\"],\"selectedItemId\":\"glove_a\",\"placedItemId\":\"glove_a\",\"observations\":{\"glove_a\":[\"pull_cuff\",\"overlay_drawing\"]},\"rowObservations\":{},\"pins\":[{\"itemId\":\"glove_a\",\"clueId\":\"palm_mend\",\"subjectId\":\"glove_a\"},{\"itemId\":\"glove_a\",\"clueId\":\"matching_gap\",\"subjectId\":\"glove_a\"}],\"hintLevel\":0,\"undo\":[]},\"timetable\":{\"order\":[\"table_a\",\"table_b\"],\"selectedItemId\":\"table_b\",\"placedItemId\":\"table_b\",\"observations\":{\"table_b\":[\"unfold\"]},\"rowObservations\":{\"table_b\":{\"down_2\":[\"compare_depart\"]}},\"pins\":[{\"itemId\":\"table_b\",\"clueId\":\"depart_stamp\",\"subjectId\":\"down_2\"}],\"hintLevel\":0,\"undo\":[{\"selectedItemId\":\"table_b\",\"placedItemId\":null,\"pins\":[]},{\"selectedItemId\":\"table_b\",\"placedItemId\":null,\"pins\":[{\"itemId\":\"table_b\",\"clueId\":\"depart_stamp\",\"subjectId\":\"down_2\"}]}]}},\"returnedIds\":[\"bell\",\"glove\"],\"destinationIds\":[\"madobe\",\"itomachi\"],\"viewIds\":[\"window\",\"stitch\"],\"postcardStage\":2}"
+  }
+}

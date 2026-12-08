@@ -1,0 +1,36 @@
+{
+  "capturedAt": "2026-12-08T07:15:54.069Z",
+  "method": "Isolated CLI storage profile; original engine.js createState/reduce/saveSlot; not an actual browser capture.",
+  "beforeMigrationModule": true,
+  "engineSha256": "f120fb70ebc22f623da6df7fa22adcac3c30666f3f82d54e3e2e9c06889ab0f3",
+  "files": [
+    {
+      "file": "empty.json",
+      "sha256": "90115b46582baea5c5c78ff5fd57876c5ec86e589ee2dbabaf1906032f1d2911"
+    },
+    {
+      "file": "new.json",
+      "sha256": "c90bb8e1dd7c442880e4d370e4a402c71cc28bc209eef01900d0c96d19c75e6b"
+    },
+    {
+      "file": "partial-glove.json",
+      "sha256": "f0ceb99ca7fcc8749c217c288dbbe4762f0ef98ffe0a9901d2854c34c022bea7"
+    },
+    {
+      "file": "partial-timetable.json",
+      "sha256": "b08f05349196463f368bc7ee9a5403002e0ef520cfbf724181221a7362900e28"
+    },
+    {
+      "file": "complete.json",
+      "sha256": "4da6cbb252fae2292f3ee523f4a21b3f62211b850fee3494a98fa820dc5850a7"
+    },
+    {
+      "file": "corrupt.json",
+      "sha256": "4e3a17912270a36bfb174af6248859918349101527cf27ef6901d598def2b17d"
+    },
+    {
+      "file": "unknown.json",
+      "sha256": "b6e0505257043767c04295bacd3b8bca927ef18706d1ff242e5e68902239547a"
+    }
+  ]
+}

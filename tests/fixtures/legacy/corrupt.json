@@ -1,0 +1,9 @@
+{
+  "profileId": "isolated-cli-legacy-corrupt",
+  "origin": "http://127.0.0.1:5173",
+  "description": "キリの保存が壊れ、アサは正常。破損だけは意図的な故障注入",
+  "storage": {
+    "moon-station:v1:asa": "{\"schemaVersion\":1,\"playerId\":\"asa\",\"scene\":\"postcard\",\"caseId\":\"timetable\",\"work\":{\"bell\":{\"order\":[\"bell_a\",\"bell_b\"],\"selectedItemId\":\"bell_a\",\"placedItemId\":\"bell_a\",\"observations\":{\"bell_a\":[\"flip\"]},\"rowObservations\":{},\"pins\":[{\"itemId\":\"bell_a\",\"clueId\":\"bare_loop\",\"subjectId\":\"bell_a\"}],\"hintLevel\":0,\"undo\":[]},\"glove\":{\"order\":[\"glove_a\",\"glove_b\"],\"selectedItemId\":\"glove_a\",\"placedItemId\":\"glove_a\",\"observations\":{\"glove_a\":[\"pull_cuff\",\"overlay_drawing\"]},\"rowObservations\":{},\"pins\":[{\"itemId\":\"glove_a\",\"clueId\":\"palm_mend\",\"subjectId\":\"glove_a\"},{\"itemId\":\"glove_a\",\"clueId\":\"matching_gap\",\"subjectId\":\"glove_a\"}],\"hintLevel\":0,\"undo\":[]},\"timetable\":{\"order\":[\"table_a\",\"table_b\"],\"selectedItemId\":\"table_a\",\"placedItemId\":\"table_a\",\"observations\":{\"table_a\":[\"unfold\"]},\"rowObservations\":{\"table_a\":{\"up_1\":[\"compare_depart\",\"compare_arrive\"]}},\"pins\":[{\"itemId\":\"table_a\",\"clueId\":\"depart_stamp\",\"subjectId\":\"up_1\"},{\"itemId\":\"table_a\",\"clueId\":\"arrival_note\",\"subjectId\":\"up_1\"}],\"hintLevel\":0,\"undo\":[]}},\"returnedIds\":[\"bell\",\"glove\",\"timetable\"],\"destinationIds\":[\"madobe\",\"itomachi\",\"asaichi\"],\"viewIds\":[\"window\",\"stitch\",\"platform\"],\"postcardStage\":3}",
+    "moon-station:v1:kiri": "{\"schemaVersion\":1,\"broken\":"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "profileId": "isolated-cli-legacy-new",
+  "origin": "http://127.0.0.1:5173",
+  "description": "旧版で両主人公の新規開始直後・導入を保存",
+  "storage": {
+    "moon-station:v1:kiri": "{\"schemaVersion\":1,\"playerId\":\"kiri\",\"scene\":\"intro\",\"caseId\":\"bell\",\"work\":{\"bell\":{\"order\":[\"bell_b\",\"bell_a\"],\"selectedItemId\":null,\"placedItemId\":null,\"observations\":{},\"rowObservations\":{},\"pins\":[],\"hintLevel\":0,\"undo\":[]},\"glove\":{\"order\":[\"glove_b\",\"glove_a\"],\"selectedItemId\":null,\"placedItemId\":null,\"observations\":{},\"rowObservations\":{},\"pins\":[],\"hintLevel\":0,\"undo\":[]},\"timetable\":{\"order\":[\"table_b\",\"table_a\"],\"selectedItemId\":null,\"placedItemId\":null,\"observations\":{},\"rowObservations\":{},\"pins\":[],\"hintLevel\":0,\"undo\":[]}},\"returnedIds\":[],\"destinationIds\":[],\"viewIds\":[],\"postcardStage\":0}",
+    "moon-station:v1:asa": "{\"schemaVersion\":1,\"playerId\":\"asa\",\"scene\":\"intro\",\"caseId\":\"bell\",\"work\":{\"bell\":{\"order\":[\"bell_a\",\"bell_b\"],\"selectedItemId\":null,\"placedItemId\":null,\"observations\":{},\"rowObservations\":{},\"pins\":[],\"hintLevel\":0,\"undo\":[]},\"glove\":{\"order\":[\"glove_a\",\"glove_b\"],\"selectedItemId\":null,\"placedItemId\":null,\"observations\":{},\"rowObservations\":{},\"pins\":[],\"hintLevel\":0,\"undo\":[]},\"timetable\":{\"order\":[\"table_a\",\"table_b\"],\"selectedItemId\":null,\"placedItemId\":null,\"observations\":{},\"rowObservations\":{},\"pins\":[],\"hintLevel\":0,\"undo\":[]}},\"returnedIds\":[],\"destinationIds\":[],\"viewIds\":[],\"postcardStage\":0}"
+  }
+}

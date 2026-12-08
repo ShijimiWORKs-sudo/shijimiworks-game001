@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "station": "station02",
+  "scope": "exploration-prologue",
+  "images": [
+    {
+      "id": "rain-street",
+      "file": "rain-street.png",
+      "source": "production/art/rain-street.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3565246,
+      "sha256": "4fb1613a381404dc6a1590dbd06f5f45a9ee1a6f400b80cd27c4edebd832d66f"
+    },
+    {
+      "id": "rain-residents",
+      "file": "rain-residents.png",
+      "source": "production/art/rain-residents.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2506920,
+      "sha256": "00578bbc1c7dfc337c5f6590f8856fe2d93e94e6d75b64b2a88ce478637e0d2b"
+    }
+  ]
+}

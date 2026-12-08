@@ -1,0 +1,11 @@
+{
+  "browser": "158.0.8127.108",
+  "environment": "Windows Chrome headless, 1365x960 CSS px, 30 seconds of arrow-key movement. RAF interval, not iPhone device performance.",
+  "fps": {
+    "samples": 1801,
+    "medianMs": 16.699999999999818,
+    "p95Ms": 17
+  },
+  "occlusion": "actual pointer path to both sides of platform pillar",
+  "missingAsset": "kiri-walk.png named in alert, no incomplete image drawing"
+}

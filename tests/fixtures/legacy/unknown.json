@@ -1,0 +1,8 @@
+{
+  "profileId": "isolated-cli-legacy-unknown",
+  "origin": "http://127.0.0.1:5173",
+  "description": "未知の版を意図的に注入した隔離プロファイル",
+  "storage": {
+    "moon-station:v1:kiri": "{\"schemaVersion\":999,\"playerId\":\"kiri\"}"
+  }
+}

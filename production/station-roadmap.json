@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "kind": "production-plan-not-runtime-data",
+  "sources": ["../STORY.md", "../rpg-redesign/EXPLORATION.md", "../station01.json"],
+  "releaseGate": "第1駅のキリ・アサ両ルートで移動、聞き込み、3件鑑定、完成葉書、途中再開を通すまで、第2駅以降を通常進行に接続しない。",
+  "stations": [
+    {
+      "id": "station01", "name": "向かい窓駅", "status": "exploration-integration",
+      "geography": ["改札ホール：開始位置、預かり棚、鑑定机、発車標", "東待合室：窓辺のチヨ、針仕事台のハル", "一番ホーム：右の配達員、左の柱時計と古い時刻板"],
+      "cases": [
+        {"id":"bell","number":1,"title":"鳴らない鈴","claimant":"チヨ","destination":"窓辺","clues":["裏返して見た舌の抜けた輪"],"source":"../station01.json#cases/bell"},
+        {"id":"glove","number":2,"title":"左手の手袋","claimant":"ハル","destination":"糸町","clues":["袖の下の掌側の繕い","透明図と重ねた一針の欠け"],"source":"../station01.json#cases/glove"},
+        {"id":"timetable","number":3,"title":"冬の時刻表","claimant":"駅の配達員","destination":"朝市","clues":["同じ便の5:40発","同じ便で6:00までの窓辺駅着"],"source":"../station01.json#cases/timetable"}
+      ],
+      "neededArt":["既存ホール・待合室・ホーム絵の地形と歩行境界合わせ","キリとアサの方向別歩行・待機","依頼段階別NPCの立ち位置と手振り"],
+      "postcard":"向かい窓から来たふたり"
+    },
+    {
+      "id":"station02","name":"雨どい通り駅","status":"planned",
+      "geography":["パン屋の軒：ノノと配達の出発地点","川番小屋：ヨシ、水位柱、朝食の場所","低い木橋：通行止め札とフミ","高い石橋：迂回して実際に渡れる経路"],
+      "fieldPuzzle":"低い橋の通行止めと水位を調べ、高い橋を歩いて配達経路を確かめる。過去の4:00〜5:00の閉鎖と4:30受取を照合し、実時間の待機は要求しない。",
+      "cases":[
+        {"id":"umbrella","number":4,"title":"折り畳み傘","claimant":"フミ","destination":"橋詰","clues":["親骨内側の二つ結び","柵に合う持ち手内側の半月形の擦れ"],"decoy":"結びは同じだが平らなフックの四角い擦れ"},
+        {"id":"river_ruler","number":5,"title":"川番の折尺","claimant":"ヨシ","destination":"川番小屋","clues":["零の端の二本の切れ込み","第三節の波形の刻み"],"decoy":"第三節が直線の刻み"},
+        {"id":"bread_ledger","number":6,"title":"パンの配達帳","claimant":"ノノ","destination":"石窯前","clues":["低い橋の4:00〜5:00通行止め札","4:30の受取印と高い橋経由の同一帳面"],"decoy":"受取時刻に通れない低い橋だけを通る略図"}
+      ],
+      "availableArt":[{"path":"art/rain-street.png","size":[1536,1024],"status":"generated-background-awaiting-collision-and-crop-review","features":"高い石橋はおよそy=350、閉じた低い木橋はおよそy=780、中央は広い川。座標は元絵上の目安。"}],
+      "neededArt":["フミ・ヨシ・ノノの歩行と身振り","傘2点の内側・持ち手・柵の透明図","折尺2点と水位柱の重ね図","配達帳2冊・閉鎖札・受取印・高低橋の略図","川番小屋の朝食3段階葉書"],
+      "postcard":"橋の端の朝ごはん"
+    },
+    {
+      "id":"station03","name":"縫い目横丁駅","status":"planned",
+      "geography":["仕立屋：カナと指ぬき","布干し路地：セイ、型紙、両側へ回れる干し台","祭りの坂：ナオと晴れ着"],
+      "fieldPuzzle":"干し台の両側を歩き、仕立てる人と着る人から見た同じ袖の向きをそろえる。",
+      "cases":[
+        {"id":"thimble","number":7,"title":"真鍮の指ぬき","claimant":"カナ","destination":"針町","clues":["内張りのつなぎ目","縁に沿う三つのくぼみ"],"decoy":"中央一列のくぼみ"},
+        {"id":"sleeve_pattern","number":8,"title":"袖の型紙","claimant":"セイ","destination":"白布坂","clues":["左右で長さの違う折り返し線","短い線の端の三角の切り欠き"],"decoy":"長い線の端に三角"},
+        {"id":"festival_garment","number":9,"title":"仕立て直した晴れ着","claimant":"ナオ","destination":"祭囃子前","clues":["カナの三角に寄った三針","セイの長短の折り返しが古い層から届出順に現れる"],"decoy":"模様は同じだが層順が逆"}
+      ],
+      "neededArt":["仕立屋・回り込める干し台・祭り坂の背景","カナ・セイ・ナオ","指ぬき内張り、型紙重ね図、晴れ着の層別差分","三人の手から祭りへ続く葉書"],
+      "postcard":"ひとつ分の折り返し"
+    },
+    {
+      "id":"station04","name":"潮待ち駅","status":"planned",
+      "geography":["連絡桟橋：岸側と船側の観察点","魚箱の荷場：マキの札","岸の見張り窓：エンと灯り","港の渡り廊下：リイのスケッチ"],
+      "fieldPuzzle":"岸側と船側の二地点へ歩き、桟橋の切れ目と灯る窓を方位印付きの紙に写す。",
+      "cases":[
+        {"id":"binoculars","number":10,"title":"小ぶりの双眼鏡","claimant":"エン","destination":"船見台","clues":["持つ人の左目当ての折り返し","下の親指一本分の塩が落ちた跡"],"decoy":"右目当ての折り返し"},
+        {"id":"fish_tag","number":11,"title":"魚箱の荷札","claimant":"マキ","destination":"網干し場","clues":["初回欄の五時を消した線","折り目内側の訂正欄の四時四十分"],"decoy":"訂正順が反対"},
+        {"id":"harbor_sketch","number":12,"title":"港の夜景スケッチ","claimant":"リイ","destination":"灯守小路","clues":["船から向かって左の桟橋の切れ目","その奥でひとつ間を空けて二つ灯る窓"],"decoy":"岸からの視点で桟橋の切れ目が逆"}
+      ],
+      "neededArt":["岸・船・渡り廊下からの整合する地形絵","エン・マキ・リイ","左右目当て、訂正順の札、裏返せる透明スケッチ","船窓と岸窓が同じ水面に映る葉書"],
+      "postcard":"灯はどちらのために"
+    },
+    {
+      "id":"station05","name":"写真坂駅","status":"planned",
+      "geography":["写真館の表：トワと三脚の跡","暗室口：ユイと台紙","修理台：ホト","集合写真の広場：空席と撮る人の通り道"],
+      "fieldPuzzle":"三脚と空席を同じ画角で確かめ、撮影者が椅子へ走る経路を歩く。十二秒は物語上の試験値で、プレイヤーの制限時間にしない。",
+      "cases":[
+        {"id":"camera","number":13,"title":"父のカメラ","claimant":"トワ","destination":"手焼き通り","clues":["ねじ穴から左へ延びる弧状の擦れ","紐の下の二つの四角い押し跡"],"decoy":"右へ延びる弧"},
+        {"id":"family_photo","number":14,"title":"角の欠けた家族写真","claimant":"ユイ","destination":"暗室口","clues":["台紙に合う下辺の非対称な欠け","右端の空いた椅子の脚の跡"],"decoy":"同じ家族だが紙の欠けの向きが違う"},
+        {"id":"timer_repair","number":15,"title":"セルフタイマーの修理票","claimant":"ホト","destination":"集合写真坂","clues":["機体番号末尾17","調整後の試験欄の十二秒"],"decoy":"同番号だが調整前の十秒"}
+      ],
+      "neededArt":["写真館・暗室・広場と三脚視点","トワ・ユイ・ホト","カメラ底面/紐下、台紙透明窓、修理前後欄","撮影者が席に滑り込み帽子が落ちる葉書"],
+      "postcard":"シャッターのこちら側"
+    },
+    {
+      "id":"station06","name":"朝支度駅","status":"planned",
+      "geography":["ホーム石段：フク、段差、ほうき","旧改札：ミチと取付台","夜勤の詰め所：ミネ、引継簿、現在の机"],
+      "fieldPuzzle":"旧名の行先板を返し、引継簿の置き跡と今の机を重ねる。過去章の暗記を要求せず当日の届出にも図を載せる。",
+      "cases":[
+        {"id":"platform_broom","number":16,"title":"ホームのほうき","claimant":"フク","destination":"石段口","clues":["右のひと束だけ丸く減った穂先","握り紐の下の横二本の印"],"decoy":"左の穂先が短い"},
+        {"id":"old_destination_board","number":17,"title":"古い行先板","claimant":"ミチ","destination":"旧改札","clues":["旧駅名末尾『口』の木版の線","右だけ縦長に減った取付穴"],"decoy":"同じ文字だが穴が丸い"},
+        {"id":"night_log","number":18,"title":"夜勤の引継簿","claimant":"ミネ","destination":"明け方口","clues":["朱肉袋の円い置き跡の切れ目","前頁の半券の角の押し跡"],"decoy":"半券の角が反対の位置"}
+      ],
+      "neededArt":["石段・旧改札・詰め所の朝差分","フク・ミチ・ミネ・若いキリ","穂先/紐下、板裏/穴、透かした引継頁","若いキリの手と受付下の封筒"],
+      "postcard":"窓口を開ける手"
+    }
+  ],
+  "epilogue": {
+    "id":"ticket_home","title":"どこへでも行ける切符","unlockAfterReturns":18,"ticketOwner":"kiri",
+    "geography":["朝の窓口：封筒、半券、返却印","改札：自分の足で通る","朝の列車：乗車を確定し車窓を見る"],
+    "interaction":["切符と袖の半券を合わせる","届出を裏返す","三つの同等な行先から選んで乗車を確定する","絵葉書をしまう"],
+    "kiriRoute":"キリが自分の届出に返却印を押し、アサに見送られて列車へ進む。",
+    "asaRoute":"アサが客側に座ったキリへ切符を返し、同じ列車の隣席へ移る。",
+    "destinations":["窓辺","橋詰","船見台"],
+    "replay":"18件を解き直さず、終章再鑑賞で行先を選び直せる。返却数は増えない。",
+    "neededArt":["キリ名義の封筒と若い筆跡","切符と丸くなった半券の整合する切れ目","三行先の車窓","両主人公の乗車・隣席・アルバム差分"]
+  }
+}

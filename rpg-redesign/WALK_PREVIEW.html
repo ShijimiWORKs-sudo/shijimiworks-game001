@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#10171e">
+  <title>向かい窓駅を歩く ｜ 忘れ物は、月の駅で</title>
+  <style>
+    :root { color-scheme: dark; --ink:#10171e; --paper:#eee3cd; --gold:#d7ad71; --line:#63584b; font-family:"Yu Gothic UI","Hiragino Sans",Meiryo,sans-serif }
+    * { box-sizing:border-box }
+    body { margin:0; background:radial-gradient(ellipse at 50% 20%,#283944 0,#10171e 65%); color:var(--paper); min-height:100svh; display:grid; align-items:center }
+    main { width:min(1120px,100%); margin:0 auto; padding:10px clamp(6px,2vw,24px) max(10px,env(safe-area-inset-bottom)) }
+    header,.controls,.facts,.moving {display:flex;align-items:center;gap:12px}
+    header {justify-content:space-between;margin:0 2px 9px}
+    h1 {font:500 clamp(16px,2.3vw,25px)/1.25 "Yu Mincho","Hiragino Mincho ProN",serif;letter-spacing:.08em;margin:0}
+    .tag {color:var(--gold);font-size:11px;letter-spacing:.08em;white-space:nowrap}
+    .stage {position:relative;width:100%;height:min(71svh,660px);min-height:238px;border:1px solid #6f5e49;border-radius:6px;overflow:hidden;background:#101419;box-shadow:0 12px 45px #05090c95}
+    canvas {display:block;width:100%;height:100%;touch-action:manipulation;outline-offset:-4px}
+    .location {position:absolute;left:10px;top:10px;pointer-events:none;display:grid;gap:2px;padding:7px 13px;background:#10171de6;border-left:2px solid var(--gold);box-shadow:0 2px 8px #0004}
+    .location small {font-size:10px;color:var(--gold);letter-spacing:.12em}
+    .location b {font:500 clamp(15px,2vw,20px)/1.3 "Yu Mincho","Hiragino Mincho ProN",serif}
+    .note {position:absolute;bottom:10px;left:50%;transform:translateX(-50%);width:min(550px,calc(100% - 20px));border:1px solid #aa8b64;border-radius:3px;padding:12px 13px;background:#131b20f5;box-shadow:0 5px 28px #0009;display:grid;grid-template-columns:1fr auto;gap:5px 12px}
+    .note strong {font-size:12px;color:var(--gold);letter-spacing:.06em}
+    .note p {margin:0;font-size:14px;line-height:1.6;grid-column:1/-1}
+    [hidden] {display:none !important}
+    button {font:inherit;color:var(--paper);background:#222e33;border:1px solid var(--line);border-radius:4px;padding:7px 12px;cursor:pointer;min-height:42px}
+    button:focus-visible,canvas:focus-visible {outline:2px solid #f6c46a}
+    button:active {background:#6d5034}
+    button:disabled {opacity:.55;cursor:default}
+    .note button {min-width:48px;min-height:28px;font-size:12px;padding:4px 8px}
+    .controls {justify-content:space-between;flex-wrap:wrap;padding:9px 1px 4px}
+    .facts,.moving {gap:7px}
+    .facts button {font-size:13px}
+    .act {min-width:130px;background:#614b31;border-color:#ac8651;font-weight:650}
+    .guide {margin:5px 1px 0;color:#c7c2b6;font-size:12px;line-height:1.6}
+    .pad {display:none;grid-template:repeat(3,42px)/repeat(3,42px);gap:2px;touch-action:none;user-select:none}
+    .pad button {padding:0;font:20px/1 sans-serif;touch-action:none;user-select:none;-webkit-touch-callout:none}
+    .pad [data-dir=up]{grid-area:1/2}.pad [data-dir=left]{grid-area:2/1}.pad [data-dir=right]{grid-area:2/3}.pad [data-dir=down]{grid-area:3/2}
+    @media(pointer:coarse),(max-width:720px){
+      main{padding:8px max(5px,env(safe-area-inset-right)) max(10px,env(safe-area-inset-bottom)) max(5px,env(safe-area-inset-left))}
+      .pad{display:grid}.stage{height:min(62svh,570px)}.controls{display:grid;grid-template-columns:auto 1fr;gap:2px 10px}.moving{display:contents}.facts{justify-content:flex-end;flex-wrap:wrap;grid-column:2;grid-row:1;align-self:start}.pad{grid-column:1;grid-row:1/3}.act{grid-column:2;grid-row:2;justify-self:end;min-width:110px}
+    }
+    @media(max-height:520px) and (orientation:landscape){.stage{height:69svh;min-height:170px}.pad{grid-template:repeat(3,28px)/repeat(3,40px)}.pad button{min-height:28px}.controls{padding-top:4px}.guide{margin-top:0}}
+  </style>
+</head>
+<body>
+<main>
+  <header><h1>忘れ物は、月の駅で</h1><span class="tag">歩行プレビュー</span></header>
+  <div class="stage">
+    <canvas id="scene" tabindex="0" aria-label="向かい窓駅の探索画面。方向キーで歩き、Enterで近くの場所を調べます。">ブラウザーのCanvas表示が必要です。</canvas>
+    <div class="location"><small>向かい窓駅</small><b id="room">改札ホール</b></div>
+    <aside id="note" class="note" hidden aria-live="polite"><strong id="speaker"></strong><button id="close" type="button">閉じる</button><p id="line"></p></aside>
+  </div>
+  <div class="controls">
+    <div class="moving">
+      <div class="pad" aria-label="移動"><button data-dir="up" aria-label="上へ歩く">↑</button><button data-dir="left" aria-label="左へ歩く">←</button><button data-dir="right" aria-label="右へ歩く">→</button><button data-dir="down" aria-label="下へ歩く">↓</button></div>
+      <button type="button" class="act" id="action" disabled>近づいて調べる</button>
+    </div>
+    <div class="facts"><button type="button" id="hero" aria-label="現在は駅員キリ。旅客アサに交代">キリ ⇄ アサ</button><button id="help" type="button">操作案内</button></div>
+  </div>
+  <p class="guide" id="guide" aria-live="polite">方向キー・WASD／画面の矢印で歩き、金の目印や人のそばで操作ボタンかEnter。中央の改札はホーム、右の扉は東待合室へ。</p>
+</main>
+<script src="art/atlas.js"></script>
+<script>
+(() => {
+  'use strict';
+  const byId = id => document.getElementById(id);
+  const scene = byId('scene'), ctx = scene.getContext('2d');
+  const directions = {left:[-1,0],right:[1,0],up:[0,-1],down:[0,1]};
+  const aliases = {ArrowLeft:'left',KeyA:'left',ArrowRight:'right',KeyD:'right',ArrowUp:'up',KeyW:'up',ArrowDown:'down',KeyS:'down'};
+  const W=1536,H=1024;
+  const clamp = (v,min,max) => Math.max(min,Math.min(max,v));
+  const keySet = new Set(), touches = new Map();
+  const state = {room:'hall',hero:'kiri',x:790,y:682,direction:'down',distance:0,moving:false,ready:false};
+  const rooms = {
+    hall: {
+      name:'改札ホール', file:'hall', bounds:[75,480,1466,889],
+      doorways:[[614,418,680,500],[1278,434,1430,504]], blocks:[],
+      spots:[
+        {x:307,y:495,name:'遺失物窓口',kiri:'真鍮の鈴が二つ。受付の布には、二つの丸い跡だけが残っている。',asa:'アサは鈴の輪郭を二つ描いた。窓口の灯りを受けて、同じ形が紙の上に並ぶ。'},
+        {x:1105,y:491,name:'行先表示板',kiri:'木の札には四角い日焼けの跡がある。今夜はまだ、行先が戻っていない。',asa:'アサは空いた枠を一つ、鉛筆で写した。いつか、その中に行先を描けそうだ。'},
+        {x:645,y:450,name:'一番ホーム',to:'platform',spawn:[780,855],dir:'up'},
+        {x:1370,y:462,name:'東待合室',to:'waiting',spawn:[220,690],dir:'right'}
+      ]},
+    waiting: {
+      name:'東待合室',file:'waiting-room',bounds:[65,608,1460,940],
+      doorways:[[68,566,205,634]],blocks:[[1072,594,1460,627]],
+      spots:[
+        {x:140,y:616,name:'改札ホール',to:'hall',spawn:[1310,560],dir:'down'},
+        {x:620,y:622,name:'向かいの窓',kiri:'暗いガラスの向こうに、同じ高さの窓が二つ。片方だけ、まだ明かりがついている。',asa:'アサは窓枠を二つ描いて重ねる。向こうの窓辺に立てば、ここからの手振りが見えそうだ。'},
+        {x:435,y:670,npc:'chiyo',name:'チヨ',kiri:'チヨ「窓の向こうからでも、手を上げれば、あの子には分かったんです」',asa:'アサは向かい合う窓を描く。チヨが片方を指した。「そう、私の家はこの側」'},
+        {x:1109,y:682,npc:'haru',name:'ハル',kiri:'ハル「親指のところだけ、縫い直してあるんです。灯りの下だとよく見えます」',asa:'ハルはアサの紙に左手を重ねた。「線を引いてくれたら、ほつれたところに印をつけます」'},
+        {x:1248,y:645,name:'繕い机',kiri:'糸巻きのそばに薄紙がある。灯りにかざすと、針穴を結ぶ鉤形が浮いた。',asa:'アサが机の薄紙を持ち上げる。手袋の絵に沿って、細い糸の影が伸びた。'}
+      ]},
+    platform: {
+      name:'一番ホーム',file:'platform',bounds:[80,566,1443,933],
+      doorways:[[599,926,954,962]],blocks:[[715,552,781,592],[105,559,235,608],[245,552,499,575]],
+      spots:[
+        {x:518,y:674,npc:'courier',name:'配達員',kiri:'配達員「あの冬、朝六時に窓辺駅のホームで手渡す約束でした。あの日の朝は、時間に余裕があったのを覚えています」',asa:'配達員はアサが描いた時計を見て笑った。「窓辺駅にもこんな時計があってね。あの朝は、小包を抱えてそこで待ちました」'},
+        {x:355,y:610,name:'時刻表の掲示板',kiri:'上りと下りの欄を鉛筆でなぞる。同じ発車時刻でも、着く時刻は違っている。',asa:'アサは二本の線の先に時計を描いた。約束のホームに間に合うのは、どちらだろう。'},
+        {x:768,y:920,name:'改札ホール',to:'hall',spawn:[649,552],dir:'down'}
+      ]}
+  };
+  const art = {};
+  const sizes = {};
+  const heroNames = {kiri:'駅員キリ',asa:'旅客アサ'};
+  const view = {w:1,h:1,scale:1,x:0,y:0,ox:0,oy:0};
+  let nearby = null, lastTime = 0, renderedPose = '', layoutDirty = true;
+  function image(path){
+    return new Promise((resolve,reject) => {
+      const img=new Image(); img.onload=() => resolve(img); img.onerror=() => reject(new Error(path)); img.src=path;
+    });
+  }
+  function modal(title, text) {
+    stop(); byId('speaker').textContent=title; byId('line').textContent=text;
+    byId('note').hidden=false; byId('close').focus({preventScroll:true});
+  }
+  function closeModal() {
+    byId('note').hidden=true; scene.focus({preventScroll:true}); updateTarget();
+  }
+  function stop(){keySet.clear(); touches.clear();state.moving=false;}
+  function switchHero(){
+    stop(); state.hero = state.hero==='kiri' ? 'asa':'kiri';
+    byId('hero').textContent=heroNames[state.hero]+'　⇄';
+    byId('hero').setAttribute('aria-label',heroNames[state.hero]+'を操作中。主人公を交代する');
+    byId('guide').textContent=heroNames[state.hero]+'で探索中。金の目印のそばで、周りを調べてみましょう。';
+    byId('note').hidden=true; scene.focus({preventScroll:true});
+  }
+  function enter(spot){
+    stop();state.room=spot.to;[state.x,state.y]=spot.spawn;state.direction=spot.dir;state.distance=0;
+    byId('room').textContent=rooms[state.room].name;
+    byId('guide').textContent=rooms[state.room].name+'に着きました。景色の金の目印に近づいて調べられます。';
+    layoutDirty=true; updateTarget();
+  }
+  function interact() {
+    if(!state.ready) return;
+    if(!byId('note').hidden){closeModal();return;}
+    if(!nearby) return;
+    if(nearby.to){enter(nearby);return;}
+    modal(nearby.npc ? nearby.name+' ／ '+heroNames[state.hero] : heroNames[state.hero]+' ／ '+nearby.name,nearby[state.hero]);
+  }
+  function updateTarget() {
+    let nearest=null, dist=115;
+    for(const s of rooms[state.room].spots){
+      if(s.npc && !art.npc) continue;
+      const d=Math.hypot(s.x-state.x,s.y-state.y);
+      if(d<dist){nearest=s;dist=d;}
+    }
+    nearby=nearest;
+    const action=byId('action'); action.disabled=!nearest||!state.ready;
+    const label=nearest ? nearest.name+(nearest.to?'へ':nearest.npc?'と話す':'を調べる'):'目印に近づく';
+    if(action.textContent!==label) action.textContent=label;
+  }
+  const inside = (r,x,y) => x>=r[0]&&y>=r[1]&&x<=r[2]&&y<=r[3];
+  function walkable(x,y){
+    const room=rooms[state.room];
+    return (inside(room.bounds,x,y)||room.doorways.some(r=>inside(r,x,y))) && !room.blocks.some(r=>inside(r,x,y)) && !room.spots.some(s=>s.npc && art.npc && Math.hypot((x-s.x)/25,(y-s.y)/12)<1);
+  }
+  function move(dt) {
+    if(!state.ready||!byId('note').hidden) return;
+    const input=new Set([...Array.from(keySet,c=>aliases[c]),...touches.values()]);
+    let x=0,y=0;
+    for(const d of input){if(directions[d]){x+=directions[d][0];y+=directions[d][1];}}
+    if(!x&&!y){state.moving=false;return;}
+    state.direction= x && (!y || Math.abs(x)>Math.abs(y)) ? (x>0?'right':'left') : (y>0?'down':'up');
+    const scale=280*dt/Math.hypot(x,y), nx=state.x+x*scale, ny=state.y+y*scale;
+    const oldX=state.x,oldY=state.y;
+    if(walkable(nx,state.y)) state.x=nx;
+    if(walkable(state.x,ny)) state.y=ny;
+    const step=Math.hypot(state.x-oldX,state.y-oldY);state.moving=step>.06;
+    state.distance+=step;updateTarget();
+  }
+  function refreshLayout() {
+    const rect=scene.getBoundingClientRect(), ratio=Math.min(window.devicePixelRatio||1,2);
+    const w=Math.max(1,Math.round(rect.width*ratio)),h=Math.max(1,Math.round(rect.height*ratio));
+    if(scene.width!==w||scene.height!==h){scene.width=w;scene.height=h;}
+    view.w=w;view.h=h;
+    // Landscape fits the plate. Portrait keeps the avatar and evidence readable.
+    view.scale=Math.min(w/(w/h<1.05?790:1200),h/827);
+  }
+  function updateCamera() {
+    const {w,h}=view;
+    const rw=w/view.scale,rh=h/view.scale;
+    view.x=clamp(state.x-rw/2,0,Math.max(0,W-rw));
+    view.y=clamp(state.y-rh*.69,0,Math.max(0,H-rh));
+    view.ox=Math.max(0,(w-W*view.scale)/2);view.oy=Math.max(0,(h-H*view.scale)/2);
+  }
+  function render() {
+    if(layoutDirty){refreshLayout();layoutDirty=false;}
+    updateCamera();ctx.setTransform(1,0,0,1,0,0);ctx.fillStyle='#10171b';ctx.fillRect(0,0,scene.width,scene.height);
+    if(!state.ready) return;
+    ctx.setTransform(view.scale,0,0,view.scale,Math.round(view.ox-view.x*view.scale),Math.round(view.oy-view.y*view.scale));
+    const room=rooms[state.room];
+    ctx.imageSmoothingEnabled=true;ctx.drawImage(art[state.room],0,0,W,H);
+    for(const s of room.spots){
+      if(s.npc && !art.npc) continue;
+      const x=s.x+(s.npc?31:0),y=s.y;
+      ctx.save();ctx.translate(x,y);ctx.lineWidth=s===nearby?3.5:2;
+      ctx.strokeStyle=s===nearby?'#fce6ad':'#eac787';ctx.fillStyle='#3c302ae8';
+      ctx.beginPath();ctx.moveTo(0,-12);ctx.lineTo(9,-4);ctx.lineTo(0,4);ctx.lineTo(-9,-4);ctx.closePath();
+      ctx.fill();ctx.stroke();if(s.to){ctx.fillStyle='#ffe1a9';ctx.fillRect(-1,-8,2,7);}
+      ctx.restore();
+    }
+    const frames=window.MOON_ATLAS[state.hero][state.direction];
+    const cycle=[0,1,2,1],fi=state.moving?cycle[Math.floor(state.distance/24)%4]%frames.length:Math.min(1,frames.length-1);
+    const actors=[{x:state.x,y:state.y,frame:frames[fi],image:art[state.hero],scale:sizes[state.hero]}];
+    if(art.npc){
+      for(const spot of room.spots.filter(s=>s.npc)){
+        const f=window.MOON_NPC[spot.npc];
+        actors.push({x:spot.x,y:spot.y,frame:f,image:art.npc,scale:sizes.npc});
+      }
+    }
+    actors.sort((a,b)=>a.y-b.y);
+    for(const actor of actors){
+      const f=actor.frame, depth=.9+.13*clamp((actor.y-445)/500,0,1), s=actor.scale*depth;
+      ctx.fillStyle='rgba(22,15,18,.43)';ctx.beginPath();ctx.ellipse(actor.x,actor.y-2,28*depth,8*depth,0,0,Math.PI*2);ctx.fill();
+      ctx.imageSmoothingEnabled=false;
+      ctx.drawImage(actor.image,f.x,f.y,f.w,f.h,Math.round(actor.x-f.px*s),Math.round(actor.y-f.py*s),f.w*s,f.h*s);
+    }
+  }
+  function tick(t){
+    const dt=lastTime?Math.min((t-lastTime)/1000,.045):0;lastTime=t;move(dt);
+    const pose=[state.room,state.hero,state.x,state.y,state.direction,state.moving].join('|');
+    if(layoutDirty || pose!==renderedPose){render();renderedPose=pose;}
+    requestAnimationFrame(tick);
+  }
+  const refreshOnResize=()=>{layoutDirty=true;};
+  window.addEventListener('resize',refreshOnResize);
+  if(typeof ResizeObserver==='function') new ResizeObserver(refreshOnResize).observe(scene);
+  byId('action').addEventListener('click',interact);
+  byId('close').addEventListener('click',closeModal);
+  byId('hero').addEventListener('click',switchHero);
+  byId('help').addEventListener('click',()=>modal('駅の歩き方','方向キー・WASD／画面の矢印を押すと歩きます。金の目印や人のそばで操作ボタンかEnter。ホール中央の改札はホーム、右端の扉は待合室へ。主人公を替えると、同じ場所で別のしぐさが見られます。これは3区画の美術・歩行見本です。'));
+  for(const button of document.querySelectorAll('.pad button')){
+    button.addEventListener('pointerdown',e=>{e.preventDefault();if(!byId('note').hidden) return;touches.set(e.pointerId,button.dataset.dir);button.setPointerCapture(e.pointerId);});
+    const release=e=>touches.delete(e.pointerId);
+    for(const type of ['pointerup','pointercancel','lostpointercapture'])button.addEventListener(type,release);
+  }
+  document.addEventListener('keydown',e=>{
+    if(e.altKey||e.ctrlKey||e.metaKey) return;
+    const modalOpen=!byId('note').hidden;
+    if(e.code==='Escape'&&modalOpen){e.preventDefault();closeModal();return;}
+    if(modalOpen){if(!e.repeat&&e.code==='Enter'){e.preventDefault();closeModal();}return;}
+    if(aliases[e.code]){e.preventDefault();keySet.add(e.code);return;}
+    if(!e.repeat&&(e.code==='Enter'||e.code==='Space')&&!(e.target instanceof HTMLButtonElement)){e.preventDefault();interact();}
+  });
+  document.addEventListener('keyup',e=>keySet.delete(e.code));
+  window.addEventListener('blur',stop);
+  document.addEventListener('visibilitychange',()=>{stop();lastTime=0;});
+  byId('hero').textContent='駅員キリ　⇄';
+  async function init(){
+    try{
+      const files={hall:'hall',waiting:'waiting-room',platform:'platform',kiri:'kiri-walk',asa:'asa-walk'};
+      if(window.MOON_NPC){
+        files.npc='npc-before';sizes.npc=175/Math.max(...Object.values(window.MOON_NPC).map(f=>f.h));
+      }
+      await Promise.all(Object.entries(files).map(async ([id,file])=>{art[id]=await image('art/'+file+'.png');}));
+      for(const hero of ['kiri','asa']){
+        const atlas=window.MOON_ATLAS?.[hero];
+        if(!atlas || Object.keys(directions).some(d=>!Array.isArray(atlas[d])||!atlas[d].length)) throw new Error('art/atlas.js');
+        sizes[hero]=177/Math.max(...Object.values(atlas).flat().map(f=>f.h));
+      }
+      state.ready=true;updateTarget(); requestAnimationFrame(tick);
+    }catch(err){modal('素材を開けませんでした','ZIPをすべて展開し、WALK_PREVIEW.html と art フォルダーを同じ場所に置いて再度開いてください。対象：'+err.message);}
+  }
+  init();
+})();
+</script>
+</body></html>

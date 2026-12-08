@@ -1,0 +1,60 @@
+{
+  "browser": "158.0.8127.108",
+  "results": [
+    {
+      "width": 320,
+      "scene": "bell",
+      "passed": true,
+      "input": "Chrome emulated touch and document scrolling"
+    },
+    {
+      "width": 320,
+      "scene": "glove",
+      "passed": true,
+      "input": "Chrome emulated touch and document scrolling"
+    },
+    {
+      "width": 320,
+      "scene": "timetable",
+      "passed": true,
+      "input": "Chrome emulated touch and document scrolling"
+    },
+    {
+      "width": 390,
+      "scene": "bell",
+      "passed": true,
+      "input": "Chrome emulated touch and document scrolling"
+    },
+    {
+      "width": 390,
+      "scene": "glove",
+      "passed": true,
+      "input": "Chrome emulated touch and document scrolling"
+    },
+    {
+      "width": 390,
+      "scene": "timetable",
+      "passed": true,
+      "input": "Chrome emulated touch and document scrolling"
+    },
+    {
+      "width": 430,
+      "scene": "bell",
+      "passed": true,
+      "input": "Chrome emulated touch and document scrolling"
+    },
+    {
+      "width": 430,
+      "scene": "glove",
+      "passed": true,
+      "input": "Chrome emulated touch and document scrolling"
+    },
+    {
+      "width": 430,
+      "scene": "timetable",
+      "passed": true,
+      "input": "Chrome emulated touch and document scrolling"
+    }
+  ],
+  "notTested": "Physical iPhone Safari/VoiceOver"
+}

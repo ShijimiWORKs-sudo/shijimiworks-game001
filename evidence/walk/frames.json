@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-08",
+  "browser": "158.0.8127.108",
+  "description": "通常ゲーム入口、隔離Chrome、旧完走アサの保存移行後。方向キーで四方向の歩行、解放で停止。画像生成ではなく実ブラウザー連続キャプチャ。",
+  "frames": [
+    {
+      "file": "frame-00.jpg",
+      "key": "ArrowLeft",
+      "elapsedMs": 498
+    },
+    {
+      "file": "frame-01.jpg",
+      "key": "ArrowLeft",
+      "elapsedMs": 979
+    },
+    {
+      "file": "frame-02.jpg",
+      "key": "ArrowUp",
+      "elapsedMs": 1470
+    },
+    {
+      "file": "frame-03.jpg",
+      "key": "ArrowUp",
+      "elapsedMs": 1954
+    },
+    {
+      "file": "frame-04.jpg",
+      "key": "ArrowRight",
+      "elapsedMs": 2442
+    },
+    {
+      "file": "frame-05.jpg",
+      "key": "ArrowRight",
+      "elapsedMs": 2919
+    },
+    {
+      "file": "frame-06.jpg",
+      "key": "ArrowDown",
+      "elapsedMs": 3405
+    },
+    {
+      "file": "frame-07.jpg",
+      "key": "ArrowDown",
+      "elapsedMs": 3886
+    },
+    {
+      "file": "frame-08.jpg",
+      "key": "ArrowLeft",
+      "elapsedMs": 4368
+    },
+    {
+      "file": "frame-09.jpg",
+      "key": "ArrowLeft",
+      "elapsedMs": 4850
+    },
+    {
+      "file": "frame-10.jpg",
+      "key": "ArrowUp",
+      "elapsedMs": 5334
+    },
+    {
+      "file": "frame-11.jpg",
+      "key": "ArrowUp",
+      "elapsedMs": 5819
+    },
+    {
+      "file": "frame-12.jpg",
+      "key": "ArrowRight",
+      "elapsedMs": 6306
+    },
+    {
+      "file": "frame-13.jpg",
+      "key": "ArrowRight",
+      "elapsedMs": 6789
+    },
+    {
+      "file": "frame-14.jpg",
+      "key": "ArrowDown",
+      "elapsedMs": 7273
+    },
+    {
+      "file": "frame-15.jpg",
+      "key": "ArrowDown",
+      "elapsedMs": 7757
+    },
+    {
+      "file": "frame-16.jpg",
+      "key": "ArrowLeft",
+      "elapsedMs": 8241
+    },
+    {
+      "file": "frame-17.jpg",
+      "key": "ArrowLeft",
+      "elapsedMs": 8721
+    },
+    {
+      "file": "frame-18.jpg",
+      "key": "ArrowUp",
+      "elapsedMs": 9204
+    },
+    {
+      "file": "frame-19.jpg",
+      "key": "ArrowUp",
+      "elapsedMs": 9678
+    },
+    {
+      "file": "frame-20.jpg",
+      "key": "ArrowRight",
+      "elapsedMs": 10163
+    },
+    {
+      "file": "frame-21.jpg",
+      "key": "ArrowRight",
+      "elapsedMs": 10648
+    },
+    {
+      "file": "frame-22.jpg",
+      "key": "ArrowDown",
+      "elapsedMs": 11132
+    },
+    {
+      "file": "frame-23.jpg",
+      "key": "ArrowDown",
+      "elapsedMs": 11616
+    }
+  ]
+}

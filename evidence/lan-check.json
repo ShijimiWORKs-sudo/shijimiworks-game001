@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-08",
+  "command": "npm.cmd run dev:lan",
+  "listen": "0.0.0.0",
+  "url": "http://192.168.10.106:5173/",
+  "loopbackStatus": 200,
+  "lanStatus": 200,
+  "rainBackgroundStatus": 200,
+  "device": "Windows PC requesting its own LAN URL; not an iPhone connection test"
+}

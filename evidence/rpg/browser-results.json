@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-08",
+  "browser": "158.0.8127.108",
+  "results": [
+    "kiri: actual walking, three exploration routes, physical 1/2/2 clues, reload during glove, completed postcard",
+    "asa: actual walking, three exploration routes, physical 1/2/2 clues, reload during glove, completed postcard",
+    "legacy partial: original bytes retained, migrated destination rendered",
+    "legacy complete: original bytes retained, migrated destination rendered"
+  ],
+  "errors": []
+}

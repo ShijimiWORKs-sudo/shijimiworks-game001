@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "station": { "id": "station01", "name": "向かい窓駅", "caseOrder": ["bell", "glove", "timetable"], "postcardId": "across_the_windows" },
+  "playerIds": ["kiri", "asa"],
+  "protagonists": {
+    "kiri": {
+      "id": "kiri",
+      "name": "キリ",
+      "role": "駅員",
+      "selectionLine": "届出を預かり、返却簿に今夜のことを記す。",
+      "intro": "キリが鉛筆を小刀で削る。削りかすを払い落とした所に、よく似た鈴が二つ並ぶ。",
+      "observation": "キリは確認した部位を、返却簿の欄外に鉛筆で描き留めた。",
+      "ending": "キリは次の駅名を読み上げる前に、その絵葉書の端を机の溝へ挟む。窓口に、朝の明かりが差していた。"
+    },
+    "asa": {
+      "id": "asa",
+      "name": "アサ",
+      "role": "旅客",
+      "selectionLine": "ポケットの絵を使って、持ち主に尋ねる。",
+      "intro": "アサが空の椅子の絵を見せる。キリは椅子を引き、卓上の返却印をアサの手の届く所まで滑らせる。アサは絵をポケットにしまって腰を下ろした。",
+      "observation": "アサは確認した部位を、自分の小さな絵札に描き足した。",
+      "ending": "アサは最初に描いた別々の窓を裏返し、一つの窓枠を描く。絵の中のふたりは、もう窓越しではなかった。"
+    }
+  },
+  "interactionContract": {
+    "pinFields": ["itemId", "clueId", "subjectId"],
+    "pinRule": "候補を手に取り、指定する観察をすべて実行した後だけ物証を指せる。表面の初期表示には label と frontAlt だけを使う。候補の発見済み物証に正誤の色を付けず、選んだ品だけを判定する。同じ箇所は一度だけ数え、物証の並び順は自由。",
+    "subjectRule": "鈴・手袋の subjectId は品のID。時刻表の subjectId は調べた便の行ID。2つの物証を同じ品・同じ便の行に結び付けて判定する。別候補の印や別行の時刻を使い回せない。",
+    "layoutRule": "各依頼の初回に候補の左右を決めて勤務札に保存する。下のlabelは品名として使い、左右は実際の画面位置から付ける。2問目の左手用と画面の左側は別の属性。",
+    "inputRule": "各観察はドラッグと単発ボタンの両方で可能。透明図の位置合わせは同じ基準点を指す2タップでも行える。候補を戻す、物証を外す、別の便に移る操作では返却が確定しない。",
+    "uiRule": "solution、checks と結果別の文言は判定用。初見の画面、画像の代替テキスト、ボタンの読み上げには正解を先出ししない。操作後は revealedAlt および観察した箇所や時刻を読み上げてよい。",
+    "turnIn": "返却印を手動で押す。誤答では矛盾する届出欄だけを示し、観察結果と矛盾しない物証を残す。",
+    "postcardRule": "各依頼の初回成功時に時刻表の行先を一つ戻し、同じ絵葉書の次の場面を開ける。再鑑賞・再返却による二重加算はしない。"
+  },
+  "destinations": [
+    { "id": "madobe", "label": "窓辺" },
+    { "id": "itomachi", "label": "糸町" },
+    { "id": "asaichi", "label": "朝市" }
+  ],
+  "postcard": {
+    "id": "across_the_windows",
+    "title": "向かい窓から来たふたり",
+    "views": [
+      { "id": "window", "part": 1, "caption": "寝息をまたいで、「おやすみ」が届く。", "revealedAlt": "昔の夜。向かいの窓で祖母が真鍮の鈴を振る。小さな女の子が手を振り返す。隣の布団では弟が眠ったまま。", "motion": "鈴に下げた短い房だけが一往復する。" },
+      { "id": "stitch", "part": 2, "caption": "三針目で、祖母はいつも布を返した。", "revealedAlt": "二つ目の窓。祖母の指が左の手袋を支え、孫の手がその上から針を抜いている。掌の親指のところで糸が小さく折れ曲がる。", "motion": "生成りの糸が一度だけぴんと張る。" },
+      { "id": "platform", "part": 3, "caption": "六時のホーム。手袋の指が、今度は窓越しでなく鈴に触れた。", "revealedAlt": "冬の朝の窓辺駅。祖母チヨが鈴の房をつまみ、大人になったハルが左の手袋をしたままその手に触れる。柱時計は六時。", "motion": "柱時計の長針が六時を指して止まる。" }
+    ]
+  },
+  "cases": [
+    {
+      "id": "bell", "title": "鳴らない鈴", "claimant": { "name": "チヨ", "role": "祖母" }, "unlockAfter": null,
+      "claim": "うちのは、もう鳴らないんです。",
+      "requestFields": [{ "id": "silent", "label": "もう鳴らない" }],
+      "items": [
+        { "id": "bell_a", "label": "真鍮の鈴", "frontAlt": "正面から見た、小さな真鍮の鈴。短い房が下がる。", "after": { "flip": "底に小さい金属の輪がある。輪から下がるものはない。" }, "pins": [{ "id": "bare_loop", "label": "内側の輪", "after": ["flip"] }] },
+        { "id": "bell_b", "label": "真鍮の鈴", "frontAlt": "正面から見た、小さな真鍮の鈴。短い房が下がる。", "after": { "flip": "底の輪から細い金属片が下がる。揺らすと金属片が縁に触れ、振動線が広がる。" }, "pins": [{ "id": "metal_tongue", "label": "内側の金属片", "after": ["flip"] }] }
+      ],
+      "actions": [{ "id": "flip", "label": "鈴を裏返す", "gesture": "鈴の下縁を上へ返す", "tap": "裏返す" }],
+      "evidenceCount": 1, "solution": { "itemId": "bell_a", "subjectId": "bell_a", "clueIds": ["bare_loop"] },
+      "feedback": { "missing": "まだ印を押す手がかりがありません。見つけた箇所を一つ指してください。", "wrong": { "fieldId": "silent", "text": "振ると、中の金属片が縁に触れます。「もう鳴らない」と合うでしょうか。" } },
+      "hints": ["正面からだと、どちらも同じように見える。", "底をのぞいて、鈴の内側から下がっているものを見比べよう。"],
+      "pov": {
+        "kiri": { "enter": "キリが机に小さな布を敷く。二つの鈴は、置いてしまうと見分けがつかない。", "returned": "キリの改札ばさみが、一度だけ閉じる。チヨは鈴を耳に近づけず、高く掲げた。" },
+        "asa": { "enter": "アサはポケットから丸いものを二つ描いた紙を出す。チヨが、その下に鈴を一つずつ置く。", "returned": "アサが向かい合う窓を描く。チヨはその片方に指を置いて、鈴をそっと振った。" }
+      },
+      "closing": "チヨ「弟のほうは、ようやく寝ついたところでね。だから、あの子にはこうやって」",
+      "reward": { "destinationId": "madobe", "viewId": "window" }
+    },
+    {
+      "id": "glove", "title": "左手の手袋", "claimant": { "name": "ハル", "role": "手袋を繕って使う客" }, "unlockAfter": "bell",
+      "claim": "左をはめると、親指の下に一目だけ指が引っかかるんです。ここ、こんなふうに縫ってあって。",
+      "requestFields": [{ "id": "palm", "label": "掌側・親指の付け根" }, { "id": "pattern", "label": "三つの穴を結ぶ鉤形。途中の一針だけがほどけている" }],
+      "overlay": { "id": "mending_drawing", "label": "ハルの繕い図", "description": "薄紙に親指の付け根と、鉤形に並ぶ三つの針穴。途中の一針には糸を描かず、穴だけを残してある。", "anchor": "親指の付け根" },
+      "items": [
+        { "id": "glove_a", "label": "灰色の左手袋", "frontAlt": "袖口が内側に折り込まれた左手用の灰色の手袋。", "after": { "pull_cuff": "折り返しの下、掌側の親指の付け根に繕い跡がある。", "overlay_drawing": "掌側の三つの針穴が図の鉤形と重なる。図の糸が途切れたところで実物の糸もほどけている。" }, "pins": [{ "id": "palm_mend", "label": "掌側の繕い", "after": ["pull_cuff"] }, { "id": "matching_gap", "label": "図と重ねた一針", "after": ["pull_cuff", "overlay_drawing"] }] },
+        { "id": "glove_b", "label": "灰色の左手袋", "frontAlt": "袖口が内側に折り込まれた左手用の灰色の手袋。", "after": { "pull_cuff": "掌側には小さな擦れ。繕い跡は甲側にある。", "overlay_drawing": "甲側にも鉤形の三つの針穴がある。途中の一針には糸が残る。掌側に図を合わせると穴が重ならない。" }, "pins": [{ "id": "palm_scuff", "label": "掌側の擦れ", "after": ["pull_cuff"] }, { "id": "back_mend", "label": "甲側の繕い", "after": ["pull_cuff"] }, { "id": "unbroken_stitch", "label": "図と重ねた一針", "after": ["pull_cuff", "overlay_drawing"] }] }
+      ],
+      "actions": [{ "id": "pull_cuff", "label": "袖を引き出す", "gesture": "袖口の縁を下に引く", "tap": "袖を引き出す" }, { "id": "overlay_drawing", "label": "届出の図を重ねる", "requires": ["pull_cuff"], "gesture": "薄紙の親指を実物の親指の付け根に重ねる", "tap": "図を選ぶ → 親指の付け根" }],
+      "evidenceCount": 2, "solution": { "itemId": "glove_a", "subjectId": "glove_a", "clueIds": ["palm_mend", "matching_gap"] },
+      "feedback": { "missing": "繕った場所と、届出の図を重ねて分かったこと。二つの欄に物証を添えてください。", "wrong": [{ "fieldId": "palm", "text": "届出は掌側の繕いです。甲側の糸と、掌側の擦れを見分けましょう。", "appliesTo": ["palm_scuff", "back_mend"] }, { "fieldId": "pattern", "text": "図では途中の一針が空いています。添えた針穴の間には、まだ糸が渡っています。", "appliesTo": ["unbroken_stitch"] }] },
+      "hints": ["同じ長さの指よりも、袖の折り返しを見る。", "親指の付け根を目印にして、図の穴と実物の穴を重ねてみよう。"],
+      "pov": {
+        "kiri": { "enter": "キリは届出の下に生成りの紙を滑り込ませた。ハルの鉛筆の線が浮かぶ。", "returned": "キリが頭を下げると、ハルも手袋をはめたまま、片手で小さく礼をした。" },
+        "asa": { "enter": "アサが薄紙の端を持ち、ハルに鉛筆を渡す。ハルは途中で一度だけ鉛筆を紙から離した。", "returned": "アサは小さな窓の絵をハルに見せた。ハルは窓の手前に、ちょこんと指先を置いた。" }
+      },
+      "closing": "ハル「この返し縫い、祖母のチヨに教わったんです。窓から鈴を振ってくれたのも、あの人」",
+      "reward": { "destinationId": "itomachi", "viewId": "stitch" }
+    },
+    {
+      "id": "timetable", "title": "冬の時刻表", "claimant": { "name": "駅の配達員", "role": "冬の朝にホームまで小包を届けた人" }, "unlockAfter": "glove",
+      "claim": "あの朝に使ったほうを返してもらえますか。六時、窓辺駅のホームで、お二人に小包を渡しました。乗った便の控えも、手帳のメモもあります。",
+      "requestFields": [{ "id": "departure", "label": "乗車印の始発駅発車時刻 5:40" }, { "id": "meeting", "label": "手帳の書き込み「6:00　窓辺駅ホーム・二人に手渡し」" }],
+      "routeNote": "両端の始発駅から上りと下りがそれぞれ中間の窓辺駅に向かう。この日の乗車印には、乗った便の始発駅発車時刻だけが刻まれる。窓辺駅では到着と同時にホームに出られる。約束までホームで待ってよい。",
+      "items": [
+        { "id": "table_a", "label": "折り時刻表", "frontAlt": "冬の印が押された二つ折りの紙。表紙は青みがかった生成り色。", "after": { "unfold": "上りの冬時刻表。左の欄が始発駅発、右の欄が窓辺駅着。" }, "directionAfterUnfold": "上り", "rowsAfterUnfold": [{ "id": "up_1", "service": "始発", "origin": "霜橋駅", "depart": "05:40", "destination": "窓辺駅", "arrive": "05:55" }, { "id": "up_2", "service": "次発", "origin": "霜橋駅", "depart": "06:05", "destination": "窓辺駅", "arrive": "06:20" }] },
+        { "id": "table_b", "label": "折り時刻表", "frontAlt": "冬の印が押された二つ折りの紙。表紙は青みがかった生成り色。", "after": { "unfold": "下りの冬時刻表。左の欄が始発駅発、右の欄が窓辺駅着。" }, "directionAfterUnfold": "下り", "rowsAfterUnfold": [{ "id": "down_1", "service": "始発", "origin": "雪間駅", "depart": "05:26", "destination": "窓辺駅", "arrive": "05:53" }, { "id": "down_2", "service": "次発", "origin": "雪間駅", "depart": "05:40", "destination": "窓辺駅", "arrive": "06:07" }] }
+      ],
+      "actions": [{ "id": "unfold", "label": "二つ折りを開く", "gesture": "折り目を横に開く", "tap": "紙を開く" }, { "id": "compare_depart", "label": "乗車印と発車欄を照合", "requires": ["unfold"], "tap": "乗車印 → 調べる行の発車時刻" }, { "id": "compare_arrive", "label": "手帳と到着欄を照合", "requires": ["unfold"], "tap": "手帳の書き込み → 調べる行の到着時刻" }],
+      "rowPins": [{ "id": "depart_stamp", "label": "乗車印と選んだ行の発車時刻", "after": ["unfold", "compare_depart"], "subject": "調べた行" }, { "id": "arrival_note", "label": "書き込みと選んだ行の到着時刻", "after": ["unfold", "compare_arrive"], "subject": "調べた行" }],
+      "checks": { "departureEquals": "05:40", "arrivalAtOrBefore": "06:00", "sameItem": true, "sameRow": true },
+      "evidenceCount": 2, "solution": { "itemId": "table_a", "subjectId": "up_1", "clueIds": ["depart_stamp", "arrival_note"] },
+      "feedback": { "missing": "消印と書き込みを、それぞれ便の時刻に添えてください。", "mixedRows": { "fieldId": "meeting", "text": "出発と到着が別の行にあります。配達員が乗った一本の列車をたどってください。" }, "wrongDeparture": { "fieldId": "departure", "text": "この便の発車時刻は、乗車印の5時40分と合いません。" }, "lateArrival": { "fieldId": "meeting", "text": "この便がホームに着くのは{arrive}。約束の6時を過ぎています。" } },
+      "hints": ["表紙を開いたら、乗車印に刻まれた時刻を発車欄から探そう。", "指を同じ行の右へ動かしてみよう。その列車で、六時にはもうホームに立っているだろうか。"],
+      "pov": {
+        "kiri": { "enter": "キリが二つ折りの紙の向きをそろえる。配達員の手帳には、時刻の横に小さな包みが描いてある。", "returned": "キリの半券の袖に、白みはじめた窓が映った。配達員が絵葉書の端をこちらに向ける。" },
+        "asa": { "enter": "アサはホームを一本の線で描いた。配達員は線の上に、待ち合わせの時刻を書いてくれた。", "returned": "アサがホームの絵を葉書のとなりに置く。帰ってきた二人の姿が、鉛筆の線の続きに並ぶ。" }
+      },
+      "closing": "配達員「五分早く着いたんです。それで、あの二人がどんな顔をして会えたのか、ちゃんと見られました」",
+      "reward": { "destinationId": "asaichi", "viewId": "platform" }
+    }
+  ]
+}

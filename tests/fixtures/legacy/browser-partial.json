@@ -1,0 +1,14 @@
+{
+  "cookies": [],
+  "origins": [
+    {
+      "origin": "http://127.0.0.1:5173",
+      "localStorage": [
+        {
+          "name": "moon-station:v1:kiri",
+          "value": "{\"schemaVersion\":1,\"playerId\":\"kiri\",\"scene\":\"desk\",\"caseId\":\"bell\",\"work\":{\"bell\":{\"order\":[\"bell_a\",\"bell_b\"],\"selectedItemId\":\"bell_a\",\"placedItemId\":null,\"observations\":{\"bell_a\":[\"flip\"]},\"rowObservations\":{},\"pins\":[{\"itemId\":\"bell_a\",\"clueId\":\"bare_loop\",\"subjectId\":\"bell_a\"}],\"hintLevel\":0,\"undo\":[{\"selectedItemId\":\"bell_a\",\"placedItemId\":null,\"pins\":[]}]},\"glove\":{\"order\":[\"glove_b\",\"glove_a\"],\"selectedItemId\":null,\"placedItemId\":null,\"observations\":{},\"rowObservations\":{},\"pins\":[],\"hintLevel\":0,\"undo\":[]},\"timetable\":{\"order\":[\"table_b\",\"table_a\"],\"selectedItemId\":null,\"placedItemId\":null,\"observations\":{},\"rowObservations\":{},\"pins\":[],\"hintLevel\":0,\"undo\":[]}},\"returnedIds\":[],\"destinationIds\":[],\"viewIds\":[],\"postcardStage\":0}"
+        }
+      ]
+    }
+  ]
+}

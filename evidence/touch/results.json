@@ -1,0 +1,26 @@
+{
+  "browser": "158.0.8127.108",
+  "results": [
+    {
+      "width": 320,
+      "input": "Chrome CDP touch, joystick press/release/cancel",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "input": "Chrome CDP touch, joystick press/release/cancel",
+      "passed": true
+    },
+    {
+      "width": 430,
+      "input": "Chrome CDP touch, joystick press/release/cancel",
+      "passed": true
+    }
+  ],
+  "notTested": [
+    "iPhone physical hardware",
+    "Safari",
+    "VoiceOver",
+    "multi-touch on iOS"
+  ]
+}

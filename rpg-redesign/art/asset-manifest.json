@@ -1,0 +1,159 @@
+{
+  "version": 1,
+  "images": [
+    {
+      "id": "cast",
+      "file": "cast.png",
+      "use": "勤務札・主人公紹介",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGBA",
+      "bytes": 2520198,
+      "sha256": "0b1b719e855220604e72a94a7f89efccafb6298821f371731c202c16480b4f05",
+      "panels": [
+        [
+          0,
+          0,
+          768,
+          1024
+        ],
+        [
+          768,
+          0,
+          768,
+          1024
+        ]
+      ]
+    },
+    {
+      "id": "kiri-walk",
+      "file": "kiri-walk.png",
+      "use": "キリの4方向歩行",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "bytes": 2278700,
+      "sha256": "94f15685e40d15e1d41375fc4e3fa20fb90c4f50d5c5321306aa628cd57bb16a"
+    },
+    {
+      "id": "asa-walk",
+      "file": "asa-walk.png",
+      "use": "アサの4方向歩行",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "bytes": 2169929,
+      "sha256": "46acc9aec892a5549cfc8513791b7fcf68a6d8cc29f83433404daf9b2c521dde"
+    },
+    {
+      "id": "townspeople",
+      "file": "townspeople.png",
+      "use": "依頼人の会話肖像と手帳",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGB",
+      "bytes": 2933722,
+      "sha256": "7ec8480d567855560956a1112344640d9f5ef10ff80b9b2a46bb086be34a54ab",
+      "panels": [
+        [
+          0,
+          0,
+          512,
+          1024
+        ],
+        [
+          512,
+          0,
+          512,
+          1024
+        ],
+        [
+          1024,
+          0,
+          512,
+          1024
+        ]
+      ]
+    },
+    {
+      "id": "npc-before",
+      "file": "npc-before.png",
+      "use": "返却前の依頼人の立ち絵",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGBA",
+      "bytes": 1828511,
+      "sha256": "f7944590dbc5bda897402109d2bf8b9d4c3227e4d2942e54193b4513b9ae8016"
+    },
+    {
+      "id": "npc-field",
+      "file": "npc-field.png",
+      "use": "返却後の依頼人の立ち絵",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGBA",
+      "bytes": 1801559,
+      "sha256": "65ebd969f847917ab9aea0c90d9dad18e20c562099ccc92a25e41dcea465f9be"
+    },
+    {
+      "id": "hall",
+      "file": "hall.png",
+      "use": "改札ホール背景",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGB",
+      "bytes": 2803604,
+      "sha256": "0d244edc5d496917e38acd0b7e4ab252ab43a915a467850fd41ced0743e648f2"
+    },
+    {
+      "id": "waiting-room",
+      "file": "waiting-room.png",
+      "use": "東待合室背景",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGB",
+      "bytes": 2995421,
+      "sha256": "0f00e376a43459ec3163f6f420ff34b92e1c0bb646c32502db403ed5760a1d5d"
+    },
+    {
+      "id": "platform",
+      "file": "platform.png",
+      "use": "一番ホーム背景",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGB",
+      "bytes": 3145446,
+      "sha256": "d8e67e8d925b6d00b09a7f2da2c70b3bad96f07562f14d353529a460725ec8ac"
+    },
+    {
+      "id": "postcard",
+      "file": "postcard.png",
+      "use": "三段階で開く絵葉書",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGB",
+      "bytes": 3382001,
+      "sha256": "7c094bdd547bfbb5cfd6aab1a69e33d521a0b333081aa80c79fcb63b50d20561",
+      "panels": [
+        [
+          0,
+          0,
+          512,
+          1024
+        ],
+        [
+          512,
+          0,
+          512,
+          1024
+        ],
+        [
+          1024,
+          0,
+          512,
+          1024
+        ]
+      ]
+    }
+  ]
+}

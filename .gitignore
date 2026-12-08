@@ -1,0 +1,8 @@
+node_modules/
+public/data/station01.json
+.DS_Store
+Thumbs.db
+*.log
+.qa/
+bk/
+evidence/**/storage-state.json
