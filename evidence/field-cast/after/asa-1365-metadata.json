@@ -1,0 +1,152 @@
+{
+  "html": "<section class=\"talk-panel paper\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"talk-name\"><div class=\"talk-portrait\"><svg class=\"villager-portrait\" viewBox=\"0 0 280 300\" aria-hidden=\"true\"><image href=\"/assets/village/cast/chapter-01.png\" x=\"-121\" y=\"-83\" width=\"1536\" height=\"1024\"></image></svg></div><div class=\"talk-content\"><div class=\"eyebrow\">ハルの祖母</div><h2 id=\"talk-name\">チヨ</h2><p class=\"story-copy\">チヨは腰を上げかけ、コートのポケットをもう一度探った。</p><div class=\"dialogue-options\"><button data-cmd=\"question\" data-choice=\"offer\" data-node=\"approach\">空の手のひらの絵を差し出す（お手伝いしましょうか？）。</button><button data-cmd=\"question\" data-choice=\"waiting\" data-node=\"approach\">空いた隣の席を指し、二人の絵を見せる。</button><button data-cmd=\"question\" data-choice=\"leave\" data-node=\"approach\">手を振って、いったん離れる。</button></div></div><button class=\"talk-close\" data-cmd=\"close-talk\">またあとで・閉じる</button></section>",
+  "text": "ハルの祖母\nチヨ\n\nチヨは腰を上げかけ、コートのポケットをもう一度探った。\n\n空の手のひらの絵を差し出す（お手伝いしましょうか？）。\n空いた隣の席を指し、二人の絵を見せる。\n手を振って、いったん離れる。\nまたあとで・閉じる",
+  "rect": {
+    "x": 232.5,
+    "y": 479.703125,
+    "width": 900,
+    "height": 496.296875
+  },
+  "style": {
+    "fontFamily": "MoonPOP, sans-serif",
+    "fontSize": "15px",
+    "lineHeight": "28.5px",
+    "color": "rgb(47, 59, 60)",
+    "backgroundColor": "rgb(241, 229, 200)",
+    "backgroundImage": "none",
+    "borderRadius": "9px",
+    "padding": "24px 24px 80px",
+    "display": "grid",
+    "gridTemplateColumns": "145px 682px"
+  },
+  "portrait": {
+    "html": "<div class=\"talk-portrait\"><svg class=\"villager-portrait\" viewBox=\"0 0 280 300\" aria-hidden=\"true\"><image href=\"/assets/village/cast/chapter-01.png\" x=\"-121\" y=\"-83\" width=\"1536\" height=\"1024\"></image></svg></div>",
+    "rect": {
+      "x": 256.5,
+      "y": 503.703125,
+      "width": 145,
+      "height": 155.203125
+    }
+  },
+  "images": [
+    {
+      "tag": "image",
+      "source": "/assets/village/cast/chapter-01.png",
+      "viewBox": "0 0 280 300",
+      "rect": {
+        "x": 195.71328735351562,
+        "y": 462.3169250488281,
+        "width": 784.4000244140625,
+        "height": 522.933349609375
+      }
+    }
+  ],
+  "choices": [
+    {
+      "id": "offer",
+      "node": "approach",
+      "text": "空の手のひらの絵を差し出す（お手伝いしましょうか？）。",
+      "rect": {
+        "x": 426.5,
+        "y": 623.046875,
+        "width": 682,
+        "height": 51.1875
+      },
+      "style": {
+        "fontFamily": "MoonPOP, sans-serif",
+        "fontSize": "14px",
+        "lineHeight": "25.2px",
+        "color": "rgb(48, 62, 61)",
+        "backgroundColor": "rgb(229, 210, 170)",
+        "backgroundImage": "none",
+        "borderRadius": "3px",
+        "padding": "12px 14px",
+        "display": "block",
+        "gridTemplateColumns": "none"
+      }
+    },
+    {
+      "id": "waiting",
+      "node": "approach",
+      "text": "空いた隣の席を指し、二人の絵を見せる。",
+      "rect": {
+        "x": 426.5,
+        "y": 684.234375,
+        "width": 682,
+        "height": 51.1875
+      },
+      "style": {
+        "fontFamily": "MoonPOP, sans-serif",
+        "fontSize": "14px",
+        "lineHeight": "25.2px",
+        "color": "rgb(48, 62, 61)",
+        "backgroundColor": "rgb(229, 210, 170)",
+        "backgroundImage": "none",
+        "borderRadius": "3px",
+        "padding": "12px 14px",
+        "display": "block",
+        "gridTemplateColumns": "none"
+      }
+    },
+    {
+      "id": "leave",
+      "node": "approach",
+      "text": "手を振って、いったん離れる。",
+      "rect": {
+        "x": 426.5,
+        "y": 745.421875,
+        "width": 682,
+        "height": 51.1875
+      },
+      "style": {
+        "fontFamily": "MoonPOP, sans-serif",
+        "fontSize": "14px",
+        "lineHeight": "25.2px",
+        "color": "rgb(48, 62, 61)",
+        "backgroundColor": "rgb(229, 210, 170)",
+        "backgroundImage": "none",
+        "borderRadius": "3px",
+        "padding": "12px 14px",
+        "display": "block",
+        "gridTemplateColumns": "none"
+      }
+    }
+  ],
+  "fontReady": true,
+  "beforeTalk": {
+    "position": {
+      "mapId": "waiting-room",
+      "x": 645,
+      "y": 697,
+      "direction": "left"
+    },
+    "camera": {
+      "x": 0,
+      "y": 215.43686635944692,
+      "width": 1536,
+      "height": 740.8663594470047,
+      "scale": 0.84765625
+    },
+    "canvas": {
+      "width": 1302,
+      "height": 628,
+      "cssWidth": 1302,
+      "cssHeight": 628
+    },
+    "npcs": {
+      "chiyo": {
+        "x": 568,
+        "y": 625,
+        "direction": "down",
+        "leg": 1,
+        "rest": 0,
+        "phase": 1.1679999999999995,
+        "moving": false
+      }
+    }
+  },
+  "node": {
+    "node": "approach"
+  },
+  "sha256": "92fc822fcf2bc0e4fb5fbf66395cc5ea814a2b23aa81bb38bf277d7e6b8b3f97"
+}

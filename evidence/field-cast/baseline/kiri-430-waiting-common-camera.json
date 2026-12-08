@@ -1,0 +1,32 @@
+{
+  "position": {
+    "mapId": "waiting-room",
+    "x": 737,
+    "y": 819,
+    "direction": "up"
+  },
+  "camera": {
+    "x": 422,
+    "y": 271.3917079207921,
+    "width": 630,
+    "height": 752.6082920792079,
+    "scale": 0.6412698412698413
+  },
+  "canvas": {
+    "width": 808,
+    "height": 965,
+    "cssWidth": 404,
+    "cssHeight": 482.625
+  },
+  "npcs": {
+    "chiyo": {
+      "x": 568,
+      "y": 625,
+      "direction": "down",
+      "leg": 1,
+      "rest": 0,
+      "phase": 0.1168000000000002,
+      "moving": false
+    }
+  }
+}

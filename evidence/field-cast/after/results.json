@@ -1,0 +1,561 @@
+{
+  "phase": "after",
+  "subset": null,
+  "browser": "158.0.8127.108",
+  "origin": "http://127.0.0.1:5173",
+  "passed": true,
+  "scope": "Final comparison against captured baseline fixtures. Entire panel DOM/portraits and all opaque panel pixels must match; changed field pixels at rounded edges are reported separately.",
+  "ordinaryBrowserProfileUsed": false,
+  "results": [
+    {
+      "id": "asa-1365",
+      "hero": "asa",
+      "width": 1365,
+      "height": 1000,
+      "passed": true,
+      "node": "approach",
+      "panelSha256": "92fc822fcf2bc0e4fb5fbf66395cc5ea814a2b23aa81bb38bf277d7e6b8b3f97",
+      "panelSize": {
+        "x": 232.5,
+        "y": 479.703125,
+        "width": 900,
+        "height": 496.296875
+      },
+      "portraitSource": "/assets/village/cast/chapter-01.png",
+      "beforeTalk": {
+        "position": {
+          "mapId": "waiting-room",
+          "x": 645,
+          "y": 697,
+          "direction": "left"
+        },
+        "camera": {
+          "x": 0,
+          "y": 215.43686635944692,
+          "width": 1536,
+          "height": 740.8663594470047,
+          "scale": 0.84765625
+        },
+        "canvas": {
+          "width": 1302,
+          "height": 628,
+          "cssWidth": 1302,
+          "cssHeight": 628
+        },
+        "npcs": {
+          "chiyo": {
+            "x": 568,
+            "y": 625,
+            "direction": "down",
+            "leg": 1,
+            "rest": 0,
+            "phase": 1.1679999999999995,
+            "moving": false
+          }
+        }
+      },
+      "domIdentical": true,
+      "pngIdentical": false,
+      "portraitIdentical": true,
+      "pixelComparison": {
+        "equal": false,
+        "width": 901,
+        "height": 497,
+        "differentPixels": 1237,
+        "totalPixels": 447797,
+        "differenceBounds": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 900,
+          "maxY": 406
+        },
+        "ownedPixels": 444036,
+        "differentOwnedPixels": 0,
+        "ownedEqual": true,
+        "maskRule": "CSS rounded rectangle, inset one device pixel; excludes only background and antialiased edge"
+      }
+    },
+    {
+      "id": "kiri-1365",
+      "hero": "kiri",
+      "width": 1365,
+      "height": 1000,
+      "passed": true,
+      "node": "approach",
+      "panelSha256": "b451189731125add9183bb3136495e5e10ec736a78cda90650c76b5b68d20594",
+      "panelSize": {
+        "x": 232.5,
+        "y": 479.703125,
+        "width": 900,
+        "height": 496.296875
+      },
+      "portraitSource": "/assets/village/cast/chapter-01.png",
+      "beforeTalk": {
+        "position": {
+          "mapId": "waiting-room",
+          "x": 645,
+          "y": 697,
+          "direction": "left"
+        },
+        "camera": {
+          "x": 0,
+          "y": 215.43686635944692,
+          "width": 1536,
+          "height": 740.8663594470047,
+          "scale": 0.84765625
+        },
+        "canvas": {
+          "width": 1302,
+          "height": 628,
+          "cssWidth": 1302,
+          "cssHeight": 628
+        },
+        "npcs": {
+          "chiyo": {
+            "x": 568,
+            "y": 625,
+            "direction": "down",
+            "leg": 1,
+            "rest": 0,
+            "phase": 1.2513999999999992,
+            "moving": false
+          }
+        }
+      },
+      "domIdentical": true,
+      "pngIdentical": false,
+      "portraitIdentical": true,
+      "pixelComparison": {
+        "equal": false,
+        "width": 901,
+        "height": 497,
+        "differentPixels": 1237,
+        "totalPixels": 447797,
+        "differenceBounds": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 900,
+          "maxY": 406
+        },
+        "ownedPixels": 444036,
+        "differentOwnedPixels": 0,
+        "ownedEqual": true,
+        "maskRule": "CSS rounded rectangle, inset one device pixel; excludes only background and antialiased edge"
+      }
+    },
+    {
+      "id": "kiri-320",
+      "hero": "kiri",
+      "width": 320,
+      "height": 568,
+      "passed": true,
+      "node": "approach",
+      "panelSha256": "a043b5657f164634b6dd1707a101020f0b156dff44c42ed2d353fe32909e2457",
+      "panelSize": {
+        "x": 8,
+        "y": 96.125,
+        "width": 304,
+        "height": 459.875
+      },
+      "portraitSource": "/assets/village/cast/chapter-01.png",
+      "beforeTalk": {
+        "position": {
+          "mapId": "waiting-room",
+          "x": 645,
+          "y": 697,
+          "direction": "left"
+        },
+        "camera": {
+          "x": 139.8724832214765,
+          "y": 0,
+          "width": 1010.255033557047,
+          "height": 1024,
+          "scale": 0.291015625
+        },
+        "canvas": {
+          "width": 588,
+          "height": 596,
+          "cssWidth": 294,
+          "cssHeight": 298
+        },
+        "npcs": {
+          "chiyo": {
+            "x": 568,
+            "y": 625,
+            "direction": "down",
+            "leg": 1,
+            "rest": 0,
+            "phase": 1.0512,
+            "moving": false
+          }
+        }
+      },
+      "domIdentical": true,
+      "pngIdentical": false,
+      "portraitIdentical": true,
+      "pixelComparison": {
+        "equal": false,
+        "width": 608,
+        "height": 920,
+        "differentPixels": 6,
+        "totalPixels": 559360,
+        "differenceBounds": {
+          "minX": 595,
+          "minY": 0,
+          "maxX": 599,
+          "maxY": 2
+        },
+        "ownedPixels": 556054,
+        "differentOwnedPixels": 0,
+        "ownedEqual": true,
+        "maskRule": "CSS rounded rectangle, inset one device pixel; excludes only background and antialiased edge"
+      }
+    },
+    {
+      "id": "asa-320",
+      "hero": "asa",
+      "width": 320,
+      "height": 568,
+      "passed": true,
+      "node": "approach",
+      "panelSha256": "cb55c5114c60a676a792243e7ac0411e882212eac8e5191f40b9b77baca27c07",
+      "panelSize": {
+        "x": 8,
+        "y": 84.5625,
+        "width": 304,
+        "height": 471.4375
+      },
+      "portraitSource": "/assets/village/cast/chapter-01.png",
+      "beforeTalk": {
+        "position": {
+          "mapId": "waiting-room",
+          "x": 645,
+          "y": 697,
+          "direction": "left"
+        },
+        "camera": {
+          "x": 139.8724832214765,
+          "y": 0,
+          "width": 1010.255033557047,
+          "height": 1024,
+          "scale": 0.291015625
+        },
+        "canvas": {
+          "width": 588,
+          "height": 596,
+          "cssWidth": 294,
+          "cssHeight": 298
+        },
+        "npcs": {
+          "chiyo": {
+            "x": 568,
+            "y": 625,
+            "direction": "down",
+            "leg": 1,
+            "rest": 0,
+            "phase": 1.0676999999999996,
+            "moving": false
+          }
+        }
+      },
+      "domIdentical": true,
+      "pngIdentical": false,
+      "portraitIdentical": true,
+      "pixelComparison": {
+        "equal": false,
+        "width": 608,
+        "height": 944,
+        "differentPixels": 141,
+        "totalPixels": 573952,
+        "differenceBounds": {
+          "minX": 188,
+          "minY": 0,
+          "maxX": 599,
+          "maxY": 4
+        },
+        "ownedPixels": 569998,
+        "differentOwnedPixels": 0,
+        "ownedEqual": true,
+        "maskRule": "CSS rounded rectangle, inset one device pixel; excludes only background and antialiased edge"
+      }
+    },
+    {
+      "id": "kiri-390",
+      "hero": "kiri",
+      "width": 390,
+      "height": 844,
+      "passed": true,
+      "node": "approach",
+      "panelSha256": "3e197c58492dae7b190db5ffc5920e3399cc1d0fe87c42ece1f8c8fbadf1b300",
+      "panelSize": {
+        "x": 8,
+        "y": 370.125,
+        "width": 374,
+        "height": 461.875
+      },
+      "portraitSource": "/assets/village/cast/chapter-01.png",
+      "beforeTalk": {
+        "position": {
+          "mapId": "waiting-room",
+          "x": 645,
+          "y": 697,
+          "direction": "left"
+        },
+        "camera": {
+          "x": 330,
+          "y": 205.375,
+          "width": 630,
+          "height": 756.3461538461538,
+          "scale": 0.5777777777777777
+        },
+        "canvas": {
+          "width": 728,
+          "height": 874,
+          "cssWidth": 364,
+          "cssHeight": 437
+        },
+        "npcs": {
+          "chiyo": {
+            "x": 568,
+            "y": 625,
+            "direction": "down",
+            "leg": 1,
+            "rest": 0,
+            "phase": 1.2850000000000004,
+            "moving": false
+          }
+        }
+      },
+      "domIdentical": true,
+      "pngIdentical": false,
+      "portraitIdentical": true,
+      "pixelComparison": {
+        "equal": false,
+        "width": 748,
+        "height": 924,
+        "differentPixels": 18,
+        "totalPixels": 691152,
+        "differenceBounds": {
+          "minX": 10,
+          "minY": 0,
+          "maxX": 737,
+          "maxY": 1
+        },
+        "ownedPixels": 687558,
+        "differentOwnedPixels": 0,
+        "ownedEqual": true,
+        "maskRule": "CSS rounded rectangle, inset one device pixel; excludes only background and antialiased edge"
+      }
+    },
+    {
+      "id": "asa-390",
+      "hero": "asa",
+      "width": 390,
+      "height": 844,
+      "passed": true,
+      "node": "approach",
+      "panelSha256": "7c4d8d8f9ad2547384c1649d97aa871ada81ce3b867db7047a932d43ee1f858a",
+      "panelSize": {
+        "x": 8,
+        "y": 370.125,
+        "width": 374,
+        "height": 461.875
+      },
+      "portraitSource": "/assets/village/cast/chapter-01.png",
+      "beforeTalk": {
+        "position": {
+          "mapId": "waiting-room",
+          "x": 645,
+          "y": 697,
+          "direction": "left"
+        },
+        "camera": {
+          "x": 330,
+          "y": 205.375,
+          "width": 630,
+          "height": 756.3461538461538,
+          "scale": 0.5777777777777777
+        },
+        "canvas": {
+          "width": 728,
+          "height": 874,
+          "cssWidth": 364,
+          "cssHeight": 437
+        },
+        "npcs": {
+          "chiyo": {
+            "x": 568,
+            "y": 625,
+            "direction": "down",
+            "leg": 1,
+            "rest": 0,
+            "phase": 1.335,
+            "moving": false
+          }
+        }
+      },
+      "domIdentical": true,
+      "pngIdentical": false,
+      "portraitIdentical": true,
+      "pixelComparison": {
+        "equal": false,
+        "width": 748,
+        "height": 924,
+        "differentPixels": 18,
+        "totalPixels": 691152,
+        "differenceBounds": {
+          "minX": 10,
+          "minY": 0,
+          "maxX": 737,
+          "maxY": 1
+        },
+        "ownedPixels": 687558,
+        "differentOwnedPixels": 0,
+        "ownedEqual": true,
+        "maskRule": "CSS rounded rectangle, inset one device pixel; excludes only background and antialiased edge"
+      }
+    },
+    {
+      "id": "asa-430",
+      "hero": "asa",
+      "width": 430,
+      "height": 932,
+      "passed": true,
+      "node": "approach",
+      "panelSha256": "46c336cca6af300cf74414de1f60dcc4d626a6d867fd993d5ac75d314c885bdc",
+      "panelSize": {
+        "x": 8,
+        "y": 458.125,
+        "width": 414,
+        "height": 461.875
+      },
+      "portraitSource": "/assets/village/cast/chapter-01.png",
+      "beforeTalk": {
+        "position": {
+          "mapId": "waiting-room",
+          "x": 645,
+          "y": 697,
+          "direction": "left"
+        },
+        "camera": {
+          "x": 330,
+          "y": 207.9313118811881,
+          "width": 630,
+          "height": 752.4133663366337,
+          "scale": 0.6412698412698413
+        },
+        "canvas": {
+          "width": 808,
+          "height": 965,
+          "cssWidth": 404,
+          "cssHeight": 482.5
+        },
+        "npcs": {
+          "chiyo": {
+            "x": 568,
+            "y": 625,
+            "direction": "down",
+            "leg": 1,
+            "rest": 0,
+            "phase": 1.2844000000000002,
+            "moving": false
+          }
+        }
+      },
+      "domIdentical": true,
+      "pngIdentical": false,
+      "portraitIdentical": true,
+      "pixelComparison": {
+        "equal": false,
+        "width": 828,
+        "height": 924,
+        "differentPixels": 7,
+        "totalPixels": 765072,
+        "differenceBounds": {
+          "minX": 10,
+          "minY": 0,
+          "maxX": 817,
+          "maxY": 1
+        },
+        "ownedPixels": 761318,
+        "differentOwnedPixels": 0,
+        "ownedEqual": true,
+        "maskRule": "CSS rounded rectangle, inset one device pixel; excludes only background and antialiased edge"
+      }
+    },
+    {
+      "id": "kiri-430",
+      "hero": "kiri",
+      "width": 430,
+      "height": 932,
+      "passed": true,
+      "node": "approach",
+      "panelSha256": "6aad48094dfe077cda568e0938968bbe049c841cd4b31baa2c48a630ec06deeb",
+      "panelSize": {
+        "x": 8,
+        "y": 458.125,
+        "width": 414,
+        "height": 461.875
+      },
+      "portraitSource": "/assets/village/cast/chapter-01.png",
+      "beforeTalk": {
+        "position": {
+          "mapId": "waiting-room",
+          "x": 645,
+          "y": 697,
+          "direction": "left"
+        },
+        "camera": {
+          "x": 330,
+          "y": 207.9313118811881,
+          "width": 630,
+          "height": 752.4133663366337,
+          "scale": 0.6412698412698413
+        },
+        "canvas": {
+          "width": 808,
+          "height": 965,
+          "cssWidth": 404,
+          "cssHeight": 482.5
+        },
+        "npcs": {
+          "chiyo": {
+            "x": 568,
+            "y": 625,
+            "direction": "down",
+            "leg": 1,
+            "rest": 0,
+            "phase": 1.2344999999999993,
+            "moving": false
+          }
+        }
+      },
+      "domIdentical": true,
+      "pngIdentical": false,
+      "portraitIdentical": true,
+      "pixelComparison": {
+        "equal": false,
+        "width": 828,
+        "height": 924,
+        "differentPixels": 7,
+        "totalPixels": 765072,
+        "differenceBounds": {
+          "minX": 10,
+          "minY": 0,
+          "maxX": 817,
+          "maxY": 1
+        },
+        "ownedPixels": 761318,
+        "differentOwnedPixels": 0,
+        "ownedEqual": true,
+        "maskRule": "CSS rounded rectangle, inset one device pixel; excludes only background and antialiased edge"
+      }
+    }
+  ],
+  "errors": [],
+  "notTested": [
+    "Physical iPhone",
+    "iOS Safari",
+    "VoiceOver"
+  ]
+}

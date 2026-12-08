@@ -1,0 +1,55 @@
+{
+  "phase": "comparison",
+  "subset": null,
+  "browser": "158.0.8127.108",
+  "origin": "http://127.0.0.1:5173",
+  "passed": true,
+  "scope": "Previously captured common-camera PC screenshots placed side by side at native pixels, without resizing or rerendering a game scene.",
+  "ordinaryBrowserProfileUsed": false,
+  "results": [
+    {
+      "scenario": "native-comparison-kiri",
+      "passed": true,
+      "beforeFile": "evidence/field-cast/baseline/kiri-1365-waiting-common-camera.png",
+      "afterFile": "evidence/field-cast/after/kiri-1365-waiting-common-camera.png",
+      "resampling": false,
+      "beforeSize": [
+        1303,
+        629
+      ],
+      "afterSize": [
+        1302,
+        628
+      ],
+      "canvasSize": [
+        2625,
+        677
+      ]
+    },
+    {
+      "scenario": "native-comparison-asa",
+      "passed": true,
+      "beforeFile": "evidence/field-cast/baseline/asa-1365-waiting-common-camera.png",
+      "afterFile": "evidence/field-cast/after/asa-1365-waiting-common-camera.png",
+      "resampling": false,
+      "beforeSize": [
+        1303,
+        629
+      ],
+      "afterSize": [
+        1302,
+        628
+      ],
+      "canvasSize": [
+        2625,
+        677
+      ]
+    }
+  ],
+  "errors": [],
+  "notTested": [
+    "Physical iPhone",
+    "iOS Safari",
+    "VoiceOver"
+  ]
+}

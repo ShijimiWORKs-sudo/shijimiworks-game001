@@ -1,0 +1,36 @@
+{
+  "method": "image_gen.imagegen",
+  "records": [
+    {
+      "id": "chiyo-actions-final",
+      "source": "production/field-cast/chiyo-actions.png",
+      "refs": [
+        "production/field-cast/chiyo-actions-v1.png"
+      ],
+      "prompt": "Use case: precise-object-edit. Remove ONLY the white curved motion/ringing effect marks floating beside the bells in COLUMN FOUR of this transparent 4x4 Chiyo sprite sheet. Keep the actual hands and bells, all sixteen actual body poses and each silhouette, colors, dimensions, position and transparency unchanged. The bell should be readable from its physical pose without comic motion lines. No other change; do not redraw faces or resize cells. Background remains genuinely transparent alpha, no floor, haze or labels.",
+      "output": "chiyo-actions.png",
+      "generatedOriginal": "exec-4aab770c-d8cd-405a-b2a8-4c93cb8c49ee.png"
+    },
+    {
+      "id": "seated-actions-final",
+      "source": "production/field-cast/seated-actions.png",
+      "refs": [
+        "production/field-cast/seated-actions-v1.png"
+      ],
+      "prompt": "Use case: background-extraction. Remove the diffuse brown/grays and ALL semi-transparent haze outside the eight pixel-art people and their basket/bird in this 4-column 2-row sheet. Preserve every character pose, crisp pixel outline, face, clothing, props and exact position/size. Make the background completely transparent alpha0, including all gutters, between arms and bodies and between boots. Make the bodies themselves fully opaque, no global see-through appearance. NO background whatsoever, NO shadow, NO aura, NO blur. Keep rectangular 1536x1024 sheet and all eight complete bodies unchanged.",
+      "output": "seated-actions-v2.png",
+      "generatedOriginal": "exec-032c7cb0-3123-4319-b101-67420fe7c854.png"
+    },
+    {
+      "id": "living-actions-final",
+      "source": "production/field-cast/living-actions.png",
+      "refs": [
+        "production/field-cast/living-actions-v1.png",
+        "field-cast/art/ambient.png"
+      ],
+      "prompt": "Use case: precise-object-edit. Fix exactly two cells of the FIRST transparent 4-column x3-row field sprite sheet; keep all other ten cells, pixel style, scale and foot positions. FIRST fix: ROW1 COLUMN2 Nell must turn LEFT with nose facing image-left while protecting her milk can; her can stays in her physical RIGHT HAND, consistent with row1col1 (viewer-left when facing front), so in left profile it is mostly on the far side. Redraw that view rather than mirror. SECOND fix: ROW2 COLUMN3 Colin offers a single paper with his physical LEFT hand (viewer-RIGHT when front-facing) while the remaining thick newspaper bundle stays tucked in his physical RIGHT arm (viewer-LEFT), as in row2col1 and2. Currently these hands are incorrectly swapped. Same cap, red hair, green coat, both feet fixed. Reference2 supplies identities only. Preserve actual alpha transparency with alpha0 outside, no background, labels or new props.",
+      "output": "living-actions.png",
+      "generatedOriginal": "exec-103ae881-1def-41cc-8acb-0e0bf57ed588.png"
+    }
+  ]
+}

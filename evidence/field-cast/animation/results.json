@@ -1,0 +1,107 @@
+{
+  "phase": "animation",
+  "subset": null,
+  "browser": "158.0.8127.108",
+  "origin": "http://127.0.0.1:5173",
+  "passed": true,
+  "scope": "Same production renderer draws all direction frames, then actual keyboard movement and ordinary UI bell appraisal/delivery from captured initial-field saves.",
+  "ordinaryBrowserProfileUsed": false,
+  "results": [
+    {
+      "scenario": "render-frames-kiri",
+      "passed": true,
+      "frames": 16,
+      "source": "Same loadFieldCast/drawFieldActor exports and sprite assets as the game",
+      "directions": [
+        "down",
+        "left",
+        "right",
+        "up"
+      ]
+    },
+    {
+      "scenario": "render-frames-asa",
+      "passed": true,
+      "frames": 16,
+      "source": "Same loadFieldCast/drawFieldActor exports and sprite assets as the game",
+      "directions": [
+        "down",
+        "left",
+        "right",
+        "up"
+      ]
+    },
+    {
+      "scenario": "render-frames-nell",
+      "passed": true,
+      "frames": 16,
+      "source": "Same loadFieldCast/drawFieldActor exports and sprite assets as the game",
+      "directions": [
+        "down",
+        "left",
+        "right",
+        "up"
+      ]
+    },
+    {
+      "scenario": "render-frames-colin",
+      "passed": true,
+      "frames": 16,
+      "source": "Same loadFieldCast/drawFieldActor exports and sprite assets as the game",
+      "directions": [
+        "down",
+        "left",
+        "right",
+        "up"
+      ]
+    },
+    {
+      "scenario": "render-frames-may",
+      "passed": true,
+      "frames": 16,
+      "source": "Same loadFieldCast/drawFieldActor exports and sprite assets as the game",
+      "directions": [
+        "down",
+        "left",
+        "right",
+        "up"
+      ]
+    },
+    {
+      "scenario": "actual-input-kiri",
+      "passed": true,
+      "directions": 4,
+      "releaseStops": true
+    },
+    {
+      "scenario": "bell-return-kiri",
+      "passed": true,
+      "ordinaryUI": true,
+      "bellFrames": [
+        "chiyo.actions.bell-after-return.7",
+        "chiyo.actions.bell-after-return.6"
+      ]
+    },
+    {
+      "scenario": "actual-input-asa",
+      "passed": true,
+      "directions": 4,
+      "releaseStops": true
+    },
+    {
+      "scenario": "bell-return-asa",
+      "passed": true,
+      "ordinaryUI": true,
+      "bellFrames": [
+        "chiyo.actions.bell-after-return.7",
+        "chiyo.actions.bell-after-return.6"
+      ]
+    }
+  ],
+  "errors": [],
+  "notTested": [
+    "Physical iPhone",
+    "iOS Safari",
+    "VoiceOver"
+  ]
+}

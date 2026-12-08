@@ -1,0 +1,1311 @@
+{
+  "coreFiles": {
+    "public/village-world.js": {
+      "before": "33f6d0fe409157899972ec5472eeb3caeda5f5119039497e5a7cde9ae024902e",
+      "after": "33f6d0fe409157899972ec5472eeb3caeda5f5119039497e5a7cde9ae024902e",
+      "unchanged": true
+    },
+    "public/village-patrol.js": {
+      "before": "5137a60af3d4098674518e1d6e6372e5f38e7f50956e9c2bf197a18c4804eb03",
+      "after": "5137a60af3d4098674518e1d6e6372e5f38e7f50956e9c2bf197a18c4804eb03",
+      "unchanged": true
+    },
+    "public/story-state.js": {
+      "before": "e721bcd76fb33aeefdafc88d20d743e745f8bbfb02ec6dd3ac64aa2327300275",
+      "after": "e721bcd76fb33aeefdafc88d20d743e745f8bbfb02ec6dd3ac64aa2327300275",
+      "unchanged": true
+    },
+    "public/assets/village/atlas.js": {
+      "before": "b344676d5405ed2f1f7de6600cb6f58bc8abbf4e1c2283fdab6f67da1b4a2f20",
+      "after": "b344676d5405ed2f1f7de6600cb6f58bc8abbf4e1c2283fdab6f67da1b4a2f20",
+      "unchanged": true
+    }
+  },
+  "worldUnitsPerPixel": 5,
+  "actorCount": 25,
+  "baseFrames": 26,
+  "walkingFrames": 80,
+  "gestureFrames": 36,
+  "actors": {
+    "kiri": {
+      "frames": 17,
+      "framePixels": {
+        "kiri.stand": {
+          "visibleColors": 31,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "8c59f12fd96bf5ca1e531a6628809b14ba56829f323eaa5426dc64fb4c4ed1b9"
+        },
+        "kiri.walk.down.0": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "f32706549388eb933384bb9a84fc86ec7c1638da6ebf0d55bebc249f27c802a7"
+        },
+        "kiri.walk.down.1": {
+          "visibleColors": 29,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "0060ad0caab484947dd96fdef02c9f998e9258e7562b9f3d51b6f713694a5f96"
+        },
+        "kiri.walk.down.2": {
+          "visibleColors": 31,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "c0fcdc06e02b42e58203b79fc2d5cc2ce7c4e4e4635d3c43ad9563b58b1be7f9"
+        },
+        "kiri.walk.down.3": {
+          "visibleColors": 31,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "a03bdb413e45e3e175046823c03cdfb22646ad56ebf8972798052f8fa6ab8c45"
+        },
+        "kiri.walk.left.0": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "25af166355f0e7ddfd7772378642cd417754f0f316a9b11df213cc4d1ef8f860"
+        },
+        "kiri.walk.left.1": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "ad789b04caa5a89d1a6f53329d4388575a0cad21084fc831f7957551f3fa4eda"
+        },
+        "kiri.walk.left.2": {
+          "visibleColors": 31,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "3d3b3f45dd324e87c19bff1eedd57aabf37db109d738b97ee79207db1d908bfa"
+        },
+        "kiri.walk.left.3": {
+          "visibleColors": 31,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "3d436b99bb4f473c05cf5a5769c9830720ee83202ea4eacc18a2846124be97ad"
+        },
+        "kiri.walk.up.0": {
+          "visibleColors": 31,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "ee5be9f562e60643958188b4f09cab7868c0e398dcf55a9eaaf698a481f1f179"
+        },
+        "kiri.walk.up.1": {
+          "visibleColors": 31,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "a225aee69d07f52d41259b1048d3f19275e903afe2c33a32a3e8b61ce4ffc125"
+        },
+        "kiri.walk.up.2": {
+          "visibleColors": 31,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "3b4688fbff9e57851d7d04bc06278a14c703ccfa55392f90709fd6e918eb855c"
+        },
+        "kiri.walk.up.3": {
+          "visibleColors": 28,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "81768529145edff01a62975b19ca554a6f54ffca09c0e5ddb5fcfccbbc48b522"
+        },
+        "kiri.walk.right.0": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "fec1ae88e26f98826948285acc1f3e9c983bbc302846512b3afa4fcb7de9cad3"
+        },
+        "kiri.walk.right.1": {
+          "visibleColors": 29,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "1abdf597b651754c24eee26c9017d05757e2b06ba17a4f64dbaa254df1eb068c"
+        },
+        "kiri.walk.right.2": {
+          "visibleColors": 31,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "080c0bd20e19e42528c533afa32ef9a667acc8b302969d196d25819d45808cd2"
+        },
+        "kiri.walk.right.3": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "680e34f024e0014229d9200bb84c86d12551a85e15c63b91d63994ae3028f7a3"
+        }
+      }
+    },
+    "asa": {
+      "frames": 17,
+      "framePixels": {
+        "asa.stand": {
+          "visibleColors": 29,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "03c765f9a4d80a71fe1f3c0d411577dbbddabaff0364c8042755c7c926a7cb84"
+        },
+        "asa.walk.down.0": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "bb20b8647a46cdda8b9460bf513b2046c40e0a3dc09be103e49ad342add45906"
+        },
+        "asa.walk.down.1": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "74b00045d83f5ce394ef89dd9400dfca18bcd84653f44fbca6732235e3373c44"
+        },
+        "asa.walk.down.2": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "b140d5fce1f72cc1f40fc629732dea4b006515adf8f2ee45429bee2cc9dd36e4"
+        },
+        "asa.walk.down.3": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "8c56db9b8310a179c20d7333ebc16b1e5b2f8b38904128bf7d4ba98a467d5a5f"
+        },
+        "asa.walk.left.0": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "6145ec10ab0b521037601a1f7653123ae68dd9c3e06c9b76d2f62137ed37644e"
+        },
+        "asa.walk.left.1": {
+          "visibleColors": 29,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "e5d0eee468d690765ab7a197a45642ca4f97ba943f996db3a0b982cffe1ed2e4"
+        },
+        "asa.walk.left.2": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "a985d3a2268ff4e9c935333d1a6e0f08270ce4eee866a03b262051ffebd8b728"
+        },
+        "asa.walk.left.3": {
+          "visibleColors": 29,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "6aee513edd9af53e1bd020c43f42d2cfca8307187bc808c0a598e7432138fc54"
+        },
+        "asa.walk.up.0": {
+          "visibleColors": 28,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "451670a6974fe402e1a8ddeb730ad60bfd4cf28127f416e02f52f138b9594a1d"
+        },
+        "asa.walk.up.1": {
+          "visibleColors": 29,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "366569ac19dacd5cd6971a491c2a969506aaa9d6c1e7dd6b944a3e8cb86a8c41"
+        },
+        "asa.walk.up.2": {
+          "visibleColors": 29,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "d3acd8da7a32edefb0f099c292ebb3cd9411031cf6dbe5759e8efbe3133f1969"
+        },
+        "asa.walk.up.3": {
+          "visibleColors": 28,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "c6a0cfef2ecdc8ecf61098cd0ac576e164d96629c18006db0c38093fd7b341af"
+        },
+        "asa.walk.right.0": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "3c130c5ea8d48471f582cc302c8d44ec81a35e9413b88c015b9a63011aa6395c"
+        },
+        "asa.walk.right.1": {
+          "visibleColors": 28,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "2c7689ae1eef6d78c0074749e179f5e6a808e882b4fa7c91efd064e1b0e93ca7"
+        },
+        "asa.walk.right.2": {
+          "visibleColors": 31,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "0080ded56753cc11d62fc687e02fb50a8735c54f55a5d3a7f6922c1dba964fbc"
+        },
+        "asa.walk.right.3": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "273cfd1300d749bf82510ee0c0a6a60171a6d81831cf0b1c9516fa01dbefbf28"
+        }
+      }
+    },
+    "chiyo": {
+      "frames": 18,
+      "framePixels": {
+        "chiyo.stand": {
+          "visibleColors": 31,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "d5f7ba17f66568f9fa081273d4e1c66df1013b12e690869ce976293c11486599"
+        },
+        "chiyo.sit": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "71311084dd503fd2f19826c4bf765555f43ff22b3a0fde6d1da042ab9b400f2d"
+        },
+        "chiyo.actions.response.0": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "5a7930fe7b7f917d8f4d6aeb4cf20af09e609f0ddb50ca8c6556379cccd5421b"
+        },
+        "chiyo.actions.response.1": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "1a13dd19f60ab8dce2f9bb45265fcb7d30c1aa318aed3f60b81c4bfb3d2093dd"
+        },
+        "chiyo.actions.response.2": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "4da1629db9545d6ffdc04b579a6a9b0eb7e5678dc772a4fb48d34e37aebea321"
+        },
+        "chiyo.actions.response.3": {
+          "visibleColors": 29,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "2bcf32cb080ec4d73e9918df8a25c5a8b58e9b28782644c1c75e34a8be20f465"
+        },
+        "chiyo.actions.raise-hand.0": {
+          "visibleColors": 31,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "c355c06a8af1e86cfbd1c37d43df81a7687aae4ed63b41d9650cd00f80fff773"
+        },
+        "chiyo.actions.raise-hand.1": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "7197a62bf1ad6406177c77877ae4539fd14629df16b3c03ff3f14a4872ea7922"
+        },
+        "chiyo.actions.raise-hand.2": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "29174db8d670edf66baa5e8fdd4609490a32758d9775ca25a1695bf38319917c"
+        },
+        "chiyo.actions.raise-hand.3": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "e173bf7ba488bd917bba43a091197653535f38926aa590e2bc50ec25f444d72b"
+        },
+        "chiyo.actions.bell-after-return.0": {
+          "visibleColors": 31,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "5a80f8b8f35b6ee163102c7bf56ed7accb425d7f48af8b5faf5928398b421431"
+        },
+        "chiyo.actions.bell-after-return.1": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "5e8e9ef01e6c9bb1dbfda4f528aa1ce764885a44b9e67f9297036b41e911b8cd"
+        },
+        "chiyo.actions.bell-after-return.2": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "9be44fa30401fc905610a0876df274b2b51279cb2d78f7fbbcb9452e4032c345"
+        },
+        "chiyo.actions.bell-after-return.3": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "7c3fe94ca7823490007597f5beeb9a6241daea8730403b5b9670cc546735a949"
+        },
+        "chiyo.actions.bell-after-return.4": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "bf858c91f8cdee2984737024765d97634d1d53253659e7c2edb471e004e6c861"
+        },
+        "chiyo.actions.bell-after-return.5": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "c1f2f9b3ae6079cbceae1bc13191a6393be20c1ceb04bbbf67a73f550064e8a8"
+        },
+        "chiyo.actions.bell-after-return.6": {
+          "visibleColors": 29,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "519f6d75614aa0f7e87b726cb80171b0deac3e8da8b4ea8f5fa5444c01cb9e49"
+        },
+        "chiyo.actions.bell-after-return.7": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "69e5e4ef93b3f64efe0cd3f315b82a30a9eb055b5fef21d108876c35c6a1a9d2"
+        }
+      }
+    },
+    "haru": {
+      "frames": 1,
+      "framePixels": {
+        "haru.stand": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "1b1f0d62e2ca4399a63cb489d0febff87543a59bb7a37aeff2c10653ffdb38b2"
+        }
+      }
+    },
+    "courier": {
+      "frames": 1,
+      "framePixels": {
+        "courier.stand": {
+          "visibleColors": 31,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "8c555e7278dac9e53d85dd4b98b0280e87e947e1dfed971a3dada2447c9c84cd"
+        }
+      }
+    },
+    "fumi": {
+      "frames": 1,
+      "framePixels": {
+        "fumi.stand": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "3245f0f04f88c57b780c75b6d5a2430b1dccd1e39c71960ba020f352685166b0"
+        }
+      }
+    },
+    "yoshi": {
+      "frames": 1,
+      "framePixels": {
+        "yoshi.stand": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "3926bb3af3ec19369971da8df674db2878459df9fa7638f3e1a2fac930bd9504"
+        }
+      }
+    },
+    "nono": {
+      "frames": 1,
+      "framePixels": {
+        "nono.stand": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "1fbf3c913c90039c3c3ce4944272e0361ec77682e5a1a1ab4f0b066627c1c832"
+        }
+      }
+    },
+    "kana": {
+      "frames": 1,
+      "framePixels": {
+        "kana.stand": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "8d0702bdd35f37d9076c1e71b203a4a934c6c5e32c81295a66723efe1cb1c33d"
+        }
+      }
+    },
+    "sei": {
+      "frames": 1,
+      "framePixels": {
+        "sei.stand": {
+          "visibleColors": 29,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "b1c05d9d7bb8a9255e7c2ff7c1b6456116b34f7c57890be67d20db97cc9cdac1"
+        }
+      }
+    },
+    "nao": {
+      "frames": 1,
+      "framePixels": {
+        "nao.stand": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "63c17cca32d7dd04269dabc47acdb801bdb8914cea94080a00652f969c5d6449"
+        }
+      }
+    },
+    "en": {
+      "frames": 1,
+      "framePixels": {
+        "en.stand": {
+          "visibleColors": 31,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "58beab794bf60722ce3ac641560f84b0daead209f850e724eb7c3a2d18e33031"
+        }
+      }
+    },
+    "maki": {
+      "frames": 1,
+      "framePixels": {
+        "maki.stand": {
+          "visibleColors": 31,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "28b572e16248d06660b41c4c2b9b86db7c6eb277bfd5fa96185f87d4ccadbf67"
+        }
+      }
+    },
+    "rii": {
+      "frames": 1,
+      "framePixels": {
+        "rii.stand": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "0301229c56f6c5ba03f17666c1980a9259ce62313db847d896417852475a4693"
+        }
+      }
+    },
+    "towa": {
+      "frames": 1,
+      "framePixels": {
+        "towa.stand": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "5ce3be3c938ac7b6276bae7ae70c42f43470e3247cd78c365948830a1a3f8940"
+        }
+      }
+    },
+    "yui": {
+      "frames": 1,
+      "framePixels": {
+        "yui.stand": {
+          "visibleColors": 28,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "e92f653f1a1f8c077ee7fd617f95bbf886a5bdc9b70824b121d552d715171872"
+        }
+      }
+    },
+    "hoto": {
+      "frames": 1,
+      "framePixels": {
+        "hoto.stand": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "6666f0fc7232e402e86e2760355045d3a949988594377ce4b47e4e53b14d647b"
+        }
+      }
+    },
+    "fuku": {
+      "frames": 1,
+      "framePixels": {
+        "fuku.stand": {
+          "visibleColors": 29,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "99c73e2899e8a693881d4e5fa8f47b3c70d5acb8498f4e6c22f21aff9a6857a9"
+        }
+      }
+    },
+    "michi": {
+      "frames": 1,
+      "framePixels": {
+        "michi.stand": {
+          "visibleColors": 31,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "c3393bdd9f422f9813344f447b7335d3bfa8e3b9b6d1cdfafe53155f346ba415"
+        }
+      }
+    },
+    "mine": {
+      "frames": 1,
+      "framePixels": {
+        "mine.stand": {
+          "visibleColors": 31,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "b32e3d07edde83e284fc70893160b62a093782865c2b3aae1949c06e01283f6f"
+        }
+      }
+    },
+    "eda": {
+      "frames": 5,
+      "framePixels": {
+        "eda.sit": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "c1b9e1f6c6f54762b636f0d20d448c0058c5eb03b1b727c1a67a8dc76d6ca288"
+        },
+        "eda.actions.basket-adjust.0": {
+          "visibleColors": 32,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "11693df991bc530e3088bad0c0ab74e42c8cdae9a61000d4b4b72bc84f8c460e"
+        },
+        "eda.actions.basket-adjust.1": {
+          "visibleColors": 31,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "611e7bee39ff9febc4502e7ae0935dc6a6e7077545822a8b65e56af84061d108"
+        },
+        "eda.actions.basket-adjust.2": {
+          "visibleColors": 31,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "58103047bc639f30dd148813d61f86e2ad5c7a360b6d244100f8481c56c68228"
+        },
+        "eda.actions.basket-adjust.3": {
+          "visibleColors": 32,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "6676e13fb1aac3dd82e5438109ccf1fabab97239f1301032c2195598e1d66c1d"
+        }
+      }
+    },
+    "burt": {
+      "frames": 5,
+      "framePixels": {
+        "burt.sit": {
+          "visibleColors": 31,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "ac857ef56986b21b2d9f78f91a40bf16d61dbd2e46f141399f4cbab5e13e48a4"
+        },
+        "burt.actions.bird-inspect.0": {
+          "visibleColors": 31,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "07780b8163c37feada5f60c0548a9da3c81ce6386413d2ecf797fd0d29e5ea66"
+        },
+        "burt.actions.bird-inspect.1": {
+          "visibleColors": 32,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "1c284f6338317ab591c521baca39f36eb7380a84696538cfe7eb8a6d033c88f8"
+        },
+        "burt.actions.bird-inspect.2": {
+          "visibleColors": 32,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "1205c572c7426e141258fab01a833d27992bb2f01ef4c6e174b309e6b817d027"
+        },
+        "burt.actions.bird-inspect.3": {
+          "visibleColors": 31,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "53ce6d45e881b55f78ccbb457bfa4a455b8a189224a03fa9c5e7e2513c3e0f99"
+        }
+      }
+    },
+    "nell": {
+      "frames": 21,
+      "framePixels": {
+        "nell.step": {
+          "visibleColors": 29,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "b49cc82156c4b60d1eec3c27ba387a1b581013639bdffb35887d4b2cc9120e49"
+        },
+        "nell.walk.down.0": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "3767129eb2c094ec63bd434ac367f56e7c4f87645e0e46740d2d99324091d1a9"
+        },
+        "nell.walk.down.1": {
+          "visibleColors": 29,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "c1beee8153adde3b57962e2a880a89af0ad5445f59f25078d0704c8d722fb24e"
+        },
+        "nell.walk.down.2": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "e7126cb4264595e27f98666102230be62c8f26c468a91c95dfb54097dd975ba5"
+        },
+        "nell.walk.down.3": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "d154c6ca949ce0083963bbbfcd1a1fd2faf7b075b35d243d6640e0e96ca6b81a"
+        },
+        "nell.walk.left.0": {
+          "visibleColors": 31,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "2fa9c3028dbe6aa1a1258950c8361a5d1021b24faef19263b4638f5f518e0e00"
+        },
+        "nell.walk.left.1": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "3736b04c40904ac5cc3183966c1c994b369db9b438a038643d44b93b7d3e1888"
+        },
+        "nell.walk.left.2": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "016eda038c511e2c348617f491d45a33d45c368076a664f129930bba4ae0e722"
+        },
+        "nell.walk.left.3": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "b4f00bb2d9c04766a3fae39f5de4df6d91f8988ea5ce7dab81ccd576deb9cd74"
+        },
+        "nell.walk.up.0": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "0cb0dff4e75bfb52c167269ce2e88eeb479658e16bbbfd11d1987c327ae2cae2"
+        },
+        "nell.walk.up.1": {
+          "visibleColors": 29,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "4357dfd700d9d31b4f7aa26c304e761cf04cd698db1870d6025b3f81be890783"
+        },
+        "nell.walk.up.2": {
+          "visibleColors": 31,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "f7ab083a6c21e060264385503f50045b6efcb0331952dbe65908887d7af1e734"
+        },
+        "nell.walk.up.3": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "46cec2e1a171349f2f727bef673b2bee9f78adb8bf218f715355c2fecac5734c"
+        },
+        "nell.walk.right.0": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "b001106a2ea74d7909449bea905cfbe31534aec24fc71d58d398de94ed56392c"
+        },
+        "nell.walk.right.1": {
+          "visibleColors": 29,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "4bf43fa9e4d619691c7a01b28a7e3b38d29ce7bf2c8d601922703a3c1a42f005"
+        },
+        "nell.walk.right.2": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "4319395b31cfd2b185b3b59bcdc5e04813eafbb558640ac232e46ffbf881ed73"
+        },
+        "nell.walk.right.3": {
+          "visibleColors": 29,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "10c50ecc937a9e071990b10677410e29a3f9d0c6016d560943df4ac1757a666a"
+        },
+        "nell.actions.response.0": {
+          "visibleColors": 31,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "05d20c20a70b26204dc636ade8f8001b52913edbf33085a1dd1d55c9f693d9b8"
+        },
+        "nell.actions.response.1": {
+          "visibleColors": 31,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "f1c8260034ca16384765ca4056f8882b9717fae369bbdfa0950d28fa0fa746d9"
+        },
+        "nell.actions.response.2": {
+          "visibleColors": 31,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "fbec21261b22d20e9199b4f071611f7143270a23f61ee51c5c4f73fc6f9c653a"
+        },
+        "nell.actions.response.3": {
+          "visibleColors": 31,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "5691356c5ce97b52af3ac91db2ba6486e1d5e817acdd78d230f2bc9ed8171cd5"
+        }
+      }
+    },
+    "colin": {
+      "frames": 21,
+      "framePixels": {
+        "colin.step": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "3cf58eb247dff1bfdaeb388b287208b6f8b0e9ef8fdfd07e1edd40b9334a25ef"
+        },
+        "colin.walk.down.0": {
+          "visibleColors": 31,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "f66b136647b907aab98f9f5f9dbd3c58c4b8296a56df3820ec7150783088d5ec"
+        },
+        "colin.walk.down.1": {
+          "visibleColors": 29,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "a626fb69c3e526d11362787234be81f2bdd5cb7bfb57a23cf734435db398aaca"
+        },
+        "colin.walk.down.2": {
+          "visibleColors": 31,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "eb3af84f3a7fa4604cbb3a81296211dfc087845cd35df0dfaf12b61323e4a7e5"
+        },
+        "colin.walk.down.3": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "cd03dc0e2c9630b1cb80726cc8af77ec52aee1eb006f6edbfc094b5f091a7476"
+        },
+        "colin.walk.left.0": {
+          "visibleColors": 31,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "624b282573672194deb3cc5b5948d3a1beab2e27ca3c3d8ed1e7cd23a41b97f5"
+        },
+        "colin.walk.left.1": {
+          "visibleColors": 29,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "b28777953426a94a391f53cc14af7fbeba76ef2067bcfd0513ad6fcd5ca90d88"
+        },
+        "colin.walk.left.2": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "69c7d0b07d4651207730f5836c90ef0698ced6bdcf3f88446dff250ead9698bd"
+        },
+        "colin.walk.left.3": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "2ec6e51d537561695f166df77a4838e07cb1f2e29ae5d1a4352d01a2ceb43e9f"
+        },
+        "colin.walk.up.0": {
+          "visibleColors": 27,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "bad3cd81ae200718935d091b6d879414f201077e9df5f4beb9e1f4711e9abf3d"
+        },
+        "colin.walk.up.1": {
+          "visibleColors": 31,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "442e5fcff88e055cb8f83a0a76424d77aeebbfecd1e9060b8d3e3df8070b9e53"
+        },
+        "colin.walk.up.2": {
+          "visibleColors": 31,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "e721bb9f9a24ff3ce76330966d37a56bc0e209c4f5f39ed2e27d72d20f9fcf6b"
+        },
+        "colin.walk.up.3": {
+          "visibleColors": 31,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "1ea6e695b37d35613255267d46d2921b778fc24a059c0cb4cf60cce13105c377"
+        },
+        "colin.walk.right.0": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "faeb34f5f1c5db54801a2f37f4d2ee12f5fa1d0bf52329541bb6d91845f7ab58"
+        },
+        "colin.walk.right.1": {
+          "visibleColors": 31,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "24e5f27d3ce62579db326e0dad2f16c16f97a4b2adc12afc4daa5bc0d86a6c70"
+        },
+        "colin.walk.right.2": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "f5450e2a9fb9b24da245ef86c00ad3258417adaaf16f950946323d239b9cdb93"
+        },
+        "colin.walk.right.3": {
+          "visibleColors": 32,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "c8e3db7c3ee927bf1fb24c6f57c4d3c0c8261541a2f0d120c3020f948b27e757"
+        },
+        "colin.actions.response.0": {
+          "visibleColors": 32,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "94a197c6b204bae8f47d9ab764a30eaf1eb10dd41e1c416e034193476e2ad5c1"
+        },
+        "colin.actions.response.1": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "b3752ee76e83e6f8757bc63a032db084aac62998663cc45bc7b9912838ea7c8d"
+        },
+        "colin.actions.response.2": {
+          "visibleColors": 32,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "d227d4319b5b1ba6a42b0039ee16cf0efc708edbe2fbf2dcb3151193679b51fe"
+        },
+        "colin.actions.response.3": {
+          "visibleColors": 32,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "72dcb42a84227a8a37f9e6da1fbbacbb52c0f8cde2d95010400d064534a79b41"
+        }
+      }
+    },
+    "may": {
+      "frames": 21,
+      "framePixels": {
+        "may.step": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "d87af8c51877bd94d819503b7f94cc1c5b44c35000501d55df1f0c25036e7445"
+        },
+        "may.walk.down.0": {
+          "visibleColors": 31,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "75bb8bda6167fcfd961c7a07b94d75a014e64813e6f8af9d24d0cfd8808d10c0"
+        },
+        "may.walk.down.1": {
+          "visibleColors": 32,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "48ccc1f0eba31d8f57ac85d642882abd69bea207200f43981723dd81ac81abf3"
+        },
+        "may.walk.down.2": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "191b6ef7b5fe492d5d2e6e90cb5c7ad5aabe290ea6083de87b872fe08a09e527"
+        },
+        "may.walk.down.3": {
+          "visibleColors": 31,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "35df8ebad60d11b4f07c3509329fc1114bab3e5b032b20073f35b16ebd80a883"
+        },
+        "may.walk.left.0": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "02e5b102d857788c37e0440605e6ee38a5782fc6b2255c16adf34ee154fa626a"
+        },
+        "may.walk.left.1": {
+          "visibleColors": 31,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "572ede73da0a306b70bfc0d79ff698ea2b5a06184a19943c73e0d172d3941f6a"
+        },
+        "may.walk.left.2": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "5f1329830c5ccafd2602eb584b1ed0f89f2a601168464aed55e6f1c5a62554f9"
+        },
+        "may.walk.left.3": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "0b9fb0e5ab72277faf1ee6cde84189111912fd0f5bfc5439698f1b039f049fd7"
+        },
+        "may.walk.up.0": {
+          "visibleColors": 29,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "9c9ff484d9cd5cc498f201e50d3a830085698003420c3e4831ac1c8d647602cc"
+        },
+        "may.walk.up.1": {
+          "visibleColors": 29,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "47d08e3855be3ab05709704cec87f94f8269b49f1dcdba89cfba5d9c5e44174e"
+        },
+        "may.walk.up.2": {
+          "visibleColors": 29,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "a1b7f8e634448313a16881b5959a61d4eaed33d6fa64cd5b1cf465965042689d"
+        },
+        "may.walk.up.3": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "7255782557ead4f900392b45a36d62b716fc637e9fa104e58258d65928a2e823"
+        },
+        "may.walk.right.0": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "c20cd84265a01bdd63a419e1ce67a66665970910bd39b0743199430334bebd0c"
+        },
+        "may.walk.right.1": {
+          "visibleColors": 30,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "6f17c2d6e08320aae9f86bfc5916d9dcad23e3ab4cfb8eefbc581ed70b17e2d6"
+        },
+        "may.walk.right.2": {
+          "visibleColors": 31,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "5d038e108ef2e2e864307c686370d3161b225de523a32b6e2a5995bf8da9cdbe"
+        },
+        "may.walk.right.3": {
+          "visibleColors": 29,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "3e05125770e7e88495b1adc44c5ead88d4cf02504587b78e04e3abde31ffc05f"
+        },
+        "may.actions.response.0": {
+          "visibleColors": 32,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "2d8be457e7e16f99a522cbc3b470f7d37c3438934e30268ef128ba9153caaf2c"
+        },
+        "may.actions.response.1": {
+          "visibleColors": 31,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "1179cbfd425e6fad9089c4b72cb506d5aa6f9f1931da0514b4664dad95f2bdd0"
+        },
+        "may.actions.response.2": {
+          "visibleColors": 32,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "c8c4d5266eef51feebff864c23314003ea5375cfca66e8ac69dad45fd67c69e7"
+        },
+        "may.actions.response.3": {
+          "visibleColors": 32,
+          "alphaValues": [
+            0,
+            255
+          ],
+          "sha256": "0bbd40e5b8fadbd211df860d21181c4428aded46af4d9de73916d90151d1302b"
+        }
+      }
+    }
+  },
+  "issues": [],
+  "review": {
+    "talkDistance": {
+      "nearby": 125,
+      "interact": 130,
+      "door": 112
+    },
+    "collisionEllipse": [
+      34,
+      20
+    ],
+    "positionSnap": "draw coordinates only",
+    "saveAndRoute": "story-state unchanged",
+    "dialoguePortraits": "public/village-app.js facePortrait still uses NPC_ATLAS",
+    "testCommand": "node --test tests/field-cast.test.js",
+    "testCount": 16,
+    "testPassed": 16,
+    "visualLimit": "Static/pixel checks do not replace rendered scene or physical device review."
+  }
+}

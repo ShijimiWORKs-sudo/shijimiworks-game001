@@ -1,0 +1,3841 @@
+{
+  "version": 1,
+  "unit": "logical pixel",
+  "worldUnitsPerPixel": 5,
+  "cell": [
+    48,
+    56
+  ],
+  "ground": [
+    24,
+    52
+  ],
+  "sources": {
+    "art/anchor.png": "522cb5d5b52f155e23d714c18f18cfba9d723160a37c0852bb82204f55ec2dab",
+    "art/chapter-01.png": "f6c3e7376087124be88fd1e458c367fcfb6dbdd67eb09596cb285ea2b21acbf2",
+    "art/chapter-02.png": "ad7766d3ac2703a38795e8f5d0de394d27db868b284ea31756dfd93753375adf",
+    "art/chapter-03.png": "fc4e0d168e6cc706d870716692844b935fd0979e07df2e1c450f5ab93054c010",
+    "art/chapter-04.png": "ba9a99afe81492c4f5eb941c7fb0e546fcd55748f5aee05e53e0946d23844c5c",
+    "art/chapter-05.png": "63bb58ffacc7b5a8e439c2f443974ed3d490acc4cdfc23795a85fb62b9e04741",
+    "art/chapter-06.png": "e6ef836d3c2ffbb0f4f0bff4f31a665fbec5adeb6c11e555787a1834aea5fb3d",
+    "art/ambient.png": "b0858711fc0c7c224a6a0344aa9a4a6ae26d08abccb8f1955239c0b03ac77b3b"
+  },
+  "actors": {
+    "kiri": {
+      "id": "kiri",
+      "name": "キリ",
+      "file": "/assets/field-cast/kiri.png",
+      "logicalSize": [
+        24,
+        42
+      ],
+      "base": {
+        "stand": {
+          "key": "kiri.stand",
+          "source": "field-cast/art/anchor.png",
+          "sourceRect": [
+            345,
+            12,
+            407,
+            699
+          ],
+          "sourceGroundAnchor": [
+            0.511,
+            0.996
+          ],
+          "logicalSize": [
+            24,
+            42
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 48,
+          "h": 56,
+          "px": 24,
+          "py": 52
+        }
+      },
+      "stepSeconds": 0.14,
+      "walk": {
+        "down": [
+          {
+            "key": "kiri.walk.down.0",
+            "source": "production/field-cast/kiri-walk.png",
+            "sourceRect": [
+              100,
+              18,
+              167,
+              272
+            ],
+            "logicalSize": [
+              26,
+              43
+            ],
+            "pose": "stop",
+            "direction": "down",
+            "requires": [],
+            "x": 48,
+            "y": 0,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "kiri.walk.down.1",
+            "source": "production/field-cast/kiri-walk.png",
+            "sourceRect": [
+              396,
+              18,
+              174,
+              272
+            ],
+            "logicalSize": [
+              27,
+              43
+            ],
+            "pose": "left-contact",
+            "direction": "down",
+            "requires": [],
+            "x": 96,
+            "y": 0,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "kiri.walk.down.2",
+            "source": "production/field-cast/kiri-walk.png",
+            "sourceRect": [
+              690,
+              18,
+              171,
+              272
+            ],
+            "logicalSize": [
+              27,
+              43
+            ],
+            "pose": "passing",
+            "direction": "down",
+            "requires": [],
+            "x": 144,
+            "y": 0,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "kiri.walk.down.3",
+            "source": "production/field-cast/kiri-walk.png",
+            "sourceRect": [
+              989,
+              18,
+              166,
+              272
+            ],
+            "logicalSize": [
+              26,
+              43
+            ],
+            "pose": "right-contact",
+            "direction": "down",
+            "requires": [],
+            "x": 0,
+            "y": 56,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          }
+        ],
+        "left": [
+          {
+            "key": "kiri.walk.left.0",
+            "source": "production/field-cast/kiri-walk.png",
+            "sourceRect": [
+              123,
+              327,
+              130,
+              267
+            ],
+            "logicalSize": [
+              20,
+              42
+            ],
+            "pose": "stop",
+            "direction": "left",
+            "requires": [],
+            "x": 48,
+            "y": 56,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "kiri.walk.left.1",
+            "source": "production/field-cast/kiri-walk.png",
+            "sourceRect": [
+              413,
+              332,
+              136,
+              262
+            ],
+            "logicalSize": [
+              21,
+              41
+            ],
+            "pose": "left-contact",
+            "direction": "left",
+            "requires": [],
+            "x": 96,
+            "y": 56,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "kiri.walk.left.2",
+            "source": "production/field-cast/kiri-walk.png",
+            "sourceRect": [
+              718,
+              330,
+              131,
+              264
+            ],
+            "logicalSize": [
+              20,
+              41
+            ],
+            "pose": "passing",
+            "direction": "left",
+            "requires": [],
+            "x": 144,
+            "y": 56,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "kiri.walk.left.3",
+            "source": "production/field-cast/kiri-walk.png",
+            "sourceRect": [
+              1015,
+              330,
+              132,
+              264
+            ],
+            "logicalSize": [
+              21,
+              41
+            ],
+            "pose": "right-contact",
+            "direction": "left",
+            "requires": [],
+            "x": 0,
+            "y": 112,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          }
+        ],
+        "up": [
+          {
+            "key": "kiri.walk.up.0",
+            "source": "production/field-cast/kiri-walk.png",
+            "sourceRect": [
+              104,
+              639,
+              161,
+              267
+            ],
+            "logicalSize": [
+              25,
+              42
+            ],
+            "pose": "stop",
+            "direction": "up",
+            "requires": [],
+            "x": 48,
+            "y": 112,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "kiri.walk.up.1",
+            "source": "production/field-cast/kiri-walk.png",
+            "sourceRect": [
+              402,
+              639,
+              162,
+              267
+            ],
+            "logicalSize": [
+              25,
+              42
+            ],
+            "pose": "left-contact",
+            "direction": "up",
+            "requires": [],
+            "x": 96,
+            "y": 112,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "kiri.walk.up.2",
+            "source": "production/field-cast/kiri-walk.png",
+            "sourceRect": [
+              702,
+              643,
+              168,
+              258
+            ],
+            "logicalSize": [
+              26,
+              40
+            ],
+            "pose": "passing",
+            "direction": "up",
+            "requires": [],
+            "x": 144,
+            "y": 112,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "kiri.walk.up.3",
+            "source": "production/field-cast/kiri-walk.png",
+            "sourceRect": [
+              1005,
+              639,
+              160,
+              262
+            ],
+            "logicalSize": [
+              25,
+              41
+            ],
+            "pose": "right-contact",
+            "direction": "up",
+            "requires": [],
+            "x": 0,
+            "y": 168,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          }
+        ],
+        "right": [
+          {
+            "key": "kiri.walk.right.0",
+            "source": "production/field-cast/kiri-walk.png",
+            "sourceRect": [
+              105,
+              952,
+              152,
+              270
+            ],
+            "logicalSize": [
+              24,
+              42
+            ],
+            "pose": "stop",
+            "direction": "right",
+            "requires": [],
+            "x": 48,
+            "y": 168,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "kiri.walk.right.1",
+            "source": "production/field-cast/kiri-walk.png",
+            "sourceRect": [
+              402,
+              952,
+              160,
+              267
+            ],
+            "logicalSize": [
+              25,
+              42
+            ],
+            "pose": "left-contact",
+            "direction": "right",
+            "requires": [],
+            "x": 96,
+            "y": 168,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "kiri.walk.right.2",
+            "source": "production/field-cast/kiri-walk.png",
+            "sourceRect": [
+              704,
+              952,
+              154,
+              267
+            ],
+            "logicalSize": [
+              24,
+              42
+            ],
+            "pose": "passing",
+            "direction": "right",
+            "requires": [],
+            "x": 144,
+            "y": 168,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "kiri.walk.right.3",
+            "source": "production/field-cast/kiri-walk.png",
+            "sourceRect": [
+              1008,
+              952,
+              155,
+              268
+            ],
+            "logicalSize": [
+              24,
+              42
+            ],
+            "pose": "right-contact",
+            "direction": "right",
+            "requires": [],
+            "x": 0,
+            "y": 224,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          }
+        ]
+      },
+      "sha256": "d0c64de37628ebc1db99b83f4a56b52b8d19f3a802b08da65c6f2a58f667ce6d",
+      "imageSize": [
+        192,
+        280
+      ],
+      "frameCount": 17
+    },
+    "asa": {
+      "id": "asa",
+      "name": "アサ",
+      "file": "/assets/field-cast/asa.png",
+      "logicalSize": [
+        24,
+        42
+      ],
+      "base": {
+        "stand": {
+          "key": "asa.stand",
+          "source": "field-cast/art/anchor.png",
+          "sourceRect": [
+            886,
+            12,
+            394,
+            699
+          ],
+          "sourceGroundAnchor": [
+            0.51,
+            0.996
+          ],
+          "logicalSize": [
+            24,
+            42
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 48,
+          "h": 56,
+          "px": 24,
+          "py": 52
+        }
+      },
+      "stepSeconds": 0.14,
+      "walk": {
+        "down": [
+          {
+            "key": "asa.walk.down.0",
+            "source": "production/field-cast/asa-walk.png",
+            "sourceRect": [
+              98,
+              13,
+              161,
+              285
+            ],
+            "logicalSize": [
+              24,
+              42
+            ],
+            "pose": "stop",
+            "direction": "down",
+            "requires": [],
+            "x": 48,
+            "y": 0,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "asa.walk.down.1",
+            "source": "production/field-cast/asa-walk.png",
+            "sourceRect": [
+              388,
+              12,
+              165,
+              286
+            ],
+            "logicalSize": [
+              24,
+              42
+            ],
+            "pose": "left-contact",
+            "direction": "down",
+            "requires": [],
+            "x": 96,
+            "y": 0,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "asa.walk.down.2",
+            "source": "production/field-cast/asa-walk.png",
+            "sourceRect": [
+              696,
+              12,
+              177,
+              280
+            ],
+            "logicalSize": [
+              26,
+              41
+            ],
+            "pose": "passing",
+            "direction": "down",
+            "requires": [],
+            "x": 144,
+            "y": 0,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "asa.walk.down.3",
+            "source": "production/field-cast/asa-walk.png",
+            "sourceRect": [
+              1007,
+              13,
+              166,
+              285
+            ],
+            "logicalSize": [
+              24,
+              42
+            ],
+            "pose": "right-contact",
+            "direction": "down",
+            "requires": [],
+            "x": 0,
+            "y": 56,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          }
+        ],
+        "left": [
+          {
+            "key": "asa.walk.left.0",
+            "source": "production/field-cast/asa-walk.png",
+            "sourceRect": [
+              104,
+              326,
+              126,
+              285
+            ],
+            "logicalSize": [
+              19,
+              42
+            ],
+            "pose": "stop",
+            "direction": "left",
+            "requires": [],
+            "x": 48,
+            "y": 56,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "asa.walk.left.1",
+            "source": "production/field-cast/asa-walk.png",
+            "sourceRect": [
+              384,
+              326,
+              156,
+              285
+            ],
+            "logicalSize": [
+              23,
+              42
+            ],
+            "pose": "left-contact",
+            "direction": "left",
+            "requires": [],
+            "x": 96,
+            "y": 56,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "asa.walk.left.2",
+            "source": "production/field-cast/asa-walk.png",
+            "sourceRect": [
+              709,
+              326,
+              156,
+              285
+            ],
+            "logicalSize": [
+              23,
+              42
+            ],
+            "pose": "passing",
+            "direction": "left",
+            "requires": [],
+            "x": 144,
+            "y": 56,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "asa.walk.left.3",
+            "source": "production/field-cast/asa-walk.png",
+            "sourceRect": [
+              1004,
+              326,
+              159,
+              285
+            ],
+            "logicalSize": [
+              23,
+              42
+            ],
+            "pose": "right-contact",
+            "direction": "left",
+            "requires": [],
+            "x": 0,
+            "y": 112,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          }
+        ],
+        "up": [
+          {
+            "key": "asa.walk.up.0",
+            "source": "production/field-cast/asa-walk.png",
+            "sourceRect": [
+              95,
+              640,
+              146,
+              285
+            ],
+            "logicalSize": [
+              22,
+              42
+            ],
+            "pose": "stop",
+            "direction": "up",
+            "requires": [],
+            "x": 48,
+            "y": 112,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "asa.walk.up.1",
+            "source": "production/field-cast/asa-walk.png",
+            "sourceRect": [
+              388,
+              639,
+              158,
+              286
+            ],
+            "logicalSize": [
+              23,
+              42
+            ],
+            "pose": "left-contact",
+            "direction": "up",
+            "requires": [],
+            "x": 96,
+            "y": 112,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "asa.walk.up.2",
+            "source": "production/field-cast/asa-walk.png",
+            "sourceRect": [
+              700,
+              639,
+              169,
+              282
+            ],
+            "logicalSize": [
+              25,
+              42
+            ],
+            "pose": "passing",
+            "direction": "up",
+            "requires": [],
+            "x": 144,
+            "y": 112,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "asa.walk.up.3",
+            "source": "production/field-cast/asa-walk.png",
+            "sourceRect": [
+              1017,
+              640,
+              155,
+              284
+            ],
+            "logicalSize": [
+              23,
+              42
+            ],
+            "pose": "right-contact",
+            "direction": "up",
+            "requires": [],
+            "x": 0,
+            "y": 168,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          }
+        ],
+        "right": [
+          {
+            "key": "asa.walk.right.0",
+            "source": "production/field-cast/asa-walk.png",
+            "sourceRect": [
+              108,
+              953,
+              129,
+              284
+            ],
+            "logicalSize": [
+              19,
+              42
+            ],
+            "pose": "stop",
+            "direction": "right",
+            "requires": [],
+            "x": 48,
+            "y": 168,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "asa.walk.right.1",
+            "source": "production/field-cast/asa-walk.png",
+            "sourceRect": [
+              395,
+              953,
+              162,
+              284
+            ],
+            "logicalSize": [
+              24,
+              42
+            ],
+            "pose": "left-contact",
+            "direction": "right",
+            "requires": [],
+            "x": 96,
+            "y": 168,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "asa.walk.right.2",
+            "source": "production/field-cast/asa-walk.png",
+            "sourceRect": [
+              701,
+              952,
+              163,
+              285
+            ],
+            "logicalSize": [
+              24,
+              42
+            ],
+            "pose": "passing",
+            "direction": "right",
+            "requires": [],
+            "x": 144,
+            "y": 168,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "asa.walk.right.3",
+            "source": "production/field-cast/asa-walk.png",
+            "sourceRect": [
+              1025,
+              952,
+              153,
+              285
+            ],
+            "logicalSize": [
+              23,
+              42
+            ],
+            "pose": "right-contact",
+            "direction": "right",
+            "requires": [],
+            "x": 0,
+            "y": 224,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          }
+        ]
+      },
+      "sha256": "5c0e1a75719fc30858c068a778230739139b056060cbd32dc3a1f101cd7d5ee8",
+      "imageSize": [
+        192,
+        280
+      ],
+      "frameCount": 17
+    },
+    "chiyo": {
+      "id": "chiyo",
+      "name": "チヨ",
+      "file": "/assets/field-cast/chiyo.png",
+      "logicalSize": [
+        19,
+        38
+      ],
+      "base": {
+        "stand": {
+          "key": "chiyo.stand",
+          "source": "field-cast/art/anchor.png",
+          "sourceRect": [
+            1445,
+            71,
+            318,
+            640
+          ],
+          "sourceGroundAnchor": [
+            0.494,
+            0.995
+          ],
+          "logicalSize": [
+            19,
+            38
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 48,
+          "h": 56,
+          "px": 24,
+          "py": 52
+        },
+        "sit": {
+          "key": "chiyo.sit",
+          "source": "field-cast/art/chapter-01.png",
+          "sourceRect": [
+            456,
+            187,
+            291,
+            527
+          ],
+          "sourceGroundAnchor": [
+            0.662,
+            0.994
+          ],
+          "logicalSize": [
+            17,
+            32
+          ],
+          "x": 48,
+          "y": 0,
+          "w": 48,
+          "h": 56,
+          "px": 24,
+          "py": 52
+        }
+      },
+      "actions": {
+        "response": [
+          {
+            "key": "chiyo.actions.response.0",
+            "source": "production/field-cast/chiyo-actions.png",
+            "sourceRect": [
+              110,
+              23,
+              157,
+              283
+            ],
+            "logicalSize": [
+              18,
+              32
+            ],
+            "pose": "response",
+            "direction": "down",
+            "requires": [],
+            "x": 96,
+            "y": 0,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "chiyo.actions.response.1",
+            "source": "production/field-cast/chiyo-actions.png",
+            "sourceRect": [
+              104,
+              334,
+              159,
+              282
+            ],
+            "logicalSize": [
+              18,
+              32
+            ],
+            "pose": "response",
+            "direction": "left",
+            "requires": [],
+            "x": 144,
+            "y": 0,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "chiyo.actions.response.2",
+            "source": "production/field-cast/chiyo-actions.png",
+            "sourceRect": [
+              107,
+              643,
+              156,
+              282
+            ],
+            "logicalSize": [
+              18,
+              32
+            ],
+            "pose": "response",
+            "direction": "up",
+            "requires": [],
+            "x": 0,
+            "y": 56,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "chiyo.actions.response.3",
+            "source": "production/field-cast/chiyo-actions.png",
+            "sourceRect": [
+              98,
+              952,
+              165,
+              284
+            ],
+            "logicalSize": [
+              19,
+              32
+            ],
+            "pose": "response",
+            "direction": "right",
+            "requires": [],
+            "x": 48,
+            "y": 56,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          }
+        ],
+        "raise-hand": [
+          {
+            "key": "chiyo.actions.raise-hand.0",
+            "source": "production/field-cast/chiyo-actions.png",
+            "sourceRect": [
+              405,
+              23,
+              159,
+              283
+            ],
+            "logicalSize": [
+              18,
+              32
+            ],
+            "pose": "raise-hand",
+            "direction": "down",
+            "requires": [],
+            "x": 96,
+            "y": 56,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "chiyo.actions.raise-hand.1",
+            "source": "production/field-cast/chiyo-actions.png",
+            "sourceRect": [
+              394,
+              334,
+              170,
+              282
+            ],
+            "logicalSize": [
+              19,
+              32
+            ],
+            "pose": "raise-hand",
+            "direction": "left",
+            "requires": [],
+            "x": 144,
+            "y": 56,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "chiyo.actions.raise-hand.2",
+            "source": "production/field-cast/chiyo-actions.png",
+            "sourceRect": [
+              404,
+              643,
+              163,
+              282
+            ],
+            "logicalSize": [
+              18,
+              32
+            ],
+            "pose": "raise-hand",
+            "direction": "up",
+            "requires": [],
+            "x": 0,
+            "y": 112,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "chiyo.actions.raise-hand.3",
+            "source": "production/field-cast/chiyo-actions.png",
+            "sourceRect": [
+              397,
+              953,
+              163,
+              283
+            ],
+            "logicalSize": [
+              18,
+              32
+            ],
+            "pose": "raise-hand",
+            "direction": "right",
+            "requires": [],
+            "x": 48,
+            "y": 112,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          }
+        ],
+        "bell-after-return": [
+          {
+            "key": "chiyo.actions.bell-after-return.0",
+            "source": "production/field-cast/chiyo-actions.png",
+            "sourceRect": [
+              662,
+              23,
+              200,
+              283
+            ],
+            "logicalSize": [
+              23,
+              32
+            ],
+            "pose": "bell-outward",
+            "direction": "down",
+            "requires": [
+              "bell"
+            ],
+            "x": 96,
+            "y": 112,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "chiyo.actions.bell-after-return.1",
+            "source": "production/field-cast/chiyo-actions.png",
+            "sourceRect": [
+              1003,
+              23,
+              156,
+              283
+            ],
+            "logicalSize": [
+              18,
+              32
+            ],
+            "pose": "bell-inward",
+            "direction": "down",
+            "requires": [
+              "bell"
+            ],
+            "x": 144,
+            "y": 112,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "chiyo.actions.bell-after-return.2",
+            "source": "production/field-cast/chiyo-actions.png",
+            "sourceRect": [
+              645,
+              334,
+              215,
+              282
+            ],
+            "logicalSize": [
+              24,
+              32
+            ],
+            "pose": "bell-outward",
+            "direction": "left",
+            "requires": [
+              "bell"
+            ],
+            "x": 0,
+            "y": 168,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "chiyo.actions.bell-after-return.3",
+            "source": "production/field-cast/chiyo-actions.png",
+            "sourceRect": [
+              996,
+              334,
+              160,
+              282
+            ],
+            "logicalSize": [
+              18,
+              32
+            ],
+            "pose": "bell-inward",
+            "direction": "left",
+            "requires": [
+              "bell"
+            ],
+            "x": 48,
+            "y": 168,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "chiyo.actions.bell-after-return.4",
+            "source": "production/field-cast/chiyo-actions.png",
+            "sourceRect": [
+              700,
+              643,
+              203,
+              282
+            ],
+            "logicalSize": [
+              23,
+              32
+            ],
+            "pose": "bell-outward",
+            "direction": "up",
+            "requires": [
+              "bell"
+            ],
+            "x": 96,
+            "y": 168,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "chiyo.actions.bell-after-return.5",
+            "source": "production/field-cast/chiyo-actions.png",
+            "sourceRect": [
+              998,
+              643,
+              160,
+              282
+            ],
+            "logicalSize": [
+              18,
+              32
+            ],
+            "pose": "bell-inward",
+            "direction": "up",
+            "requires": [
+              "bell"
+            ],
+            "x": 144,
+            "y": 168,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "chiyo.actions.bell-after-return.6",
+            "source": "production/field-cast/chiyo-actions.png",
+            "sourceRect": [
+              696,
+              952,
+              201,
+              284
+            ],
+            "logicalSize": [
+              23,
+              32
+            ],
+            "pose": "bell-outward",
+            "direction": "right",
+            "requires": [
+              "bell"
+            ],
+            "x": 0,
+            "y": 224,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "chiyo.actions.bell-after-return.7",
+            "source": "production/field-cast/chiyo-actions.png",
+            "sourceRect": [
+              993,
+              953,
+              165,
+              283
+            ],
+            "logicalSize": [
+              19,
+              32
+            ],
+            "pose": "bell-inward",
+            "direction": "right",
+            "requires": [
+              "bell"
+            ],
+            "x": 48,
+            "y": 224,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          }
+        ]
+      },
+      "sha256": "bed38fc7730ba9b22b965e87d2a10d6c5db0c4c2ce5c94fbe5f78a70589a40ce",
+      "imageSize": [
+        192,
+        280
+      ],
+      "frameCount": 18
+    },
+    "haru": {
+      "id": "haru",
+      "name": "ハル",
+      "file": "/assets/field-cast/haru.png",
+      "logicalSize": [
+        16,
+        42
+      ],
+      "base": {
+        "stand": {
+          "key": "haru.stand",
+          "source": "field-cast/art/chapter-01.png",
+          "sourceRect": [
+            926,
+            14,
+            259,
+            700
+          ],
+          "sourceGroundAnchor": [
+            0.566,
+            0.996
+          ],
+          "logicalSize": [
+            16,
+            42
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 48,
+          "h": 56,
+          "px": 24,
+          "py": 52
+        }
+      },
+      "sha256": "e5c0f9ea381264db5dc84e2d9d9ccf9d97911d991d199c913bfe8d222fc4b406",
+      "imageSize": [
+        48,
+        56
+      ],
+      "frameCount": 1
+    },
+    "courier": {
+      "id": "courier",
+      "name": "配達員",
+      "file": "/assets/field-cast/courier.png",
+      "logicalSize": [
+        19,
+        42
+      ],
+      "base": {
+        "stand": {
+          "key": "courier.stand",
+          "source": "field-cast/art/chapter-01.png",
+          "sourceRect": [
+            1361,
+            14,
+            309,
+            700
+          ],
+          "sourceGroundAnchor": [
+            0.51,
+            0.996
+          ],
+          "logicalSize": [
+            19,
+            42
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 48,
+          "h": 56,
+          "px": 24,
+          "py": 52
+        }
+      },
+      "sha256": "fac71058c7dc38d136368f74b57b839121f7bc3856eaaff836247aff72f51678",
+      "imageSize": [
+        48,
+        56
+      ],
+      "frameCount": 1
+    },
+    "fumi": {
+      "id": "fumi",
+      "name": "フミ",
+      "file": "/assets/field-cast/fumi.png",
+      "logicalSize": [
+        22,
+        42
+      ],
+      "base": {
+        "stand": {
+          "key": "fumi.stand",
+          "source": "field-cast/art/chapter-02.png",
+          "sourceRect": [
+            368,
+            36,
+            353,
+            677
+          ],
+          "sourceGroundAnchor": [
+            0.548,
+            0.996
+          ],
+          "logicalSize": [
+            22,
+            42
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 48,
+          "h": 56,
+          "px": 24,
+          "py": 52
+        }
+      },
+      "sha256": "a79a31ce10363e9695a2f390f3c74ea3eb4dbd191972949727ce418f43f68d87",
+      "imageSize": [
+        48,
+        56
+      ],
+      "frameCount": 1
+    },
+    "yoshi": {
+      "id": "yoshi",
+      "name": "ヨシ",
+      "file": "/assets/field-cast/yoshi.png",
+      "logicalSize": [
+        15,
+        40
+      ],
+      "base": {
+        "stand": {
+          "key": "yoshi.stand",
+          "source": "field-cast/art/chapter-02.png",
+          "sourceRect": [
+            951,
+            66,
+            242,
+            647
+          ],
+          "sourceGroundAnchor": [
+            0.57,
+            0.995
+          ],
+          "logicalSize": [
+            15,
+            40
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 48,
+          "h": 56,
+          "px": 24,
+          "py": 52
+        }
+      },
+      "sha256": "ab62bb3229f76dad8bffaa5dc552e8eb95cdcfc1c34d76e3041677725dcc44b4",
+      "imageSize": [
+        48,
+        56
+      ],
+      "frameCount": 1
+    },
+    "nono": {
+      "id": "nono",
+      "name": "ノノ",
+      "file": "/assets/field-cast/nono.png",
+      "logicalSize": [
+        22,
+        39
+      ],
+      "base": {
+        "stand": {
+          "key": "nono.stand",
+          "source": "field-cast/art/chapter-02.png",
+          "sourceRect": [
+            1443,
+            80,
+            352,
+            633
+          ],
+          "sourceGroundAnchor": [
+            0.51,
+            0.995
+          ],
+          "logicalSize": [
+            22,
+            39
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 48,
+          "h": 56,
+          "px": 24,
+          "py": 52
+        }
+      },
+      "sha256": "13caeec334f1f2a485bfe069c3140fdab2c11c6ea54bf704b60312ede8df11f0",
+      "imageSize": [
+        48,
+        56
+      ],
+      "frameCount": 1
+    },
+    "kana": {
+      "id": "kana",
+      "name": "カナ",
+      "file": "/assets/field-cast/kana.png",
+      "logicalSize": [
+        20,
+        42
+      ],
+      "base": {
+        "stand": {
+          "key": "kana.stand",
+          "source": "field-cast/art/chapter-03.png",
+          "sourceRect": [
+            344,
+            15,
+            332,
+            700
+          ],
+          "sourceGroundAnchor": [
+            0.527,
+            0.996
+          ],
+          "logicalSize": [
+            20,
+            42
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 48,
+          "h": 56,
+          "px": 24,
+          "py": 52
+        }
+      },
+      "sha256": "0a8bf3b284c4841b9f2ad8ce6065dd79b5ec13d783d4875df66bed1154e43074",
+      "imageSize": [
+        48,
+        56
+      ],
+      "frameCount": 1
+    },
+    "sei": {
+      "id": "sei",
+      "name": "セイ",
+      "file": "/assets/field-cast/sei.png",
+      "logicalSize": [
+        23,
+        41
+      ],
+      "base": {
+        "stand": {
+          "key": "sei.stand",
+          "source": "field-cast/art/chapter-03.png",
+          "sourceRect": [
+            894,
+            26,
+            394,
+            689
+          ],
+          "sourceGroundAnchor": [
+            0.433,
+            0.996
+          ],
+          "logicalSize": [
+            23,
+            41
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 48,
+          "h": 56,
+          "px": 24,
+          "py": 52
+        }
+      },
+      "sha256": "324879bde4aaf87d983b4658da430bfd20c517ad4cb6a0306abf45bc6105d8c6",
+      "imageSize": [
+        48,
+        56
+      ],
+      "frameCount": 1
+    },
+    "nao": {
+      "id": "nao",
+      "name": "ナオ",
+      "file": "/assets/field-cast/nao.png",
+      "logicalSize": [
+        15,
+        42
+      ],
+      "base": {
+        "stand": {
+          "key": "nao.stand",
+          "source": "field-cast/art/chapter-03.png",
+          "sourceRect": [
+            1516,
+            7,
+            258,
+            708
+          ],
+          "sourceGroundAnchor": [
+            0.517,
+            0.996
+          ],
+          "logicalSize": [
+            15,
+            42
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 48,
+          "h": 56,
+          "px": 24,
+          "py": 52
+        }
+      },
+      "sha256": "54a803f3401d2ef1d20fef3f93ffca06519df1a276c4854963b2f71d29f7e3d8",
+      "imageSize": [
+        48,
+        56
+      ],
+      "frameCount": 1
+    },
+    "en": {
+      "id": "en",
+      "name": "エン",
+      "file": "/assets/field-cast/en.png",
+      "logicalSize": [
+        21,
+        41
+      ],
+      "base": {
+        "stand": {
+          "key": "en.stand",
+          "source": "field-cast/art/chapter-04.png",
+          "sourceRect": [
+            416,
+            26,
+            348,
+            683
+          ],
+          "sourceGroundAnchor": [
+            0.5,
+            0.996
+          ],
+          "logicalSize": [
+            21,
+            41
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 48,
+          "h": 56,
+          "px": 24,
+          "py": 52
+        }
+      },
+      "sha256": "41140de1b8509af0339ea78ce4e5c40b3051a6f8d72a6f89b063b11f7371e7e6",
+      "imageSize": [
+        48,
+        56
+      ],
+      "frameCount": 1
+    },
+    "maki": {
+      "id": "maki",
+      "name": "マキ",
+      "file": "/assets/field-cast/maki.png",
+      "logicalSize": [
+        19,
+        42
+      ],
+      "base": {
+        "stand": {
+          "key": "maki.stand",
+          "source": "field-cast/art/chapter-04.png",
+          "sourceRect": [
+            936,
+            15,
+            315,
+            695
+          ],
+          "sourceGroundAnchor": [
+            0.503,
+            0.996
+          ],
+          "logicalSize": [
+            19,
+            42
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 48,
+          "h": 56,
+          "px": 24,
+          "py": 52
+        }
+      },
+      "sha256": "bbd00893c2030b4cbac7b995dc37008f0b813d72efbcabec365d8b93d17e98b3",
+      "imageSize": [
+        48,
+        56
+      ],
+      "frameCount": 1
+    },
+    "rii": {
+      "id": "rii",
+      "name": "リイ",
+      "file": "/assets/field-cast/rii.png",
+      "logicalSize": [
+        16,
+        39
+      ],
+      "base": {
+        "stand": {
+          "key": "rii.stand",
+          "source": "field-cast/art/chapter-04.png",
+          "sourceRect": [
+            1434,
+            62,
+            271,
+            648
+          ],
+          "sourceGroundAnchor": [
+            0.513,
+            0.995
+          ],
+          "logicalSize": [
+            16,
+            39
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 48,
+          "h": 56,
+          "px": 24,
+          "py": 52
+        }
+      },
+      "sha256": "b913f22d4c1ad2957abe7541a2416d8752ecc51787bec0e948fb7c5f8e27a312",
+      "imageSize": [
+        48,
+        56
+      ],
+      "frameCount": 1
+    },
+    "towa": {
+      "id": "towa",
+      "name": "トワ",
+      "file": "/assets/field-cast/towa.png",
+      "logicalSize": [
+        19,
+        42
+      ],
+      "base": {
+        "stand": {
+          "key": "towa.stand",
+          "source": "field-cast/art/chapter-05.png",
+          "sourceRect": [
+            406,
+            13,
+            321,
+            699
+          ],
+          "sourceGroundAnchor": [
+            0.512,
+            0.996
+          ],
+          "logicalSize": [
+            19,
+            42
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 48,
+          "h": 56,
+          "px": 24,
+          "py": 52
+        }
+      },
+      "sha256": "e603803fffd3d592c186c59d765a7c81a93918beaa0fd6ce63d336fb45803e24",
+      "imageSize": [
+        48,
+        56
+      ],
+      "frameCount": 1
+    },
+    "yui": {
+      "id": "yui",
+      "name": "ユイ",
+      "file": "/assets/field-cast/yui.png",
+      "logicalSize": [
+        16,
+        35
+      ],
+      "base": {
+        "stand": {
+          "key": "yui.stand",
+          "source": "field-cast/art/chapter-05.png",
+          "sourceRect": [
+            957,
+            131,
+            260,
+            581
+          ],
+          "sourceGroundAnchor": [
+            0.515,
+            0.995
+          ],
+          "logicalSize": [
+            16,
+            35
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 48,
+          "h": 56,
+          "px": 24,
+          "py": 52
+        }
+      },
+      "sha256": "ae926994de8e47334a00c14a024fc5c4624df2296e9217498f293e1727ef0d63",
+      "imageSize": [
+        48,
+        56
+      ],
+      "frameCount": 1
+    },
+    "hoto": {
+      "id": "hoto",
+      "name": "ホト",
+      "file": "/assets/field-cast/hoto.png",
+      "logicalSize": [
+        18,
+        42
+      ],
+      "base": {
+        "stand": {
+          "key": "hoto.stand",
+          "source": "field-cast/art/chapter-05.png",
+          "sourceRect": [
+            1460,
+            13,
+            294,
+            699
+          ],
+          "sourceGroundAnchor": [
+            0.488,
+            0.996
+          ],
+          "logicalSize": [
+            18,
+            42
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 48,
+          "h": 56,
+          "px": 24,
+          "py": 52
+        }
+      },
+      "sha256": "a38f2a75e3d976ad014e2c8548828f4ace8a16cd93edfa41eb9a7d89499a8851",
+      "imageSize": [
+        48,
+        56
+      ],
+      "frameCount": 1
+    },
+    "fuku": {
+      "id": "fuku",
+      "name": "フク",
+      "file": "/assets/field-cast/fuku.png",
+      "logicalSize": [
+        17,
+        38
+      ],
+      "base": {
+        "stand": {
+          "key": "fuku.stand",
+          "source": "field-cast/art/chapter-06.png",
+          "sourceRect": [
+            436,
+            77,
+            292,
+            634
+          ],
+          "sourceGroundAnchor": [
+            0.531,
+            0.995
+          ],
+          "logicalSize": [
+            17,
+            38
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 48,
+          "h": 56,
+          "px": 24,
+          "py": 52
+        }
+      },
+      "sha256": "5f139d1bd7c63c512838c863aff93debc996066d5505ea6ebf737a9470e4bb0e",
+      "imageSize": [
+        48,
+        56
+      ],
+      "frameCount": 1
+    },
+    "michi": {
+      "id": "michi",
+      "name": "ミチ",
+      "file": "/assets/field-cast/michi.png",
+      "logicalSize": [
+        14,
+        42
+      ],
+      "base": {
+        "stand": {
+          "key": "michi.stand",
+          "source": "field-cast/art/chapter-06.png",
+          "sourceRect": [
+            939,
+            10,
+            238,
+            701
+          ],
+          "sourceGroundAnchor": [
+            0.569,
+            0.996
+          ],
+          "logicalSize": [
+            14,
+            42
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 48,
+          "h": 56,
+          "px": 24,
+          "py": 52
+        }
+      },
+      "sha256": "cabe23e945b86205e866c0d5770b7e4d4c9b321349f4d0dd314cffa204937111",
+      "imageSize": [
+        48,
+        56
+      ],
+      "frameCount": 1
+    },
+    "mine": {
+      "id": "mine",
+      "name": "ミネ",
+      "file": "/assets/field-cast/mine.png",
+      "logicalSize": [
+        20,
+        37
+      ],
+      "base": {
+        "stand": {
+          "key": "mine.stand",
+          "source": "field-cast/art/chapter-06.png",
+          "sourceRect": [
+            1398,
+            86,
+            337,
+            625
+          ],
+          "sourceGroundAnchor": [
+            0.524,
+            0.995
+          ],
+          "logicalSize": [
+            20,
+            37
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 48,
+          "h": 56,
+          "px": 24,
+          "py": 52
+        }
+      },
+      "sha256": "05d7d10e2ab8de56b064caf94a911efdc0db3778201cff45a2c6d7824457b2d0",
+      "imageSize": [
+        48,
+        56
+      ],
+      "frameCount": 1
+    },
+    "eda": {
+      "id": "eda",
+      "name": "エダ",
+      "file": "/assets/field-cast/eda.png",
+      "logicalSize": [
+        16,
+        31
+      ],
+      "base": {
+        "sit": {
+          "key": "eda.sit",
+          "source": "field-cast/art/ambient.png",
+          "sourceRect": [
+            91,
+            196,
+            267,
+            516
+          ],
+          "sourceGroundAnchor": [
+            0.562,
+            0.994
+          ],
+          "logicalSize": [
+            16,
+            31
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 48,
+          "h": 56,
+          "px": 24,
+          "py": 52
+        }
+      },
+      "actions": {
+        "basket-adjust": [
+          {
+            "key": "eda.actions.basket-adjust.0",
+            "source": "production/field-cast/seated-actions.png",
+            "sourceRect": [
+              90,
+              34,
+              216,
+              446
+            ],
+            "logicalSize": [
+              15,
+              31
+            ],
+            "pose": "basket-adjust-0",
+            "direction": "right",
+            "requires": [],
+            "x": 48,
+            "y": 0,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "eda.actions.basket-adjust.1",
+            "source": "production/field-cast/seated-actions.png",
+            "sourceRect": [
+              464,
+              53,
+              225,
+              427
+            ],
+            "logicalSize": [
+              16,
+              30
+            ],
+            "pose": "basket-adjust-1",
+            "direction": "right",
+            "requires": [],
+            "x": 96,
+            "y": 0,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "eda.actions.basket-adjust.2",
+            "source": "production/field-cast/seated-actions.png",
+            "sourceRect": [
+              846,
+              35,
+              233,
+              445
+            ],
+            "logicalSize": [
+              16,
+              31
+            ],
+            "pose": "basket-adjust-2",
+            "direction": "right",
+            "requires": [],
+            "x": 144,
+            "y": 0,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "eda.actions.basket-adjust.3",
+            "source": "production/field-cast/seated-actions.png",
+            "sourceRect": [
+              1235,
+              31,
+              218,
+              449
+            ],
+            "logicalSize": [
+              15,
+              31
+            ],
+            "pose": "basket-adjust-3",
+            "direction": "right",
+            "requires": [],
+            "x": 0,
+            "y": 56,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          }
+        ]
+      },
+      "sha256": "ac8bf9ae396bf4dfb6d3b91ad58548d0a785d1674fbb92289d00ce467a3708f4",
+      "imageSize": [
+        192,
+        112
+      ],
+      "frameCount": 5
+    },
+    "burt": {
+      "id": "burt",
+      "name": "バート",
+      "file": "/assets/field-cast/burt.png",
+      "logicalSize": [
+        22,
+        32
+      ],
+      "base": {
+        "sit": {
+          "key": "burt.sit",
+          "source": "field-cast/art/ambient.png",
+          "sourceRect": [
+            420,
+            186,
+            355,
+            526
+          ],
+          "sourceGroundAnchor": [
+            0.545,
+            0.994
+          ],
+          "logicalSize": [
+            22,
+            32
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 48,
+          "h": 56,
+          "px": 24,
+          "py": 52
+        }
+      },
+      "actions": {
+        "bird-inspect": [
+          {
+            "key": "burt.actions.bird-inspect.0",
+            "source": "production/field-cast/seated-actions.png",
+            "sourceRect": [
+              54,
+              540,
+              283,
+              452
+            ],
+            "logicalSize": [
+              20,
+              32
+            ],
+            "pose": "bird-inspect-0",
+            "direction": "right",
+            "requires": [],
+            "x": 48,
+            "y": 0,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "burt.actions.bird-inspect.1",
+            "source": "production/field-cast/seated-actions.png",
+            "sourceRect": [
+              441,
+              535,
+              280,
+              457
+            ],
+            "logicalSize": [
+              20,
+              32
+            ],
+            "pose": "bird-inspect-1",
+            "direction": "right",
+            "requires": [],
+            "x": 96,
+            "y": 0,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "burt.actions.bird-inspect.2",
+            "source": "production/field-cast/seated-actions.png",
+            "sourceRect": [
+              825,
+              538,
+              278,
+              454
+            ],
+            "logicalSize": [
+              20,
+              32
+            ],
+            "pose": "bird-inspect-2",
+            "direction": "right",
+            "requires": [],
+            "x": 144,
+            "y": 0,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "burt.actions.bird-inspect.3",
+            "source": "production/field-cast/seated-actions.png",
+            "sourceRect": [
+              1207,
+              535,
+              276,
+              457
+            ],
+            "logicalSize": [
+              20,
+              32
+            ],
+            "pose": "bird-inspect-3",
+            "direction": "right",
+            "requires": [],
+            "x": 0,
+            "y": 56,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          }
+        ]
+      },
+      "sha256": "913ecfd70606f13244699e2887bb883e20819dc76398494d8cbdb6b4929556d6",
+      "imageSize": [
+        192,
+        112
+      ],
+      "frameCount": 5
+    },
+    "nell": {
+      "id": "nell",
+      "name": "ネル",
+      "file": "/assets/field-cast/nell.png",
+      "logicalSize": [
+        20,
+        42
+      ],
+      "base": {
+        "step": {
+          "key": "nell.step",
+          "source": "field-cast/art/ambient.png",
+          "sourceRect": [
+            869,
+            23,
+            330,
+            689
+          ],
+          "sourceGroundAnchor": [
+            0.471,
+            0.996
+          ],
+          "logicalSize": [
+            20,
+            42
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 48,
+          "h": 56,
+          "px": 24,
+          "py": 52
+        }
+      },
+      "stepSeconds": 0.28,
+      "walk": {
+        "down": [
+          {
+            "key": "nell.walk.down.0",
+            "source": "production/field-cast/nell-walk.png",
+            "sourceRect": [
+              130,
+              10,
+              137,
+              292
+            ],
+            "logicalSize": [
+              20,
+              43
+            ],
+            "pose": "stop",
+            "direction": "down",
+            "requires": [],
+            "x": 48,
+            "y": 0,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "nell.walk.down.1",
+            "source": "production/field-cast/nell-walk.png",
+            "sourceRect": [
+              410,
+              10,
+              147,
+              294
+            ],
+            "logicalSize": [
+              22,
+              43
+            ],
+            "pose": "left-contact",
+            "direction": "down",
+            "requires": [],
+            "x": 96,
+            "y": 0,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "nell.walk.down.2",
+            "source": "production/field-cast/nell-walk.png",
+            "sourceRect": [
+              696,
+              11,
+              133,
+              291
+            ],
+            "logicalSize": [
+              19,
+              43
+            ],
+            "pose": "passing",
+            "direction": "down",
+            "requires": [],
+            "x": 144,
+            "y": 0,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "nell.walk.down.3",
+            "source": "production/field-cast/nell-walk.png",
+            "sourceRect": [
+              981,
+              11,
+              131,
+              291
+            ],
+            "logicalSize": [
+              19,
+              43
+            ],
+            "pose": "right-contact",
+            "direction": "down",
+            "requires": [],
+            "x": 0,
+            "y": 56,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          }
+        ],
+        "left": [
+          {
+            "key": "nell.walk.left.0",
+            "source": "production/field-cast/nell-walk.png",
+            "sourceRect": [
+              141,
+              321,
+              122,
+              287
+            ],
+            "logicalSize": [
+              18,
+              42
+            ],
+            "pose": "stop",
+            "direction": "left",
+            "requires": [],
+            "x": 48,
+            "y": 56,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "nell.walk.left.1",
+            "source": "production/field-cast/nell-walk.png",
+            "sourceRect": [
+              396,
+              321,
+              148,
+              283
+            ],
+            "logicalSize": [
+              22,
+              41
+            ],
+            "pose": "left-contact",
+            "direction": "left",
+            "requires": [],
+            "x": 96,
+            "y": 56,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "nell.walk.left.2",
+            "source": "production/field-cast/nell-walk.png",
+            "sourceRect": [
+              696,
+              321,
+              130,
+              286
+            ],
+            "logicalSize": [
+              19,
+              42
+            ],
+            "pose": "passing",
+            "direction": "left",
+            "requires": [],
+            "x": 144,
+            "y": 56,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "nell.walk.left.3",
+            "source": "production/field-cast/nell-walk.png",
+            "sourceRect": [
+              958,
+              321,
+              155,
+              285
+            ],
+            "logicalSize": [
+              23,
+              42
+            ],
+            "pose": "right-contact",
+            "direction": "left",
+            "requires": [],
+            "x": 0,
+            "y": 112,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          }
+        ],
+        "up": [
+          {
+            "key": "nell.walk.up.0",
+            "source": "production/field-cast/nell-walk.png",
+            "sourceRect": [
+              144,
+              634,
+              138,
+              284
+            ],
+            "logicalSize": [
+              20,
+              42
+            ],
+            "pose": "stop",
+            "direction": "up",
+            "requires": [],
+            "x": 48,
+            "y": 112,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "nell.walk.up.1",
+            "source": "production/field-cast/nell-walk.png",
+            "sourceRect": [
+              424,
+              635,
+              140,
+              286
+            ],
+            "logicalSize": [
+              20,
+              42
+            ],
+            "pose": "left-contact",
+            "direction": "up",
+            "requires": [],
+            "x": 96,
+            "y": 112,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "nell.walk.up.2",
+            "source": "production/field-cast/nell-walk.png",
+            "sourceRect": [
+              708,
+              634,
+              142,
+              287
+            ],
+            "logicalSize": [
+              21,
+              42
+            ],
+            "pose": "passing",
+            "direction": "up",
+            "requires": [],
+            "x": 144,
+            "y": 112,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "nell.walk.up.3",
+            "source": "production/field-cast/nell-walk.png",
+            "sourceRect": [
+              996,
+              634,
+              136,
+              288
+            ],
+            "logicalSize": [
+              20,
+              42
+            ],
+            "pose": "right-contact",
+            "direction": "up",
+            "requires": [],
+            "x": 0,
+            "y": 168,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          }
+        ],
+        "right": [
+          {
+            "key": "nell.walk.right.0",
+            "source": "production/field-cast/nell-walk.png",
+            "sourceRect": [
+              139,
+              943,
+              121,
+              287
+            ],
+            "logicalSize": [
+              18,
+              42
+            ],
+            "pose": "stop",
+            "direction": "right",
+            "requires": [],
+            "x": 48,
+            "y": 168,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "nell.walk.right.1",
+            "source": "production/field-cast/nell-walk.png",
+            "sourceRect": [
+              424,
+              945,
+              146,
+              287
+            ],
+            "logicalSize": [
+              21,
+              42
+            ],
+            "pose": "left-contact",
+            "direction": "right",
+            "requires": [],
+            "x": 96,
+            "y": 168,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "nell.walk.right.2",
+            "source": "production/field-cast/nell-walk.png",
+            "sourceRect": [
+              708,
+              945,
+              131,
+              285
+            ],
+            "logicalSize": [
+              19,
+              42
+            ],
+            "pose": "passing",
+            "direction": "right",
+            "requires": [],
+            "x": 144,
+            "y": 168,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "nell.walk.right.3",
+            "source": "production/field-cast/nell-walk.png",
+            "sourceRect": [
+              991,
+              949,
+              149,
+              281
+            ],
+            "logicalSize": [
+              22,
+              41
+            ],
+            "pose": "right-contact",
+            "direction": "right",
+            "requires": [],
+            "x": 0,
+            "y": 224,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          }
+        ]
+      },
+      "actions": {
+        "response": [
+          {
+            "key": "nell.actions.response.0",
+            "source": "production/field-cast/living-actions-final.png",
+            "sourceRect": [
+              107,
+              67,
+              167,
+              342
+            ],
+            "logicalSize": [
+              21,
+              42
+            ],
+            "pose": "response-0",
+            "direction": null,
+            "requires": [],
+            "x": 48,
+            "y": 224,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "nell.actions.response.1",
+            "source": "production/field-cast/living-actions-final.png",
+            "sourceRect": [
+              379,
+              67,
+              195,
+              342
+            ],
+            "logicalSize": [
+              24,
+              42
+            ],
+            "pose": "response-1",
+            "direction": null,
+            "requires": [],
+            "x": 96,
+            "y": 224,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "nell.actions.response.2",
+            "source": "production/field-cast/living-actions-final.png",
+            "sourceRect": [
+              679,
+              67,
+              178,
+              342
+            ],
+            "logicalSize": [
+              22,
+              42
+            ],
+            "pose": "response-2",
+            "direction": null,
+            "requires": [],
+            "x": 144,
+            "y": 224,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "nell.actions.response.3",
+            "source": "production/field-cast/living-actions-final.png",
+            "sourceRect": [
+              969,
+              67,
+              166,
+              342
+            ],
+            "logicalSize": [
+              20,
+              42
+            ],
+            "pose": "response-3",
+            "direction": null,
+            "requires": [],
+            "x": 0,
+            "y": 280,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          }
+        ]
+      },
+      "sha256": "a940d96fd5641594957f0af41385e912363d78ac9678399da50f988ae6cbc01c",
+      "imageSize": [
+        192,
+        336
+      ],
+      "frameCount": 21
+    },
+    "colin": {
+      "id": "colin",
+      "name": "コリン",
+      "file": "/assets/field-cast/colin.png",
+      "logicalSize": [
+        24,
+        41
+      ],
+      "base": {
+        "step": {
+          "key": "colin.step",
+          "source": "field-cast/art/ambient.png",
+          "sourceRect": [
+            1271,
+            39,
+            393,
+            673
+          ],
+          "sourceGroundAnchor": [
+            0.486,
+            0.996
+          ],
+          "logicalSize": [
+            24,
+            41
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 48,
+          "h": 56,
+          "px": 24,
+          "py": 52
+        }
+      },
+      "stepSeconds": 0.22,
+      "walk": {
+        "down": [
+          {
+            "key": "colin.walk.down.0",
+            "source": "production/field-cast/colin-walk.png",
+            "sourceRect": [
+              109,
+              22,
+              128,
+              265
+            ],
+            "logicalSize": [
+              20,
+              41
+            ],
+            "pose": "stop",
+            "direction": "down",
+            "requires": [],
+            "x": 48,
+            "y": 0,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "colin.walk.down.1",
+            "source": "production/field-cast/colin-walk.png",
+            "sourceRect": [
+              410,
+              22,
+              131,
+              272
+            ],
+            "logicalSize": [
+              20,
+              42
+            ],
+            "pose": "left-contact",
+            "direction": "down",
+            "requires": [],
+            "x": 96,
+            "y": 0,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "colin.walk.down.2",
+            "source": "production/field-cast/colin-walk.png",
+            "sourceRect": [
+              713,
+              23,
+              133,
+              267
+            ],
+            "logicalSize": [
+              21,
+              41
+            ],
+            "pose": "passing",
+            "direction": "down",
+            "requires": [],
+            "x": 144,
+            "y": 0,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "colin.walk.down.3",
+            "source": "production/field-cast/colin-walk.png",
+            "sourceRect": [
+              1016,
+              25,
+              134,
+              269
+            ],
+            "logicalSize": [
+              21,
+              42
+            ],
+            "pose": "right-contact",
+            "direction": "down",
+            "requires": [],
+            "x": 0,
+            "y": 56,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          }
+        ],
+        "left": [
+          {
+            "key": "colin.walk.left.0",
+            "source": "production/field-cast/colin-walk.png",
+            "sourceRect": [
+              123,
+              339,
+              96,
+              263
+            ],
+            "logicalSize": [
+              15,
+              41
+            ],
+            "pose": "stop",
+            "direction": "left",
+            "requires": [],
+            "x": 48,
+            "y": 56,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "colin.walk.left.1",
+            "source": "production/field-cast/colin-walk.png",
+            "sourceRect": [
+              392,
+              339,
+              143,
+              262
+            ],
+            "logicalSize": [
+              22,
+              41
+            ],
+            "pose": "left-contact",
+            "direction": "left",
+            "requires": [],
+            "x": 96,
+            "y": 56,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "colin.walk.left.2",
+            "source": "production/field-cast/colin-walk.png",
+            "sourceRect": [
+              714,
+              339,
+              123,
+              262
+            ],
+            "logicalSize": [
+              19,
+              41
+            ],
+            "pose": "passing",
+            "direction": "left",
+            "requires": [],
+            "x": 144,
+            "y": 56,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "colin.walk.left.3",
+            "source": "production/field-cast/colin-walk.png",
+            "sourceRect": [
+              998,
+              343,
+              151,
+              258
+            ],
+            "logicalSize": [
+              23,
+              40
+            ],
+            "pose": "right-contact",
+            "direction": "left",
+            "requires": [],
+            "x": 0,
+            "y": 112,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          }
+        ],
+        "up": [
+          {
+            "key": "colin.walk.up.0",
+            "source": "production/field-cast/colin-walk.png",
+            "sourceRect": [
+              115,
+              651,
+              116,
+              262
+            ],
+            "logicalSize": [
+              18,
+              41
+            ],
+            "pose": "stop",
+            "direction": "up",
+            "requires": [],
+            "x": 48,
+            "y": 112,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "colin.walk.up.1",
+            "source": "production/field-cast/colin-walk.png",
+            "sourceRect": [
+              413,
+              650,
+              124,
+              268
+            ],
+            "logicalSize": [
+              19,
+              42
+            ],
+            "pose": "left-contact",
+            "direction": "up",
+            "requires": [],
+            "x": 96,
+            "y": 112,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "colin.walk.up.2",
+            "source": "production/field-cast/colin-walk.png",
+            "sourceRect": [
+              723,
+              650,
+              123,
+              267
+            ],
+            "logicalSize": [
+              19,
+              41
+            ],
+            "pose": "passing",
+            "direction": "up",
+            "requires": [],
+            "x": 144,
+            "y": 112,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "colin.walk.up.3",
+            "source": "production/field-cast/colin-walk.png",
+            "sourceRect": [
+              1018,
+              652,
+              127,
+              265
+            ],
+            "logicalSize": [
+              20,
+              41
+            ],
+            "pose": "right-contact",
+            "direction": "up",
+            "requires": [],
+            "x": 0,
+            "y": 168,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          }
+        ],
+        "right": [
+          {
+            "key": "colin.walk.right.0",
+            "source": "production/field-cast/colin-walk.png",
+            "sourceRect": [
+              120,
+              964,
+              101,
+              266
+            ],
+            "logicalSize": [
+              16,
+              41
+            ],
+            "pose": "stop",
+            "direction": "right",
+            "requires": [],
+            "x": 48,
+            "y": 168,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "colin.walk.right.1",
+            "source": "production/field-cast/colin-walk.png",
+            "sourceRect": [
+              408,
+              965,
+              146,
+              265
+            ],
+            "logicalSize": [
+              23,
+              41
+            ],
+            "pose": "left-contact",
+            "direction": "right",
+            "requires": [],
+            "x": 96,
+            "y": 168,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "colin.walk.right.2",
+            "source": "production/field-cast/colin-walk.png",
+            "sourceRect": [
+              714,
+              966,
+              118,
+              264
+            ],
+            "logicalSize": [
+              18,
+              41
+            ],
+            "pose": "passing",
+            "direction": "right",
+            "requires": [],
+            "x": 144,
+            "y": 168,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "colin.walk.right.3",
+            "source": "production/field-cast/colin-walk.png",
+            "sourceRect": [
+              1013,
+              966,
+              146,
+              264
+            ],
+            "logicalSize": [
+              23,
+              41
+            ],
+            "pose": "right-contact",
+            "direction": "right",
+            "requires": [],
+            "x": 0,
+            "y": 224,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          }
+        ]
+      },
+      "actions": {
+        "response": [
+          {
+            "key": "colin.actions.response.0",
+            "source": "production/field-cast/living-actions-final.png",
+            "sourceRect": [
+              105,
+              470,
+              171,
+              331
+            ],
+            "logicalSize": [
+              21,
+              41
+            ],
+            "pose": "response-0",
+            "direction": null,
+            "requires": [],
+            "x": 48,
+            "y": 224,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "colin.actions.response.1",
+            "source": "production/field-cast/living-actions-final.png",
+            "sourceRect": [
+              387,
+              470,
+              179,
+              331
+            ],
+            "logicalSize": [
+              22,
+              41
+            ],
+            "pose": "response-1",
+            "direction": null,
+            "requires": [],
+            "x": 96,
+            "y": 224,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "colin.actions.response.2",
+            "source": "production/field-cast/living-actions-final.png",
+            "sourceRect": [
+              675,
+              470,
+              239,
+              331
+            ],
+            "logicalSize": [
+              30,
+              41
+            ],
+            "pose": "response-2",
+            "direction": null,
+            "requires": [],
+            "x": 144,
+            "y": 224,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "colin.actions.response.3",
+            "source": "production/field-cast/living-actions-final.png",
+            "sourceRect": [
+              974,
+              471,
+              181,
+              330
+            ],
+            "logicalSize": [
+              22,
+              41
+            ],
+            "pose": "response-3",
+            "direction": null,
+            "requires": [],
+            "x": 0,
+            "y": 280,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          }
+        ]
+      },
+      "sha256": "bab9f88cefdbf9c70b797eaedb01b788441be0e816d1096dce2e9703a2d6c486",
+      "imageSize": [
+        192,
+        336
+      ],
+      "frameCount": 21
+    },
+    "may": {
+      "id": "may",
+      "name": "メイ",
+      "file": "/assets/field-cast/may.png",
+      "logicalSize": [
+        19,
+        37
+      ],
+      "base": {
+        "step": {
+          "key": "may.step",
+          "source": "field-cast/art/ambient.png",
+          "sourceRect": [
+            1752,
+            105,
+            308,
+            607
+          ],
+          "sourceGroundAnchor": [
+            0.471,
+            0.995
+          ],
+          "logicalSize": [
+            19,
+            37
+          ],
+          "x": 0,
+          "y": 0,
+          "w": 48,
+          "h": 56,
+          "px": 24,
+          "py": 52
+        }
+      },
+      "stepSeconds": 0.3,
+      "walk": {
+        "down": [
+          {
+            "key": "may.walk.down.0",
+            "source": "production/field-cast/may-walk.png",
+            "sourceRect": [
+              127,
+              36,
+              111,
+              266
+            ],
+            "logicalSize": [
+              15,
+              37
+            ],
+            "pose": "stop",
+            "direction": "down",
+            "requires": [],
+            "x": 48,
+            "y": 0,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "may.walk.down.1",
+            "source": "production/field-cast/may-walk.png",
+            "sourceRect": [
+              428,
+              35,
+              108,
+              267
+            ],
+            "logicalSize": [
+              15,
+              37
+            ],
+            "pose": "left-contact",
+            "direction": "down",
+            "requires": [],
+            "x": 96,
+            "y": 0,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "may.walk.down.2",
+            "source": "production/field-cast/may-walk.png",
+            "sourceRect": [
+              717,
+              34,
+              113,
+              264
+            ],
+            "logicalSize": [
+              16,
+              37
+            ],
+            "pose": "passing",
+            "direction": "down",
+            "requires": [],
+            "x": 144,
+            "y": 0,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "may.walk.down.3",
+            "source": "production/field-cast/may-walk.png",
+            "sourceRect": [
+              1014,
+              36,
+              110,
+              266
+            ],
+            "logicalSize": [
+              15,
+              37
+            ],
+            "pose": "right-contact",
+            "direction": "down",
+            "requires": [],
+            "x": 0,
+            "y": 56,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          }
+        ],
+        "left": [
+          {
+            "key": "may.walk.left.0",
+            "source": "production/field-cast/may-walk.png",
+            "sourceRect": [
+              106,
+              344,
+              122,
+              265
+            ],
+            "logicalSize": [
+              17,
+              37
+            ],
+            "pose": "stop",
+            "direction": "left",
+            "requires": [],
+            "x": 48,
+            "y": 56,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "may.walk.left.1",
+            "source": "production/field-cast/may-walk.png",
+            "sourceRect": [
+              404,
+              344,
+              133,
+              266
+            ],
+            "logicalSize": [
+              19,
+              37
+            ],
+            "pose": "left-contact",
+            "direction": "left",
+            "requires": [],
+            "x": 96,
+            "y": 56,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "may.walk.left.2",
+            "source": "production/field-cast/may-walk.png",
+            "sourceRect": [
+              701,
+              342,
+              120,
+              265
+            ],
+            "logicalSize": [
+              17,
+              37
+            ],
+            "pose": "passing",
+            "direction": "left",
+            "requires": [],
+            "x": 144,
+            "y": 56,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "may.walk.left.3",
+            "source": "production/field-cast/may-walk.png",
+            "sourceRect": [
+              999,
+              344,
+              131,
+              265
+            ],
+            "logicalSize": [
+              18,
+              37
+            ],
+            "pose": "right-contact",
+            "direction": "left",
+            "requires": [],
+            "x": 0,
+            "y": 112,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          }
+        ],
+        "up": [
+          {
+            "key": "may.walk.up.0",
+            "source": "production/field-cast/may-walk.png",
+            "sourceRect": [
+              128,
+              655,
+              105,
+              254
+            ],
+            "logicalSize": [
+              15,
+              35
+            ],
+            "pose": "stop",
+            "direction": "up",
+            "requires": [],
+            "x": 48,
+            "y": 112,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "may.walk.up.1",
+            "source": "production/field-cast/may-walk.png",
+            "sourceRect": [
+              426,
+              655,
+              104,
+              254
+            ],
+            "logicalSize": [
+              15,
+              35
+            ],
+            "pose": "left-contact",
+            "direction": "up",
+            "requires": [],
+            "x": 96,
+            "y": 112,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "may.walk.up.2",
+            "source": "production/field-cast/may-walk.png",
+            "sourceRect": [
+              724,
+              653,
+              105,
+              248
+            ],
+            "logicalSize": [
+              15,
+              35
+            ],
+            "pose": "passing",
+            "direction": "up",
+            "requires": [],
+            "x": 144,
+            "y": 112,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "may.walk.up.3",
+            "source": "production/field-cast/may-walk.png",
+            "sourceRect": [
+              1018,
+              655,
+              105,
+              254
+            ],
+            "logicalSize": [
+              15,
+              35
+            ],
+            "pose": "right-contact",
+            "direction": "up",
+            "requires": [],
+            "x": 0,
+            "y": 168,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          }
+        ],
+        "right": [
+          {
+            "key": "may.walk.right.0",
+            "source": "production/field-cast/may-walk.png",
+            "sourceRect": [
+              127,
+              955,
+              125,
+              265
+            ],
+            "logicalSize": [
+              17,
+              37
+            ],
+            "pose": "stop",
+            "direction": "right",
+            "requires": [],
+            "x": 48,
+            "y": 168,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "may.walk.right.1",
+            "source": "production/field-cast/may-walk.png",
+            "sourceRect": [
+              416,
+              955,
+              139,
+              265
+            ],
+            "logicalSize": [
+              19,
+              37
+            ],
+            "pose": "left-contact",
+            "direction": "right",
+            "requires": [],
+            "x": 96,
+            "y": 168,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "may.walk.right.2",
+            "source": "production/field-cast/may-walk.png",
+            "sourceRect": [
+              717,
+              953,
+              133,
+              263
+            ],
+            "logicalSize": [
+              19,
+              37
+            ],
+            "pose": "passing",
+            "direction": "right",
+            "requires": [],
+            "x": 144,
+            "y": 168,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "may.walk.right.3",
+            "source": "production/field-cast/may-walk.png",
+            "sourceRect": [
+              1012,
+              958,
+              139,
+              262
+            ],
+            "logicalSize": [
+              19,
+              37
+            ],
+            "pose": "right-contact",
+            "direction": "right",
+            "requires": [],
+            "x": 0,
+            "y": 224,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          }
+        ]
+      },
+      "actions": {
+        "response": [
+          {
+            "key": "may.actions.response.0",
+            "source": "production/field-cast/living-actions-final.png",
+            "sourceRect": [
+              116,
+              861,
+              159,
+              331
+            ],
+            "logicalSize": [
+              18,
+              37
+            ],
+            "pose": "response-0",
+            "direction": null,
+            "requires": [],
+            "x": 48,
+            "y": 224,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "may.actions.response.1",
+            "source": "production/field-cast/living-actions-final.png",
+            "sourceRect": [
+              399,
+              864,
+              154,
+              328
+            ],
+            "logicalSize": [
+              17,
+              37
+            ],
+            "pose": "response-1",
+            "direction": null,
+            "requires": [],
+            "x": 96,
+            "y": 224,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "may.actions.response.2",
+            "source": "production/field-cast/living-actions-final.png",
+            "sourceRect": [
+              682,
+              861,
+              162,
+              331
+            ],
+            "logicalSize": [
+              18,
+              37
+            ],
+            "pose": "response-2",
+            "direction": null,
+            "requires": [],
+            "x": 144,
+            "y": 224,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          },
+          {
+            "key": "may.actions.response.3",
+            "source": "production/field-cast/living-actions-final.png",
+            "sourceRect": [
+              979,
+              861,
+              164,
+              331
+            ],
+            "logicalSize": [
+              18,
+              37
+            ],
+            "pose": "response-3",
+            "direction": null,
+            "requires": [],
+            "x": 0,
+            "y": 280,
+            "w": 48,
+            "h": 56,
+            "px": 24,
+            "py": 52
+          }
+        ]
+      },
+      "sha256": "25964cbf886ba7003efeef9ea06f01868260b97452989e626484cdeb084981ae",
+      "imageSize": [
+        192,
+        336
+      ],
+      "frameCount": 21
+    }
+  }
+}

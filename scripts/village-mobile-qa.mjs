@@ -9,7 +9,7 @@ import {NPC_ATLAS} from '../public/assets/village/atlas.js';
 
 const base=process.env.GAME_URL||'http://127.0.0.1:5173';
 const origin=new URL(base).origin;
-const output='evidence/village-mobile';
+const output=process.env.QA_OUTPUT||'evidence/village-mobile';
 const slotKey=id=>`moon-station:story:v3:${id}`;
 const browser=await chromium.launch({executablePath:process.env.CHROME_PATH||'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true});
 const results=[],resourceChecks=[],errors=[];

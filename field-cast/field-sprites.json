@@ -1,0 +1,564 @@
+{
+  "version": 1,
+  "unit": "logical pixel",
+  "rectConvention": "[x,y,width,height], top-left source pixels, no equal-column slicing",
+  "anchorConvention": "groundAnchor is [u,v] within sourceRect; approximate shoe contact, seated placement also needs furniture seat alignment.",
+  "sheets": {
+    "art/anchor.png": "522cb5d5b52f155e23d714c18f18cfba9d723160a37c0852bb82204f55ec2dab",
+    "art/chapter-01.png": "f6c3e7376087124be88fd1e458c367fcfb6dbdd67eb09596cb285ea2b21acbf2",
+    "art/chapter-02.png": "ad7766d3ac2703a38795e8f5d0de394d27db868b284ea31756dfd93753375adf",
+    "art/chapter-03.png": "fc4e0d168e6cc706d870716692844b935fd0979e07df2e1c450f5ab93054c010",
+    "art/chapter-04.png": "ba9a99afe81492c4f5eb941c7fb0e546fcd55748f5aee05e53e0946d23844c5c",
+    "art/chapter-05.png": "63bb58ffacc7b5a8e439c2f443974ed3d490acc4cdfc23795a85fb62b9e04741",
+    "art/chapter-06.png": "e6ef836d3c2ffbb0f4f0bff4f31a665fbec5adeb6c11e555787a1834aea5fb3d",
+    "art/ambient.png": "b0858711fc0c7c224a6a0344aa9a4a6ae26d08abccb8f1955239c0b03ac77b3b"
+  },
+  "frames": [
+    {
+      "id": "kiri",
+      "name": "キリ",
+      "pose": "stand",
+      "group": "anchor",
+      "source": "art/anchor.png",
+      "sourceRect": [
+        345,
+        12,
+        407,
+        699
+      ],
+      "logicalSize": [
+        24,
+        42
+      ],
+      "groundAnchor": [
+        0.511,
+        0.996
+      ]
+    },
+    {
+      "id": "asa",
+      "name": "アサ",
+      "pose": "stand",
+      "group": "anchor",
+      "source": "art/anchor.png",
+      "sourceRect": [
+        886,
+        12,
+        394,
+        699
+      ],
+      "logicalSize": [
+        24,
+        42
+      ],
+      "groundAnchor": [
+        0.51,
+        0.996
+      ]
+    },
+    {
+      "id": "chiyo",
+      "name": "チヨ",
+      "pose": "stand",
+      "group": "anchor",
+      "source": "art/anchor.png",
+      "sourceRect": [
+        1445,
+        71,
+        318,
+        640
+      ],
+      "logicalSize": [
+        19,
+        38
+      ],
+      "groundAnchor": [
+        0.494,
+        0.995
+      ]
+    },
+    {
+      "id": "chiyo",
+      "name": "チヨ",
+      "pose": "sit",
+      "group": "chapter-01",
+      "source": "art/chapter-01.png",
+      "sourceRect": [
+        456,
+        187,
+        291,
+        527
+      ],
+      "logicalSize": [
+        17,
+        32
+      ],
+      "groundAnchor": [
+        0.662,
+        0.994
+      ]
+    },
+    {
+      "id": "haru",
+      "name": "ハル",
+      "pose": "stand",
+      "group": "chapter-01",
+      "source": "art/chapter-01.png",
+      "sourceRect": [
+        926,
+        14,
+        259,
+        700
+      ],
+      "logicalSize": [
+        16,
+        42
+      ],
+      "groundAnchor": [
+        0.566,
+        0.996
+      ]
+    },
+    {
+      "id": "courier",
+      "name": "配達員",
+      "pose": "stand",
+      "group": "chapter-01",
+      "source": "art/chapter-01.png",
+      "sourceRect": [
+        1361,
+        14,
+        309,
+        700
+      ],
+      "logicalSize": [
+        19,
+        42
+      ],
+      "groundAnchor": [
+        0.51,
+        0.996
+      ]
+    },
+    {
+      "id": "fumi",
+      "name": "フミ",
+      "pose": "stand",
+      "group": "chapter-02",
+      "source": "art/chapter-02.png",
+      "sourceRect": [
+        368,
+        36,
+        353,
+        677
+      ],
+      "logicalSize": [
+        22,
+        42
+      ],
+      "groundAnchor": [
+        0.548,
+        0.996
+      ]
+    },
+    {
+      "id": "yoshi",
+      "name": "ヨシ",
+      "pose": "stand",
+      "group": "chapter-02",
+      "source": "art/chapter-02.png",
+      "sourceRect": [
+        951,
+        66,
+        242,
+        647
+      ],
+      "logicalSize": [
+        15,
+        40
+      ],
+      "groundAnchor": [
+        0.57,
+        0.995
+      ]
+    },
+    {
+      "id": "nono",
+      "name": "ノノ",
+      "pose": "stand",
+      "group": "chapter-02",
+      "source": "art/chapter-02.png",
+      "sourceRect": [
+        1443,
+        80,
+        352,
+        633
+      ],
+      "logicalSize": [
+        22,
+        39
+      ],
+      "groundAnchor": [
+        0.51,
+        0.995
+      ]
+    },
+    {
+      "id": "kana",
+      "name": "カナ",
+      "pose": "stand",
+      "group": "chapter-03",
+      "source": "art/chapter-03.png",
+      "sourceRect": [
+        344,
+        15,
+        332,
+        700
+      ],
+      "logicalSize": [
+        20,
+        42
+      ],
+      "groundAnchor": [
+        0.527,
+        0.996
+      ]
+    },
+    {
+      "id": "sei",
+      "name": "セイ",
+      "pose": "stand",
+      "group": "chapter-03",
+      "source": "art/chapter-03.png",
+      "sourceRect": [
+        894,
+        26,
+        394,
+        689
+      ],
+      "logicalSize": [
+        23,
+        41
+      ],
+      "groundAnchor": [
+        0.433,
+        0.996
+      ]
+    },
+    {
+      "id": "nao",
+      "name": "ナオ",
+      "pose": "stand",
+      "group": "chapter-03",
+      "source": "art/chapter-03.png",
+      "sourceRect": [
+        1516,
+        7,
+        258,
+        708
+      ],
+      "logicalSize": [
+        15,
+        42
+      ],
+      "groundAnchor": [
+        0.517,
+        0.996
+      ]
+    },
+    {
+      "id": "en",
+      "name": "エン",
+      "pose": "stand",
+      "group": "chapter-04",
+      "source": "art/chapter-04.png",
+      "sourceRect": [
+        416,
+        26,
+        348,
+        683
+      ],
+      "logicalSize": [
+        21,
+        41
+      ],
+      "groundAnchor": [
+        0.5,
+        0.996
+      ]
+    },
+    {
+      "id": "maki",
+      "name": "マキ",
+      "pose": "stand",
+      "group": "chapter-04",
+      "source": "art/chapter-04.png",
+      "sourceRect": [
+        936,
+        15,
+        315,
+        695
+      ],
+      "logicalSize": [
+        19,
+        42
+      ],
+      "groundAnchor": [
+        0.503,
+        0.996
+      ]
+    },
+    {
+      "id": "rii",
+      "name": "リイ",
+      "pose": "stand",
+      "group": "chapter-04",
+      "source": "art/chapter-04.png",
+      "sourceRect": [
+        1434,
+        62,
+        271,
+        648
+      ],
+      "logicalSize": [
+        16,
+        39
+      ],
+      "groundAnchor": [
+        0.513,
+        0.995
+      ]
+    },
+    {
+      "id": "towa",
+      "name": "トワ",
+      "pose": "stand",
+      "group": "chapter-05",
+      "source": "art/chapter-05.png",
+      "sourceRect": [
+        406,
+        13,
+        321,
+        699
+      ],
+      "logicalSize": [
+        19,
+        42
+      ],
+      "groundAnchor": [
+        0.512,
+        0.996
+      ]
+    },
+    {
+      "id": "yui",
+      "name": "ユイ",
+      "pose": "stand",
+      "group": "chapter-05",
+      "source": "art/chapter-05.png",
+      "sourceRect": [
+        957,
+        131,
+        260,
+        581
+      ],
+      "logicalSize": [
+        16,
+        35
+      ],
+      "groundAnchor": [
+        0.515,
+        0.995
+      ]
+    },
+    {
+      "id": "hoto",
+      "name": "ホト",
+      "pose": "stand",
+      "group": "chapter-05",
+      "source": "art/chapter-05.png",
+      "sourceRect": [
+        1460,
+        13,
+        294,
+        699
+      ],
+      "logicalSize": [
+        18,
+        42
+      ],
+      "groundAnchor": [
+        0.488,
+        0.996
+      ]
+    },
+    {
+      "id": "fuku",
+      "name": "フク",
+      "pose": "stand",
+      "group": "chapter-06",
+      "source": "art/chapter-06.png",
+      "sourceRect": [
+        436,
+        77,
+        292,
+        634
+      ],
+      "logicalSize": [
+        17,
+        38
+      ],
+      "groundAnchor": [
+        0.531,
+        0.995
+      ]
+    },
+    {
+      "id": "michi",
+      "name": "ミチ",
+      "pose": "stand",
+      "group": "chapter-06",
+      "source": "art/chapter-06.png",
+      "sourceRect": [
+        939,
+        10,
+        238,
+        701
+      ],
+      "logicalSize": [
+        14,
+        42
+      ],
+      "groundAnchor": [
+        0.569,
+        0.996
+      ]
+    },
+    {
+      "id": "mine",
+      "name": "ミネ",
+      "pose": "stand",
+      "group": "chapter-06",
+      "source": "art/chapter-06.png",
+      "sourceRect": [
+        1398,
+        86,
+        337,
+        625
+      ],
+      "logicalSize": [
+        20,
+        37
+      ],
+      "groundAnchor": [
+        0.524,
+        0.995
+      ]
+    },
+    {
+      "id": "eda",
+      "name": "エダ",
+      "pose": "sit",
+      "group": "ambient",
+      "source": "art/ambient.png",
+      "sourceRect": [
+        91,
+        196,
+        267,
+        516
+      ],
+      "logicalSize": [
+        16,
+        31
+      ],
+      "groundAnchor": [
+        0.562,
+        0.994
+      ]
+    },
+    {
+      "id": "burt",
+      "name": "バート",
+      "pose": "sit",
+      "group": "ambient",
+      "source": "art/ambient.png",
+      "sourceRect": [
+        420,
+        186,
+        355,
+        526
+      ],
+      "logicalSize": [
+        22,
+        32
+      ],
+      "groundAnchor": [
+        0.545,
+        0.994
+      ]
+    },
+    {
+      "id": "nell",
+      "name": "ネル",
+      "pose": "step",
+      "group": "ambient",
+      "source": "art/ambient.png",
+      "sourceRect": [
+        869,
+        23,
+        330,
+        689
+      ],
+      "logicalSize": [
+        20,
+        42
+      ],
+      "groundAnchor": [
+        0.471,
+        0.996
+      ]
+    },
+    {
+      "id": "colin",
+      "name": "コリン",
+      "pose": "step",
+      "group": "ambient",
+      "source": "art/ambient.png",
+      "sourceRect": [
+        1271,
+        39,
+        393,
+        673
+      ],
+      "logicalSize": [
+        24,
+        41
+      ],
+      "groundAnchor": [
+        0.486,
+        0.996
+      ]
+    },
+    {
+      "id": "may",
+      "name": "メイ",
+      "pose": "step",
+      "group": "ambient",
+      "source": "art/ambient.png",
+      "sourceRect": [
+        1752,
+        105,
+        308,
+        607
+      ],
+      "logicalSize": [
+        19,
+        37
+      ],
+      "groundAnchor": [
+        0.471,
+        0.995
+      ]
+    }
+  ]
+}

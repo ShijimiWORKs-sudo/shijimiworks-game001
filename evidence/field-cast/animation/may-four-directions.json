@@ -1,0 +1,388 @@
+{
+  "descriptions": [
+    {
+      "direction": "down",
+      "index": 0,
+      "descriptor": {
+        "id": "may",
+        "pose": "stop",
+        "frameKey": "may.walk.down.0",
+        "sourceFile": "/assets/field-cast/may.png",
+        "logicalSize": [
+          15,
+          37
+        ],
+        "geometry": {
+          "x": 30,
+          "y": 20,
+          "width": 240,
+          "height": 280,
+          "footX": 150,
+          "footY": 280,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "75bb8bda6167fcfd961c7a07b94d75a014e64813e6f8af9d24d0cfd8808d10c0"
+    },
+    {
+      "direction": "down",
+      "index": 1,
+      "descriptor": {
+        "id": "may",
+        "pose": "left-contact",
+        "frameKey": "may.walk.down.1",
+        "sourceFile": "/assets/field-cast/may.png",
+        "logicalSize": [
+          15,
+          37
+        ],
+        "geometry": {
+          "x": 330,
+          "y": 20,
+          "width": 240,
+          "height": 280,
+          "footX": 450,
+          "footY": 280,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "48ccc1f0eba31d8f57ac85d642882abd69bea207200f43981723dd81ac81abf3"
+    },
+    {
+      "direction": "down",
+      "index": 2,
+      "descriptor": {
+        "id": "may",
+        "pose": "passing",
+        "frameKey": "may.walk.down.2",
+        "sourceFile": "/assets/field-cast/may.png",
+        "logicalSize": [
+          16,
+          37
+        ],
+        "geometry": {
+          "x": 630,
+          "y": 20,
+          "width": 240,
+          "height": 280,
+          "footX": 750,
+          "footY": 280,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "191b6ef7b5fe492d5d2e6e90cb5c7ad5aabe290ea6083de87b872fe08a09e527"
+    },
+    {
+      "direction": "down",
+      "index": 3,
+      "descriptor": {
+        "id": "may",
+        "pose": "right-contact",
+        "frameKey": "may.walk.down.3",
+        "sourceFile": "/assets/field-cast/may.png",
+        "logicalSize": [
+          15,
+          37
+        ],
+        "geometry": {
+          "x": 930,
+          "y": 20,
+          "width": 240,
+          "height": 280,
+          "footX": 1050,
+          "footY": 280,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "35df8ebad60d11b4f07c3509329fc1114bab3e5b032b20073f35b16ebd80a883"
+    },
+    {
+      "direction": "left",
+      "index": 0,
+      "descriptor": {
+        "id": "may",
+        "pose": "stop",
+        "frameKey": "may.walk.left.0",
+        "sourceFile": "/assets/field-cast/may.png",
+        "logicalSize": [
+          17,
+          37
+        ],
+        "geometry": {
+          "x": 30,
+          "y": 350,
+          "width": 240,
+          "height": 280,
+          "footX": 150,
+          "footY": 610,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "02e5b102d857788c37e0440605e6ee38a5782fc6b2255c16adf34ee154fa626a"
+    },
+    {
+      "direction": "left",
+      "index": 1,
+      "descriptor": {
+        "id": "may",
+        "pose": "left-contact",
+        "frameKey": "may.walk.left.1",
+        "sourceFile": "/assets/field-cast/may.png",
+        "logicalSize": [
+          19,
+          37
+        ],
+        "geometry": {
+          "x": 330,
+          "y": 350,
+          "width": 240,
+          "height": 280,
+          "footX": 450,
+          "footY": 610,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "572ede73da0a306b70bfc0d79ff698ea2b5a06184a19943c73e0d172d3941f6a"
+    },
+    {
+      "direction": "left",
+      "index": 2,
+      "descriptor": {
+        "id": "may",
+        "pose": "passing",
+        "frameKey": "may.walk.left.2",
+        "sourceFile": "/assets/field-cast/may.png",
+        "logicalSize": [
+          17,
+          37
+        ],
+        "geometry": {
+          "x": 630,
+          "y": 350,
+          "width": 240,
+          "height": 280,
+          "footX": 750,
+          "footY": 610,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "5f1329830c5ccafd2602eb584b1ed0f89f2a601168464aed55e6f1c5a62554f9"
+    },
+    {
+      "direction": "left",
+      "index": 3,
+      "descriptor": {
+        "id": "may",
+        "pose": "right-contact",
+        "frameKey": "may.walk.left.3",
+        "sourceFile": "/assets/field-cast/may.png",
+        "logicalSize": [
+          18,
+          37
+        ],
+        "geometry": {
+          "x": 930,
+          "y": 350,
+          "width": 240,
+          "height": 280,
+          "footX": 1050,
+          "footY": 610,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "0b9fb0e5ab72277faf1ee6cde84189111912fd0f5bfc5439698f1b039f049fd7"
+    },
+    {
+      "direction": "right",
+      "index": 0,
+      "descriptor": {
+        "id": "may",
+        "pose": "stop",
+        "frameKey": "may.walk.right.0",
+        "sourceFile": "/assets/field-cast/may.png",
+        "logicalSize": [
+          17,
+          37
+        ],
+        "geometry": {
+          "x": 30,
+          "y": 680,
+          "width": 240,
+          "height": 280,
+          "footX": 150,
+          "footY": 940,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "c20cd84265a01bdd63a419e1ce67a66665970910bd39b0743199430334bebd0c"
+    },
+    {
+      "direction": "right",
+      "index": 1,
+      "descriptor": {
+        "id": "may",
+        "pose": "left-contact",
+        "frameKey": "may.walk.right.1",
+        "sourceFile": "/assets/field-cast/may.png",
+        "logicalSize": [
+          19,
+          37
+        ],
+        "geometry": {
+          "x": 330,
+          "y": 680,
+          "width": 240,
+          "height": 280,
+          "footX": 450,
+          "footY": 940,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "6f17c2d6e08320aae9f86bfc5916d9dcad23e3ab4cfb8eefbc581ed70b17e2d6"
+    },
+    {
+      "direction": "right",
+      "index": 2,
+      "descriptor": {
+        "id": "may",
+        "pose": "passing",
+        "frameKey": "may.walk.right.2",
+        "sourceFile": "/assets/field-cast/may.png",
+        "logicalSize": [
+          19,
+          37
+        ],
+        "geometry": {
+          "x": 630,
+          "y": 680,
+          "width": 240,
+          "height": 280,
+          "footX": 750,
+          "footY": 940,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "5d038e108ef2e2e864307c686370d3161b225de523a32b6e2a5995bf8da9cdbe"
+    },
+    {
+      "direction": "right",
+      "index": 3,
+      "descriptor": {
+        "id": "may",
+        "pose": "right-contact",
+        "frameKey": "may.walk.right.3",
+        "sourceFile": "/assets/field-cast/may.png",
+        "logicalSize": [
+          19,
+          37
+        ],
+        "geometry": {
+          "x": 930,
+          "y": 680,
+          "width": 240,
+          "height": 280,
+          "footX": 1050,
+          "footY": 940,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "3e05125770e7e88495b1adc44c5ead88d4cf02504587b78e04e3abde31ffc05f"
+    },
+    {
+      "direction": "up",
+      "index": 0,
+      "descriptor": {
+        "id": "may",
+        "pose": "stop",
+        "frameKey": "may.walk.up.0",
+        "sourceFile": "/assets/field-cast/may.png",
+        "logicalSize": [
+          15,
+          35
+        ],
+        "geometry": {
+          "x": 30,
+          "y": 1010,
+          "width": 240,
+          "height": 280,
+          "footX": 150,
+          "footY": 1270,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "9c9ff484d9cd5cc498f201e50d3a830085698003420c3e4831ac1c8d647602cc"
+    },
+    {
+      "direction": "up",
+      "index": 1,
+      "descriptor": {
+        "id": "may",
+        "pose": "left-contact",
+        "frameKey": "may.walk.up.1",
+        "sourceFile": "/assets/field-cast/may.png",
+        "logicalSize": [
+          15,
+          35
+        ],
+        "geometry": {
+          "x": 330,
+          "y": 1010,
+          "width": 240,
+          "height": 280,
+          "footX": 450,
+          "footY": 1270,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "47d08e3855be3ab05709704cec87f94f8269b49f1dcdba89cfba5d9c5e44174e"
+    },
+    {
+      "direction": "up",
+      "index": 2,
+      "descriptor": {
+        "id": "may",
+        "pose": "passing",
+        "frameKey": "may.walk.up.2",
+        "sourceFile": "/assets/field-cast/may.png",
+        "logicalSize": [
+          15,
+          35
+        ],
+        "geometry": {
+          "x": 630,
+          "y": 1010,
+          "width": 240,
+          "height": 280,
+          "footX": 750,
+          "footY": 1270,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "a1b7f8e634448313a16881b5959a61d4eaed33d6fa64cd5b1cf465965042689d"
+    },
+    {
+      "direction": "up",
+      "index": 3,
+      "descriptor": {
+        "id": "may",
+        "pose": "right-contact",
+        "frameKey": "may.walk.up.3",
+        "sourceFile": "/assets/field-cast/may.png",
+        "logicalSize": [
+          15,
+          35
+        ],
+        "geometry": {
+          "x": 930,
+          "y": 1010,
+          "width": 240,
+          "height": 280,
+          "footX": 1050,
+          "footY": 1270,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "7255782557ead4f900392b45a36d62b716fc637e9fa104e58258d65928a2e823"
+    }
+  ]
+}

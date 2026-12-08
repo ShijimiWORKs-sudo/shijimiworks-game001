@@ -1,0 +1,51 @@
+{
+  "phase": "catalog",
+  "subset": null,
+  "browser": "158.0.8127.108",
+  "origin": "http://127.0.0.1:5173",
+  "passed": true,
+  "scope": "Individually renders the exact 25 actors observed in game scenes through the production renderer and asset loader, without the player obscuring an NPC. A visual catalog, not a new gameplay scene.",
+  "ordinaryBrowserProfileUsed": false,
+  "results": [
+    {
+      "scenario": "individual-25-production-renderer",
+      "passed": true,
+      "actors": 25,
+      "zoom": 5,
+      "ids": [
+        "kiri",
+        "asa",
+        "chiyo",
+        "haru",
+        "courier",
+        "fumi",
+        "yoshi",
+        "nono",
+        "kana",
+        "sei",
+        "nao",
+        "en",
+        "maki",
+        "rii",
+        "towa",
+        "yui",
+        "hoto",
+        "fuku",
+        "michi",
+        "mine",
+        "eda",
+        "burt",
+        "nell",
+        "colin",
+        "may"
+      ],
+      "source": "Production loadFieldCast and drawFieldActor; down/idle or seated pose, no substitute assets. Individual listing complements, not replaces, actual field visits."
+    }
+  ],
+  "errors": [],
+  "notTested": [
+    "Physical iPhone",
+    "iOS Safari",
+    "VoiceOver"
+  ]
+}

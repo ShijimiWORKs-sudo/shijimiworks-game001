@@ -1,0 +1,388 @@
+{
+  "descriptions": [
+    {
+      "direction": "down",
+      "index": 0,
+      "descriptor": {
+        "id": "asa",
+        "pose": "stop",
+        "frameKey": "asa.walk.down.0",
+        "sourceFile": "/assets/field-cast/asa.png",
+        "logicalSize": [
+          24,
+          42
+        ],
+        "geometry": {
+          "x": 30,
+          "y": 20,
+          "width": 240,
+          "height": 280,
+          "footX": 150,
+          "footY": 280,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "bb20b8647a46cdda8b9460bf513b2046c40e0a3dc09be103e49ad342add45906"
+    },
+    {
+      "direction": "down",
+      "index": 1,
+      "descriptor": {
+        "id": "asa",
+        "pose": "left-contact",
+        "frameKey": "asa.walk.down.1",
+        "sourceFile": "/assets/field-cast/asa.png",
+        "logicalSize": [
+          24,
+          42
+        ],
+        "geometry": {
+          "x": 330,
+          "y": 20,
+          "width": 240,
+          "height": 280,
+          "footX": 450,
+          "footY": 280,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "74b00045d83f5ce394ef89dd9400dfca18bcd84653f44fbca6732235e3373c44"
+    },
+    {
+      "direction": "down",
+      "index": 2,
+      "descriptor": {
+        "id": "asa",
+        "pose": "passing",
+        "frameKey": "asa.walk.down.2",
+        "sourceFile": "/assets/field-cast/asa.png",
+        "logicalSize": [
+          26,
+          41
+        ],
+        "geometry": {
+          "x": 630,
+          "y": 20,
+          "width": 240,
+          "height": 280,
+          "footX": 750,
+          "footY": 280,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "b140d5fce1f72cc1f40fc629732dea4b006515adf8f2ee45429bee2cc9dd36e4"
+    },
+    {
+      "direction": "down",
+      "index": 3,
+      "descriptor": {
+        "id": "asa",
+        "pose": "right-contact",
+        "frameKey": "asa.walk.down.3",
+        "sourceFile": "/assets/field-cast/asa.png",
+        "logicalSize": [
+          24,
+          42
+        ],
+        "geometry": {
+          "x": 930,
+          "y": 20,
+          "width": 240,
+          "height": 280,
+          "footX": 1050,
+          "footY": 280,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "8c56db9b8310a179c20d7333ebc16b1e5b2f8b38904128bf7d4ba98a467d5a5f"
+    },
+    {
+      "direction": "left",
+      "index": 0,
+      "descriptor": {
+        "id": "asa",
+        "pose": "stop",
+        "frameKey": "asa.walk.left.0",
+        "sourceFile": "/assets/field-cast/asa.png",
+        "logicalSize": [
+          19,
+          42
+        ],
+        "geometry": {
+          "x": 30,
+          "y": 350,
+          "width": 240,
+          "height": 280,
+          "footX": 150,
+          "footY": 610,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "6145ec10ab0b521037601a1f7653123ae68dd9c3e06c9b76d2f62137ed37644e"
+    },
+    {
+      "direction": "left",
+      "index": 1,
+      "descriptor": {
+        "id": "asa",
+        "pose": "left-contact",
+        "frameKey": "asa.walk.left.1",
+        "sourceFile": "/assets/field-cast/asa.png",
+        "logicalSize": [
+          23,
+          42
+        ],
+        "geometry": {
+          "x": 330,
+          "y": 350,
+          "width": 240,
+          "height": 280,
+          "footX": 450,
+          "footY": 610,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "e5d0eee468d690765ab7a197a45642ca4f97ba943f996db3a0b982cffe1ed2e4"
+    },
+    {
+      "direction": "left",
+      "index": 2,
+      "descriptor": {
+        "id": "asa",
+        "pose": "passing",
+        "frameKey": "asa.walk.left.2",
+        "sourceFile": "/assets/field-cast/asa.png",
+        "logicalSize": [
+          23,
+          42
+        ],
+        "geometry": {
+          "x": 630,
+          "y": 350,
+          "width": 240,
+          "height": 280,
+          "footX": 750,
+          "footY": 610,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "a985d3a2268ff4e9c935333d1a6e0f08270ce4eee866a03b262051ffebd8b728"
+    },
+    {
+      "direction": "left",
+      "index": 3,
+      "descriptor": {
+        "id": "asa",
+        "pose": "right-contact",
+        "frameKey": "asa.walk.left.3",
+        "sourceFile": "/assets/field-cast/asa.png",
+        "logicalSize": [
+          23,
+          42
+        ],
+        "geometry": {
+          "x": 930,
+          "y": 350,
+          "width": 240,
+          "height": 280,
+          "footX": 1050,
+          "footY": 610,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "6aee513edd9af53e1bd020c43f42d2cfca8307187bc808c0a598e7432138fc54"
+    },
+    {
+      "direction": "right",
+      "index": 0,
+      "descriptor": {
+        "id": "asa",
+        "pose": "stop",
+        "frameKey": "asa.walk.right.0",
+        "sourceFile": "/assets/field-cast/asa.png",
+        "logicalSize": [
+          19,
+          42
+        ],
+        "geometry": {
+          "x": 30,
+          "y": 680,
+          "width": 240,
+          "height": 280,
+          "footX": 150,
+          "footY": 940,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "3c130c5ea8d48471f582cc302c8d44ec81a35e9413b88c015b9a63011aa6395c"
+    },
+    {
+      "direction": "right",
+      "index": 1,
+      "descriptor": {
+        "id": "asa",
+        "pose": "left-contact",
+        "frameKey": "asa.walk.right.1",
+        "sourceFile": "/assets/field-cast/asa.png",
+        "logicalSize": [
+          24,
+          42
+        ],
+        "geometry": {
+          "x": 330,
+          "y": 680,
+          "width": 240,
+          "height": 280,
+          "footX": 450,
+          "footY": 940,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "2c7689ae1eef6d78c0074749e179f5e6a808e882b4fa7c91efd064e1b0e93ca7"
+    },
+    {
+      "direction": "right",
+      "index": 2,
+      "descriptor": {
+        "id": "asa",
+        "pose": "passing",
+        "frameKey": "asa.walk.right.2",
+        "sourceFile": "/assets/field-cast/asa.png",
+        "logicalSize": [
+          24,
+          42
+        ],
+        "geometry": {
+          "x": 630,
+          "y": 680,
+          "width": 240,
+          "height": 280,
+          "footX": 750,
+          "footY": 940,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "0080ded56753cc11d62fc687e02fb50a8735c54f55a5d3a7f6922c1dba964fbc"
+    },
+    {
+      "direction": "right",
+      "index": 3,
+      "descriptor": {
+        "id": "asa",
+        "pose": "right-contact",
+        "frameKey": "asa.walk.right.3",
+        "sourceFile": "/assets/field-cast/asa.png",
+        "logicalSize": [
+          23,
+          42
+        ],
+        "geometry": {
+          "x": 930,
+          "y": 680,
+          "width": 240,
+          "height": 280,
+          "footX": 1050,
+          "footY": 940,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "273cfd1300d749bf82510ee0c0a6a60171a6d81831cf0b1c9516fa01dbefbf28"
+    },
+    {
+      "direction": "up",
+      "index": 0,
+      "descriptor": {
+        "id": "asa",
+        "pose": "stop",
+        "frameKey": "asa.walk.up.0",
+        "sourceFile": "/assets/field-cast/asa.png",
+        "logicalSize": [
+          22,
+          42
+        ],
+        "geometry": {
+          "x": 30,
+          "y": 1010,
+          "width": 240,
+          "height": 280,
+          "footX": 150,
+          "footY": 1270,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "451670a6974fe402e1a8ddeb730ad60bfd4cf28127f416e02f52f138b9594a1d"
+    },
+    {
+      "direction": "up",
+      "index": 1,
+      "descriptor": {
+        "id": "asa",
+        "pose": "left-contact",
+        "frameKey": "asa.walk.up.1",
+        "sourceFile": "/assets/field-cast/asa.png",
+        "logicalSize": [
+          23,
+          42
+        ],
+        "geometry": {
+          "x": 330,
+          "y": 1010,
+          "width": 240,
+          "height": 280,
+          "footX": 450,
+          "footY": 1270,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "366569ac19dacd5cd6971a491c2a969506aaa9d6c1e7dd6b944a3e8cb86a8c41"
+    },
+    {
+      "direction": "up",
+      "index": 2,
+      "descriptor": {
+        "id": "asa",
+        "pose": "passing",
+        "frameKey": "asa.walk.up.2",
+        "sourceFile": "/assets/field-cast/asa.png",
+        "logicalSize": [
+          25,
+          42
+        ],
+        "geometry": {
+          "x": 630,
+          "y": 1010,
+          "width": 240,
+          "height": 280,
+          "footX": 750,
+          "footY": 1270,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "d3acd8da7a32edefb0f099c292ebb3cd9411031cf6dbe5759e8efbe3133f1969"
+    },
+    {
+      "direction": "up",
+      "index": 3,
+      "descriptor": {
+        "id": "asa",
+        "pose": "right-contact",
+        "frameKey": "asa.walk.up.3",
+        "sourceFile": "/assets/field-cast/asa.png",
+        "logicalSize": [
+          23,
+          42
+        ],
+        "geometry": {
+          "x": 930,
+          "y": 1010,
+          "width": 240,
+          "height": 280,
+          "footX": 1050,
+          "footY": 1270,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "c6a0cfef2ecdc8ecf61098cd0ac576e164d96629c18006db0c38093fd7b341af"
+    }
+  ]
+}

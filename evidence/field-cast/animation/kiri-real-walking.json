@@ -1,0 +1,1771 @@
+[
+  {
+    "direction": "up",
+    "before": {
+      "position": {
+        "x": 737,
+        "y": 819,
+        "direction": "up",
+        "moving": "false"
+      },
+      "sprites": [
+        {
+          "id": "chiyo",
+          "pose": "sit",
+          "frameKey": "chiyo.sit",
+          "sourceFile": "/assets/field-cast/chiyo.png",
+          "logicalSize": [
+            17,
+            32
+          ],
+          "geometry": {
+            "x": 385,
+            "y": 41,
+            "width": 192,
+            "height": 224,
+            "footX": 481,
+            "footY": 249,
+            "zoom": 4
+          }
+        },
+        {
+          "id": "kiri",
+          "pose": "stop",
+          "frameKey": "kiri.walk.up.0",
+          "sourceFile": "/assets/field-cast/kiri.png",
+          "logicalSize": [
+            25,
+            42
+          ],
+          "geometry": {
+            "x": 529,
+            "y": 246,
+            "width": 192,
+            "height": 224,
+            "footX": 625,
+            "footY": 454,
+            "zoom": 4
+          }
+        }
+      ]
+    },
+    "stopped": {
+      "position": {
+        "x": 737,
+        "y": 613.7,
+        "direction": "up",
+        "moving": "false"
+      },
+      "sprites": [
+        {
+          "id": "chiyo",
+          "pose": "sit",
+          "frameKey": "chiyo.sit",
+          "sourceFile": "/assets/field-cast/chiyo.png",
+          "logicalSize": [
+            17,
+            32
+          ],
+          "geometry": {
+            "x": 385,
+            "y": 169,
+            "width": 192,
+            "height": 224,
+            "footX": 481,
+            "footY": 377,
+            "zoom": 4
+          }
+        },
+        {
+          "id": "kiri",
+          "pose": "stop",
+          "frameKey": "kiri.walk.up.0",
+          "sourceFile": "/assets/field-cast/kiri.png",
+          "logicalSize": [
+            25,
+            42
+          ],
+          "geometry": {
+            "x": 529,
+            "y": 200,
+            "width": 192,
+            "height": 224,
+            "footX": 625,
+            "footY": 408,
+            "zoom": 4
+          }
+        }
+      ]
+    },
+    "frames": [
+      "kiri.walk.up.1",
+      "kiri.walk.up.2",
+      "kiri.walk.up.0"
+    ],
+    "samples": [
+      {
+        "position": {
+          "x": 737,
+          "y": 787.1,
+          "direction": "up",
+          "moving": "true"
+        },
+        "sprites": [
+          {
+            "id": "chiyo",
+            "pose": "sit",
+            "frameKey": "chiyo.sit",
+            "sourceFile": "/assets/field-cast/chiyo.png",
+            "logicalSize": [
+              17,
+              32
+            ],
+            "geometry": {
+              "x": 385,
+              "y": 41,
+              "width": 192,
+              "height": 224,
+              "footX": 481,
+              "footY": 249,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "left-contact",
+            "frameKey": "kiri.walk.up.1",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 529,
+              "y": 219,
+              "width": 192,
+              "height": 224,
+              "footX": 625,
+              "footY": 427,
+              "zoom": 4
+            }
+          }
+        ]
+      },
+      {
+        "position": {
+          "x": 737,
+          "y": 675.1,
+          "direction": "up",
+          "moving": "true"
+        },
+        "sprites": [
+          {
+            "id": "chiyo",
+            "pose": "sit",
+            "frameKey": "chiyo.sit",
+            "sourceFile": "/assets/field-cast/chiyo.png",
+            "logicalSize": [
+              17,
+              32
+            ],
+            "geometry": {
+              "x": 385,
+              "y": 117,
+              "width": 192,
+              "height": 224,
+              "footX": 481,
+              "footY": 325,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "passing",
+            "frameKey": "kiri.walk.up.2",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              26,
+              40
+            ],
+            "geometry": {
+              "x": 529,
+              "y": 200,
+              "width": 192,
+              "height": 224,
+              "footX": 625,
+              "footY": 408,
+              "zoom": 4
+            }
+          }
+        ]
+      },
+      {
+        "position": {
+          "x": 737,
+          "y": 648.3,
+          "direction": "up",
+          "moving": "true"
+        },
+        "sprites": [
+          {
+            "id": "chiyo",
+            "pose": "sit",
+            "frameKey": "chiyo.sit",
+            "sourceFile": "/assets/field-cast/chiyo.png",
+            "logicalSize": [
+              17,
+              32
+            ],
+            "geometry": {
+              "x": 385,
+              "y": 140,
+              "width": 192,
+              "height": 224,
+              "footX": 481,
+              "footY": 348,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "passing",
+            "frameKey": "kiri.walk.up.2",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              26,
+              40
+            ],
+            "geometry": {
+              "x": 529,
+              "y": 200,
+              "width": 192,
+              "height": 224,
+              "footX": 625,
+              "footY": 408,
+              "zoom": 4
+            }
+          }
+        ]
+      },
+      {
+        "position": {
+          "x": 737,
+          "y": 613.7,
+          "direction": "up",
+          "moving": "false"
+        },
+        "sprites": [
+          {
+            "id": "chiyo",
+            "pose": "sit",
+            "frameKey": "chiyo.sit",
+            "sourceFile": "/assets/field-cast/chiyo.png",
+            "logicalSize": [
+              17,
+              32
+            ],
+            "geometry": {
+              "x": 385,
+              "y": 169,
+              "width": 192,
+              "height": 224,
+              "footX": 481,
+              "footY": 377,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 529,
+              "y": 200,
+              "width": 192,
+              "height": 224,
+              "footX": 625,
+              "footY": 408,
+              "zoom": 4
+            }
+          }
+        ]
+      },
+      {
+        "position": {
+          "x": 737,
+          "y": 613.7,
+          "direction": "up",
+          "moving": "false"
+        },
+        "sprites": [
+          {
+            "id": "chiyo",
+            "pose": "sit",
+            "frameKey": "chiyo.sit",
+            "sourceFile": "/assets/field-cast/chiyo.png",
+            "logicalSize": [
+              17,
+              32
+            ],
+            "geometry": {
+              "x": 385,
+              "y": 169,
+              "width": 192,
+              "height": 224,
+              "footX": 481,
+              "footY": 377,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 529,
+              "y": 200,
+              "width": 192,
+              "height": 224,
+              "footX": 625,
+              "footY": 408,
+              "zoom": 4
+            }
+          }
+        ]
+      },
+      {
+        "position": {
+          "x": 737,
+          "y": 613.7,
+          "direction": "up",
+          "moving": "false"
+        },
+        "sprites": [
+          {
+            "id": "chiyo",
+            "pose": "sit",
+            "frameKey": "chiyo.sit",
+            "sourceFile": "/assets/field-cast/chiyo.png",
+            "logicalSize": [
+              17,
+              32
+            ],
+            "geometry": {
+              "x": 385,
+              "y": 169,
+              "width": 192,
+              "height": 224,
+              "footX": 481,
+              "footY": 377,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 529,
+              "y": 200,
+              "width": 192,
+              "height": 224,
+              "footX": 625,
+              "footY": 408,
+              "zoom": 4
+            }
+          }
+        ]
+      },
+      {
+        "position": {
+          "x": 737,
+          "y": 613.7,
+          "direction": "up",
+          "moving": "false"
+        },
+        "sprites": [
+          {
+            "id": "chiyo",
+            "pose": "sit",
+            "frameKey": "chiyo.sit",
+            "sourceFile": "/assets/field-cast/chiyo.png",
+            "logicalSize": [
+              17,
+              32
+            ],
+            "geometry": {
+              "x": 385,
+              "y": 169,
+              "width": 192,
+              "height": 224,
+              "footX": 481,
+              "footY": 377,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 529,
+              "y": 200,
+              "width": 192,
+              "height": 224,
+              "footX": 625,
+              "footY": 408,
+              "zoom": 4
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "direction": "right",
+    "before": {
+      "position": {
+        "x": 737,
+        "y": 613.7,
+        "direction": "up",
+        "moving": "false"
+      },
+      "sprites": [
+        {
+          "id": "chiyo",
+          "pose": "sit",
+          "frameKey": "chiyo.sit",
+          "sourceFile": "/assets/field-cast/chiyo.png",
+          "logicalSize": [
+            17,
+            32
+          ],
+          "geometry": {
+            "x": 385,
+            "y": 169,
+            "width": 192,
+            "height": 224,
+            "footX": 481,
+            "footY": 377,
+            "zoom": 4
+          }
+        },
+        {
+          "id": "kiri",
+          "pose": "stop",
+          "frameKey": "kiri.walk.up.0",
+          "sourceFile": "/assets/field-cast/kiri.png",
+          "logicalSize": [
+            25,
+            42
+          ],
+          "geometry": {
+            "x": 529,
+            "y": 200,
+            "width": 192,
+            "height": 224,
+            "footX": 625,
+            "footY": 408,
+            "zoom": 4
+          }
+        }
+      ]
+    },
+    "stopped": {
+      "position": {
+        "x": 1243.9,
+        "y": 613.7,
+        "direction": "right",
+        "moving": "false"
+      },
+      "sprites": [
+        {
+          "id": "chiyo",
+          "pose": "sit",
+          "frameKey": "chiyo.sit",
+          "sourceFile": "/assets/field-cast/chiyo.png",
+          "logicalSize": [
+            17,
+            32
+          ],
+          "geometry": {
+            "x": 385,
+            "y": 169,
+            "width": 192,
+            "height": 224,
+            "footX": 481,
+            "footY": 377,
+            "zoom": 4
+          }
+        },
+        {
+          "id": "kiri",
+          "pose": "stop",
+          "frameKey": "kiri.walk.right.0",
+          "sourceFile": "/assets/field-cast/kiri.png",
+          "logicalSize": [
+            24,
+            42
+          ],
+          "geometry": {
+            "x": 958,
+            "y": 200,
+            "width": 192,
+            "height": 224,
+            "footX": 1054,
+            "footY": 408,
+            "zoom": 4
+          }
+        }
+      ]
+    },
+    "frames": [
+      "kiri.walk.right.2",
+      "kiri.walk.right.1",
+      "kiri.walk.right.3"
+    ],
+    "samples": [
+      {
+        "position": {
+          "x": 763.7,
+          "y": 613.7,
+          "direction": "right",
+          "moving": "true"
+        },
+        "sprites": [
+          {
+            "id": "chiyo",
+            "pose": "sit",
+            "frameKey": "chiyo.sit",
+            "sourceFile": "/assets/field-cast/chiyo.png",
+            "logicalSize": [
+              17,
+              32
+            ],
+            "geometry": {
+              "x": 385,
+              "y": 169,
+              "width": 192,
+              "height": 224,
+              "footX": 481,
+              "footY": 377,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "passing",
+            "frameKey": "kiri.walk.right.2",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              24,
+              42
+            ],
+            "geometry": {
+              "x": 551,
+              "y": 200,
+              "width": 192,
+              "height": 224,
+              "footX": 647,
+              "footY": 408,
+              "zoom": 4
+            }
+          }
+        ]
+      },
+      {
+        "position": {
+          "x": 865.1,
+          "y": 613.7,
+          "direction": "right",
+          "moving": "true"
+        },
+        "sprites": [
+          {
+            "id": "chiyo",
+            "pose": "sit",
+            "frameKey": "chiyo.sit",
+            "sourceFile": "/assets/field-cast/chiyo.png",
+            "logicalSize": [
+              17,
+              32
+            ],
+            "geometry": {
+              "x": 385,
+              "y": 169,
+              "width": 192,
+              "height": 224,
+              "footX": 481,
+              "footY": 377,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "passing",
+            "frameKey": "kiri.walk.right.2",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              24,
+              42
+            ],
+            "geometry": {
+              "x": 637,
+              "y": 200,
+              "width": 192,
+              "height": 224,
+              "footX": 733,
+              "footY": 408,
+              "zoom": 4
+            }
+          }
+        ]
+      },
+      {
+        "position": {
+          "x": 897.1,
+          "y": 613.7,
+          "direction": "right",
+          "moving": "true"
+        },
+        "sprites": [
+          {
+            "id": "chiyo",
+            "pose": "sit",
+            "frameKey": "chiyo.sit",
+            "sourceFile": "/assets/field-cast/chiyo.png",
+            "logicalSize": [
+              17,
+              32
+            ],
+            "geometry": {
+              "x": 385,
+              "y": 169,
+              "width": 192,
+              "height": 224,
+              "footX": 481,
+              "footY": 377,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "left-contact",
+            "frameKey": "kiri.walk.right.1",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 664,
+              "y": 200,
+              "width": 192,
+              "height": 224,
+              "footX": 760,
+              "footY": 408,
+              "zoom": 4
+            }
+          }
+        ]
+      },
+      {
+        "position": {
+          "x": 998.5,
+          "y": 613.7,
+          "direction": "right",
+          "moving": "true"
+        },
+        "sprites": [
+          {
+            "id": "chiyo",
+            "pose": "sit",
+            "frameKey": "chiyo.sit",
+            "sourceFile": "/assets/field-cast/chiyo.png",
+            "logicalSize": [
+              17,
+              32
+            ],
+            "geometry": {
+              "x": 385,
+              "y": 169,
+              "width": 192,
+              "height": 224,
+              "footX": 481,
+              "footY": 377,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "right-contact",
+            "frameKey": "kiri.walk.right.3",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              24,
+              42
+            ],
+            "geometry": {
+              "x": 750,
+              "y": 200,
+              "width": 192,
+              "height": 224,
+              "footX": 846,
+              "footY": 408,
+              "zoom": 4
+            }
+          }
+        ]
+      },
+      {
+        "position": {
+          "x": 1030.4,
+          "y": 613.7,
+          "direction": "right",
+          "moving": "true"
+        },
+        "sprites": [
+          {
+            "id": "chiyo",
+            "pose": "sit",
+            "frameKey": "chiyo.sit",
+            "sourceFile": "/assets/field-cast/chiyo.png",
+            "logicalSize": [
+              17,
+              32
+            ],
+            "geometry": {
+              "x": 385,
+              "y": 169,
+              "width": 192,
+              "height": 224,
+              "footX": 481,
+              "footY": 377,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "passing",
+            "frameKey": "kiri.walk.right.2",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              24,
+              42
+            ],
+            "geometry": {
+              "x": 777,
+              "y": 200,
+              "width": 192,
+              "height": 224,
+              "footX": 873,
+              "footY": 408,
+              "zoom": 4
+            }
+          }
+        ]
+      },
+      {
+        "position": {
+          "x": 1137.1,
+          "y": 613.7,
+          "direction": "right",
+          "moving": "true"
+        },
+        "sprites": [
+          {
+            "id": "chiyo",
+            "pose": "sit",
+            "frameKey": "chiyo.sit",
+            "sourceFile": "/assets/field-cast/chiyo.png",
+            "logicalSize": [
+              17,
+              32
+            ],
+            "geometry": {
+              "x": 385,
+              "y": 169,
+              "width": 192,
+              "height": 224,
+              "footX": 481,
+              "footY": 377,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "passing",
+            "frameKey": "kiri.walk.right.2",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              24,
+              42
+            ],
+            "geometry": {
+              "x": 868,
+              "y": 200,
+              "width": 192,
+              "height": 224,
+              "footX": 964,
+              "footY": 408,
+              "zoom": 4
+            }
+          }
+        ]
+      },
+      {
+        "position": {
+          "x": 1163.8,
+          "y": 613.7,
+          "direction": "right",
+          "moving": "true"
+        },
+        "sprites": [
+          {
+            "id": "chiyo",
+            "pose": "sit",
+            "frameKey": "chiyo.sit",
+            "sourceFile": "/assets/field-cast/chiyo.png",
+            "logicalSize": [
+              17,
+              32
+            ],
+            "geometry": {
+              "x": 385,
+              "y": 169,
+              "width": 192,
+              "height": 224,
+              "footX": 481,
+              "footY": 377,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "right-contact",
+            "frameKey": "kiri.walk.right.3",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              24,
+              42
+            ],
+            "geometry": {
+              "x": 891,
+              "y": 200,
+              "width": 192,
+              "height": 224,
+              "footX": 987,
+              "footY": 408,
+              "zoom": 4
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "direction": "down",
+    "before": {
+      "position": {
+        "x": 1243.9,
+        "y": 613.7,
+        "direction": "right",
+        "moving": "false"
+      },
+      "sprites": [
+        {
+          "id": "chiyo",
+          "pose": "sit",
+          "frameKey": "chiyo.sit",
+          "sourceFile": "/assets/field-cast/chiyo.png",
+          "logicalSize": [
+            17,
+            32
+          ],
+          "geometry": {
+            "x": 385,
+            "y": 169,
+            "width": 192,
+            "height": 224,
+            "footX": 481,
+            "footY": 377,
+            "zoom": 4
+          }
+        },
+        {
+          "id": "kiri",
+          "pose": "stop",
+          "frameKey": "kiri.walk.right.0",
+          "sourceFile": "/assets/field-cast/kiri.png",
+          "logicalSize": [
+            24,
+            42
+          ],
+          "geometry": {
+            "x": 958,
+            "y": 200,
+            "width": 192,
+            "height": 224,
+            "footX": 1054,
+            "footY": 408,
+            "zoom": 4
+          }
+        }
+      ]
+    },
+    "stopped": {
+      "position": {
+        "x": 1243.9,
+        "y": 958,
+        "direction": "down",
+        "moving": "false"
+      },
+      "sprites": [
+        {
+          "id": "chiyo",
+          "pose": "sit",
+          "frameKey": "chiyo.sit",
+          "sourceFile": "/assets/field-cast/chiyo.png",
+          "logicalSize": [
+            17,
+            32
+          ],
+          "geometry": {
+            "x": 385,
+            "y": 41,
+            "width": 192,
+            "height": 224,
+            "footX": 481,
+            "footY": 249,
+            "zoom": 4
+          }
+        },
+        {
+          "id": "kiri",
+          "pose": "stop",
+          "frameKey": "kiri.walk.down.0",
+          "sourceFile": "/assets/field-cast/kiri.png",
+          "logicalSize": [
+            26,
+            43
+          ],
+          "geometry": {
+            "x": 958,
+            "y": 364,
+            "width": 192,
+            "height": 224,
+            "footX": 1054,
+            "footY": 572,
+            "zoom": 4
+          }
+        }
+      ]
+    },
+    "frames": [
+      "kiri.walk.down.1",
+      "kiri.walk.down.2",
+      "kiri.walk.down.3",
+      "kiri.walk.down.0"
+    ],
+    "samples": [
+      {
+        "position": {
+          "x": 1243.9,
+          "y": 656.5,
+          "direction": "down",
+          "moving": "true"
+        },
+        "sprites": [
+          {
+            "id": "chiyo",
+            "pose": "sit",
+            "frameKey": "chiyo.sit",
+            "sourceFile": "/assets/field-cast/chiyo.png",
+            "logicalSize": [
+              17,
+              32
+            ],
+            "geometry": {
+              "x": 385,
+              "y": 133,
+              "width": 192,
+              "height": 224,
+              "footX": 481,
+              "footY": 341,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "left-contact",
+            "frameKey": "kiri.walk.down.1",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              27,
+              43
+            ],
+            "geometry": {
+              "x": 958,
+              "y": 200,
+              "width": 192,
+              "height": 224,
+              "footX": 1054,
+              "footY": 408,
+              "zoom": 4
+            }
+          }
+        ]
+      },
+      {
+        "position": {
+          "x": 1243.9,
+          "y": 773.9,
+          "direction": "down",
+          "moving": "true"
+        },
+        "sprites": [
+          {
+            "id": "chiyo",
+            "pose": "sit",
+            "frameKey": "chiyo.sit",
+            "sourceFile": "/assets/field-cast/chiyo.png",
+            "logicalSize": [
+              17,
+              32
+            ],
+            "geometry": {
+              "x": 385,
+              "y": 41,
+              "width": 192,
+              "height": 224,
+              "footX": 481,
+              "footY": 249,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "passing",
+            "frameKey": "kiri.walk.down.2",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              27,
+              43
+            ],
+            "geometry": {
+              "x": 958,
+              "y": 208,
+              "width": 192,
+              "height": 224,
+              "footX": 1054,
+              "footY": 416,
+              "zoom": 4
+            }
+          }
+        ]
+      },
+      {
+        "position": {
+          "x": 1243.9,
+          "y": 805.9,
+          "direction": "down",
+          "moving": "true"
+        },
+        "sprites": [
+          {
+            "id": "chiyo",
+            "pose": "sit",
+            "frameKey": "chiyo.sit",
+            "sourceFile": "/assets/field-cast/chiyo.png",
+            "logicalSize": [
+              17,
+              32
+            ],
+            "geometry": {
+              "x": 385,
+              "y": 41,
+              "width": 192,
+              "height": 224,
+              "footX": 481,
+              "footY": 249,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "left-contact",
+            "frameKey": "kiri.walk.down.1",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              27,
+              43
+            ],
+            "geometry": {
+              "x": 958,
+              "y": 235,
+              "width": 192,
+              "height": 224,
+              "footX": 1054,
+              "footY": 443,
+              "zoom": 4
+            }
+          }
+        ]
+      },
+      {
+        "position": {
+          "x": 1243.9,
+          "y": 923.3,
+          "direction": "down",
+          "moving": "true"
+        },
+        "sprites": [
+          {
+            "id": "chiyo",
+            "pose": "sit",
+            "frameKey": "chiyo.sit",
+            "sourceFile": "/assets/field-cast/chiyo.png",
+            "logicalSize": [
+              17,
+              32
+            ],
+            "geometry": {
+              "x": 385,
+              "y": 41,
+              "width": 192,
+              "height": 224,
+              "footX": 481,
+              "footY": 249,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "right-contact",
+            "frameKey": "kiri.walk.down.3",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              26,
+              43
+            ],
+            "geometry": {
+              "x": 958,
+              "y": 335,
+              "width": 192,
+              "height": 224,
+              "footX": 1054,
+              "footY": 543,
+              "zoom": 4
+            }
+          }
+        ]
+      },
+      {
+        "position": {
+          "x": 1243.9,
+          "y": 950,
+          "direction": "down",
+          "moving": "true"
+        },
+        "sprites": [
+          {
+            "id": "chiyo",
+            "pose": "sit",
+            "frameKey": "chiyo.sit",
+            "sourceFile": "/assets/field-cast/chiyo.png",
+            "logicalSize": [
+              17,
+              32
+            ],
+            "geometry": {
+              "x": 385,
+              "y": 41,
+              "width": 192,
+              "height": 224,
+              "footX": 481,
+              "footY": 249,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "passing",
+            "frameKey": "kiri.walk.down.2",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              27,
+              43
+            ],
+            "geometry": {
+              "x": 958,
+              "y": 357,
+              "width": 192,
+              "height": 224,
+              "footX": 1054,
+              "footY": 565,
+              "zoom": 4
+            }
+          }
+        ]
+      },
+      {
+        "position": {
+          "x": 1243.9,
+          "y": 958,
+          "direction": "down",
+          "moving": "false"
+        },
+        "sprites": [
+          {
+            "id": "chiyo",
+            "pose": "sit",
+            "frameKey": "chiyo.sit",
+            "sourceFile": "/assets/field-cast/chiyo.png",
+            "logicalSize": [
+              17,
+              32
+            ],
+            "geometry": {
+              "x": 385,
+              "y": 41,
+              "width": 192,
+              "height": 224,
+              "footX": 481,
+              "footY": 249,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.down.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              26,
+              43
+            ],
+            "geometry": {
+              "x": 958,
+              "y": 364,
+              "width": 192,
+              "height": 224,
+              "footX": 1054,
+              "footY": 572,
+              "zoom": 4
+            }
+          }
+        ]
+      },
+      {
+        "position": {
+          "x": 1243.9,
+          "y": 958,
+          "direction": "down",
+          "moving": "false"
+        },
+        "sprites": [
+          {
+            "id": "chiyo",
+            "pose": "sit",
+            "frameKey": "chiyo.sit",
+            "sourceFile": "/assets/field-cast/chiyo.png",
+            "logicalSize": [
+              17,
+              32
+            ],
+            "geometry": {
+              "x": 385,
+              "y": 41,
+              "width": 192,
+              "height": 224,
+              "footX": 481,
+              "footY": 249,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.down.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              26,
+              43
+            ],
+            "geometry": {
+              "x": 958,
+              "y": 364,
+              "width": 192,
+              "height": 224,
+              "footX": 1054,
+              "footY": 572,
+              "zoom": 4
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "direction": "left",
+    "before": {
+      "position": {
+        "x": 1243.9,
+        "y": 958,
+        "direction": "down",
+        "moving": "false"
+      },
+      "sprites": [
+        {
+          "id": "chiyo",
+          "pose": "sit",
+          "frameKey": "chiyo.sit",
+          "sourceFile": "/assets/field-cast/chiyo.png",
+          "logicalSize": [
+            17,
+            32
+          ],
+          "geometry": {
+            "x": 385,
+            "y": 41,
+            "width": 192,
+            "height": 224,
+            "footX": 481,
+            "footY": 249,
+            "zoom": 4
+          }
+        },
+        {
+          "id": "kiri",
+          "pose": "stop",
+          "frameKey": "kiri.walk.down.0",
+          "sourceFile": "/assets/field-cast/kiri.png",
+          "logicalSize": [
+            26,
+            43
+          ],
+          "geometry": {
+            "x": 958,
+            "y": 364,
+            "width": 192,
+            "height": 224,
+            "footX": 1054,
+            "footY": 572,
+            "zoom": 4
+          }
+        }
+      ]
+    },
+    "stopped": {
+      "position": {
+        "x": 736.9,
+        "y": 958,
+        "direction": "left",
+        "moving": "false"
+      },
+      "sprites": [
+        {
+          "id": "chiyo",
+          "pose": "sit",
+          "frameKey": "chiyo.sit",
+          "sourceFile": "/assets/field-cast/chiyo.png",
+          "logicalSize": [
+            17,
+            32
+          ],
+          "geometry": {
+            "x": 385,
+            "y": 41,
+            "width": 192,
+            "height": 224,
+            "footX": 481,
+            "footY": 249,
+            "zoom": 4
+          }
+        },
+        {
+          "id": "kiri",
+          "pose": "stop",
+          "frameKey": "kiri.walk.left.0",
+          "sourceFile": "/assets/field-cast/kiri.png",
+          "logicalSize": [
+            20,
+            42
+          ],
+          "geometry": {
+            "x": 529,
+            "y": 364,
+            "width": 192,
+            "height": 224,
+            "footX": 625,
+            "footY": 572,
+            "zoom": 4
+          }
+        }
+      ]
+    },
+    "frames": [
+      "kiri.walk.left.1",
+      "kiri.walk.left.3",
+      "kiri.walk.left.2"
+    ],
+    "samples": [
+      {
+        "position": {
+          "x": 1211.8,
+          "y": 958,
+          "direction": "left",
+          "moving": "true"
+        },
+        "sprites": [
+          {
+            "id": "chiyo",
+            "pose": "sit",
+            "frameKey": "chiyo.sit",
+            "sourceFile": "/assets/field-cast/chiyo.png",
+            "logicalSize": [
+              17,
+              32
+            ],
+            "geometry": {
+              "x": 385,
+              "y": 41,
+              "width": 192,
+              "height": 224,
+              "footX": 481,
+              "footY": 249,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "left-contact",
+            "frameKey": "kiri.walk.left.1",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              21,
+              41
+            ],
+            "geometry": {
+              "x": 931,
+              "y": 364,
+              "width": 192,
+              "height": 224,
+              "footX": 1027,
+              "footY": 572,
+              "zoom": 4
+            }
+          }
+        ]
+      },
+      {
+        "position": {
+          "x": 1110.5,
+          "y": 958,
+          "direction": "left",
+          "moving": "true"
+        },
+        "sprites": [
+          {
+            "id": "chiyo",
+            "pose": "sit",
+            "frameKey": "chiyo.sit",
+            "sourceFile": "/assets/field-cast/chiyo.png",
+            "logicalSize": [
+              17,
+              32
+            ],
+            "geometry": {
+              "x": 385,
+              "y": 41,
+              "width": 192,
+              "height": 224,
+              "footX": 481,
+              "footY": 249,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "right-contact",
+            "frameKey": "kiri.walk.left.3",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              21,
+              41
+            ],
+            "geometry": {
+              "x": 845,
+              "y": 364,
+              "width": 192,
+              "height": 224,
+              "footX": 941,
+              "footY": 572,
+              "zoom": 4
+            }
+          }
+        ]
+      },
+      {
+        "position": {
+          "x": 1078.5,
+          "y": 958,
+          "direction": "left",
+          "moving": "true"
+        },
+        "sprites": [
+          {
+            "id": "chiyo",
+            "pose": "sit",
+            "frameKey": "chiyo.sit",
+            "sourceFile": "/assets/field-cast/chiyo.png",
+            "logicalSize": [
+              17,
+              32
+            ],
+            "geometry": {
+              "x": 385,
+              "y": 41,
+              "width": 192,
+              "height": 224,
+              "footX": 481,
+              "footY": 249,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "passing",
+            "frameKey": "kiri.walk.left.2",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              20,
+              41
+            ],
+            "geometry": {
+              "x": 818,
+              "y": 364,
+              "width": 192,
+              "height": 224,
+              "footX": 914,
+              "footY": 572,
+              "zoom": 4
+            }
+          }
+        ]
+      },
+      {
+        "position": {
+          "x": 966.4,
+          "y": 958,
+          "direction": "left",
+          "moving": "true"
+        },
+        "sprites": [
+          {
+            "id": "chiyo",
+            "pose": "sit",
+            "frameKey": "chiyo.sit",
+            "sourceFile": "/assets/field-cast/chiyo.png",
+            "logicalSize": [
+              17,
+              32
+            ],
+            "geometry": {
+              "x": 385,
+              "y": 41,
+              "width": 192,
+              "height": 224,
+              "footX": 481,
+              "footY": 249,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "passing",
+            "frameKey": "kiri.walk.left.2",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              20,
+              41
+            ],
+            "geometry": {
+              "x": 723,
+              "y": 364,
+              "width": 192,
+              "height": 224,
+              "footX": 819,
+              "footY": 572,
+              "zoom": 4
+            }
+          }
+        ]
+      },
+      {
+        "position": {
+          "x": 934.3,
+          "y": 958,
+          "direction": "left",
+          "moving": "true"
+        },
+        "sprites": [
+          {
+            "id": "chiyo",
+            "pose": "sit",
+            "frameKey": "chiyo.sit",
+            "sourceFile": "/assets/field-cast/chiyo.png",
+            "logicalSize": [
+              17,
+              32
+            ],
+            "geometry": {
+              "x": 385,
+              "y": 41,
+              "width": 192,
+              "height": 224,
+              "footX": 481,
+              "footY": 249,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "right-contact",
+            "frameKey": "kiri.walk.left.3",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              21,
+              41
+            ],
+            "geometry": {
+              "x": 696,
+              "y": 364,
+              "width": 192,
+              "height": 224,
+              "footX": 792,
+              "footY": 572,
+              "zoom": 4
+            }
+          }
+        ]
+      },
+      {
+        "position": {
+          "x": 827.6,
+          "y": 958,
+          "direction": "left",
+          "moving": "true"
+        },
+        "sprites": [
+          {
+            "id": "chiyo",
+            "pose": "sit",
+            "frameKey": "chiyo.sit",
+            "sourceFile": "/assets/field-cast/chiyo.png",
+            "logicalSize": [
+              17,
+              32
+            ],
+            "geometry": {
+              "x": 385,
+              "y": 41,
+              "width": 192,
+              "height": 224,
+              "footX": 481,
+              "footY": 249,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "left-contact",
+            "frameKey": "kiri.walk.left.1",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              21,
+              41
+            ],
+            "geometry": {
+              "x": 606,
+              "y": 364,
+              "width": 192,
+              "height": 224,
+              "footX": 702,
+              "footY": 572,
+              "zoom": 4
+            }
+          }
+        ]
+      },
+      {
+        "position": {
+          "x": 800.9,
+          "y": 958,
+          "direction": "left",
+          "moving": "true"
+        },
+        "sprites": [
+          {
+            "id": "chiyo",
+            "pose": "sit",
+            "frameKey": "chiyo.sit",
+            "sourceFile": "/assets/field-cast/chiyo.png",
+            "logicalSize": [
+              17,
+              32
+            ],
+            "geometry": {
+              "x": 385,
+              "y": 41,
+              "width": 192,
+              "height": 224,
+              "footX": 481,
+              "footY": 249,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "passing",
+            "frameKey": "kiri.walk.left.2",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              20,
+              41
+            ],
+            "geometry": {
+              "x": 583,
+              "y": 364,
+              "width": 192,
+              "height": 224,
+              "footX": 679,
+              "footY": 572,
+              "zoom": 4
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

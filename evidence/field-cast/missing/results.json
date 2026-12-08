@@ -1,0 +1,37 @@
+{
+  "phase": "missing",
+  "subset": null,
+  "browser": "158.0.8127.108",
+  "origin": "http://127.0.0.1:5173",
+  "passed": true,
+  "scope": "One isolated browser context aborts the actual Kiri field PNG request. The filename must be displayed and no fallback character may appear.",
+  "ordinaryBrowserProfileUsed": false,
+  "results": [
+    {
+      "scenario": "aborted-kiri-field-image",
+      "passed": true,
+      "injectedFailure": "/assets/field-cast/kiri.png",
+      "aborted": 1,
+      "failedRequests": [
+        {
+          "url": "http://127.0.0.1:5173/assets/field-cast/kiri.png",
+          "error": "net::ERR_FAILED"
+        }
+      ],
+      "uncaught": [],
+      "state": {
+        "ready": null,
+        "error": "画像を読み込めません: /assets/field-cast/kiri.png",
+        "sprites": []
+      },
+      "displayedFileName": true,
+      "genericFallback": false
+    }
+  ],
+  "errors": [],
+  "notTested": [
+    "Physical iPhone",
+    "iOS Safari",
+    "VoiceOver"
+  ]
+}

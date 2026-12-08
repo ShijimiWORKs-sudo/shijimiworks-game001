@@ -1,7 +1,6 @@
 import {advanceVillageNpcs} from './village-patrol.js';
 import {MAPS,SPEED,targetsFor,sanitizePosition,movePosition,findPath,lineClear,cameraFor,isWalkable} from './village-world.js';
-import {ATLAS} from './assets/rpg/atlas.js';
-import {NPC_ATLAS} from './assets/village/atlas.js';
+import {loadFieldCast,drawFieldActor,fieldVisualPosition} from './field-cast.js';
 const directions={up:[0,-1],down:[0,1],left:[-1,0],right:[1,0]};
 const imageCache=new Map();
 export function loadImage(url){
@@ -16,7 +15,7 @@ const clone=x=>JSON.parse(JSON.stringify(x));
 
 export function mountVillageField(canvas,options){
  const {playerId,resolved=[],reducedMotion=false,paused=false,activeNpc=null}=options;
- let position=sanitizePosition(options.position,resolved),dead=false,ready=false,images={},raf=0,last=0,saveAt=0;
+ let position=sanitizePosition(options.position,resolved),dead=false,ready=false,images={},cast=null,raf=0,last=0,saveAt=0;
  let path=[],walkingTarget=null,nearby=null,preferredTarget=null,pendingWalk=null,moving=false,phase=0,guide=options.guide||null;
  let joy={x:0,y:0};const keys=new Set(),remove=[];
  const map=MAPS[position.mapId],staticTargets=targetsFor(position.mapId,resolved);
@@ -35,29 +34,28 @@ export function mountVillageField(canvas,options){
  function interact(id){if(dead||!ready||paused)return;refreshNearby();const t=id?targetList().find(t=>t.id===id&&Math.hypot(t.x-position.x,t.y-position.y)<130):nearby;if(!t)return;clear();position.direction=face(position,t);if(t.npc)local[t.npc].direction=face(local[t.npc],position);save();options.onInteract?.(t);}
  function walkTo(id){const t=targetList().find(t=>t.id===id);if(!t||paused)return false;if(!ready){pendingWalk=id;return true;}clear();walkingTarget=id;preferredTarget=id;path=findPath(position.mapId,position,t.approach||t,resolved);if(!path.length)position.direction=face(position,t);return path.length>0;}
  function advanceNpcs(dt){advanceVillageNpcs(staticTargets,local,position,dt,activeNpc,resolved,position.mapId);}
- function sprite(ctx,img,frame,x,y,height,referenceHeight){
-  if(!img?.complete||!img.naturalWidth||!frame)return;
-  const scale=height/(referenceHeight||frame.h);ctx.drawImage(img,frame.x,frame.y,frame.w,frame.h,x-(frame.px??frame.w/2)*scale,y-(frame.py??frame.h)*scale,frame.w*scale,frame.h*scale);
- }
  function draw(time){
-  const rect=canvas.getBoundingClientRect(),dpr=Math.min(devicePixelRatio||1,2),w=Math.round(rect.width*dpr),h=Math.round(rect.height*dpr);
+  const dpr=Math.min(devicePixelRatio||1,2),stage=canvas.parentElement,box=stage.getBoundingClientRect();
+  // A half-CSS-pixel canvas origin or fractional svh height lets the browser
+  // blur an otherwise crisp sprite. Align the canvas surface, not the world.
+  const left=box.left+stage.clientLeft,top=box.top+stage.clientTop;
+  canvas.style.width=`${Math.round((box.width-stage.clientLeft*2)*dpr)/dpr}px`;
+  canvas.style.height=`${Math.round((box.height-stage.clientTop*2)*dpr)/dpr}px`;
+  canvas.style.transform=`translate(${Math.round(left*dpr)/dpr-left}px,${Math.round(top*dpr)/dpr-top}px)`;
+  const rect=canvas.getBoundingClientRect(),w=Math.round(rect.width*dpr),h=Math.round(rect.height*dpr);
   if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h;}
   const ctx=canvas.getContext('2d'),camera=cameraFor(position,rect.width,rect.height);ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,w,h);
   ctx.setTransform(dpr*camera.scale,0,0,dpr*camera.scale,-camera.x*dpr*camera.scale,-camera.y*dpr*camera.scale);
-  ctx.drawImage(images.background,0,0,1536,1024);ctx.imageSmoothingEnabled=true;
+  ctx.imageSmoothingEnabled=true;ctx.drawImage(images.background,0,0,1536,1024);
   const people=staticTargets.filter(t=>t.npc).map(t=>({...t,...local[t.npc]}));people.push({...position,hero:true});
-  const layers=[...people,...(map.foreground||[]).map(f=>({...f,y:f.baseY,foreground:true}))].sort((a,b)=>a.y-b.y);
+  const layers=[...people.map(p=>({...p,renderY:fieldVisualPosition(p.hero?playerId:p.npc,position.mapId,p.x,p.y).y})),...(map.foreground||[]).map(f=>({...f,y:f.baseY,foreground:true}))].sort((a,b)=>(a.renderY??a.y)-(b.renderY??b.y));
+  const sprites=[];
   for(const entity of layers){
    if(entity.foreground){ctx.save();ctx.beginPath();entity.polygon.forEach(([x,y],i)=>i?ctx.lineTo(x,y):ctx.moveTo(x,y));ctx.closePath();ctx.clip();ctx.drawImage(images.background,0,0,1536,1024);ctx.restore();continue;}
-   ctx.fillStyle='#15242b40';ctx.beginPath();ctx.ellipse(entity.x,entity.y-2,23,6,0,0,Math.PI*2);ctx.fill();
-   if(entity.hero){const frames=ATLAS[playerId][position.direction],frame=frames[moving&&!reducedMotion?[1,0,1,2][Math.floor(phase/0.13)%4]:1];sprite(ctx,images.hero,frame,position.x,position.y,165,ATLAS[playerId].down[1].h);}
-   else {const atlas=NPC_ATLAS[entity.npc];if(!atlas)continue;let frame=atlas;
-    const frames=atlas.frames?.[entity.direction]||atlas.frames?.down;
-    if(frames?.length)frame=frames[entity.moving&&!reducedMotion?Math.floor(entity.phase/.2)%frames.length:0];
-    else if(atlas.idle?.length&&!reducedMotion)frame=atlas.idle[Math.floor(time/1800)%atlas.idle.length];
-    sprite(ctx,images[frame.file||atlas.file],frame,entity.x,entity.y,atlas.height||(entity.seat?112:166),atlas.referenceHeight||frame.h);
-   }
+   const id=entity.hero?playerId:entity.npc;
+   sprites.push(drawFieldActor(ctx,cast,id,{...entity,mapId:position.mapId,moving:entity.hero?moving:entity.moving,phase:entity.hero?phase:entity.phase,time,reducedMotion,active:activeNpc===id,resolved},camera,dpr));
   }
+  canvas.dataset.sprites=JSON.stringify(sprites);canvas.dataset.camera=JSON.stringify(camera);
   if(nearby){ctx.strokeStyle='#edca80';ctx.lineWidth=2;ctx.beginPath();ctx.ellipse(nearby.x,nearby.y+7,30,10,0,0,Math.PI*2);ctx.stroke();}
   const target=guide&&targetList().find(t=>t.id===guide.targetId);
   if(target){const gx=Math.max(camera.x+38,Math.min(camera.x+camera.width-38,target.x)),gy=Math.max(camera.y+50,Math.min(camera.y+camera.height-35,target.y));ctx.fillStyle='#ffe0a0';ctx.strokeStyle='#6e4d20';ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(gx,gy-15);ctx.lineTo(gx-13,gy-42);ctx.lineTo(gx+13,gy-42);ctx.closePath();ctx.fill();ctx.stroke();ctx.beginPath();ctx.ellipse(target.x,target.y+7,38,13,0,0,Math.PI*2);ctx.stroke();ctx.font='15px MoonPOP';ctx.textAlign='center';const label=guide.label||target.name;ctx.fillStyle='#14232de8';const lw=Math.min(camera.width-20,ctx.measureText(label).width+20);ctx.fillRect(gx-lw/2,gy-75,lw,26);ctx.fillStyle='#ffedbd';ctx.fillText(label,gx,gy-56,lw-10);}
@@ -86,8 +84,9 @@ export function mountVillageField(canvas,options){
   Object.assign(canvas.dataset,{map:position.mapId,x:position.x.toFixed(1),y:position.y.toFixed(1),direction:position.direction,moving:String(moving&&!paused),walkTarget:walkingTarget||'',waypoint:JSON.stringify(path[0]||null),pathLength:String(path.length),npcs:JSON.stringify(local)});raf=requestAnimationFrame(tick);
  }
  async function load(){try{
-  const files=new Set([map.file,`/assets/rpg/${playerId}-walk.png`]);for(const t of staticTargets.filter(t=>t.npc)){const a=NPC_ATLAS[t.npc];if(!a)throw Error('人物アトラスがありません: '+t.npc);files.add(a.file);for(const frames of Object.values(a.frames||{}))for(const f of frames)if(f.file)files.add(f.file);for(const f of a.idle||[])if(f.file)files.add(f.file);}
-  await document.fonts?.load('16px MoonPOP');const loaded=await Promise.all([...files].map(async file=>[file,await loadImage(file)]));if(dead)return;images=Object.fromEntries(loaded);images.background=images[map.file];images.hero=images[`/assets/rpg/${playerId}-walk.png`];ready=true;canvas.dataset.map=position.mapId;canvas.dataset.ready='true';options.onReady?.();if(pendingWalk){walkTo(pendingWalk);pendingWalk=null;}
+  await document.fonts?.load('16px MoonPOP');
+  const [background,fieldCast]=await Promise.all([loadImage(map.file),loadFieldCast([playerId,...staticTargets.filter(t=>t.npc).map(t=>t.npc)],loadImage)]);
+  if(dead)return;images.background=background;cast=fieldCast;ready=true;canvas.dataset.map=position.mapId;canvas.dataset.ready='true';options.onReady?.();if(pendingWalk){walkTo(pendingWalk);pendingWalk=null;}
  }catch(error){if(!dead){canvas.dataset.error=error.message;options.onError?.(error);}}}
  load();raf=requestAnimationFrame(tick);
  return {destroy(){if(dead)return;save();dead=true;cancelAnimationFrame(raf);remove.forEach(fn=>fn());},flush:save,interact,walkTo,getPosition:()=>({...position}),getTargets:targetList,setGuide:value=>{guide=value;},setJoystick(x,y){if(paused)return;const n=Math.max(1,Math.hypot(x,y));joy={x:x/n,y:y/n};path=[];walkingTarget=null;if(!x&&!y){moving=false;save();}}};

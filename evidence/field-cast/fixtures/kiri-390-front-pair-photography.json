@@ -1,0 +1,14 @@
+{
+  "cookies": [],
+  "origins": [
+    {
+      "origin": "http://127.0.0.1:5173",
+      "localStorage": [
+        {
+          "name": "moon-station:story:v3:kiri",
+          "value": "{\"schemaVersion\":3,\"playerId\":\"kiri\",\"shift\":1,\"revision\":2,\"writeId\":\"078b2594-4bf2-4960-8b1b-68a6f3a1ba84\",\"chapter\":1,\"heard\":[],\"accepted\":[],\"resolved\":[],\"events\":[],\"seq\":0,\"proofs\":[],\"orderMissing\":[],\"chapterStarts\":{},\"chapterClues\":{},\"route\":null,\"routeRecovery\":null,\"tracked\":\"bell\",\"hints\":{\"remaining\":3,\"max\":3,\"used\":[],\"active\":null,\"visible\":false,\"completed\":[],\"returnRemainder\":0},\"position\":{\"mapId\":\"waiting-room\",\"x\":690,\"y\":640,\"direction\":\"down\"},\"mode\":\"field\",\"appraisalWork\":{},\"inspections\":{},\"readyReturns\":[],\"npcRuntime\":{},\"activeNpc\":null,\"activeCase\":null,\"puzzleWork\":{},\"seenEndings\":[],\"archives\":[],\"ending\":null,\"dialogueProgress\":{},\"flags\":[],\"manualSavedAt\":null,\"autoSavedAt\":\"2026-12-08T12:01:14.694Z\"}"
+        }
+      ]
+    }
+  ]
+}

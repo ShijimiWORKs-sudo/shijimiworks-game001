@@ -1,0 +1,68 @@
+{
+  "id": "kiri-320",
+  "hero": "kiri",
+  "width": 320,
+  "height": 568,
+  "passed": true,
+  "node": "approach",
+  "panelSha256": "a043b5657f164634b6dd1707a101020f0b156dff44c42ed2d353fe32909e2457",
+  "panelSize": {
+    "x": 8,
+    "y": 96.125,
+    "width": 304,
+    "height": 459.875
+  },
+  "portraitSource": "/assets/village/cast/chapter-01.png",
+  "beforeTalk": {
+    "position": {
+      "mapId": "waiting-room",
+      "x": 645,
+      "y": 697,
+      "direction": "left"
+    },
+    "camera": {
+      "x": 139.8724832214765,
+      "y": 0,
+      "width": 1010.255033557047,
+      "height": 1024,
+      "scale": 0.291015625
+    },
+    "canvas": {
+      "width": 588,
+      "height": 596,
+      "cssWidth": 294,
+      "cssHeight": 298
+    },
+    "npcs": {
+      "chiyo": {
+        "x": 568,
+        "y": 625,
+        "direction": "down",
+        "leg": 1,
+        "rest": 0,
+        "phase": 1.0512,
+        "moving": false
+      }
+    }
+  },
+  "domIdentical": true,
+  "pngIdentical": false,
+  "portraitIdentical": true,
+  "pixelComparison": {
+    "equal": false,
+    "width": 608,
+    "height": 920,
+    "differentPixels": 6,
+    "totalPixels": 559360,
+    "differenceBounds": {
+      "minX": 595,
+      "minY": 0,
+      "maxX": 599,
+      "maxY": 2
+    },
+    "ownedPixels": 556054,
+    "differentOwnedPixels": 0,
+    "ownedEqual": true,
+    "maskRule": "CSS rounded rectangle, inset one device pixel; excludes only background and antialiased edge"
+  }
+}

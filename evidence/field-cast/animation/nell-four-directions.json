@@ -1,0 +1,388 @@
+{
+  "descriptions": [
+    {
+      "direction": "down",
+      "index": 0,
+      "descriptor": {
+        "id": "nell",
+        "pose": "stop",
+        "frameKey": "nell.walk.down.0",
+        "sourceFile": "/assets/field-cast/nell.png",
+        "logicalSize": [
+          20,
+          43
+        ],
+        "geometry": {
+          "x": 30,
+          "y": 20,
+          "width": 240,
+          "height": 280,
+          "footX": 150,
+          "footY": 280,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "3767129eb2c094ec63bd434ac367f56e7c4f87645e0e46740d2d99324091d1a9"
+    },
+    {
+      "direction": "down",
+      "index": 1,
+      "descriptor": {
+        "id": "nell",
+        "pose": "left-contact",
+        "frameKey": "nell.walk.down.1",
+        "sourceFile": "/assets/field-cast/nell.png",
+        "logicalSize": [
+          22,
+          43
+        ],
+        "geometry": {
+          "x": 330,
+          "y": 20,
+          "width": 240,
+          "height": 280,
+          "footX": 450,
+          "footY": 280,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "c1beee8153adde3b57962e2a880a89af0ad5445f59f25078d0704c8d722fb24e"
+    },
+    {
+      "direction": "down",
+      "index": 2,
+      "descriptor": {
+        "id": "nell",
+        "pose": "passing",
+        "frameKey": "nell.walk.down.2",
+        "sourceFile": "/assets/field-cast/nell.png",
+        "logicalSize": [
+          19,
+          43
+        ],
+        "geometry": {
+          "x": 630,
+          "y": 20,
+          "width": 240,
+          "height": 280,
+          "footX": 750,
+          "footY": 280,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "e7126cb4264595e27f98666102230be62c8f26c468a91c95dfb54097dd975ba5"
+    },
+    {
+      "direction": "down",
+      "index": 3,
+      "descriptor": {
+        "id": "nell",
+        "pose": "right-contact",
+        "frameKey": "nell.walk.down.3",
+        "sourceFile": "/assets/field-cast/nell.png",
+        "logicalSize": [
+          19,
+          43
+        ],
+        "geometry": {
+          "x": 930,
+          "y": 20,
+          "width": 240,
+          "height": 280,
+          "footX": 1050,
+          "footY": 280,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "d154c6ca949ce0083963bbbfcd1a1fd2faf7b075b35d243d6640e0e96ca6b81a"
+    },
+    {
+      "direction": "left",
+      "index": 0,
+      "descriptor": {
+        "id": "nell",
+        "pose": "stop",
+        "frameKey": "nell.walk.left.0",
+        "sourceFile": "/assets/field-cast/nell.png",
+        "logicalSize": [
+          18,
+          42
+        ],
+        "geometry": {
+          "x": 30,
+          "y": 350,
+          "width": 240,
+          "height": 280,
+          "footX": 150,
+          "footY": 610,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "2fa9c3028dbe6aa1a1258950c8361a5d1021b24faef19263b4638f5f518e0e00"
+    },
+    {
+      "direction": "left",
+      "index": 1,
+      "descriptor": {
+        "id": "nell",
+        "pose": "left-contact",
+        "frameKey": "nell.walk.left.1",
+        "sourceFile": "/assets/field-cast/nell.png",
+        "logicalSize": [
+          22,
+          41
+        ],
+        "geometry": {
+          "x": 330,
+          "y": 350,
+          "width": 240,
+          "height": 280,
+          "footX": 450,
+          "footY": 610,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "3736b04c40904ac5cc3183966c1c994b369db9b438a038643d44b93b7d3e1888"
+    },
+    {
+      "direction": "left",
+      "index": 2,
+      "descriptor": {
+        "id": "nell",
+        "pose": "passing",
+        "frameKey": "nell.walk.left.2",
+        "sourceFile": "/assets/field-cast/nell.png",
+        "logicalSize": [
+          19,
+          42
+        ],
+        "geometry": {
+          "x": 630,
+          "y": 350,
+          "width": 240,
+          "height": 280,
+          "footX": 750,
+          "footY": 610,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "016eda038c511e2c348617f491d45a33d45c368076a664f129930bba4ae0e722"
+    },
+    {
+      "direction": "left",
+      "index": 3,
+      "descriptor": {
+        "id": "nell",
+        "pose": "right-contact",
+        "frameKey": "nell.walk.left.3",
+        "sourceFile": "/assets/field-cast/nell.png",
+        "logicalSize": [
+          23,
+          42
+        ],
+        "geometry": {
+          "x": 930,
+          "y": 350,
+          "width": 240,
+          "height": 280,
+          "footX": 1050,
+          "footY": 610,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "b4f00bb2d9c04766a3fae39f5de4df6d91f8988ea5ce7dab81ccd576deb9cd74"
+    },
+    {
+      "direction": "right",
+      "index": 0,
+      "descriptor": {
+        "id": "nell",
+        "pose": "stop",
+        "frameKey": "nell.walk.right.0",
+        "sourceFile": "/assets/field-cast/nell.png",
+        "logicalSize": [
+          18,
+          42
+        ],
+        "geometry": {
+          "x": 30,
+          "y": 680,
+          "width": 240,
+          "height": 280,
+          "footX": 150,
+          "footY": 940,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "b001106a2ea74d7909449bea905cfbe31534aec24fc71d58d398de94ed56392c"
+    },
+    {
+      "direction": "right",
+      "index": 1,
+      "descriptor": {
+        "id": "nell",
+        "pose": "left-contact",
+        "frameKey": "nell.walk.right.1",
+        "sourceFile": "/assets/field-cast/nell.png",
+        "logicalSize": [
+          21,
+          42
+        ],
+        "geometry": {
+          "x": 330,
+          "y": 680,
+          "width": 240,
+          "height": 280,
+          "footX": 450,
+          "footY": 940,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "4bf43fa9e4d619691c7a01b28a7e3b38d29ce7bf2c8d601922703a3c1a42f005"
+    },
+    {
+      "direction": "right",
+      "index": 2,
+      "descriptor": {
+        "id": "nell",
+        "pose": "passing",
+        "frameKey": "nell.walk.right.2",
+        "sourceFile": "/assets/field-cast/nell.png",
+        "logicalSize": [
+          19,
+          42
+        ],
+        "geometry": {
+          "x": 630,
+          "y": 680,
+          "width": 240,
+          "height": 280,
+          "footX": 750,
+          "footY": 940,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "4319395b31cfd2b185b3b59bcdc5e04813eafbb558640ac232e46ffbf881ed73"
+    },
+    {
+      "direction": "right",
+      "index": 3,
+      "descriptor": {
+        "id": "nell",
+        "pose": "right-contact",
+        "frameKey": "nell.walk.right.3",
+        "sourceFile": "/assets/field-cast/nell.png",
+        "logicalSize": [
+          22,
+          41
+        ],
+        "geometry": {
+          "x": 930,
+          "y": 680,
+          "width": 240,
+          "height": 280,
+          "footX": 1050,
+          "footY": 940,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "10c50ecc937a9e071990b10677410e29a3f9d0c6016d560943df4ac1757a666a"
+    },
+    {
+      "direction": "up",
+      "index": 0,
+      "descriptor": {
+        "id": "nell",
+        "pose": "stop",
+        "frameKey": "nell.walk.up.0",
+        "sourceFile": "/assets/field-cast/nell.png",
+        "logicalSize": [
+          20,
+          42
+        ],
+        "geometry": {
+          "x": 30,
+          "y": 1010,
+          "width": 240,
+          "height": 280,
+          "footX": 150,
+          "footY": 1270,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "0cb0dff4e75bfb52c167269ce2e88eeb479658e16bbbfd11d1987c327ae2cae2"
+    },
+    {
+      "direction": "up",
+      "index": 1,
+      "descriptor": {
+        "id": "nell",
+        "pose": "left-contact",
+        "frameKey": "nell.walk.up.1",
+        "sourceFile": "/assets/field-cast/nell.png",
+        "logicalSize": [
+          20,
+          42
+        ],
+        "geometry": {
+          "x": 330,
+          "y": 1010,
+          "width": 240,
+          "height": 280,
+          "footX": 450,
+          "footY": 1270,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "4357dfd700d9d31b4f7aa26c304e761cf04cd698db1870d6025b3f81be890783"
+    },
+    {
+      "direction": "up",
+      "index": 2,
+      "descriptor": {
+        "id": "nell",
+        "pose": "passing",
+        "frameKey": "nell.walk.up.2",
+        "sourceFile": "/assets/field-cast/nell.png",
+        "logicalSize": [
+          21,
+          42
+        ],
+        "geometry": {
+          "x": 630,
+          "y": 1010,
+          "width": 240,
+          "height": 280,
+          "footX": 750,
+          "footY": 1270,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "f7ab083a6c21e060264385503f50045b6efcb0331952dbe65908887d7af1e734"
+    },
+    {
+      "direction": "up",
+      "index": 3,
+      "descriptor": {
+        "id": "nell",
+        "pose": "right-contact",
+        "frameKey": "nell.walk.up.3",
+        "sourceFile": "/assets/field-cast/nell.png",
+        "logicalSize": [
+          20,
+          42
+        ],
+        "geometry": {
+          "x": 930,
+          "y": 1010,
+          "width": 240,
+          "height": 280,
+          "footX": 1050,
+          "footY": 1270,
+          "zoom": 5
+        }
+      },
+      "pixelsSha256": "46cec2e1a171349f2f727bef673b2bee9f78adb8bf218f715355c2fecac5734c"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "browser": "158.0.8127.108",
+  "origin": "http://127.0.0.1:5173",
+  "results": [
+    {
+      "scenario": "fresh-320",
+      "width": 320,
+      "height": 568,
+      "passed": true,
+      "touch": "press/release/cancel",
+      "keyboard": "release and simulated blur",
+      "dialogueScroll": {
+        "height": 460,
+        "total": 460,
+        "top": 0,
+        "overflow": "auto",
+        "touchScrolled": false,
+        "overlappingChoices": []
+      },
+      "compactDialogueScroll": {
+        "viewportHeight": 360,
+        "height": 299,
+        "total": 460,
+        "top": 0,
+        "overflow": "auto",
+        "touchScrolled": true,
+        "overlappingChoices": []
+      },
+      "manualSaveReload": true,
+      "independentProtagonists": true
+    },
+    {
+      "scenario": "fresh-390",
+      "width": 390,
+      "height": 844,
+      "passed": true,
+      "touch": "press/release/cancel",
+      "keyboard": "release and simulated blur",
+      "dialogueScroll": {
+        "height": 462,
+        "total": 462,
+        "top": 0,
+        "overflow": "auto",
+        "touchScrolled": false,
+        "overlappingChoices": []
+      },
+      "compactDialogueScroll": {
+        "viewportHeight": 360,
+        "height": 299,
+        "total": 462,
+        "top": 0,
+        "overflow": "auto",
+        "touchScrolled": true,
+        "overlappingChoices": []
+      },
+      "manualSaveReload": true,
+      "independentProtagonists": true
+    },
+    {
+      "scenario": "fresh-430",
+      "width": 430,
+      "height": 932,
+      "passed": true,
+      "touch": "press/release/cancel",
+      "keyboard": "release and simulated blur",
+      "dialogueScroll": {
+        "height": 462,
+        "total": 462,
+        "top": 0,
+        "overflow": "auto",
+        "touchScrolled": false,
+        "overlappingChoices": []
+      },
+      "compactDialogueScroll": {
+        "viewportHeight": 360,
+        "height": 299,
+        "total": 462,
+        "top": 0,
+        "overflow": "auto",
+        "touchScrolled": true,
+        "overlappingChoices": []
+      },
+      "manualSaveReload": true,
+      "independentProtagonists": true
+    },
+    {
+      "scenario": "legacy-v1-partial-kiri",
+      "passed": true,
+      "source": "browser-captured v1 fixture",
+      "preservedOriginalBytes": true,
+      "preservedPhysicalWork": true,
+      "restoredOrderEvents": 0,
+      "manualSaveReload": true
+    },
+    {
+      "scenario": "legacy-v1-complete-asa",
+      "passed": true,
+      "source": "browser-captured v1 fixture",
+      "preservedOriginalBytes": true,
+      "preservedPhysicalWork": true,
+      "restoredOrderEvents": 0,
+      "manualSaveReload": true
+    },
+    {
+      "scenario": "legacy-v2-partial-kiri",
+      "passed": true,
+      "source": "valid v2 generated through its released migration/save API",
+      "preservedOriginalBytes": true,
+      "preservedPhysicalWork": true,
+      "restoredOrderEvents": 0,
+      "manualSaveReload": true
+    },
+    {
+      "scenario": "legacy-v2-complete-asa",
+      "passed": true,
+      "source": "valid v2 generated through its released migration/save API",
+      "preservedOriginalBytes": true,
+      "preservedPhysicalWork": true,
+      "restoredOrderEvents": 0,
+      "manualSaveReload": true
+    }
+  ],
+  "resourceChecks": [
+    {
+      "path": "/fonts/MochiyPopOne-Regular.ttf",
+      "status": 200,
+      "mime": "font/ttf",
+      "bytes": 5163948
+    },
+    {
+      "path": "/village-app.js",
+      "status": 200,
+      "mime": "text/javascript; charset=utf-8",
+      "bytes": 61525
+    },
+    {
+      "path": "/data/village-content.json",
+      "status": 200,
+      "mime": "application/json; charset=utf-8",
+      "bytes": 354394
+    },
+    {
+      "path": "/assets/village/places/waiting-room.png",
+      "status": 200,
+      "mime": "image/png",
+      "bytes": 3609980
+    }
+  ],
+  "errors": [],
+  "notTested": [
+    "Physical iPhone hardware",
+    "Safari",
+    "VoiceOver",
+    "iOS background/app switching",
+    "multitouch on iOS"
+  ],
+  "scope": "Normal UI entry, real DOM/canvas and CDP touch; isolated headless Chromium contexts. Legacy v2 is a validated migrated fixture, not a historical browser capture."
+}

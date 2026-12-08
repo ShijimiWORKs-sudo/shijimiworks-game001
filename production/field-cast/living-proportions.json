@@ -1,0 +1,13 @@
+{
+  "id": "living-actions-proportions",
+  "source": "production/field-cast/living-actions-final.png",
+  "refs": [
+    "production/field-cast/living-actions.png",
+    "production/field-cast/nell-walk.png",
+    "production/field-cast/colin-walk.png",
+    "production/field-cast/may-walk.png"
+  ],
+  "prompt": "Use case: identity-preserve. Correct the FIRST sheet to match the exact THREE-HEAD-HIGH compact field-sprite proportions of each person's approved walking atlas: reference2=Nell, reference3=Colin, reference4=May. The first sheet's torsos and legs became too tall relative to their heads; do not use those stretched body proportions. Redraw the same twelve hand gestures on the approved short three-head-high bodies, at exactly the face size/body ratio and chunky pixel rendering of the walking sheets. Do not merely enlarge heads; faithfully use the complete walking character's proportions and outfit as the model, now with planted feet and these hand actions. Keep 4 columns x3 rows on a transparent 1536x1536 canvas. One uniform person scale and fixed shoe baseline within each row, generous transparent margins. Row1 Nell: neutral carrying milk can in her RIGHT hand; turns LEFT protecting can held on far/right-hand side; turns RIGHT steadying can with free hand; neutral. Row2 Colin: neutral holding newspaper bundle under RIGHT arm (viewer-left); draws one sheet with LEFT hand; offers that sheet with LEFT hand to viewer-right while bundle remains under right arm viewer-left; relaxes with bundle. Row3 May: holds purple flowerpot in both hands; shifts palms beneath pot; lifts pot close to chest; turns head a little right holding pot. Preserve all props, physical hand assignments and real differences in arm positions. Natural compact mature faces, same pixel eyes and cheeks as APPROVED WALK sheets. Do not invent detail, redesign faces, smooth outlines or add painterly texture. NO background, floor, shadow, haze, text or cell borders; all outside pixels truly transparent.",
+  "output": "living-actions-final.png",
+  "generatedOriginal": "exec-9e2047e2-1fc6-42b9-a5f5-6c2df3fb74a8.png"
+}

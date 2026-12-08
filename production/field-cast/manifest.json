@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "method": "OpenAI built-in image_gen.imagegen",
+  "scope": "Additional motions only. The eight original field-cast PNG plates remain unchanged. No dialogue portraits were edited.",
+  "promptRecords": [
+    "production/field-cast/generation-v2.json",
+    "production/field-cast/refinements.json",
+    "production/field-cast/living-proportions.json"
+  ],
+  "measurementScript": "production/field-cast/measure_actions.py",
+  "actions": "production/field-cast/actions.json",
+  "actorsWithNewMotion": 8,
+  "walkingFrames": 80,
+  "gestureFrames": 36,
+  "approvedSheets": 8,
+  "assets": [
+    {
+      "file": "production/field-cast/asa-walk.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "b81796e6b4a0ce7992c35f08f58809077357ea0e959b12abe68d389128f104db",
+      "generatedOriginal": "exec-794fe557-1c38-4b50-bb19-8395f3bd2cfe.png",
+      "active": true,
+      "rasterProcessing": "none; generated PNG copied unchanged"
+    },
+    {
+      "file": "production/field-cast/chiyo-actions-v1.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "c83f0366457394b785957218f69ffc330a39f2da0a26cc7b7bc6493e11257dec",
+      "generatedOriginal": "exec-6dda1b1e-fbe8-4beb-958b-c72ce43eeada.png",
+      "active": false,
+      "rasterProcessing": "none; generated PNG copied unchanged"
+    },
+    {
+      "file": "production/field-cast/chiyo-actions.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "cadb0c346e1fd8335f1833106e069f3c9247175627e27ffbfd6d19cecb215588",
+      "generatedOriginal": "exec-4aab770c-d8cd-405a-b2a8-4c93cb8c49ee.png",
+      "active": true,
+      "rasterProcessing": "none; generated PNG copied unchanged"
+    },
+    {
+      "file": "production/field-cast/colin-walk.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "584b71c0f17e997ec0369664963c29c25b1caad0e3b9dd39234b7a41a60a498c",
+      "generatedOriginal": "exec-55f8e4da-2a88-41f9-a6ec-0539d6a48214.png",
+      "active": true,
+      "rasterProcessing": "none; generated PNG copied unchanged"
+    },
+    {
+      "file": "production/field-cast/kiri-walk.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "e265d39a78a290c5460a8b4230cfb28cf566153e474d9796aae5c6a8a2479093",
+      "generatedOriginal": "exec-f64d5f3c-6f49-47f2-b1bf-f85743ea30f0.png",
+      "active": true,
+      "rasterProcessing": "none; generated PNG copied unchanged"
+    },
+    {
+      "file": "production/field-cast/living-actions-final.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "089a2a762b8278d7eb49e384aff4dc75f376cd256eb94ecfc4665c35e2397572",
+      "generatedOriginal": "exec-9e2047e2-1fc6-42b9-a5f5-6c2df3fb74a8.png",
+      "active": true,
+      "rasterProcessing": "none; generated PNG copied unchanged"
+    },
+    {
+      "file": "production/field-cast/living-actions-v1.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "b0846ad3c45cca6ac0051f98236b0019f05276ab5e573bbeba5fe56959535abb",
+      "generatedOriginal": "exec-cb0c46ac-0adc-47c3-93cb-2f8f64aee5de.png",
+      "active": false,
+      "rasterProcessing": "none; generated PNG copied unchanged"
+    },
+    {
+      "file": "production/field-cast/living-actions.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "303611e6f41879d350dc8c03c5c9830d9dfef726c6547ec6eba126fc44d1c48d",
+      "generatedOriginal": "exec-103ae881-1def-41cc-8acb-0e0bf57ed588.png",
+      "active": false,
+      "rasterProcessing": "none; generated PNG copied unchanged"
+    },
+    {
+      "file": "production/field-cast/may-walk.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "af6020b23eabd301a88c919f0414b9dac3ffd21db46e0b24b9595f2d943f17a5",
+      "generatedOriginal": "exec-e362a33e-8c93-4e27-a442-4db29dc5bdf8.png",
+      "active": true,
+      "rasterProcessing": "none; generated PNG copied unchanged"
+    },
+    {
+      "file": "production/field-cast/nell-walk-v1.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "ad4f11366477678d5a24f5a9140b6a5e605c8f0033ad595a6776b7280194698b",
+      "generatedOriginal": "exec-a3e173d3-1cfe-412e-81e4-f539e4ab7f4c.png",
+      "active": false,
+      "rasterProcessing": "none; generated PNG copied unchanged"
+    },
+    {
+      "file": "production/field-cast/nell-walk.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "53d6c49f9b17a615b6a058f0a9f866ec9fed93d2e6b64b3258693dd1531e4213",
+      "generatedOriginal": "exec-64eaf9a4-37c4-478a-9ba2-b1797a0de1f0.png",
+      "active": true,
+      "rasterProcessing": "none; generated PNG copied unchanged"
+    },
+    {
+      "file": "production/field-cast/seated-actions-v1.png",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGBA",
+      "sha256": "ddf50ea32e246f668af0a572b32bb99d4092dcf62612eefff107745e3dfd48b4",
+      "generatedOriginal": "exec-98c434dc-52df-48b5-95ac-c581a0a504f1.png",
+      "active": false,
+      "rasterProcessing": "none; generated PNG copied unchanged"
+    },
+    {
+      "file": "production/field-cast/seated-actions-v2.png",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGBA",
+      "sha256": "1da5036ca02b4f1dad9f4c6256a4ae5cd83ab35b6f279fd3a3d68418b90e1d51",
+      "generatedOriginal": "exec-032c7cb0-3123-4319-b101-67420fe7c854.png",
+      "active": false,
+      "rasterProcessing": "none; generated PNG copied unchanged"
+    },
+    {
+      "file": "production/field-cast/seated-actions.png",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGBA",
+      "sha256": "ddf50ea32e246f668af0a572b32bb99d4092dcf62612eefff107745e3dfd48b4",
+      "generatedOriginal": "exec-98c434dc-52df-48b5-95ac-c581a0a504f1.png",
+      "active": true,
+      "rasterProcessing": "none; generated PNG copied unchanged"
+    }
+  ],
+  "identityReferences": [
+    {
+      "file": "field-cast/art/ambient.png",
+      "sha256": "b0858711fc0c7c224a6a0344aa9a4a6ae26d08abccb8f1955239c0b03ac77b3b"
+    },
+    {
+      "file": "field-cast/art/anchor.png",
+      "sha256": "522cb5d5b52f155e23d714c18f18cfba9d723160a37c0852bb82204f55ec2dab"
+    },
+    {
+      "file": "field-cast/art/chapter-01.png",
+      "sha256": "f6c3e7376087124be88fd1e458c367fcfb6dbdd67eb09596cb285ea2b21acbf2"
+    },
+    {
+      "file": "field-cast/art/chapter-02.png",
+      "sha256": "ad7766d3ac2703a38795e8f5d0de394d27db868b284ea31756dfd93753375adf"
+    },
+    {
+      "file": "field-cast/art/chapter-03.png",
+      "sha256": "fc4e0d168e6cc706d870716692844b935fd0979e07df2e1c450f5ab93054c010"
+    },
+    {
+      "file": "field-cast/art/chapter-04.png",
+      "sha256": "ba9a99afe81492c4f5eb941c7fb0e546fcd55748f5aee05e53e0946d23844c5c"
+    },
+    {
+      "file": "field-cast/art/chapter-05.png",
+      "sha256": "63bb58ffacc7b5a8e439c2f443974ed3d490acc4cdfc23795a85fb62b9e04741"
+    },
+    {
+      "file": "field-cast/art/chapter-06.png",
+      "sha256": "e6ef836d3c2ffbb0f4f0bff4f31a665fbec5adeb6c11e555787a1834aea5fb3d"
+    }
+  ],
+  "notes": [
+    "Nell left-facing row was redrawn; no horizontal image flipping was used.",
+    "Only Chiyo bell-after-return frames contain the returned bell.",
+    "Seated v1 selected: its transparent gutters were cleaner than the background-removal retry. Both variants retained for provenance.",
+    "Living gesture sheet was redrawn to match the approved compact walking proportions.",
+    "Frame rects use measured alpha>=128 bounds; source PNG is unchanged.",
+    "Each actor/sheet uses one stopped reference height, preserving movement proportions."
+  ]
+}

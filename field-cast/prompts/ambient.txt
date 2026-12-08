@@ -1,0 +1,18 @@
+生活NPCのフィールド用ポーズ基準。配置順（左から）
+eda エダ / burt バート / nell ネル / colin コリン / may メイ
+
+内蔵画像生成。第1参照：共通作画基準 art/anchor.png。第2参照：前回の moon-village/art/cast/ambient.png（人物・服・持ち物）。
+背景設定：透明。実際に使用したプロンプトは以下。
+
+Style-transfer. Make a wide transparent PNG character sprite MODEL SHEET for a playable rural railway town. Image 1 is the FIELD ART MASTER: match its pixel grid, anatomy, head size, face construction, outline treatment and palette ramps. Image 2 is an IDENTITY sheet only: translate these five original village characters and their belongings into the exact field sprite medium of the first image. Everything on screen must look like it was hand-pixelled by the master sprite artist at a single shared logical resolution, with the readability and luminous restrained colours of Octopath Traveler townspeople. Small low-resolution square pixel clusters enlarged nearest-neighbour, adult standing approximately three heads high (about 40 logical pixels head-to-toe and 13 per head). Selective ink outlines, simple faces, cream upper-left light and cool indigo-violet shaded forms.
+
+Exactly five isolated sprites, one per equally wide cell in ONE horizontal row. Composition: all five start and end well inside their own cell; clear transparent air between props and neighbours and around all edges. All boots aligned to a single horizontal ground line. No floors, shadows, backdrops, names, cell borders, captions, logos or watermarks. Look at the current wardrobe reference and keep five immediately identifiable faces, ages, poses and objects. Their bodies make distinct silhouettes. Use original characters only.
+
+Left to right:
+1 EDА, small elderly woman, short white wavy hair, berry-red cardigan, long moss-olive skirt over sturdy brown boots. Clearly sitting, thighs horizontal and knees bent, hands working on ONE round handled wicker basket resting in her lap. Entire rear seat transparent: no painted bench, stool, plank, or chairs. Gentle forward lean, feet together.
+2 BURT, broad elderly man, silvery swept-back hair, strong grey side-whiskers and moustache, pine-teal knitted vest above rolled cream sleeves and ochre plaid trousers. Seated with knees bent and spread, boots flat, holding a tiny carved pale wooden bird in his hand. Again no chair, seat, plank or bench, only the seated body, held bird and clothes. He and Eda are clearly two different people. Seated figures are shorter than their standing neighbours at the SAME pixel size; do not enlarge them to fill height.
+3 NELL, tall dark-skinned woman with tightly coiled black hair in a high bun, mulberry check vest, cream shirt and ivory long work apron, brown boots. She carries one silver tin milk can by its handle, taking a deliberate short weighted step toward camera-right.
+4 COLIN, lanky red-haired young newspaper carrier, shallow ochre flat cap, long pale sage-green coat, russet vest, dark trousers, arms holding a broad folded bundle of pale newspapers. Show a confident long stride to the right. Papers have simple pixel bands; no readable writing.
+5 MAY, smaller gardener, dark low twin braids, lemon-yellow work jacket, terracotta-russet wide cropped work trousers, pale socks. She carries a terracotta pot with a few purple blossoms in front with both hands, taking a gentle short step. Slightly turned towards the flowers. Keep every heel, boot, flower and hat inside the sheet.
+
+Each figure has the same quarter-turned downward-looking field camera perspective and the same scale. Crisp game sprites readable at actual in-game size rather than resized portrait art. Individual silhouettes must be physically separate for transparent sprite extraction.

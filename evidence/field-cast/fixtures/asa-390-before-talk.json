@@ -1,0 +1,14 @@
+{
+  "cookies": [],
+  "origins": [
+    {
+      "origin": "http://127.0.0.1:5173",
+      "localStorage": [
+        {
+          "name": "moon-station:story:v3:asa",
+          "value": "{\"schemaVersion\":3,\"playerId\":\"asa\",\"shift\":1,\"revision\":6,\"writeId\":\"ac21de12-209e-40b6-8d5e-74523153706a\",\"chapter\":1,\"heard\":[],\"accepted\":[],\"resolved\":[],\"events\":[],\"seq\":0,\"proofs\":[],\"orderMissing\":[],\"chapterStarts\":{},\"chapterClues\":{},\"route\":null,\"routeRecovery\":null,\"tracked\":\"bell\",\"hints\":{\"remaining\":3,\"max\":3,\"used\":[],\"active\":null,\"visible\":false,\"completed\":[],\"returnRemainder\":0},\"position\":{\"mapId\":\"waiting-room\",\"x\":645,\"y\":697,\"direction\":\"left\"},\"mode\":\"field\",\"appraisalWork\":{},\"inspections\":{},\"readyReturns\":[],\"npcRuntime\":{\"waiting-room\":{\"chiyo\":{\"x\":568,\"y\":625,\"direction\":\"down\",\"leg\":1,\"rest\":0,\"phase\":1.2012,\"moving\":false}}},\"activeNpc\":null,\"activeCase\":null,\"puzzleWork\":{},\"seenEndings\":[],\"archives\":[],\"ending\":null,\"dialogueProgress\":{},\"flags\":[],\"manualSavedAt\":\"2026-12-08T12:01:16.212Z\",\"autoSavedAt\":\"2026-12-08T12:01:16.212Z\"}"
+        }
+      ]
+    }
+  ]
+}

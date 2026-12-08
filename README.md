@@ -2,9 +2,11 @@
 
 ShijimiWORKS制作。キリまたはアサを自分で動かし、町を歩き、住民の話と忘れ物の物証を結び付ける、戦闘のない2.5D探索・謎解きRPGです。
 
-![町の五人と探索する本編](evidence/story/kiri-A-street-five.png)
+![町の五人と探索する本編](evidence/field-cast/scenes/kiri-village-overview.png)
 
-[検証結果](TEST_REPORT.md) · [制作進捗](PROJECT_PROGRESS.md) · [歩行動画](evidence/village-npc/village-npc.webm) · [歩行の連続画像](evidence/village-npc/frames/)
+[フィールド人物の比較](FIELD_CAST_REPORT.md) · [物語の検証結果](TEST_REPORT.md) · [制作進捗](PROJECT_PROGRESS.md) · [新しい歩行の実フレーム](evidence/field-cast/animation/)
+
+フィールドの25人を専用ドット絵へ更新しました。人物ごとの原画、追加した歩行と所作、同倍率の待合室、会話画面の改修前後は [フィールド人物の検証](FIELD_CAST_REPORT.md) を参照してください。会話・主人公選択・勤務札・手帳の紹介絵は従来の参照を維持しています。
 
 ## 遊べる内容
 
@@ -89,6 +91,11 @@ node scripts/village-mobile-progress-qa.mjs
 node scripts/village-npc-qa.mjs
 node scripts/village-save-qa.mjs
 node scripts/village-ending-qa.mjs
+npm.cmd run test:field-cast
+node scripts/field-cast-qa.mjs pairs
+node scripts/field-cast-qa.mjs scenes
+node scripts/field-cast-qa.mjs animation
+node scripts/field-cast-qa.mjs missing
 ```
 
 Chromeが標準位置にない場合は `$env:CHROME_PATH = '実行ファイルの絶対パス'` を指定します。検証の件数・実測した6経路・画面・未確認端末は [TEST_REPORT.md](TEST_REPORT.md) に記載します。2,916通りの純粋な分岐検算と、ブラウザーの6完走は別の検証です。
@@ -98,6 +105,7 @@ Chromeが標準位置にない場合は `$env:CHROME_PATH = '実行ファイル�
 - `public/village-app.js`：通常本編の序章、会話、鑑定、手帳、終幕。
 - `public/story-state.js`：順序イベント、分岐、ヒント、主人公別保存と移行。
 - `public/village-world.js` / `village-field.js` / `village-patrol.js`：地形、経路、歩行、遮蔽、住民巡回。
+- `public/field-cast.js` / `public/assets/field-cast/`：フィールド専用の人物描画、25人の軽量PNGと実測アトラス。会話用アトラスと分離。
 - `public/data/village-content.json`：6章18件・23人の会話と現地証拠。
 - `public/village-items.js`：15件の個別の鑑定図。最初の3件は従来の現物操作を継承。
 - `public/assets/village/`：同梱原画の本編用PNG、追加制作した歩行・各章・終盤画像、実測atlasと素材manifest。
@@ -106,5 +114,7 @@ Chromeが標準位置にない場合は `$env:CHROME_PATH = '実行ファイル�
 - `public/engine.js`、`rpg-state.js`、従来のテスト：旧鑑定と保存形式の互換性確認用。
 
 追加画像は提供原画を参照し、組み込みの画像生成ツールで制作しました。制作記録は [素材manifest](public/assets/village/manifest.json)、[生成記録](production/village-generation/)、[6枚の葉書の制作記録](production/village/POSTCARDS.md) を参照してください。独立したプレビューHTMLは制作見本であり、ゲームの入口ではありません。
+
+フィールド人物の原画は `field-cast/`、追加作画と全文プロンプトは `production/field-cast/` に保管しています。配信用PNGの再出力だけを行う場合は、PillowのあるPythonで `python scripts/build-field-cast.py` を実行します。これは画像生成APIを呼びません。ゲーム起動にPythonは不要です。
 
 画像・文章・ゲームの権利は各権利者に帰属します。このリポジトリの公開は、それらの再利用許可を意味しません。

@@ -1,0 +1,154 @@
+{
+  "source": "Initial-field baseline fixture, then all hearing, appraisal, walk and actual delivery through UI",
+  "beforeReturn": {
+    "position": {
+      "x": 645,
+      "y": 697,
+      "direction": "left",
+      "moving": "false"
+    },
+    "sprites": [
+      {
+        "id": "chiyo",
+        "pose": "sit",
+        "frameKey": "chiyo.sit",
+        "sourceFile": "/assets/field-cast/chiyo.png",
+        "logicalSize": [
+          17,
+          32
+        ],
+        "geometry": {
+          "x": 385,
+          "y": 98,
+          "width": 192,
+          "height": 224,
+          "footX": 481,
+          "footY": 306,
+          "zoom": 4
+        }
+      },
+      {
+        "id": "asa",
+        "pose": "stop",
+        "frameKey": "asa.walk.left.0",
+        "sourceFile": "/assets/field-cast/asa.png",
+        "logicalSize": [
+          19,
+          42
+        ],
+        "geometry": {
+          "x": 451,
+          "y": 200,
+          "width": 192,
+          "height": 224,
+          "footX": 547,
+          "footY": 408,
+          "zoom": 4
+        }
+      }
+    ]
+  },
+  "prepared": {
+    "position": {
+      "x": 644.7,
+      "y": 697.1,
+      "direction": "left",
+      "moving": "false"
+    },
+    "sprites": [
+      {
+        "id": "chiyo",
+        "pose": "sit",
+        "frameKey": "chiyo.sit",
+        "sourceFile": "/assets/field-cast/chiyo.png",
+        "logicalSize": [
+          17,
+          32
+        ],
+        "geometry": {
+          "x": 385,
+          "y": 98,
+          "width": 192,
+          "height": 224,
+          "footX": 481,
+          "footY": 306,
+          "zoom": 4
+        }
+      },
+      {
+        "id": "asa",
+        "pose": "stop",
+        "frameKey": "asa.walk.left.0",
+        "sourceFile": "/assets/field-cast/asa.png",
+        "logicalSize": [
+          19,
+          42
+        ],
+        "geometry": {
+          "x": 450,
+          "y": 200,
+          "width": 192,
+          "height": 224,
+          "footX": 546,
+          "footY": 408,
+          "zoom": 4
+        }
+      }
+    ]
+  },
+  "returned": {
+    "position": {
+      "x": 644.7,
+      "y": 697.1,
+      "direction": "left",
+      "moving": "false"
+    },
+    "sprites": [
+      {
+        "id": "chiyo",
+        "pose": "bell-inward",
+        "frameKey": "chiyo.actions.bell-after-return.7",
+        "sourceFile": "/assets/field-cast/chiyo.png",
+        "logicalSize": [
+          19,
+          32
+        ],
+        "geometry": {
+          "x": 385,
+          "y": 98,
+          "width": 192,
+          "height": 224,
+          "footX": 481,
+          "footY": 306,
+          "zoom": 4
+        }
+      },
+      {
+        "id": "asa",
+        "pose": "stop",
+        "frameKey": "asa.walk.left.0",
+        "sourceFile": "/assets/field-cast/asa.png",
+        "logicalSize": [
+          19,
+          42
+        ],
+        "geometry": {
+          "x": 450,
+          "y": 200,
+          "width": 192,
+          "height": 224,
+          "footX": 546,
+          "footY": 408,
+          "zoom": 4
+        }
+      }
+    ]
+  },
+  "bellFrames": [
+    "chiyo.actions.bell-after-return.7",
+    "chiyo.actions.bell-after-return.6",
+    "chiyo.actions.bell-after-return.6",
+    "chiyo.actions.bell-after-return.7",
+    "chiyo.actions.bell-after-return.7"
+  ]
+}

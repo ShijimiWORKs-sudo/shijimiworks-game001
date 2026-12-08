@@ -1,0 +1,399 @@
+{
+  "phase": "baseline",
+  "browser": "158.0.8127.108",
+  "origin": "http://127.0.0.1:5173",
+  "passed": true,
+  "scope": "Normal title and first Chiyo conversation. Baseline opens fresh isolated saves, walks through UI, then captures pre-dialogue fixtures for after comparison. No ordinary browser profile is used.",
+  "results": [
+    {
+      "id": "kiri-1365",
+      "hero": "kiri",
+      "width": 1365,
+      "height": 1000,
+      "passed": true,
+      "node": "approach",
+      "panelSha256": "d14129759c59674e6e52582d68da84c541257cf2745c5ba018be77a9e390f2d4",
+      "panelSize": {
+        "x": 232.5,
+        "y": 479.703125,
+        "width": 900,
+        "height": 496.296875
+      },
+      "portraitSource": "/assets/village/cast/chapter-01.png",
+      "beforeTalk": {
+        "position": {
+          "mapId": "waiting-room",
+          "x": 645,
+          "y": 697,
+          "direction": "left"
+        },
+        "camera": {
+          "x": 0,
+          "y": 215.43686635944692,
+          "width": 1536,
+          "height": 740.8663594470047,
+          "scale": 0.84765625
+        },
+        "canvas": {
+          "width": 1302,
+          "height": 628,
+          "cssWidth": 1302,
+          "cssHeight": 628
+        },
+        "npcs": {
+          "chiyo": {
+            "x": 568,
+            "y": 625,
+            "direction": "down",
+            "leg": 1,
+            "rest": 0,
+            "phase": 0.9343999999999999,
+            "moving": false
+          }
+        }
+      }
+    },
+    {
+      "id": "asa-1365",
+      "hero": "asa",
+      "width": 1365,
+      "height": 1000,
+      "passed": true,
+      "node": "approach",
+      "panelSha256": "85b5be7144deb62659121ed8edf96f8e3769cee22b3b2f969cb6d7246c7553ae",
+      "panelSize": {
+        "x": 232.5,
+        "y": 479.703125,
+        "width": 900,
+        "height": 496.296875
+      },
+      "portraitSource": "/assets/village/cast/chapter-01.png",
+      "beforeTalk": {
+        "position": {
+          "mapId": "waiting-room",
+          "x": 645,
+          "y": 697,
+          "direction": "left"
+        },
+        "camera": {
+          "x": 0,
+          "y": 215.43686635944692,
+          "width": 1536,
+          "height": 740.8663594470047,
+          "scale": 0.84765625
+        },
+        "canvas": {
+          "width": 1302,
+          "height": 628,
+          "cssWidth": 1302,
+          "cssHeight": 628
+        },
+        "npcs": {
+          "chiyo": {
+            "x": 568,
+            "y": 625,
+            "direction": "down",
+            "leg": 1,
+            "rest": 0,
+            "phase": 1.0845,
+            "moving": false
+          }
+        }
+      }
+    },
+    {
+      "id": "asa-320",
+      "hero": "asa",
+      "width": 320,
+      "height": 568,
+      "passed": true,
+      "node": "approach",
+      "panelSha256": "b8e2767ef243c07068e4e03843e0d6467ae97ce71155662a3c77315359c0cf90",
+      "panelSize": {
+        "x": 8,
+        "y": 84.5625,
+        "width": 304,
+        "height": 471.4375
+      },
+      "portraitSource": "/assets/village/cast/chapter-01.png",
+      "beforeTalk": {
+        "position": {
+          "mapId": "waiting-room",
+          "x": 645,
+          "y": 697,
+          "direction": "left"
+        },
+        "camera": {
+          "x": 139.8724832214765,
+          "y": 0,
+          "width": 1010.255033557047,
+          "height": 1024,
+          "scale": 0.291015625
+        },
+        "canvas": {
+          "width": 588,
+          "height": 596,
+          "cssWidth": 294,
+          "cssHeight": 298
+        },
+        "npcs": {
+          "chiyo": {
+            "x": 568,
+            "y": 625,
+            "direction": "down",
+            "leg": 1,
+            "rest": 0,
+            "phase": 1.001,
+            "moving": false
+          }
+        }
+      }
+    },
+    {
+      "id": "kiri-320",
+      "hero": "kiri",
+      "width": 320,
+      "height": 568,
+      "passed": true,
+      "node": "approach",
+      "panelSha256": "a98a683c1f283d5be2c79456454da439302ffc4b3233e34c5ef5b7d4832c33b8",
+      "panelSize": {
+        "x": 8,
+        "y": 96.125,
+        "width": 304,
+        "height": 459.875
+      },
+      "portraitSource": "/assets/village/cast/chapter-01.png",
+      "beforeTalk": {
+        "position": {
+          "mapId": "waiting-room",
+          "x": 645,
+          "y": 697,
+          "direction": "left"
+        },
+        "camera": {
+          "x": 139.8724832214765,
+          "y": 0,
+          "width": 1010.255033557047,
+          "height": 1024,
+          "scale": 0.291015625
+        },
+        "canvas": {
+          "width": 588,
+          "height": 596,
+          "cssWidth": 294,
+          "cssHeight": 298
+        },
+        "npcs": {
+          "chiyo": {
+            "x": 568,
+            "y": 625,
+            "direction": "down",
+            "leg": 1,
+            "rest": 0,
+            "phase": 0.9844000000000002,
+            "moving": false
+          }
+        }
+      }
+    },
+    {
+      "id": "asa-390",
+      "hero": "asa",
+      "width": 390,
+      "height": 844,
+      "passed": true,
+      "node": "approach",
+      "panelSha256": "89090327c2138230d6661e1adc4fd33fc6eb6b1c4ed4cc78b3c33de3a977a22c",
+      "panelSize": {
+        "x": 8,
+        "y": 370.125,
+        "width": 374,
+        "height": 461.875
+      },
+      "portraitSource": "/assets/village/cast/chapter-01.png",
+      "beforeTalk": {
+        "position": {
+          "mapId": "waiting-room",
+          "x": 645,
+          "y": 697,
+          "direction": "left"
+        },
+        "camera": {
+          "x": 330,
+          "y": 205.51562499999994,
+          "width": 630,
+          "height": 756.1298076923077,
+          "scale": 0.5777777777777777
+        },
+        "canvas": {
+          "width": 728,
+          "height": 874,
+          "cssWidth": 364,
+          "cssHeight": 436.875
+        },
+        "npcs": {
+          "chiyo": {
+            "x": 568,
+            "y": 625,
+            "direction": "down",
+            "leg": 1,
+            "rest": 0,
+            "phase": 1.2012,
+            "moving": false
+          }
+        }
+      }
+    },
+    {
+      "id": "kiri-390",
+      "hero": "kiri",
+      "width": 390,
+      "height": 844,
+      "passed": true,
+      "node": "approach",
+      "panelSha256": "54584ae5b5522eead9d27d7223d62ed004a561c7111656d65c1dae3ae23188f4",
+      "panelSize": {
+        "x": 8,
+        "y": 370.125,
+        "width": 374,
+        "height": 461.875
+      },
+      "portraitSource": "/assets/village/cast/chapter-01.png",
+      "beforeTalk": {
+        "position": {
+          "mapId": "waiting-room",
+          "x": 645,
+          "y": 697,
+          "direction": "left"
+        },
+        "camera": {
+          "x": 330,
+          "y": 205.51562499999994,
+          "width": 630,
+          "height": 756.1298076923077,
+          "scale": 0.5777777777777777
+        },
+        "canvas": {
+          "width": 728,
+          "height": 874,
+          "cssWidth": 364,
+          "cssHeight": 436.875
+        },
+        "npcs": {
+          "chiyo": {
+            "x": 568,
+            "y": 625,
+            "direction": "down",
+            "leg": 1,
+            "rest": 0,
+            "phase": 1.2014000000000005,
+            "moving": false
+          }
+        }
+      }
+    },
+    {
+      "id": "asa-430",
+      "hero": "asa",
+      "width": 430,
+      "height": 932,
+      "passed": true,
+      "node": "approach",
+      "panelSha256": "e3f0504ca1fdb10083ce5261d65e7e1b3613a392419514ddeb6822ca1deeeebb",
+      "panelSize": {
+        "x": 8,
+        "y": 458.125,
+        "width": 414,
+        "height": 461.875
+      },
+      "portraitSource": "/assets/village/cast/chapter-01.png",
+      "beforeTalk": {
+        "position": {
+          "mapId": "waiting-room",
+          "x": 645,
+          "y": 697,
+          "direction": "left"
+        },
+        "camera": {
+          "x": 330,
+          "y": 207.80461014851483,
+          "width": 630,
+          "height": 752.6082920792079,
+          "scale": 0.6412698412698413
+        },
+        "canvas": {
+          "width": 808,
+          "height": 965,
+          "cssWidth": 404,
+          "cssHeight": 482.625
+        },
+        "npcs": {
+          "chiyo": {
+            "x": 568,
+            "y": 625,
+            "direction": "down",
+            "leg": 1,
+            "rest": 0,
+            "phase": 1.2010000000000005,
+            "moving": false
+          }
+        }
+      }
+    },
+    {
+      "id": "kiri-430",
+      "hero": "kiri",
+      "width": 430,
+      "height": 932,
+      "passed": true,
+      "node": "approach",
+      "panelSha256": "c004f3488783aa3329c73b37c68b87f7bcf39932d131eb34923d61d4a3e5145e",
+      "panelSize": {
+        "x": 8,
+        "y": 458.125,
+        "width": 414,
+        "height": 461.875
+      },
+      "portraitSource": "/assets/village/cast/chapter-01.png",
+      "beforeTalk": {
+        "position": {
+          "mapId": "waiting-room",
+          "x": 645,
+          "y": 697,
+          "direction": "left"
+        },
+        "camera": {
+          "x": 330,
+          "y": 207.80461014851483,
+          "width": 630,
+          "height": 752.6082920792079,
+          "scale": 0.6412698412698413
+        },
+        "canvas": {
+          "width": 808,
+          "height": 965,
+          "cssWidth": 404,
+          "cssHeight": 482.625
+        },
+        "npcs": {
+          "chiyo": {
+            "x": 568,
+            "y": 625,
+            "direction": "down",
+            "leg": 1,
+            "rest": 0,
+            "phase": 0.9509000000000002,
+            "moving": false
+          }
+        }
+      }
+    }
+  ],
+  "errors": [],
+  "notTested": [
+    "Physical iPhone",
+    "iOS Safari",
+    "VoiceOver"
+  ]
+}

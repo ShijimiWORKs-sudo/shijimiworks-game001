@@ -1,0 +1,81 @@
+{
+  "scenario": "pair-asa-1365",
+  "passed": true,
+  "fixture": "Captured fresh initial-field save relocated only for photography: x690 y640 facing down. No progression is awarded.",
+  "position": {
+    "mapId": "waiting-room",
+    "x": 690,
+    "y": 640,
+    "direction": "down"
+  },
+  "camera": {
+    "x": 0,
+    "y": 158.43686635944692,
+    "width": 1536,
+    "height": 740.8663594470047,
+    "scale": 0.84765625
+  },
+  "canvas": {
+    "width": 1302,
+    "height": 628,
+    "cssWidth": 1302,
+    "cssHeight": 628
+  },
+  "npcs": {
+    "chiyo": {
+      "x": 568,
+      "y": 625,
+      "direction": "down",
+      "leg": 1,
+      "rest": 0,
+      "phase": 0.06660000000000002,
+      "moving": false
+    }
+  },
+  "sprites": [
+    {
+      "id": "chiyo",
+      "pose": "sit",
+      "frameKey": "chiyo.sit",
+      "sourceFile": "/assets/field-cast/chiyo.png",
+      "logicalSize": [
+        17,
+        32
+      ],
+      "geometry": {
+        "x": 385,
+        "y": 147,
+        "width": 192,
+        "height": 224,
+        "footX": 481,
+        "footY": 355,
+        "zoom": 4
+      }
+    },
+    {
+      "id": "asa",
+      "pose": "stop",
+      "frameKey": "asa.walk.down.0",
+      "sourceFile": "/assets/field-cast/asa.png",
+      "logicalSize": [
+        24,
+        42
+      ],
+      "geometry": {
+        "x": 489,
+        "y": 200,
+        "width": 192,
+        "height": 224,
+        "footX": 585,
+        "footY": 408,
+        "zoom": 4
+      }
+    }
+  ],
+  "cropBounds": {
+    "x": 373,
+    "y": 135,
+    "width": 320,
+    "height": 301
+  }
+}

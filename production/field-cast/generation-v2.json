@@ -1,0 +1,111 @@
+{
+  "version": 2,
+  "method": "image_gen.imagegen",
+  "records": [
+    {
+      "id": "kiri-walk",
+      "actor": "kiri",
+      "refs": [
+        "field-cast/art/anchor.png"
+      ],
+      "prompt": "Use case: identity-preserve. Create a production transparent RGBA PIXEL ART sprite animation sheet for a walkable RPG. Preserve the supplied reference character EXACTLY: the SAME face size, compact roughly three-head proportions, silhouette, clothes and props, and square pixel-cluster rendering. Tiny field-sprite grammar, about 40 logical pixels of adult height; intentionally simple dark eye/cheek clusters and only three tones per material, warm upper-left light with indigo lower-right shade. No painterly texture, smooth gradients, glossy 3D, enlarged eyes or redesigned outfit. Transparent outside characters, no shadows, floor, furniture, panels, borders, letters, labels or scenery. Grid must be strict FOUR columns by FOUR rows, sixteen separated full-body poses, 1536x1536 canvas, consistent scale and shoe baseline within every cell, generous gutters and margins around all props. Row 1 faces DOWN toward viewer; row 2 faces LEFT; row 3 faces UP away from viewer; row 4 faces RIGHT. Within EVERY row, columns left to right are: 1 stopped with feet planted; 2 LEFT FOOT contacting forward with right foot trailing; 3 genuine PASSING pose with one bent knee moving past planted leg; 4 RIGHT FOOT contacting forward with left foot trailing. Distinct actual leg positions, gait, cloth and arm movement, not vertical bobbing of the same drawing. Upper body must not stretch between frames. Draw each direction individually: unilateral bags and held things keep the SAME PHYSICAL BODY SIDE in all directions, never a horizontal mirror. Keep all fingers, toes, hair, hats and props inside each cell. Use ONLY KIRI, the LEFT character in the reference. The entire head is the MECHANICAL BRASS TRAIN TICKET CLIPPER, with a ticket-cutting notch and a raised brass lever behind the navy cap; absolutely NO human head, human face, robot eyes, or weapon. Navy station uniform, gold trim, half-ticket sleeves, the red seal pouch on the same physical hip as the reference. The brass lever is part of the head mechanism and must remain visible and wholly inside the cell in front/back/left/right views. Asa and Chiyo are reference for pixel style only and must NOT appear.",
+      "generatedOriginal": "exec-f64d5f3c-6f49-47f2-b1bf-f85743ea30f0.png",
+      "output": "kiri-walk.png"
+    },
+    {
+      "id": "asa-walk",
+      "actor": "asa",
+      "refs": [
+        "field-cast/art/anchor.png"
+      ],
+      "prompt": "Use case: identity-preserve. Create a production transparent RGBA PIXEL ART sprite animation sheet for a walkable RPG. Preserve the supplied reference character EXACTLY: the SAME face size, compact roughly three-head proportions, silhouette, clothes and props, and square pixel-cluster rendering. Tiny field-sprite grammar, about 40 logical pixels of adult height; intentionally simple dark eye/cheek clusters and only three tones per material, warm upper-left light with indigo lower-right shade. No painterly texture, smooth gradients, glossy 3D, enlarged eyes or redesigned outfit. Transparent outside characters, no shadows, floor, furniture, panels, borders, letters, labels or scenery. Grid must be strict FOUR columns by FOUR rows, sixteen separated full-body poses, 1536x1536 canvas, consistent scale and shoe baseline within every cell, generous gutters and margins around all props. Row 1 faces DOWN toward viewer; row 2 faces LEFT; row 3 faces UP away from viewer; row 4 faces RIGHT. Within EVERY row, columns left to right are: 1 stopped with feet planted; 2 LEFT FOOT contacting forward with right foot trailing; 3 genuine PASSING pose with one bent knee moving past planted leg; 4 RIGHT FOOT contacting forward with left foot trailing. Distinct actual leg positions, gait, cloth and arm movement, not vertical bobbing of the same drawing. Upper body must not stretch between frames. Draw each direction individually: unilateral bags and held things keep the SAME PHYSICAL BODY SIDE in all directions, never a horizontal mirror. Keep all fingers, toes, hair, hats and props inside each cell. Use ONLY ASA, the MIDDLE character in the reference. EXACT short tousled black hair, small mature pixel face, celadon cape, ivory shirt, dark cropped trousers, brown boots and satchel with red knot. Hold the same small ivory pictorial card in the SAME physical hand in all four directions. Bag remains at the same physical hip; do not mirror the satchel or card when turning. Cape opens naturally with stepping, keep face pixel size identical to reference. Kiri and Chiyo must NOT appear.",
+      "generatedOriginal": "exec-794fe557-1c38-4b50-bb19-8395f3bd2cfe.png",
+      "output": "asa-walk.png"
+    },
+    {
+      "id": "nell-walk",
+      "actor": "nell",
+      "refs": [
+        "field-cast/art/anchor.png",
+        "field-cast/art/ambient.png"
+      ],
+      "prompt": "Use case: identity-preserve. Create a production transparent RGBA PIXEL ART sprite animation sheet for a walkable RPG. Preserve the supplied reference character EXACTLY: the SAME face size, compact roughly three-head proportions, silhouette, clothes and props, and square pixel-cluster rendering. Tiny field-sprite grammar, about 40 logical pixels of adult height; intentionally simple dark eye/cheek clusters and only three tones per material, warm upper-left light with indigo lower-right shade. No painterly texture, smooth gradients, glossy 3D, enlarged eyes or redesigned outfit. Transparent outside characters, no shadows, floor, furniture, panels, borders, letters, labels or scenery. Grid must be strict FOUR columns by FOUR rows, sixteen separated full-body poses, 1536x1536 canvas, consistent scale and shoe baseline within every cell, generous gutters and margins around all props. Row 1 faces DOWN toward viewer; row 2 faces LEFT; row 3 faces UP away from viewer; row 4 faces RIGHT. Within EVERY row, columns left to right are: 1 stopped with feet planted; 2 LEFT FOOT contacting forward with right foot trailing; 3 genuine PASSING pose with one bent knee moving past planted leg; 4 RIGHT FOOT contacting forward with left foot trailing. Distinct actual leg positions, gait, cloth and arm movement, not vertical bobbing of the same drawing. Upper body must not stretch between frames. Draw each direction individually: unilateral bags and held things keep the SAME PHYSICAL BODY SIDE in all directions, never a horizontal mirror. Keep all fingers, toes, hair, hats and props inside each cell. First reference is pixel/face scale; second is identity. Use ONLY NELL, the THIRD character from LEFT in the second reference: tall dark-skinned woman, compact high black bun, mulberry vest, cream shirt, long ivory work apron and brown boots. She carries ONE silver milk can by its handle on the SAME physical hand/side as the reference in ALL sixteen frames. Weighted careful short walking steps, keep can safely clear of her skirt and held firmly. Preserve dark skin and compact face clusters; no other people.",
+      "generatedOriginal": "exec-a3e173d3-1cfe-412e-81e4-f539e4ab7f4c.png",
+      "status": "superseded: left-facing row needs correction",
+      "output": "nell-walk-v1.png"
+    },
+    {
+      "id": "colin-walk",
+      "actor": "colin",
+      "refs": [
+        "field-cast/art/anchor.png",
+        "field-cast/art/ambient.png"
+      ],
+      "prompt": "Use case: identity-preserve. Create a production transparent RGBA PIXEL ART sprite animation sheet for a walkable RPG. Preserve the supplied reference character EXACTLY: the SAME face size, compact roughly three-head proportions, silhouette, clothes and props, and square pixel-cluster rendering. Tiny field-sprite grammar, about 40 logical pixels of adult height; intentionally simple dark eye/cheek clusters and only three tones per material, warm upper-left light with indigo lower-right shade. No painterly texture, smooth gradients, glossy 3D, enlarged eyes or redesigned outfit. Transparent outside characters, no shadows, floor, furniture, panels, borders, letters, labels or scenery. Grid must be strict FOUR columns by FOUR rows, sixteen separated full-body poses, 1536x1536 canvas, consistent scale and shoe baseline within every cell, generous gutters and margins around all props. Row 1 faces DOWN toward viewer; row 2 faces LEFT; row 3 faces UP away from viewer; row 4 faces RIGHT. Within EVERY row, columns left to right are: 1 stopped with feet planted; 2 LEFT FOOT contacting forward with right foot trailing; 3 genuine PASSING pose with one bent knee moving past planted leg; 4 RIGHT FOOT contacting forward with left foot trailing. Distinct actual leg positions, gait, cloth and arm movement, not vertical bobbing of the same drawing. Upper body must not stretch between frames. Draw each direction individually: unilateral bags and held things keep the SAME PHYSICAL BODY SIDE in all directions, never a horizontal mirror. Keep all fingers, toes, hair, hats and props inside each cell. First reference is pixel/face scale; second is identity. Use ONLY COLIN, the FOURTH character from LEFT in second reference: lanky red-haired young adult, shallow ochre flat cap, pale sage green long coat, russet vest and dark trousers. Carry the broad folded bundle of pale newspapers in the same physical arm and side as the reference in ALL sixteen frames; a few simple horizontal pixel bands, NO readable writing. Long relaxed walking stride, natural coat hems. Keep same tiny mature face; no other people.",
+      "generatedOriginal": "exec-55f8e4da-2a88-41f9-a6ec-0539d6a48214.png",
+      "output": "colin-walk.png"
+    },
+    {
+      "id": "may-walk",
+      "actor": "may",
+      "refs": [
+        "field-cast/art/anchor.png",
+        "field-cast/art/ambient.png"
+      ],
+      "prompt": "Use case: identity-preserve. Create a production transparent RGBA PIXEL ART sprite animation sheet for a walkable RPG. Preserve the supplied reference character EXACTLY: the SAME face size, compact roughly three-head proportions, silhouette, clothes and props, and square pixel-cluster rendering. Tiny field-sprite grammar, about 40 logical pixels of adult height; intentionally simple dark eye/cheek clusters and only three tones per material, warm upper-left light with indigo lower-right shade. No painterly texture, smooth gradients, glossy 3D, enlarged eyes or redesigned outfit. Transparent outside characters, no shadows, floor, furniture, panels, borders, letters, labels or scenery. Grid must be strict FOUR columns by FOUR rows, sixteen separated full-body poses, 1536x1536 canvas, consistent scale and shoe baseline within every cell, generous gutters and margins around all props. Row 1 faces DOWN toward viewer; row 2 faces LEFT; row 3 faces UP away from viewer; row 4 faces RIGHT. Within EVERY row, columns left to right are: 1 stopped with feet planted; 2 LEFT FOOT contacting forward with right foot trailing; 3 genuine PASSING pose with one bent knee moving past planted leg; 4 RIGHT FOOT contacting forward with left foot trailing. Distinct actual leg positions, gait, cloth and arm movement, not vertical bobbing of the same drawing. Upper body must not stretch between frames. Draw each direction individually: unilateral bags and held things keep the SAME PHYSICAL BODY SIDE in all directions, never a horizontal mirror. Keep all fingers, toes, hair, hats and props inside each cell. First reference is pixel/face scale; second is identity. Use ONLY MAY, the FIFTH and rightmost character in second reference: smaller gardener, dark low twin braids, lemon yellow work jacket, terracotta-russet wide cropped trousers, pale socks and brown shoes. Carry ONE terracotta pot with a few purple blossoms in BOTH HANDS centered in front throughout ALL sixteen frames, including side and back views. Short careful steps, flowerpot cannot switch hands or disappear. Keep exact compact mature pixel face, natural smaller stature, no other people.",
+      "generatedOriginal": "exec-e362a33e-8c93-4e27-a442-4db29dc5bdf8.png",
+      "output": "may-walk.png"
+    },
+    {
+      "id": "nell-walk-v2",
+      "actor": "nell",
+      "refs": [
+        "production/field-cast/nell-walk-v1.png",
+        "field-cast/art/ambient.png"
+      ],
+      "prompt": "Use case: precise-object-edit. Edit the supplied 4x4 Nell walk sheet. CHANGE ONLY THE SECOND ROW of four sprites: every sprite there must face LEFT, with her nose pointing toward the LEFT edge and the toes stepping LEFT. They currently incorrectly face right. Redraw that row as the opposite physical camera view, NOT a mirrored image: preserve her milk can in the SAME RIGHT HAND as the other rows; the can should be partly behind her body in the left-facing view if necessary. Keep distinct STOP, LEFT FOOT CONTACT, PASSING, RIGHT FOOT CONTACT poses in those four cells. Preserve ALL OTHER ROWS pixel-for-pixel, same hair bun, dark skin, cream apron, mulberry vest, scale and transparent margins. Second image is Nell's original field identity, third from left, only for reference. True alpha transparency, no new background or labels.",
+      "output": "nell-walk.png",
+      "generatedOriginal": "exec-64eaf9a4-37c4-478a-9ba2-b1797a0de1f0.png"
+    },
+    {
+      "id": "chiyo-actions",
+      "actor": "chiyo",
+      "refs": [
+        "field-cast/art/anchor.png",
+        "field-cast/art/chapter-01.png"
+      ],
+      "prompt": "Use case: identity-preserve. Production TRANSPARENT RGBA pixel-art animation sheet for a warm railway village RPG. Preserve EXACT supplied field character pixel grammar: same head-to-body proportions, small mature faces with eye and cheek pixel clusters, 3-tone materials, square staircase outlines, cream upper-left lighting and indigo lower-right shadows. Match the reference identities and field outfits precisely, no redesigned face, enlarged eyes, painterly texture, gradients, floor, shadows, text, labels, borders or furniture. Clean genuine transparency around every isolated complete body, generous margins and gutters including all hands and props. Fixed scale per character throughout, foot position within each cell identical. Draw ONLY CHIYO, the left SEATED character in the second reference, with the face/identity of the rightmost character in the first reference. Silver compact bun, wine-plum shawl, lilac dress, naturally short elderly torso with subtle stoop, modest small mature face. She sits on an INVISIBLE bench throughout; knees bent and boots on the ground, NO actual chair or bench. Strict 4 columns x4 rows, 1536x1536. Rows DOWN toward viewer, LEFT facing image-left, UP with back toward viewer, RIGHT facing image-right. For each row columns are: 1 seated response, head gently turned toward that direction, hands hold closed shawl and NO BELL; 2 she raises one EMPTY hand in greeting toward that direction, NO BELL; 3 AFTER RETURN she holds ONE small brass handbell in her right hand and tips it outward; 4 AFTER RETURN she moves that handbell inward in the next true ringing pose. Only columns3/4 contain a bell. The same physical right hand holds the bell in all four views. Do not draw a bell elsewhere, no missing soles or bun, no other people. True distinct arm positions, keep sitting hips and shoe ground anchors stationary, do not stretch body.",
+      "output": "chiyo-actions-v1.png",
+      "generatedOriginal": "exec-6dda1b1e-fbe8-4beb-958b-c72ce43eeada.png"
+    },
+    {
+      "id": "seated-actions",
+      "actors": [
+        "eda",
+        "burt"
+      ],
+      "refs": [
+        "field-cast/art/anchor.png",
+        "field-cast/art/ambient.png"
+      ],
+      "prompt": "Use case: identity-preserve. Production TRANSPARENT RGBA pixel-art animation sheet for a warm railway village RPG. Preserve EXACT supplied field character pixel grammar: same head-to-body proportions, small mature faces with eye and cheek pixel clusters, 3-tone materials, square staircase outlines, cream upper-left lighting and indigo lower-right shadows. Match the reference identities and field outfits precisely, no redesigned face, enlarged eyes, painterly texture, gradients, floor, shadows, text, labels, borders or furniture. Clean genuine transparency around every isolated complete body, generous margins and gutters including all hands and props. Fixed scale per character throughout, foot position within each cell identical. Create TWO ROWS and FOUR COLUMNS only, 1536x1024. Row1 ONLY EDA (leftmost in second reference), small elderly silver-haired woman in berry-red cardigan and olive skirt, SEATED on invisible bench with ONE wicker handled basket in lap: col1 resting hands on basket; col2 leans forward looking at loose rim; col3 uses fingers to tuck and straighten that rim while lifting basket slightly; col4 holds straightened basket steady and glances kindly toward viewer. Row2 ONLY BURT (second from left in second reference), broad elderly man with grey moustache/side-whiskers, pine-teal vest, rolled cream sleeves, ochre plaid trousers, SEATED on invisible bench with ONE little pale carved wooden bird: col1 looks down at bird in hand; col2 lifts bird closer and turns it sideways to inspect; col3 lowers chin and rotates bird the other way; col4 admires it and looks toward viewer. All eight poses shallow three-quarter toward RIGHT, same baselines, same natural head size as field anchor. No chairs or actual benches, only the seated bodies, held basket/bird and clothes. Their hands and objects really change; do not merely repeat or vertically shift the reference.",
+      "output": "seated-actions-v1.png",
+      "generatedOriginal": "exec-98c434dc-52df-48b5-95ac-c581a0a504f1.png"
+    },
+    {
+      "id": "living-actions",
+      "actors": [
+        "nell",
+        "colin",
+        "may"
+      ],
+      "refs": [
+        "field-cast/art/anchor.png",
+        "field-cast/art/ambient.png"
+      ],
+      "prompt": "Use case: identity-preserve. Production TRANSPARENT RGBA pixel-art animation sheet for a warm railway village RPG. Preserve EXACT supplied field character pixel grammar: same head-to-body proportions, small mature faces with eye and cheek pixel clusters, 3-tone materials, square staircase outlines, cream upper-left lighting and indigo lower-right shadows. Match the reference identities and field outfits precisely, no redesigned face, enlarged eyes, painterly texture, gradients, floor, shadows, text, labels, borders or furniture. Clean genuine transparency around every isolated complete body, generous margins and gutters including all hands and props. Fixed scale per character throughout, foot position within each cell identical. Create THREE ROWS and FOUR COLUMNS only, 1536x1536. All poses STANDING with both feet planted at fixed ground anchor, same body/head dimensions as source, each row one distinct character. Row1 NELL (third in second reference), dark skin, high black bun, mulberry vest, long cream apron, silver milk can: col1 neutral facing down; col2 turns LEFT protecting can close beside body in its original hand; col3 turns RIGHT steadies can with free hand; col4 faces down relaxes can back to side. Keep same physical can hand. Row2 COLIN (fourth), red hair, ochre flat cap, long sage coat, newspaper bundle: col1 neutral facing down holding bundle; col2 draws a single newspaper from the bundle; col3 extends that single paper slightly toward viewer to offer it, keeping remaining bundle; col4 draws hand back holding remaining bundle, friendly head turn. No lettering on papers. Row3 MAY (fifth), dark braids, yellow jacket, rust cropped trousers, terracotta flowerpot with purple flowers: col1 neutral facing down; col2 looks down and shifts both palms below pot; col3 raises pot closer to chest and settles grip; col4 turns head gently right while holding pot securely in both hands. Never put the can, newspapers or pot on the ground. Four actual distinct hand poses, no duplicate vertical bob. No other figures.",
+      "output": "living-actions-v1.png",
+      "generatedOriginal": "exec-cb0c46ac-0adc-47c3-93cb-2f8f64aee5de.png"
+    }
+  ]
+}

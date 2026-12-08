@@ -1,0 +1,47 @@
+{
+  "position": {
+    "mapId": "waiting-room",
+    "x": 737,
+    "y": 819,
+    "direction": "up"
+  },
+  "camera": {
+    "x": 422,
+    "y": 267.6538461538462,
+    "width": 630,
+    "height": 756.3461538461538,
+    "scale": 0.5777777777777777
+  },
+  "canvas": {
+    "width": 728,
+    "height": 874,
+    "cssWidth": 364,
+    "cssHeight": 437
+  },
+  "npcs": {
+    "chiyo": {
+      "x": 568,
+      "y": 625,
+      "direction": "down",
+      "leg": 1,
+      "rest": 0,
+      "phase": 0.08339999999999997,
+      "moving": false
+    }
+  },
+  "baselineCamera": {
+    "x": 422,
+    "y": 267.87019230769226,
+    "width": 630,
+    "height": 756.1298076923077,
+    "scale": 0.5777777777777777
+  },
+  "cameraDifference": {
+    "x": 0,
+    "y": -0.21634615384607514,
+    "width": 0,
+    "height": 0.21634615384607514,
+    "scale": 0
+  },
+  "surfaceAdjustment": "Canvas surface rounded to device pixels; physical position unchanged. Both protagonists must share the exact resulting camera."
+}

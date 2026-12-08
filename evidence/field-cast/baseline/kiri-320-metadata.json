@@ -1,0 +1,152 @@
+{
+  "html": "<section class=\"talk-panel paper\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"talk-name\"><div class=\"talk-portrait\"><svg class=\"villager-portrait\" viewBox=\"0 0 280 300\" aria-hidden=\"true\"><image href=\"/assets/village/cast/chapter-01.png\" x=\"-121\" y=\"-83\" width=\"1536\" height=\"1024\"></image></svg></div><div class=\"talk-content\"><div class=\"eyebrow\">ハルの祖母</div><h2 id=\"talk-name\">チヨ</h2><p class=\"story-copy\">チヨは腰を上げかけ、コートのポケットをもう一度探った。</p><div class=\"dialogue-options\"><button data-cmd=\"question\" data-choice=\"offer\" data-node=\"approach\">何かお手伝いできますか？</button><button data-cmd=\"question\" data-choice=\"waiting\" data-node=\"approach\">誰かをお待ちですか？</button><button data-cmd=\"question\" data-choice=\"leave\" data-node=\"approach\">では、またあとで。</button></div></div><button class=\"talk-close\" data-cmd=\"close-talk\">またあとで・閉じる</button></section>",
+  "text": "ハルの祖母\nチヨ\n\nチヨは腰を上げかけ、コートのポケットをもう一度探った。\n\n何かお手伝いできますか？\n誰かをお待ちですか？\nでは、またあとで。\nまたあとで・閉じる",
+  "rect": {
+    "x": 8,
+    "y": 96.125,
+    "width": 304,
+    "height": 459.875
+  },
+  "style": {
+    "fontFamily": "MoonPOP, sans-serif",
+    "fontSize": "15px",
+    "lineHeight": "28.5px",
+    "color": "rgb(47, 59, 60)",
+    "backgroundColor": "rgb(241, 229, 200)",
+    "backgroundImage": "none",
+    "borderRadius": "9px",
+    "padding": "16px 13px 76px",
+    "display": "grid",
+    "gridTemplateColumns": "55px 213px"
+  },
+  "portrait": {
+    "html": "<div class=\"talk-portrait\"><svg class=\"villager-portrait\" viewBox=\"0 0 280 300\" aria-hidden=\"true\"><image href=\"/assets/village/cast/chapter-01.png\" x=\"-121\" y=\"-83\" width=\"1536\" height=\"1024\"></image></svg></div>",
+    "rect": {
+      "x": 21,
+      "y": 112.125,
+      "width": 55,
+      "height": 58.78125
+    }
+  },
+  "images": [
+    {
+      "tag": "image",
+      "source": "/assets/village/cast/chapter-01.png",
+      "viewBox": "0 0 280 300",
+      "rect": {
+        "x": -0.8996868133544922,
+        "y": 97.41551971435547,
+        "width": 290.7200012207031,
+        "height": 193.81332397460938
+      }
+    }
+  ],
+  "choices": [
+    {
+      "id": "offer",
+      "node": "approach",
+      "text": "何かお手伝いできますか？",
+      "rect": {
+        "x": 21,
+        "y": 241.609375,
+        "width": 278,
+        "height": 44.796875
+      },
+      "style": {
+        "fontFamily": "MoonPOP, sans-serif",
+        "fontSize": "12px",
+        "lineHeight": "22.8px",
+        "color": "rgb(48, 62, 61)",
+        "backgroundColor": "rgb(229, 210, 170)",
+        "backgroundImage": "none",
+        "borderRadius": "3px",
+        "padding": "10px",
+        "display": "block",
+        "gridTemplateColumns": "none"
+      }
+    },
+    {
+      "id": "waiting",
+      "node": "approach",
+      "text": "誰かをお待ちですか？",
+      "rect": {
+        "x": 21,
+        "y": 296.40625,
+        "width": 278,
+        "height": 44.796875
+      },
+      "style": {
+        "fontFamily": "MoonPOP, sans-serif",
+        "fontSize": "12px",
+        "lineHeight": "22.8px",
+        "color": "rgb(48, 62, 61)",
+        "backgroundColor": "rgb(229, 210, 170)",
+        "backgroundImage": "none",
+        "borderRadius": "3px",
+        "padding": "10px",
+        "display": "block",
+        "gridTemplateColumns": "none"
+      }
+    },
+    {
+      "id": "leave",
+      "node": "approach",
+      "text": "では、またあとで。",
+      "rect": {
+        "x": 21,
+        "y": 351.203125,
+        "width": 278,
+        "height": 44.796875
+      },
+      "style": {
+        "fontFamily": "MoonPOP, sans-serif",
+        "fontSize": "12px",
+        "lineHeight": "22.8px",
+        "color": "rgb(48, 62, 61)",
+        "backgroundColor": "rgb(229, 210, 170)",
+        "backgroundImage": "none",
+        "borderRadius": "3px",
+        "padding": "10px",
+        "display": "block",
+        "gridTemplateColumns": "none"
+      }
+    }
+  ],
+  "fontReady": true,
+  "beforeTalk": {
+    "position": {
+      "mapId": "waiting-room",
+      "x": 645,
+      "y": 697,
+      "direction": "left"
+    },
+    "camera": {
+      "x": 139.8724832214765,
+      "y": 0,
+      "width": 1010.255033557047,
+      "height": 1024,
+      "scale": 0.291015625
+    },
+    "canvas": {
+      "width": 588,
+      "height": 596,
+      "cssWidth": 294,
+      "cssHeight": 298
+    },
+    "npcs": {
+      "chiyo": {
+        "x": 568,
+        "y": 625,
+        "direction": "down",
+        "leg": 1,
+        "rest": 0,
+        "phase": 0.9844000000000002,
+        "moving": false
+      }
+    }
+  },
+  "node": {
+    "node": "approach"
+  },
+  "sha256": "a98a683c1f283d5be2c79456454da439302ffc4b3233e34c5ef5b7d4832c33b8"
+}
