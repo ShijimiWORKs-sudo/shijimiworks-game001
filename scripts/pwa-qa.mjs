@@ -128,7 +128,7 @@ async function concurrentAndCancel(sourceRoot,createPwaBuild){
 
 try{
  const {createPwaBuild}=await import('./build-pwa.mjs');
- const sourceRoot=path.join(temporary,'source');await mkdir(sourceRoot);await cp('public',path.join(sourceRoot,'public'),{recursive:true});await cp('station01.json',path.join(sourceRoot,'station01.json'));
+ const sourceRoot=path.join(temporary,'source');await mkdir(sourceRoot);await writeFile(path.join(sourceRoot,'package.json'),'{"type":"module"}\n');await cp('public',path.join(sourceRoot,'public'),{recursive:true});await cp('station01.json',path.join(sourceRoot,'station01.json'));
  rootBuild=path.join(temporary,'root-v1');repoBuild=path.join(temporary,'repo-v1');await createPwaBuild({root:sourceRoot,outputDir:rootBuild,base:'/'});await createPwaBuild({root:sourceRoot,outputDir:repoBuild,base:'/repo/'});
  rootManifest=await manifestFrom(rootBuild);repoManifest=await manifestFrom(repoBuild);roots.set('/',rootBuild);roots.set('/repo/',repoBuild);await serve();
  await writeFile(`${output}/source-snapshot.json`,JSON.stringify({temporary,version:rootManifest.version,files:Object.fromEntries(await Promise.all(['village-app.js','offline-client.js','sw.js','offline-cache.js','index.html'].map(async name=>[name,digest(await readFile(path.join(rootBuild,name)))])))},null,2));
