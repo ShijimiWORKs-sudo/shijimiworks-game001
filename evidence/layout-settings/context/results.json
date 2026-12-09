@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "base": "http://127.0.0.1:5181",
+  "source": "evidence/story/kiri-A-browser.json",
+  "sourceSha256": "f1421a8e957e771ee7cfc7ad84859b5525403480c51f428b6c303804bd1e3958",
+  "fixtureChanges": "In isolated memory only: mode field, ending null, map spawn; A scene additionally removes A.light flags/ticket and light-1 work. Original 18 returns and route history remain.",
+  "results": [
+    {
+      "kind": "A-light-timer-during-audio-settings",
+      "restored": true,
+      "focusPreserved": true,
+      "reply": {
+        "waiting": false,
+        "reply": true
+      },
+      "resolved": 18
+    },
+    {
+      "kind": "inspected-evidence-payload",
+      "restored": true,
+      "noExtraProofOrReward": true
+    },
+    {
+      "kind": "dialogue-preview-close",
+      "sameReplyAndNext": true,
+      "focusReturned": true,
+      "trackRestored": "station"
+    }
+  ],
+  "errors": []
+}

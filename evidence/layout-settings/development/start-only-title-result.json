@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "base": "http://127.0.0.1:5181",
+  "viewport": {
+    "width": 568,
+    "height": 320
+  },
+  "bounds": {
+    "x": 308.828125,
+    "y": 264.09375,
+    "width": 248.15625,
+    "height": 44,
+    "viewportWidth": 568,
+    "viewportHeight": 320,
+    "visible": true,
+    "uncovered": true
+  },
+  "clipping": {
+    "button": {
+      "top": 264.09375,
+      "bottom": 308.09375
+    },
+    "pane": {
+      "top": 60,
+      "bottom": 313
+    },
+    "fullyInside": true
+  },
+  "sourcesAtStart": {
+    "public/village-app.js": "bd97e9fbbac0989ecd6d32b5a475c96d008c65772ffefb30d570aaa45cfbbe2c",
+    "public/landscape.css": "109fc758973ebe91efada34e90622e75c82265e6cd05bf2772756a08a88b4cb9",
+    "public/village-field.js": "772467c9106d405897857f92292c2f76041cd550a6a95d04c6325d5925aaea09"
+  },
+  "sourcesAtEnd": {
+    "public/village-app.js": "bd97e9fbbac0989ecd6d32b5a475c96d008c65772ffefb30d570aaa45cfbbe2c",
+    "public/landscape.css": "109fc758973ebe91efada34e90622e75c82265e6cd05bf2772756a08a88b4cb9",
+    "public/village-field.js": "772467c9106d405897857f92292c2f76041cd550a6a95d04c6325d5925aaea09"
+  },
+  "scope": "Targeted final small-landscape title fit and actual start after the isolated 8px card-height adjustment. Other full flows are recorded in results.json."
+}

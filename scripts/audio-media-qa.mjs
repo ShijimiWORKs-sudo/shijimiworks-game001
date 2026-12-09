@@ -65,7 +65,7 @@ page.on('console',message=>{if(message.type()==='error')report.errors.push({kind
 const persist=()=>writeFile(path.join(output,'media-results.json'),JSON.stringify(report,null,2)+'\n');
 
 try{
- await page.goto(base);await page.locator('[data-cmd="settings"]').click();
+ await page.goto(base);await page.locator('[data-cmd="settings"]').click();await page.locator('[data-cmd="settings-page"][data-page="audio"]').click();
  await page.locator('.soundtrack summary').click();
  await page.waitForFunction(()=>window.__mediaQA.monitors.length>0);
  await page.screenshot({path:path.join(output,'media-soundtrack-controls.png'),fullPage:true});

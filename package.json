@@ -1,6 +1,6 @@
 {
   "name": "moon-station-lost-and-found",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "private": true,
   "description": "ShijimiWORKS『忘れ物は、月の駅で』戦闘のない探索・謎解きRPG",
   "type": "module",
@@ -12,7 +12,8 @@
     "test:mobile": "node scripts/village-mobile-qa.mjs",
     "test:field-cast": "node scripts/field-cast-qa.mjs after",
     "build:offline": "node scripts/build-offline.mjs",
-    "test:audio": "node scripts/audio-qa.mjs"
+    "test:audio": "node scripts/audio-qa.mjs",
+    "test:layout": "node scripts/landscape-qa.mjs"
   },
   "engines": {
     "node": ">=22"

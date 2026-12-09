@@ -2,19 +2,25 @@
 
 ShijimiWORKS制作。キリまたはアサを自分で動かし、町を歩き、住民の話と忘れ物の物証を結び付ける、戦闘のない2.5D探索・謎解きRPGです。
 
-![町の五人と探索する本編](evidence/field-cast/scenes/kiri-village-overview.png)
+![横画面の探索と右側の操作](evidence/layout-settings/1365x768-field.png)
 
-[サウンド取り込み・検証](AUDIO_REPORT.md) · [フィールド人物の比較](FIELD_CAST_REPORT.md) · [物語の検証結果](TEST_REPORT.md) · [制作進捗](PROJECT_PROGRESS.md) · [新しい歩行の実フレーム](evidence/field-cast/animation/)
+[横画面と設定の検証](LAYOUT_SETTINGS_REPORT.md) · [サウンド取り込み・検証](AUDIO_REPORT.md) · [フィールド人物の比較](FIELD_CAST_REPORT.md) · [物語の検証結果](TEST_REPORT.md) · [制作進捗](PROJECT_PROGRESS.md) · [新しい歩行の実フレーム](evidence/field-cast/animation/)
 
 フィールドの25人を専用ドット絵へ更新しました。人物ごとの原画、追加した歩行と所作、同倍率の待合室、会話画面の改修前後は [フィールド人物の検証](FIELD_CAST_REPORT.md) を参照してください。会話・主人公選択・勤務札・手帳の紹介絵は従来の参照を維持しています。
+
+## 横画面と設定
+
+町を左、目的地・行先・調査を右に配置した横画面構成です。スマートフォンは端末を横向きにすると、左下のスティックと右下の調査ボタンで遊べます。縦向きのままでも回転案内と、設定・保存を含む操作を利用できます。ブラウザーをCSSで強制回転する方式ではありません。
+
+右上の **設定 → 音の設定** でBGMと効果音を0～100%に個別調整できます。全体の消音にも対応し、音量は自動保存されます。音・操作・画面の各設定には **「設定メニューへ戻る」** と **「設定を閉じる」** があり、内容をスクロールしてもボタンが見える構成です。会話や現地調査にも設定入口があり、閉じると元の画面と内容に戻ります。
 
 ## 音楽と序章
 
 採用済みの **Suno 26曲・効果音ラボ6点**を通常の本編へ組み込みました。曲は場面に合わせて約1.1秒でクロスフェードし、会話や手帳を開いても同じ曲が続きます。設定にBGM音量・効果音音量・全体消音があり、主人公の進行とは別にブラウザーへ保存します。最初のクリックまたはキー操作で再生が始まります。
 
-序章は同梱の66秒の映像と採用曲を使います。主人公別・縦横別の4本を使い、一時停止・全文表示・スキップ、タブ非表示からの再開に対応します。動きを減らす設定では全文表示になります。
+序章は同梱の66秒の映像と採用曲を使います。本編では主人公別の横長映像2本を使い（同梱の縦長2本も資料として保持）、一時停止・全文表示・スキップ、タブ非表示からの再開に対応します。動きを減らす設定では全文表示になります。
 
-現在の背景に対応する20曲は場面へ割り当て済みです。現行Windows版には独立マップがないパン屋・工房・仕立て・船見台・写真館・駅裏の6室内曲も取り込み、設定の「サウンドトラック・全26曲」で聴けます。既存の屋外会話や鑑定を、室内曲に置き換えていません。採用曲の作品リンクは [SUNO_TAKES.md](audio-source/SUNO_TAKES.md)、検証の範囲は [AUDIO_REPORT.md](AUDIO_REPORT.md) を参照してください。
+現在の背景に対応する20曲は場面へ割り当て済みです。現行Windows版には独立マップがないパン屋・工房・仕立て・船見台・写真館・駅裏の6室内曲も取り込み、設定 → 音の設定の「サウンドトラック・全26曲」で聴けます。既存の屋外会話や鑑定を、室内曲に置き換えていません。採用曲の作品リンクは [SUNO_TAKES.md](audio-source/SUNO_TAKES.md)、検証の範囲は [AUDIO_REPORT.md](AUDIO_REPORT.md) を参照してください。
 
 ## 遊べる内容
 
@@ -109,6 +115,8 @@ node scripts/village-save-qa.mjs
 node scripts/village-ending-qa.mjs
 npm.cmd run test:field-cast
 npm.cmd run test:audio
+npm.cmd run test:layout
+node scripts/settings-context-qa.mjs
 node scripts/audio-opening-qa.mjs
 node scripts/audio-media-qa.mjs
 node scripts/audio-edge-qa.mjs
@@ -123,6 +131,7 @@ Chromeが標準位置にない場合は `$env:CHROME_PATH = '実行ファイル�
 
 ## ファイル構成と美術
 
+- `public/landscape.css`：横画面の探索・タイトル・序章・会話・設定と、縦向き時の案内。
 - `public/game-audio.js` / `public/audio/`：採用音源の再生、クロスフェード、独立音量、消音。
 - `public/opening-player.js` / `public/media/`：66秒の映像と別音源の同期・停止・再開。
 - `scripts/build-offline.mjs`：現行本編から直接起動HTMLを作成。

@@ -1,0 +1,21 @@
+{
+  "passed": false,
+  "stage": "1365x768-appraisal",
+  "error": "locator.tap: Timeout 18000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-cmd=\"walk-to\"][data-target=\"desk-bell\"]').first()\u001b[22m\n\n    at tap (C:\\制作データ\\24_GAME\\001\\scripts\\landscape-qa.mjs:16:44)\n    at walk (C:\\制作データ\\24_GAME\\001\\scripts\\landscape-qa.mjs:83:143)\n    at async file:///C:/%E5%88%B6%E4%BD%9C%E3%83%87%E3%83%BC%E3%82%BF/24_GAME/001/scripts/landscape-qa.mjs:118:27",
+  "results": [],
+  "errors": [],
+  "cancelledMediaRequests": [
+    {
+      "stage": "1365x768-opening",
+      "type": "requestfailed",
+      "url": "http://127.0.0.1:5181/audio/bgm/opening.mp3",
+      "message": "net::ERR_ABORTED"
+    },
+    {
+      "stage": "1365x768-opening",
+      "type": "requestfailed",
+      "url": "http://127.0.0.1:5181/media/opening-kiri.mp4",
+      "message": "net::ERR_ABORTED"
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 # 検証記録 — 町の探索と順序で変わる三つの物語
 
+**横画面・設定改修（v0.4.1）の実測は [LAYOUT_SETTINGS_REPORT.md](LAYOUT_SETTINGS_REPORT.md) です。**
+
 **2026-12-09の音声・序章・直接起動の検証は [AUDIO_REPORT.md](AUDIO_REPORT.md) を参照してください。**
 
 **フィールド人物改修の最新記録は [FIELD_CAST_REPORT.md](FIELD_CAST_REPORT.md) です。** 以下は `bd845aa`（v0.3.0）の物語・町改修時に実施した結果として保持しています。今回の美術改修の試験件数・比較画像とは分けて参照してください。

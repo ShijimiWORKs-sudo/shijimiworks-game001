@@ -1,0 +1,346 @@
+{
+  "results": [
+    {
+      "kind": "injected-visibility-event",
+      "held": {
+        "audio": {
+          "unlocked": true,
+          "disposed": false,
+          "desired": "opening",
+          "currentTime": 0.992653,
+          "loop": false,
+          "crossfading": false,
+          "suspended": [
+            "hidden"
+          ],
+          "retry": false,
+          "contextState": "running",
+          "settingsError": null,
+          "errors": [],
+          "decks": [
+            {
+              "id": "title",
+              "level": 0.00268434710669813,
+              "paused": true,
+              "currentTime": 1.08263
+            },
+            {
+              "id": "opening",
+              "level": 0.9038181818073446,
+              "paused": true,
+              "currentTime": 0.992653
+            }
+          ],
+          "effects": [
+            {
+              "id": null,
+              "paused": true,
+              "level": 0
+            },
+            {
+              "id": null,
+              "paused": true,
+              "level": 0
+            }
+          ]
+        },
+        "video": {
+          "time": 1.0117,
+          "paused": true
+        }
+      },
+      "still": {
+        "audio": {
+          "unlocked": true,
+          "disposed": false,
+          "desired": "opening",
+          "currentTime": 0.992653,
+          "loop": false,
+          "crossfading": false,
+          "suspended": [
+            "hidden"
+          ],
+          "retry": false,
+          "contextState": "running",
+          "settingsError": null,
+          "errors": [],
+          "decks": [
+            {
+              "id": "title",
+              "level": 0.00268434710669813,
+              "paused": true,
+              "currentTime": 1.08263
+            },
+            {
+              "id": "opening",
+              "level": 0.9038181818073446,
+              "paused": true,
+              "currentTime": 0.992653
+            }
+          ],
+          "effects": [
+            {
+              "id": null,
+              "paused": true,
+              "level": 0
+            },
+            {
+              "id": null,
+              "paused": true,
+              "level": 0
+            }
+          ]
+        },
+        "video": {
+          "time": 1.0117,
+          "paused": true
+        }
+      },
+      "resumed": {
+        "audio": {
+          "unlocked": true,
+          "disposed": false,
+          "desired": "opening",
+          "currentTime": 1.352562,
+          "loop": false,
+          "crossfading": true,
+          "suspended": [],
+          "retry": false,
+          "contextState": "running",
+          "settingsError": null,
+          "errors": [],
+          "decks": [
+            {
+              "id": "title",
+              "level": 0.0018380456734663922,
+              "paused": false,
+              "currentTime": 1.44254
+            },
+            {
+              "id": "opening",
+              "level": 0.9341416859414292,
+              "paused": false,
+              "currentTime": 1.352562
+            }
+          ],
+          "effects": [
+            {
+              "id": null,
+              "paused": true,
+              "level": 0
+            },
+            {
+              "id": null,
+              "paused": true,
+              "level": 0
+            }
+          ]
+        },
+        "video": {
+          "time": 1.3726,
+          "paused": false
+        }
+      },
+      "nativeOSVerified": false
+    },
+    {
+      "kind": "opening-settings-preview-back-close",
+      "settingsHeld": {
+        "audio": {
+          "unlocked": true,
+          "disposed": false,
+          "desired": "opening",
+          "currentTime": 1.483175,
+          "loop": false,
+          "crossfading": false,
+          "suspended": [
+            "opening-paused",
+            "opening-buffer"
+          ],
+          "retry": false,
+          "contextState": "running",
+          "settingsError": null,
+          "errors": [],
+          "decks": [
+            {
+              "id": "title",
+              "level": 0.0015125075788759098,
+              "paused": true,
+              "currentTime": 1.573152
+            },
+            {
+              "id": "opening",
+              "level": 0.9458059173482233,
+              "paused": true,
+              "currentTime": 1.483175
+            }
+          ],
+          "effects": [
+            {
+              "id": null,
+              "paused": true,
+              "level": 0
+            },
+            {
+              "id": null,
+              "paused": true,
+              "level": 0
+            }
+          ]
+        },
+        "video": {
+          "time": 1.505,
+          "paused": true
+        }
+      },
+      "preview": {
+        "audio": {
+          "unlocked": true,
+          "disposed": false,
+          "desired": "home-bakery",
+          "currentTime": 0.799107,
+          "loop": true,
+          "crossfading": true,
+          "suspended": [],
+          "retry": false,
+          "contextState": "running",
+          "settingsError": null,
+          "errors": [],
+          "decks": [
+            {
+              "id": "home-bakery",
+              "level": 0.7231818181818181,
+              "paused": false,
+              "currentTime": 0.799107
+            },
+            {
+              "id": "opening",
+              "level": 0.26181627439321276,
+              "paused": false,
+              "currentTime": 2.279415
+            }
+          ],
+          "effects": [
+            {
+              "id": null,
+              "paused": true,
+              "level": 0
+            },
+            {
+              "id": null,
+              "paused": true,
+              "level": 0
+            }
+          ]
+        },
+        "video": {
+          "time": 1.505,
+          "paused": true
+        }
+      },
+      "menu": {
+        "audio": {
+          "unlocked": true,
+          "disposed": false,
+          "desired": "opening",
+          "currentTime": 2.313288,
+          "loop": false,
+          "crossfading": false,
+          "suspended": [
+            "opening-paused",
+            "opening-buffer"
+          ],
+          "retry": false,
+          "contextState": "running",
+          "settingsError": null,
+          "errors": [],
+          "decks": [
+            {
+              "id": "home-bakery",
+              "level": 0.7540909090909091,
+              "paused": true,
+              "currentTime": 0.833016
+            },
+            {
+              "id": "opening",
+              "level": 0.2325822733115403,
+              "paused": true,
+              "currentTime": 2.313288
+            }
+          ],
+          "effects": [
+            {
+              "id": null,
+              "paused": true,
+              "level": 0
+            },
+            {
+              "id": null,
+              "paused": true,
+              "level": 0
+            }
+          ]
+        },
+        "video": {
+          "time": 0,
+          "paused": true
+        }
+      },
+      "closed": {
+        "audio": {
+          "unlocked": true,
+          "disposed": false,
+          "desired": "opening",
+          "currentTime": 1.826821,
+          "loop": false,
+          "crossfading": true,
+          "suspended": [],
+          "retry": false,
+          "contextState": "running",
+          "settingsError": null,
+          "errors": [],
+          "decks": [
+            {
+              "id": "home-bakery",
+              "level": 0.541231611570248,
+              "paused": false,
+              "currentTime": 1.154838
+            },
+            {
+              "id": "opening",
+              "level": 0.4492033679813282,
+              "paused": false,
+              "currentTime": 1.826821
+            }
+          ],
+          "effects": [
+            {
+              "id": null,
+              "paused": true,
+              "level": 0
+            },
+            {
+              "id": null,
+              "paused": true,
+              "level": 0
+            }
+          ]
+        },
+        "video": {
+          "time": 1.8193,
+          "paused": false
+        }
+      }
+    },
+    {
+      "kind": "injected-audio-settings-write-failure",
+      "visible": true
+    },
+    {
+      "kind": "injected-missing-title-mp3",
+      "filenameShown": true,
+      "gameContinues": true
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,224 @@
+/* Landscape composition. Loaded after village.css; portrait artwork is unchanged. */
+:root{--landscape-gap:14px;--landscape-sidebar:260px}
+.field-layout,.field-view,.field-sidebar,.field-sidebar-scroll,.settings-body{min-width:0;min-height:0}
+.settings-panel{display:flex;flex-direction:column;width:min(840px,100%);max-height:calc(100dvh - 32px);padding:0;overflow:hidden}
+.settings-heading{flex:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 24px 14px;border-bottom:1px solid #b7a37b}
+.settings-heading h2{margin:0;font-size:21px;line-height:1.6}
+.settings-body{overflow:auto;overscroll-behavior:contain;padding:4px 24px 16px;scrollbar-gutter:stable}
+.settings-actions{flex:none;display:flex;align-items:center;justify-content:flex-end;gap:10px;flex-wrap:wrap;margin:0;padding:12px 24px max(12px,env(safe-area-inset-bottom));border-top:1px solid #b7a37b;background:#e7d7b5}
+.settings-actions button{margin:0;min-height:44px;min-width:120px}
+.settings-panel .sound-settings{margin:14px 0}
+.settings-panel .sound-settings .button-row{margin:12px 0 4px}
+.settings-panel .sound-settings legend{font-size:15px}
+.settings-menu{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:16px 0 4px}
+.settings-menu button{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:8px;min-width:0;min-height:100px;padding:14px;text-align:left;background:#e8d8b5}
+.settings-menu strong{font-size:15px;line-height:1.6}
+.settings-menu span{display:block;font-size:11px;line-height:1.8}
+.talk-actions,.modal-actions{display:flex;justify-content:flex-end;align-items:center;flex-wrap:wrap;gap:8px}
+.talk-actions button,.modal-actions button{min-height:44px}
+.orientation-hint{margin:6px 0;color:#d5c5a6;font-size:10px;line-height:1.7}
+
+@media (orientation:landscape){
+ html,body,#app{height:100%;min-height:0}
+ body:has(.village-shell){overflow:hidden}
+ .village-shell{height:100vh;height:100dvh;max-width:1800px;display:flex;flex-direction:column;padding:0 max(18px,env(safe-area-inset-right)) 0 max(18px,env(safe-area-inset-left));overflow:hidden}
+ .village-header{position:relative;flex:none;min-height:62px;padding:8px 0;gap:8px 16px;flex-wrap:nowrap}
+ .village-header>div:first-child{flex:none}
+ .village-header .wordmark{font-size:18px}
+ .village-header nav{min-width:0;flex:1;justify-content:flex-end;gap:6px;flex-wrap:nowrap}
+ .village-header nav button{font-size:11px;padding:7px 10px;min-height:44px;line-height:1.45;white-space:nowrap}
+ .village-header .save-line{flex:none;width:auto;max-width:180px;min-height:0;font-size:8px;line-height:1.6;text-align:right}
+ .village-shell>footer{flex:none;padding:5px 0;font-size:8px;line-height:1.5;opacity:.72}
+ .village-shell>main{flex:1;min-height:0;min-width:0;overflow:auto;overscroll-behavior:contain}
+ .village-shell>.audio-global-notice:not(:empty),.village-shell>.save-error{flex:none;max-height:100px;overflow:auto;margin:4px 0;padding:6px 10px;font-size:11px}
+ .orientation-hint{display:none}
+
+ /* World and its controls share a single viewport; only the information scrolls. */
+ .village-shell>.field-page{max-width:none;width:100%;margin:0;padding:12px 0 0;overflow:hidden}
+ .field-layout{height:100%;display:grid;grid-template-columns:minmax(0,1fr) var(--landscape-sidebar);gap:var(--landscape-gap)}
+ .field-view{height:100%;display:flex;align-items:center;justify-content:center;overflow:hidden}
+ .field-view .field-stage{width:100%;height:auto;aspect-ratio:16/9;min-height:0;max-height:100%;border-radius:6px;box-shadow:none}
+ .field-view .field-stage canvas{height:100%;width:100%;min-height:0}
+ .field-sidebar{height:100%;display:flex;flex-direction:column;gap:10px;padding:12px 12px 0;background:#14272e;border:1px solid #8f805b66;border-radius:6px;overflow:hidden}
+ .field-sidebar-scroll{flex:1;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#82765a #14272e;padding-right:2px}
+ .field-sidebar .field-heading{align-items:flex-start;gap:6px;flex-wrap:wrap}
+ .field-sidebar .field-heading h2{font-size:20px;margin:3px 0 7px;line-height:1.5;letter-spacing:.01em}
+ .field-sidebar .field-heading .eyebrow{font-size:9px;letter-spacing:.06em}
+ .field-sidebar .field-count{font-size:10px}
+ .field-sidebar .field-objective{margin:10px 0;padding:10px;font-size:12px;line-height:1.85;min-height:0}
+ .field-sidebar .travel-assist{padding:6px 0;font-size:11px}
+ .field-sidebar .travel-assist summary{padding:8px 0;min-height:44px;line-height:1.7}
+ .field-sidebar .travel-assist p{font-size:10px;line-height:1.7}
+ .field-sidebar .target-list{display:grid;grid-template-columns:minmax(0,1fr);gap:6px}
+ .field-sidebar .target-list button{padding:9px 7px;min-height:44px;font-size:11px;line-height:1.7;text-align:left}
+ .field-sidebar .town-sign,.field-sidebar .feedback{padding:9px;margin:8px 0;font-size:10px;line-height:1.85}
+ .field-sidebar .field-controls{position:relative;flex:none;display:flex;align-items:center;gap:9px;padding:10px 0 max(10px,env(safe-area-inset-bottom));margin:0;border-top:1px solid #8f805b66;background:#14272e}
+ .field-sidebar .field-action{display:flex;flex:1;flex-direction:column;align-items:stretch;justify-content:center;gap:6px;min-width:0;margin:0;text-align:center}
+ .field-sidebar .field-action>span{font-size:10px;line-height:1.65;overflow-wrap:anywhere}
+ .field-sidebar .field-action button{width:100%;max-width:none;min-height:48px;padding:8px 6px;font-size:12px;line-height:1.5}
+ .field-sidebar .field-action small{font-size:8px;line-height:1.5}
+ .field-sidebar .joystick{width:80px;height:80px;flex:0 0 80px}
+ .field-sidebar .stick-knob{left:calc(50% - 21px);top:calc(50% - 21px)}
+
+ /* The title keeps the landscape painting beside the two upright duty cards. */
+ .village-shell>.village-title{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(340px,1fr);grid-template-rows:minmax(0,1fr);column-gap:24px;padding:16px 0 4px;align-content:start;overflow:hidden}
+ .village-title-picture{grid-column:1;grid-row:1;min-height:0;height:100%;max-height:none}
+ .title-selection{display:flex;flex-direction:column;gap:10px;min-width:0;min-height:0;overflow:auto;overscroll-behavior:contain;padding-right:3px;scrollbar-width:thin}
+ .village-title-picture>div{padding:clamp(20px,4vw,56px);display:flex;flex-direction:column;justify-content:center;height:100%}
+ .village-title-picture p{font-size:clamp(10px,1vw,14px);line-height:1.8}
+ .village-title h1{font-size:clamp(26px,3.6vw,53px);line-height:1.7;margin:8px 0;letter-spacing:.03em}
+ .title-selection>h2{margin:0;font-size:19px;line-height:1.7}
+ .village-title .characters{flex:1;width:100%;max-width:none;min-height:285px;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:stretch}
+ .village-title .character{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;min-width:0;min-height:0;margin:0;padding:12px 9px;text-align:center}
+ .village-title .character .portrait{flex:none;width:120px;max-width:100%;height:clamp(100px,23vh,190px);margin:0 auto}
+ .village-title .character-copy{flex:none;width:100%;padding:0;gap:7px;font-size:11px;line-height:1.8}
+ .village-title .character-copy strong{margin:0;font-size:24px;line-height:1.7}
+ .village-title .character-copy small{font-size:10px}
+ .title-selection>.button-row{flex:none;margin:0;gap:7px}
+ .title-selection>.button-row button{font-size:12px;min-height:44px;padding:8px}
+ .title-selection>.choose-note{text-align:center;font-size:10px;margin:0;line-height:1.75}
+ .title-selection>details{flex:none;width:100%;max-width:none;margin:0;padding:5px 0 0;font-size:10px}
+ .title-selection>details summary{min-height:30px;cursor:pointer;line-height:2}
+ .title-selection>.save-error{font-size:10px;margin:0}
+
+ /* Films stay horizontal. The transcript and long work surfaces scroll inside. */
+ .village-shell>.movie-opening{display:flex;flex-direction:column;margin:10px 0 0;padding:0;min-height:0;overflow:hidden}
+ .movie-opening video{flex:1;min-height:0;max-height:none;width:100%;height:100%;object-fit:contain;aspect-ratio:16/9}
+ .movie-opening .opening-panorama{flex:1;min-height:0;aspect-ratio:auto;overflow:hidden}
+ .movie-opening .opening-panorama img{height:100%;object-fit:cover}
+ .movie-opening .opening-tools{position:static;flex:none;display:flex;justify-content:center;gap:8px;padding:8px;flex-wrap:nowrap;background:#132832}
+ .movie-opening .opening-tools button{min-height:44px;padding:8px 12px;font-size:12px}
+ .movie-opening .opening-error{flex:none;margin:0;font-size:10px}
+ .movie-opening .opening-error:empty{display:none}
+ .movie-opening .opening-transcript{flex:1;min-height:0;max-height:none;overflow:auto;padding:18px max(20px,8vw);font-size:15px}
+ .movie-opening.still .opening-panorama{display:none}
+ .village-shell>.game-layout,.village-shell>.notebook,.village-shell>.story-panel,.village-shell>.ending-page{width:100%;margin:10px auto 0;max-height:none;overflow:auto;scrollbar-gutter:stable}
+ .village-shell>.game-layout{padding:0}
+ .village-shell>.notebook,.village-shell>.story-panel,.village-shell>.ending-page{padding:24px;max-width:1180px}
+
+ /* Modal actions remain outside each reading area's scrolling viewport. */
+ .talk-backdrop,.dialog-backdrop{padding:16px max(16px,env(safe-area-inset-right)) max(16px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));align-items:center}
+ .talk-panel{max-height:calc(100dvh - 32px);grid-template-columns:120px minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;gap:12px 20px;padding:20px;overflow:hidden}
+ .talk-portrait{grid-column:1;grid-row:1;max-height:190px}
+ .talk-content{grid-column:2;grid-row:1;overflow:auto;min-height:0;padding-right:6px;overscroll-behavior:contain}
+ .talk-panel:not(:has(.talk-portrait)) .talk-content{grid-column:1}
+ .talk-panel .talk-actions{grid-row:2;grid-column:1/-1;margin:0;padding-top:7px;border-top:1px solid #b7a37b}
+ .talk-panel .talk-close{position:static;margin:0;min-height:44px;padding:8px 14px}
+ .talk-content .story-copy{font-size:14px;line-height:1.9;max-width:none}
+ .talk-content h2{font-size:21px}
+ .talk-content .dialogue-options,.talk-content .connected-questions,.talk-content .route-cards,.talk-content .primary{margin-left:0;max-width:100%}
+ .talk-content .deliver{width:100%}
+ .village-modal{max-height:calc(100dvh - 32px);overscroll-behavior:contain}
+ .village-modal:not(.settings-panel) .modal-actions{position:sticky;bottom:0;padding:8px 0 0;background:#f1e5c8;box-shadow:0 0 0 6px #f1e5c8}
+ .settings-panel{padding:0}
+ .settings-panel .sound-settings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 20px}
+ .settings-panel .sound-settings>p{grid-column:1/-1;margin:0 0 4px;line-height:1.8}
+ .settings-panel .sound-settings>label{margin:0}
+ .settings-panel .sound-settings>button{justify-self:start;grid-column:1/-1;margin:0}
+ .settings-panel .soundtrack{grid-column:1/-1;margin-top:0}
+ .settings-panel #audio-notice:empty{display:none}
+}
+
+@media (orientation:landscape) and (max-height:500px){
+ :root{--landscape-gap:8px;--landscape-sidebar:190px}
+ .village-shell{padding:0 max(8px,env(safe-area-inset-right)) 0 max(8px,env(safe-area-inset-left))}
+ .village-header{min-height:52px;padding:4px 0;gap:8px}
+ .village-header .wordmark{font-size:12px;letter-spacing:.02em}
+ .village-header>div:first-child small{font-size:7px;letter-spacing:0;line-height:1.5}
+ .village-header nav{gap:4px}
+ .village-header nav button{font-size:9px;padding:5px 7px;min-width:44px;line-height:1.5}
+ .village-header .tool-icon{width:13px;height:13px;margin-right:3px}
+ .village-header .hint-control small{font-size:8px}
+ .village-header .save-line{position:absolute;right:0;top:100%;z-index:2;width:auto;max-width:none;background:#14272edd;padding:1px 5px;font-size:7px;line-height:1.4;border-radius:0 0 3px 3px;pointer-events:none}
+ .village-shell>footer{display:none}
+ .village-shell>.field-page{padding:7px 0 max(5px,env(safe-area-inset-bottom))}
+ .field-sidebar{padding:7px 7px 0;gap:4px}
+ .field-sidebar .field-heading h2{font-size:15px;margin:2px 0 4px}
+ .field-sidebar .field-heading .eyebrow{font-size:8px;line-height:1.7}
+ .field-sidebar .field-count{font-size:8px}
+ .field-sidebar .field-objective{padding:7px;margin:6px 0;font-size:10px;line-height:1.8}
+ .field-sidebar .travel-assist{font-size:10px;padding:3px 0}
+ .field-sidebar .target-list button{font-size:10px}
+ .field-sidebar .field-controls{padding:6px 0;gap:5px}
+ .field-sidebar .joystick{display:block;width:64px;height:64px;flex-basis:64px}
+ .field-sidebar .field-action{gap:3px}
+ .field-sidebar .field-action>span{font-size:8px;line-height:1.6}
+ .field-sidebar .field-action button{min-height:44px;font-size:10px;padding:6px 3px}
+ .field-sidebar .field-action small{display:none}
+ .village-shell>.village-title{grid-template-columns:minmax(0,1.15fr) minmax(250px,1fr);column-gap:12px;padding:7px 0}
+ .title-selection{gap:5px}
+ .village-title-picture>div{padding:16px}
+ .village-title-picture p{font-size:9px}
+ .village-title h1{font-size:clamp(22px,3.8vw,35px);line-height:1.65}
+ .title-selection>h2{font-size:13px}
+ .village-title .characters{min-height:180px;gap:7px}
+ .village-title .character{padding:5px;gap:3px}
+ .village-title .character .portrait{width:70px;height:84px}
+ .village-title .character-copy{font-size:9px;line-height:1.65;gap:3px}
+ .village-title .character-copy strong{font-size:18px;line-height:1.4}
+ .village-title .character-copy small{font-size:8px}
+ .title-selection>.button-row button{font-size:10px;min-height:44px;padding:6px}
+ .title-selection>.choose-note{display:none}
+ .title-selection>details{font-size:8px;padding-top:3px}
+ .title-selection>details summary{min-height:22px}
+ .village-shell>.movie-opening{margin-top:4px}
+ .movie-opening .opening-tools{padding:5px;gap:5px}
+ .movie-opening .opening-tools button{font-size:10px;padding:6px 9px}
+ .movie-opening .opening-transcript{font-size:12px;padding:12px 30px}
+ .village-shell>.game-layout,.village-shell>.notebook,.village-shell>.story-panel,.village-shell>.ending-page{margin-top:6px}
+ .village-shell>.notebook,.village-shell>.story-panel,.village-shell>.ending-page{padding:14px 18px}
+ .talk-backdrop,.dialog-backdrop{padding:8px max(8px,env(safe-area-inset-right)) max(8px,env(safe-area-inset-bottom)) max(8px,env(safe-area-inset-left))}
+ .talk-panel{max-height:calc(100dvh - 16px);grid-template-columns:76px minmax(0,1fr);gap:8px 12px;padding:12px}
+ .talk-portrait{max-height:130px}
+ .talk-content h2{font-size:17px;margin:3px 0 7px}
+ .talk-content .story-copy{font-size:12px;line-height:1.8}
+ .talk-content .eyebrow{font-size:9px}
+ .dialogue-options button,.connected-questions button{font-size:11px;padding:8px 10px;line-height:1.7}
+ .talk-panel .talk-close{font-size:10px}
+ .village-modal{max-height:calc(100dvh - 16px);padding:16px}
+ .settings-panel{padding:0}
+ .settings-heading{padding:8px 14px;gap:8px}
+ .settings-heading h2{font-size:16px;line-height:1.5}
+ .settings-body{padding:0 14px 10px}
+ .settings-actions{padding:7px 14px max(7px,env(safe-area-inset-bottom));gap:7px}
+ .settings-actions button{font-size:11px;min-width:110px;padding:7px 10px}
+ .settings-panel .sound-settings{margin:10px 0;padding:8px 12px;gap:6px 14px}
+ .settings-panel .sound-settings label{margin:0;font-size:11px}
+ .settings-panel .sound-settings>button{font-size:10px;padding:6px 10px}
+ .settings-panel .sound-settings legend{font-size:12px}
+ .settings-panel .sound-settings p{font-size:10px}
+ .settings-menu{gap:8px;padding:12px 0 2px}
+ .settings-menu button{padding:10px;min-height:90px;gap:6px}
+ .settings-menu strong{font-size:12px}
+ .settings-menu span{font-size:9px}
+}
+
+@media (orientation:portrait){
+ .field-layout{display:block}
+ .field-sidebar{display:flex;flex-direction:column}
+ .field-sidebar .field-controls{order:-1}
+ .field-sidebar .field-action{min-width:0}
+ .field-sidebar-scroll{overflow:visible}
+ .field-sidebar .field-heading{margin-top:10px}
+ .field-view .field-stage{height:48svh;min-height:260px}
+ .settings-panel{max-height:calc(100dvh - 24px)}
+ .settings-heading{padding:12px 15px}
+ .settings-heading h2{font-size:17px}
+ .settings-body{padding:0 14px 12px}
+ .settings-actions{padding:10px 14px max(10px,env(safe-area-inset-bottom));gap:7px}
+ .settings-actions button{flex:1;min-width:0;padding:8px;font-size:11px}
+ .settings-menu{grid-template-columns:1fr;gap:9px;padding:12px 0 0}
+ .settings-menu button{min-height:80px;gap:4px}
+ .movie-opening video{aspect-ratio:16/9;max-height:52svh}
+}
+
+/* Keep walking under the left thumb and investigation under the right thumb. */
+@media (orientation:landscape) and (pointer:coarse), (orientation:landscape) and (max-height:500px){
+ .field-sidebar .joystick{display:block;position:fixed;left:max(20px,calc(env(safe-area-inset-left) + 12px));bottom:max(16px,calc(env(safe-area-inset-bottom) + 8px));z-index:20;width:80px;height:80px;min-width:80px;flex-basis:80px;background:radial-gradient(circle,#536565cc,#14272ee6);box-shadow:0 3px 14px #081b2566}
+ .field-sidebar .stick-knob{left:calc(50% - 21px);top:calc(50% - 21px)}
+}
+/* Leave the full start button visible even on a 320px-high landscape screen. */
+@media (orientation:landscape) and (max-height:340px){
+ .village-title .characters{min-height:172px}
+ .village-title .character .portrait{width:63px;height:76px}
+}

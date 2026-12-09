@@ -8,7 +8,7 @@ import {pathToFileURL} from 'node:url';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 
-const built=await buildOffline(),url=pathToFileURL(built.outputFile).href,output='evidence/audio';await mkdir(output,{recursive:true});await mkdir('.qa',{recursive:true});
+const built=await buildOffline(),url=pathToFileURL(built.outputFile).href,output=process.env.QA_OUTPUT||'evidence/audio';await mkdir(output,{recursive:true});await mkdir('.qa',{recursive:true});
 const profile=await mkdtemp(path.resolve('.qa/offline-smoke-')),results=[],errors=[],cancelledMediaRequests=[];
 let nativeAudioCapture;
 let context,page,stage='first-start';
@@ -54,8 +54,8 @@ try{
  await launch();assert.equal((await diagnostics()).unlocked,false);assert.equal(await page.locator('audio').evaluateAll(nodes=>nodes.some(a=>!a.paused)),false);
  await movie('kiri');await page.locator('#world').focus();await page.keyboard.down('ArrowRight');await page.waitForTimeout(160);await page.keyboard.up('ArrowRight');
  await cmd('save').click();const saved=await slot('kiri');assert.ok(saved.manualSavedAt);
- await cmd('settings').click();const slider=page.locator('[data-audio="bgmVolume"]');await slider.focus();await page.keyboard.press('Home');for(let i=0;i<37;i++)await page.keyboard.press('ArrowRight');
- const soundSettings=await page.evaluate(()=>JSON.parse(localStorage.getItem('moon-station:audio:v1')));assert.equal(soundSettings.bgmVolume,.37);await cmd('close-modal').click();await page.screenshot({path:`${output}/offline-kiri-waiting-room.png`,fullPage:true});
+ await cmd('settings').click();await page.locator('[data-cmd="settings-page"][data-page="audio"]').click();const slider=page.locator('[data-audio="bgmVolume"]');await slider.focus();await page.keyboard.press('Home');for(let i=0;i<37;i++)await page.keyboard.press('ArrowRight');
+ const soundSettings=await page.evaluate(()=>JSON.parse(localStorage.getItem('moon-station:audio:v1')));assert.equal(soundSettings.bgmVolume,.37);await cmd('close-settings').click();await page.screenshot({path:`${output}/offline-kiri-waiting-room.png`,fullPage:true});
  await context.close();context=null;stage='new-browser-process';await launch();
  assert.equal((await diagnostics()).unlocked,false);assert.deepEqual(await page.evaluate(()=>JSON.parse(localStorage.getItem('moon-station:audio:v1'))),soundSettings);
  await page.locator('#character-kiri').click();await cmd('start').click();await page.locator('#world[data-ready="true"]').waitFor();const resumed=await slot('kiri');assert.deepEqual(resumed.position,saved.position);assert.equal(resumed.manualSavedAt,saved.manualSavedAt);assert.deepEqual(resumed.events,saved.events);

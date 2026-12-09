@@ -1,0 +1,348 @@
+{
+  "passed": false,
+  "stage": "844x390-evidence",
+  "error": "AssertionError [ERR_ASSERTION]: target exists observe-chiyo\n    at visit (file:///C:/%E5%88%B6%E4%BD%9C%E3%83%87%E3%83%BC%E3%82%BF/24_GAME/001/scripts/landscape-qa.mjs:96:104)\n    at file:///C:/%E5%88%B6%E4%BD%9C%E3%83%87%E3%83%BC%E3%82%BF/24_GAME/001/scripts/landscape-qa.mjs:135:48",
+  "sourcesAtStart": {
+    "public/village-app.js": "bd97e9fbbac0989ecd6d32b5a475c96d008c65772ffefb30d570aaa45cfbbe2c",
+    "public/landscape.css": "38e893398d0978f49abaa2be5bdfcd6b2365a1307f3efa2d6826f363cab5cc0a",
+    "public/village-field.js": "772467c9106d405897857f92292c2f76041cd550a6a95d04c6325d5925aaea09"
+  },
+  "sourcesAtEnd": {
+    "public/village-app.js": "bd97e9fbbac0989ecd6d32b5a475c96d008c65772ffefb30d570aaa45cfbbe2c",
+    "public/landscape.css": "38e893398d0978f49abaa2be5bdfcd6b2365a1307f3efa2d6826f363cab5cc0a",
+    "public/village-field.js": "772467c9106d405897857f92292c2f76041cd550a6a95d04c6325d5925aaea09"
+  },
+  "results": [
+    {
+      "scenario": "fresh-landscape-settings",
+      "width": 1365,
+      "height": 768,
+      "passed": true,
+      "entry": "Fresh Kiri and Asa from normal title, no seeded state",
+      "screens": [
+        {
+          "screen": "title",
+          "pages": [
+            "audio",
+            "controls",
+            "display"
+          ],
+          "focusTrap": true,
+          "restoredFocus": true
+        },
+        {
+          "screen": "opening",
+          "pages": [
+            "audio",
+            "controls",
+            "display"
+          ],
+          "focusTrap": true,
+          "restoredFocus": true
+        },
+        {
+          "screen": "field",
+          "pages": [
+            "audio",
+            "controls",
+            "display"
+          ],
+          "focusTrap": true,
+          "restoredFocus": true
+        },
+        {
+          "screen": "conversation",
+          "pages": [
+            "audio",
+            "controls",
+            "display"
+          ],
+          "focusTrap": true,
+          "restoredFocus": true
+        },
+        {
+          "screen": "appraisal",
+          "pages": [
+            "audio",
+            "controls",
+            "display"
+          ],
+          "focusTrap": true,
+          "restoredFocus": true
+        },
+        {
+          "screen": "returned",
+          "pages": [
+            "audio",
+            "controls",
+            "display"
+          ],
+          "focusTrap": true,
+          "restoredFocus": true
+        },
+        {
+          "screen": "notebook",
+          "pages": [
+            "audio",
+            "controls",
+            "display"
+          ],
+          "focusTrap": true,
+          "restoredFocus": true
+        }
+      ],
+      "geometry": {
+        "css": {
+          "x": 19,
+          "y": 117,
+          "width": 1053,
+          "height": 591
+        },
+        "pixels": {
+          "width": 1053,
+          "height": 591
+        },
+        "stage": {
+          "x": 18,
+          "y": 116.421875,
+          "width": 1055,
+          "height": 593.4375
+        },
+        "sidebar": {
+          "x": 1087,
+          "y": 80.28125,
+          "width": 260,
+          "height": 665.71875
+        },
+        "camera": {
+          "x": 0,
+          "y": 161.9145299145299,
+          "width": 1536,
+          "height": 862.0854700854701,
+          "scale": 0.685546875
+        },
+        "sprites": 2,
+        "transform": "matrix(1, 0, 0, 1, 0, -0.421875)",
+        "viewport": {
+          "width": 1365,
+          "height": 768
+        }
+      },
+      "kiriMovie": {
+        "src": "http://127.0.0.1:5181/media/opening-kiri.mp4",
+        "width": 1280,
+        "height": 720,
+        "duration": 66
+      },
+      "asaMovie": {
+        "src": "http://127.0.0.1:5181/media/opening-asa.mp4",
+        "width": 1280,
+        "height": 720,
+        "duration": 66
+      },
+      "conversation": {
+        "selector": ".talk-content",
+        "clientHeight": 303,
+        "scrollHeight": 303,
+        "scrollTop": 0,
+        "scrollAfter": 0
+      },
+      "settingsSavedAfterReload": true,
+      "touchMovementAndStop": true,
+      "bellPhysicalAppraisalAndReturn": true,
+      "manualSaveReload": true,
+      "independentProtagonists": true
+    },
+    {
+      "scenario": "fresh-landscape-settings",
+      "width": 568,
+      "height": 320,
+      "passed": true,
+      "entry": "Fresh Kiri and Asa from normal title, no seeded state",
+      "screens": [
+        {
+          "screen": "title",
+          "pages": [
+            "audio",
+            "controls",
+            "display"
+          ],
+          "focusTrap": true,
+          "restoredFocus": true
+        },
+        {
+          "screen": "opening",
+          "pages": [
+            "audio",
+            "controls",
+            "display"
+          ],
+          "focusTrap": true,
+          "restoredFocus": true
+        },
+        {
+          "screen": "field",
+          "pages": [
+            "audio",
+            "controls",
+            "display"
+          ],
+          "focusTrap": true,
+          "restoredFocus": true
+        },
+        {
+          "screen": "conversation",
+          "pages": [
+            "audio",
+            "controls",
+            "display"
+          ],
+          "focusTrap": true,
+          "restoredFocus": true
+        },
+        {
+          "screen": "appraisal",
+          "pages": [
+            "audio",
+            "controls",
+            "display"
+          ],
+          "focusTrap": true,
+          "restoredFocus": true
+        },
+        {
+          "screen": "returned",
+          "pages": [
+            "audio",
+            "controls",
+            "display"
+          ],
+          "focusTrap": true,
+          "restoredFocus": true
+        },
+        {
+          "screen": "notebook",
+          "pages": [
+            "audio",
+            "controls",
+            "display"
+          ],
+          "focusTrap": true,
+          "restoredFocus": true
+        }
+      ],
+      "geometry": {
+        "css": {
+          "x": 9,
+          "y": 89,
+          "width": 352,
+          "height": 197
+        },
+        "pixels": {
+          "width": 704,
+          "height": 394
+        },
+        "stage": {
+          "x": 8,
+          "y": 87.9375,
+          "width": 354,
+          "height": 199.125
+        },
+        "sidebar": {
+          "x": 370,
+          "y": 60,
+          "width": 190,
+          "height": 255
+        },
+        "camera": {
+          "x": 0,
+          "y": 164.36363636363637,
+          "width": 1536,
+          "height": 859.6363636363636,
+          "scale": 0.22916666666666666
+        },
+        "sprites": 2,
+        "transform": "matrix(1, 0, 0, 1, 0, 0.0625)",
+        "viewport": {
+          "width": 568,
+          "height": 320
+        }
+      },
+      "kiriMovie": {
+        "src": "http://127.0.0.1:5181/media/opening-kiri.mp4",
+        "width": 1280,
+        "height": 720,
+        "duration": 66
+      },
+      "asaMovie": {
+        "src": "http://127.0.0.1:5181/media/opening-asa.mp4",
+        "width": 1280,
+        "height": 720,
+        "duration": 66
+      },
+      "conversation": {
+        "selector": ".talk-content",
+        "clientHeight": 220,
+        "scrollHeight": 263,
+        "scrollTop": 0,
+        "scrollAfter": 43
+      },
+      "settingsSavedAfterReload": true,
+      "touchMovementAndStop": true,
+      "bellPhysicalAppraisalAndReturn": true,
+      "manualSaveReload": true,
+      "independentProtagonists": true
+    }
+  ],
+  "errors": [],
+  "cancelledMediaRequests": [
+    {
+      "stage": "1365x768-opening",
+      "type": "requestfailed",
+      "url": "http://127.0.0.1:5181/audio/bgm/opening.mp3",
+      "message": "net::ERR_ABORTED"
+    },
+    {
+      "stage": "1365x768-opening",
+      "type": "requestfailed",
+      "url": "http://127.0.0.1:5181/media/opening-kiri.mp4",
+      "message": "net::ERR_ABORTED"
+    },
+    {
+      "stage": "1365x768-asa",
+      "type": "requestfailed",
+      "url": "http://127.0.0.1:5181/audio/bgm/opening.mp3",
+      "message": "net::ERR_ABORTED"
+    },
+    {
+      "stage": "568x320-opening",
+      "type": "requestfailed",
+      "url": "http://127.0.0.1:5181/audio/bgm/opening.mp3",
+      "message": "net::ERR_ABORTED"
+    },
+    {
+      "stage": "568x320-opening",
+      "type": "requestfailed",
+      "url": "http://127.0.0.1:5181/media/opening-kiri.mp4",
+      "message": "net::ERR_ABORTED"
+    },
+    {
+      "stage": "568x320-asa",
+      "type": "requestfailed",
+      "url": "http://127.0.0.1:5181/audio/bgm/opening.mp3",
+      "message": "net::ERR_ABORTED"
+    },
+    {
+      "stage": "844x390-opening",
+      "type": "requestfailed",
+      "url": "http://127.0.0.1:5181/audio/bgm/opening.mp3",
+      "message": "net::ERR_ABORTED"
+    },
+    {
+      "stage": "844x390-field",
+      "type": "requestfailed",
+      "url": "http://127.0.0.1:5181/media/opening-kiri.mp4",
+      "message": "net::ERR_ABORTED"
+    }
+  ]
+}

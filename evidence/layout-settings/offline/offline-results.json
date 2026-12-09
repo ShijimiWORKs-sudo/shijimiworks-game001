@@ -1,0 +1,165 @@
+{
+  "passed": true,
+  "url": "file:///C:/%E5%88%B6%E4%BD%9C%E3%83%87%E3%83%BC%E3%82%BF/24_GAME/001/%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%92%E9%96%8B%E3%81%8F.html",
+  "build": {
+    "entry": "village-app.js",
+    "modules": [
+      "engine.js",
+      "assets/rpg/atlas.js",
+      "world.js",
+      "rpg-flow.js",
+      "rpg-state.js",
+      "village-world.js",
+      "story-state.js",
+      "village-patrol.js",
+      "field-cast.js",
+      "village-field.js",
+      "assets/village/atlas.js",
+      "art.js",
+      "village-items.js",
+      "village-appraisal.js",
+      "raster-art.js",
+      "game-audio.js",
+      "opening-player.js",
+      "village-app.js"
+    ],
+    "jsonFiles": [
+      "assets/field-cast/atlas.json",
+      "data/opening.json",
+      "data/station01.json",
+      "data/village-content.json"
+    ],
+    "bytes": 7490110,
+    "sha256": "988c8b77a1dd281c1f42ea943b544d08862532c4e8c5510f35c0711cb1e58938"
+  },
+  "results": [
+    {
+      "scenario": "file-movie-kiri",
+      "passed": true,
+      "media": {
+        "src": "file:///C:/%E5%88%B6%E4%BD%9C%E3%83%87%E3%83%BC%E3%82%BF/24_GAME/001/public/media/opening-kiri.mp4",
+        "duration": 66,
+        "time": 0.5141,
+        "muted": true,
+        "error": null,
+        "audio": [
+          {
+            "src": "file:///C:/%E5%88%B6%E4%BD%9C%E3%83%87%E3%83%BC%E3%82%BF/24_GAME/001/public/audio/bgm/opening.mp3",
+            "time": 0.283958,
+            "volume": 0.2084318181818182,
+            "error": null
+          }
+        ]
+      },
+      "pausedTogether": true,
+      "resumed": true,
+      "waitingRoom": true,
+      "fontLoaded": true,
+      "nativeAudioContext": null
+    },
+    {
+      "scenario": "file-save-new-process",
+      "passed": true,
+      "position": {
+        "mapId": "waiting-room",
+        "x": 790.4079999999999,
+        "y": 819,
+        "direction": "right"
+      },
+      "manualSavedAt": "2026-12-09T02:01:56.590Z",
+      "audioSettings": {
+        "bgmVolume": 0.37,
+        "seVolume": 0.55,
+        "muted": false,
+        "bgmMuted": false,
+        "seMuted": false
+      },
+      "gameSaveIndependentOfAudio": true
+    },
+    {
+      "scenario": "file-movie-asa",
+      "passed": true,
+      "media": {
+        "src": "file:///C:/%E5%88%B6%E4%BD%9C%E3%83%87%E3%83%BC%E3%82%BF/24_GAME/001/public/media/opening-asa.mp4",
+        "duration": 66,
+        "time": 0.5112,
+        "muted": true,
+        "error": null,
+        "audio": [
+          {
+            "src": "file:///C:/%E5%88%B6%E4%BD%9C%E3%83%87%E3%83%BC%E3%82%BF/24_GAME/001/public/audio/bgm/opening.mp3",
+            "time": 0.440248,
+            "volume": 0.17033454545655033,
+            "error": null
+          }
+        ]
+      },
+      "pausedTogether": true,
+      "resumed": true,
+      "waitingRoom": true,
+      "fontLoaded": true,
+      "nativeAudioContext": null
+    },
+    {
+      "scenario": "file-independent-protagonists",
+      "passed": true,
+      "kiriManualSavedAt": "2026-12-09T02:01:56.590Z",
+      "asaManualSavedAt": "2026-12-09T02:02:03.779Z"
+    }
+  ],
+  "errors": [],
+  "cancelledMediaRequests": [
+    {
+      "stage": "first-start",
+      "type": "requestfailed",
+      "url": "file:///C:/%E5%88%B6%E4%BD%9C%E3%83%87%E3%83%BC%E3%82%BF/24_GAME/001/public/audio/bgm/title.mp3",
+      "message": "net::ERR_ABORTED"
+    },
+    {
+      "stage": "first-start",
+      "type": "requestfailed",
+      "url": "file:///C:/%E5%88%B6%E4%BD%9C%E3%83%87%E3%83%BC%E3%82%BF/24_GAME/001/public/audio/bgm/opening.mp3",
+      "message": "net::ERR_ABORTED"
+    },
+    {
+      "stage": "first-start",
+      "type": "requestfailed",
+      "url": "file:///C:/%E5%88%B6%E4%BD%9C%E3%83%87%E3%83%BC%E3%82%BF/24_GAME/001/public/media/opening-kiri.mp4",
+      "message": "net::ERR_ABORTED"
+    },
+    {
+      "stage": "new-browser-process",
+      "type": "requestfailed",
+      "url": "file:///C:/%E5%88%B6%E4%BD%9C%E3%83%87%E3%83%BC%E3%82%BF/24_GAME/001/public/audio/bgm/title.mp3",
+      "message": "net::ERR_ABORTED"
+    },
+    {
+      "stage": "asa-first-start",
+      "type": "requestfailed",
+      "url": "file:///C:/%E5%88%B6%E4%BD%9C%E3%83%87%E3%83%BC%E3%82%BF/24_GAME/001/public/audio/bgm/opening.mp3",
+      "message": "net::ERR_ABORTED"
+    }
+  ],
+  "nativeAudioCapture": {
+    "supported": false,
+    "name": "SecurityError",
+    "reason": "Failed to execute 'captureStream' on 'HTMLMediaElement': Cannot capture from element with cross-origin data",
+    "before": {
+      "time": 0.551494,
+      "volume": 0.2633541173456767,
+      "muted": false,
+      "error": null
+    },
+    "after": {
+      "time": 0.551494,
+      "error": null
+    }
+  },
+  "scope": "Real direct-file launch in a fresh isolated persistent Chrome profile. Reopened a new browser process for storage verification. Movie playback was sampled and paused/resumed, not watched for all 66 seconds. Media ERR_ABORTED cancellations caused by track changes/skips are preserved separately from failures.",
+  "notMeasured": [
+    "Physical speaker output",
+    "Physical iPhone",
+    "iOS Safari",
+    "Native PCM amplitude (capture unavailable)"
+  ]
+}

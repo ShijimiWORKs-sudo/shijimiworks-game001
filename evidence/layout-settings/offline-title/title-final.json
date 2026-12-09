@@ -1,0 +1,96 @@
+{
+  "passed": true,
+  "base": "file:///C:/%E5%88%B6%E4%BD%9C%E3%83%87%E3%83%BC%E3%82%BF/24_GAME/001/%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%92%E9%96%8B%E3%81%8F.html",
+  "viewport": {
+    "width": 568,
+    "height": 320
+  },
+  "bounds": {
+    "x": 308.828125,
+    "y": 264.09375,
+    "width": 248.15625,
+    "height": 44,
+    "viewportWidth": 568,
+    "viewportHeight": 320,
+    "visible": true,
+    "uncovered": true
+  },
+  "clipping": {
+    "button": {
+      "top": 264.09375,
+      "bottom": 308.09375
+    },
+    "pane": {
+      "top": 60,
+      "bottom": 313
+    },
+    "fullyInside": true
+  },
+  "cards": [
+    {
+      "id": "character-kiri",
+      "card": {
+        "top": 87.09375,
+        "bottom": 259.09375
+      },
+      "children": [
+        {
+          "className": "portrait",
+          "tag": "DIV",
+          "top": 87.640625,
+          "bottom": 163.640625,
+          "fullyInside": true
+        },
+        {
+          "className": "",
+          "tag": "SMALL",
+          "top": 245.359375,
+          "bottom": 258.546875,
+          "fullyInside": true
+        }
+      ]
+    },
+    {
+      "id": "character-asa",
+      "card": {
+        "top": 87.09375,
+        "bottom": 259.09375
+      },
+      "children": [
+        {
+          "className": "portrait",
+          "tag": "DIV",
+          "top": 87.640625,
+          "bottom": 163.640625,
+          "fullyInside": true
+        },
+        {
+          "className": "",
+          "tag": "SMALL",
+          "top": 245.359375,
+          "bottom": 258.546875,
+          "fullyInside": true
+        }
+      ]
+    }
+  ],
+  "movie": {
+    "src": "file:///C:/%E5%88%B6%E4%BD%9C%E3%83%87%E3%83%BC%E3%82%BF/24_GAME/001/public/media/opening-kiri.mp4",
+    "width": 1280,
+    "height": 720,
+    "currentTime": 0.2298,
+    "error": null
+  },
+  "errors": [],
+  "sourcesAtStart": {
+    "public/village-app.js": "bd97e9fbbac0989ecd6d32b5a475c96d008c65772ffefb30d570aaa45cfbbe2c",
+    "public/landscape.css": "5b081e3bf3a7ef963bda162ac41937bdaf18bf4e82b501d90cdc3d63a04b462e",
+    "public/village-field.js": "772467c9106d405897857f92292c2f76041cd550a6a95d04c6325d5925aaea09"
+  },
+  "sourcesAtEnd": {
+    "public/village-app.js": "bd97e9fbbac0989ecd6d32b5a475c96d008c65772ffefb30d570aaa45cfbbe2c",
+    "public/landscape.css": "5b081e3bf3a7ef963bda162ac41937bdaf18bf4e82b501d90cdc3d63a04b462e",
+    "public/village-field.js": "772467c9106d405897857f92292c2f76041cd550a6a95d04c6325d5925aaea09"
+  },
+  "scope": "Targeted final small-landscape title fit and actual start after the isolated small-height card adjustment. Other full flows are recorded in results.json."
+}
