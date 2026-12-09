@@ -108,7 +108,8 @@ async function movie(hero,label){
  await page.locator('#character-'+hero).tap();await tap('start');await page.locator('#opening-movie').waitFor();
  await page.waitForFunction(()=>document.querySelector('#opening-movie')?.currentTime>.2);
  const video=await page.locator('#opening-movie').evaluate(v=>({src:v.currentSrc,width:v.videoWidth,height:v.videoHeight,duration:v.duration}));
- assert.ok(video.src.endsWith(`/opening-${hero}.mp4`),label+' always uses wide movie');assert.ok(video.width>video.height,label+' wide movie dimensions');
+ const portrait=await page.evaluate(()=>matchMedia('(orientation:portrait)').matches);
+ assert.ok(video.src.endsWith(`/opening-${hero}${portrait?'-portrait':''}.mp4`),label+' movie matches orientation');assert.equal(video.width<video.height,portrait,label+' movie dimensions');
  return video;
 }
 

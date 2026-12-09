@@ -4,17 +4,19 @@ ShijimiWORKS制作。キリまたはアサを自分で動かし、町を歩き�
 
 ![横画面の探索と右側の操作](evidence/layout-settings/1365x768-field.png)
 
-[横画面と設定の検証](LAYOUT_SETTINGS_REPORT.md) · [サウンド取り込み・検証](AUDIO_REPORT.md) · [フィールド人物の比較](FIELD_CAST_REPORT.md) · [物語の検証結果](TEST_REPORT.md) · [制作進捗](PROJECT_PROGRESS.md) · [新しい歩行の実フレーム](evidence/field-cast/animation/)
+[今回の統合・試遊公開記録](PLAYTEST_RELEASE_REPORT.md) · [横画面と設定の検証](LAYOUT_SETTINGS_REPORT.md) · [サウンド取り込み・検証](AUDIO_REPORT.md) · [フィールド人物の比較](FIELD_CAST_REPORT.md) · [物語の検証結果](TEST_REPORT.md) · [制作進捗](PROJECT_PROGRESS.md)
+
+v0.6.0では、展開済み完成版との差分を確認し、6章の扉絵、B/Cの結末絵、第2〜6章の15軒の室内を追加しました。現行の人物25人、会話、鑑定、聞き込み・返却順による分岐、主人公別保存、横画面と音量設定を引き継いでいます。[統合判断](production/playtest-release/INTEGRATION_NOTES.md)と[素材照合](production/playtest-release/ASSET_AUDIT.md)に採用・維持した内容を記録しています。
 
 フィールドの25人を専用ドット絵へ更新しました。人物ごとの原画、追加した歩行と所作、同倍率の待合室、会話画面の改修前後は [フィールド人物の検証](FIELD_CAST_REPORT.md) を参照してください。会話・主人公選択・勤務札・手帳の紹介絵は従来の参照を維持しています。
 
 ## iPhoneだけで起動する
 
-ホーム画面に追加し、ゲーム全体を端末へ保存するPWAに対応しました。初回の保存にはHTTPSの公開URLと通信が必要です。保存完了後はPCも通信も不要です。公開用ファイルは生成できますが、公開サイトへの配置はまだ行っていません。[実装・検証記録](IPHONE_PWA_REPORT.md)。
+ホーム画面に追加し、ゲーム全体を端末へ保存するPWAに対応しています。初回の保存にはHTTPSの公開URLと通信が必要です。保存完了後はPCも通信も不要です。今回の公開状況・確認URLは[試遊公開記録](PLAYTEST_RELEASE_REPORT.md)、PWAの実装経緯は[実装・検証記録](IPHONE_PWA_REPORT.md)を参照してください。
 
 1. Safariで公開URLを開き、共有 → **ホーム画面に追加**。表示される場合は **Webアプリとして開く** をオンにします。
 2. 追加したアイコンから開き、**設定 → iPhone・オフライン起動 → ゲームを端末に保存**。
-3. 保存完了を待ちます。映像2本・BGM26曲・効果音6点・全章の画像を含めて約155MBです。通信が途切れた場合は続きから再試行できます。
+3. 保存完了を待ちます。映像4本・BGM26曲・効果音6点・全章の画像を保存します。必要容量と進捗を画面に表示します。通信が途切れた場合は続きから再試行できます。
 4. ゲーム画面を閉じ、アイコンから開き直します。横向きで遊べます。
 
 勤務札と音量はその端末のブラウザー領域に保存されます。PCや別URLからは自動同期されません。Safariのデータを削除した場合や、端末側が容量確保のため保存を削除した場合は、オンラインで保存し直す必要があります。iPhone実機の動作確認は別途必要です。
@@ -37,9 +39,9 @@ npm.cmd run build:pwa -- --base /shijimiworks-game001/
 
 採用済みの **Suno 26曲・効果音ラボ6点**を通常の本編へ組み込みました。曲は場面に合わせて約1.1秒でクロスフェードし、会話や手帳を開いても同じ曲が続きます。設定にBGM音量・効果音音量・全体消音があり、主人公の進行とは別にブラウザーへ保存します。最初のクリックまたはキー操作で再生が始まります。
 
-序章は同梱の66秒の映像と採用曲を使います。本編では主人公別の横長映像2本を使い（同梱の縦長2本も資料として保持）、一時停止・全文表示・スキップ、タブ非表示からの再開に対応します。動きを減らす設定では全文表示になります。
+序章は同梱の66秒の映像と採用曲を使います。主人公と画面の向きに合わせて縦横4本を選び、一時停止・全文表示・スキップ、タブ非表示からの再開に対応します。動きを減らす設定では全文表示になります。導入後は歩行を遮らない到着札に第1章の絵を表示し、各章の扉絵は到着時と手帳で見られます。
 
-現在の背景に対応する20曲は場面へ割り当て済みです。現行Windows版には独立マップがないパン屋・工房・仕立て・船見台・写真館・駅裏の6室内曲も取り込み、設定 → 音の設定の「サウンドトラック・全26曲」で聴けます。既存の屋外会話や鑑定を、室内曲に置き換えていません。採用曲の作品リンクは [SUNO_TAKES.md](audio-source/SUNO_TAKES.md)、検証の範囲は [AUDIO_REPORT.md](AUDIO_REPORT.md) を参照してください。
+全26曲を実際の場面へ割り当てています。パン屋・工房・仕立て・港・写真館・駅裏の室内にも原画と曲が入り、玄関を歩いて出入りすると曲が切り替わります。同じ部屋で会話・鑑定・手帳を開いても曲は続きます。「設定 → 音の設定 → サウンドトラック・全26曲」でも聴けます。採用曲の作品リンクは [SUNO_TAKES.md](audio-source/SUNO_TAKES.md)、今回の再検証は[試遊公開記録](PLAYTEST_RELEASE_REPORT.md)を参照してください。
 
 ## 遊べる内容
 
@@ -76,7 +78,7 @@ npm.cmd run build:pwa -- --base /shijimiworks-game001/
 
 ## Windowsで起動
 
-Node.js 22以上を使用します。本体と標準テストには外部パッケージのインストールは不要です。
+Node.js 24で検証しています（対応下限22）。本体と標準テストには外部パッケージのインストールは不要です。
 
 ```powershell
 cd 'C:\制作データ\24_GAME\001'
@@ -148,6 +150,23 @@ node scripts/field-cast-qa.mjs missing
 ```
 
 Chromeが標準位置にない場合は `$env:CHROME_PATH = '実行ファイルの絶対パス'` を指定します。検証の件数・実測した6経路・画面・未確認端末は [TEST_REPORT.md](TEST_REPORT.md) に記載します。2,916通りの純粋な分岐検算と、ブラウザーの6完走は別の検証です。
+
+## 試遊版を公開する制作手順
+
+今回の実測・公開URL・公開したSHAは [PLAYTEST_RELEASE_REPORT.md](PLAYTEST_RELEASE_REPORT.md) に記録します。GitHub Pagesは公開サイトです。URLを渡した友人だけが認証して入る方式ではありません。
+
+全章の検証後に通常のGit pushを行い、同じ完全なコミットSHAを別チェックアウトでも検証します。PagesのSourceをGitHub Actionsに設定し、手動ワークフロー **Publish verified playtest** の `verified_sha` にその40桁のSHAを入力します。pushだけでは公開しません。
+
+ワークフローはテストと直接起動HTMLの再生成後、`build:pwa` で通常本編だけを選別し、`verify-pages-build.mjs` で配布バイナリーとSHAを照合します。制作資料・検証用保存データは配布しません。Windows/Linuxの改行差は配布テキストだけで正規化します。
+
+```powershell
+node scripts/build-offline.js
+npm.cmd test
+npm.cmd run build:pwa -- --base /shijimiworks-game001/
+node scripts/verify-pages-build.mjs --base /shijimiworks-game001/
+```
+
+公開後は、発行URLに対して `GAME_URL` と `QA_OUTPUT` を指定し、`node scripts/production-smoke.mjs` で新規の未ログインChromeプロファイルから本編開始・音・保存再開を再確認できます。このブラウザー検証には上記の `.qa` のPlaywrightとChromeを使います。
 
 ## ファイル構成と美術
 

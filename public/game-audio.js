@@ -15,6 +15,7 @@ export const BGM_TITLES = Object.freeze({
 export const EFFECT_IDS = Object.freeze(['door','paper','stamp','bell','hint','train']);
 export const MUSIC_TITLES = BGM_TITLES;
 const interiors={'haru-home':'home','courier-home':'home-courier',bakery:'home-bakery',workshop:'home-workshop',tailor:'home-tailor',harbor:'home-harbor',photo:'home-photo',railway:'home-railway'};
+const residentHomes={fumi:'workshop',yoshi:'workshop',nono:'bakery',kana:'tailor',sei:'haru-home',nao:'tailor',en:'harbor',maki:'harbor',rii:'photo',towa:'photo',yui:'courier-home',hoto:'workshop',fuku:'railway',michi:'railway',mine:'courier-home'};
 const own=(object,key)=>Object.hasOwn(object,key);
 
 /** Dialogue, desks and notebooks retain the visible landscape's track. */
@@ -27,7 +28,7 @@ export function resolveAudioScene(context={}) {
  if(mode==='ending'||context.ending){const r=context.ending?.route||route;if(own(BGM_TITLES,'ending-'+r))return 'ending-'+r;}
  if(context.finale)return 'finale';
  if(interiors[mapId])return interiors[mapId];
- if(mapId?.startsWith('home-'))return interiors[background]||(own(BGM_TITLES,mapId)?mapId:'home');
+ if(mapId?.startsWith('home-'))return interiors[residentHomes[mapId.slice(5)]]||interiors[background]||(own(BGM_TITLES,mapId)?mapId:'home');
  if(mapId==='hall')return 'hall';
  if(mapId==='platform')return 'train';
  if(mapId==='waiting-room'||mapId==='waiting')return 'station';

@@ -1,0 +1,417 @@
+{
+  "public/art/chapters/chapter-01.webp": {
+    "width": 1008,
+    "height": 500,
+    "format": "WEBP"
+  },
+  "public/art/chapters/chapter-02.webp": {
+    "width": 1008,
+    "height": 500,
+    "format": "WEBP"
+  },
+  "public/art/chapters/chapter-03.webp": {
+    "width": 1008,
+    "height": 500,
+    "format": "WEBP"
+  },
+  "public/art/chapters/chapter-04.webp": {
+    "width": 1008,
+    "height": 500,
+    "format": "WEBP"
+  },
+  "public/art/chapters/chapter-05.webp": {
+    "width": 1008,
+    "height": 500,
+    "format": "WEBP"
+  },
+  "public/art/chapters/chapter-06.webp": {
+    "width": 1008,
+    "height": 500,
+    "format": "WEBP"
+  },
+  "public/art/field/actors.png": {
+    "width": 432,
+    "height": 528,
+    "format": "PNG"
+  },
+  "public/art/items/chiyo.webp": {
+    "width": 390,
+    "height": 390,
+    "format": "WEBP"
+  },
+  "public/art/items/courier.webp": {
+    "width": 390,
+    "height": 390,
+    "format": "WEBP"
+  },
+  "public/art/items/en.webp": {
+    "width": 390,
+    "height": 390,
+    "format": "WEBP"
+  },
+  "public/art/items/fuku.webp": {
+    "width": 390,
+    "height": 390,
+    "format": "WEBP"
+  },
+  "public/art/items/fumi.webp": {
+    "width": 390,
+    "height": 390,
+    "format": "WEBP"
+  },
+  "public/art/items/haru.webp": {
+    "width": 390,
+    "height": 390,
+    "format": "WEBP"
+  },
+  "public/art/items/hoto.webp": {
+    "width": 390,
+    "height": 390,
+    "format": "WEBP"
+  },
+  "public/art/items/kana.webp": {
+    "width": 390,
+    "height": 390,
+    "format": "WEBP"
+  },
+  "public/art/items/maki.webp": {
+    "width": 390,
+    "height": 390,
+    "format": "WEBP"
+  },
+  "public/art/items/michi.webp": {
+    "width": 390,
+    "height": 390,
+    "format": "WEBP"
+  },
+  "public/art/items/mine.webp": {
+    "width": 390,
+    "height": 390,
+    "format": "WEBP"
+  },
+  "public/art/items/nao.webp": {
+    "width": 390,
+    "height": 390,
+    "format": "WEBP"
+  },
+  "public/art/items/nono.webp": {
+    "width": 390,
+    "height": 390,
+    "format": "WEBP"
+  },
+  "public/art/items/rii.webp": {
+    "width": 390,
+    "height": 390,
+    "format": "WEBP"
+  },
+  "public/art/items/sei.webp": {
+    "width": 390,
+    "height": 390,
+    "format": "WEBP"
+  },
+  "public/art/items/towa.webp": {
+    "width": 390,
+    "height": 390,
+    "format": "WEBP"
+  },
+  "public/art/items/yoshi.webp": {
+    "width": 390,
+    "height": 390,
+    "format": "WEBP"
+  },
+  "public/art/items/yui.webp": {
+    "width": 390,
+    "height": 390,
+    "format": "WEBP"
+  },
+  "public/art/maps/bakery.webp": {
+    "width": 766,
+    "height": 339,
+    "format": "WEBP"
+  },
+  "public/art/maps/courier-home.webp": {
+    "width": 1280,
+    "height": 853,
+    "format": "WEBP"
+  },
+  "public/art/maps/district-2.webp": {
+    "width": 510,
+    "height": 510,
+    "format": "WEBP"
+  },
+  "public/art/maps/district-3.webp": {
+    "width": 510,
+    "height": 510,
+    "format": "WEBP"
+  },
+  "public/art/maps/district-4.webp": {
+    "width": 510,
+    "height": 510,
+    "format": "WEBP"
+  },
+  "public/art/maps/district-5.webp": {
+    "width": 510,
+    "height": 510,
+    "format": "WEBP"
+  },
+  "public/art/maps/district-6.webp": {
+    "width": 510,
+    "height": 510,
+    "format": "WEBP"
+  },
+  "public/art/maps/harbor.webp": {
+    "width": 766,
+    "height": 340,
+    "format": "WEBP"
+  },
+  "public/art/maps/haru-home.webp": {
+    "width": 1280,
+    "height": 853,
+    "format": "WEBP"
+  },
+  "public/art/maps/high-bridge.webp": {
+    "width": 1280,
+    "height": 853,
+    "format": "WEBP"
+  },
+  "public/art/maps/old-stop.webp": {
+    "width": 1400,
+    "height": 933,
+    "format": "WEBP"
+  },
+  "public/art/maps/photo.webp": {
+    "width": 766,
+    "height": 339,
+    "format": "WEBP"
+  },
+  "public/art/maps/railway.webp": {
+    "width": 766,
+    "height": 339,
+    "format": "WEBP"
+  },
+  "public/art/maps/river-bridge.webp": {
+    "width": 1280,
+    "height": 853,
+    "format": "WEBP"
+  },
+  "public/art/maps/station-hall.webp": {
+    "width": 1280,
+    "height": 853,
+    "format": "WEBP"
+  },
+  "public/art/maps/station-platform.webp": {
+    "width": 1280,
+    "height": 853,
+    "format": "WEBP"
+  },
+  "public/art/maps/tailor.webp": {
+    "width": 766,
+    "height": 340,
+    "format": "WEBP"
+  },
+  "public/art/maps/town-panorama.webp": {
+    "width": 1280,
+    "height": 853,
+    "format": "WEBP"
+  },
+  "public/art/maps/village-street.webp": {
+    "width": 1280,
+    "height": 853,
+    "format": "WEBP"
+  },
+  "public/art/maps/waiting-room.webp": {
+    "width": 1280,
+    "height": 853,
+    "format": "WEBP"
+  },
+  "public/art/maps/workshop.webp": {
+    "width": 766,
+    "height": 339,
+    "format": "WEBP"
+  },
+  "public/art/portraits/burt.webp": {
+    "width": 294,
+    "height": 392,
+    "format": "WEBP"
+  },
+  "public/art/portraits/chiyo.webp": {
+    "width": 294,
+    "height": 392,
+    "format": "WEBP"
+  },
+  "public/art/portraits/colin.webp": {
+    "width": 294,
+    "height": 392,
+    "format": "WEBP"
+  },
+  "public/art/portraits/courier.webp": {
+    "width": 294,
+    "height": 392,
+    "format": "WEBP"
+  },
+  "public/art/portraits/eda.webp": {
+    "width": 294,
+    "height": 392,
+    "format": "WEBP"
+  },
+  "public/art/portraits/en.webp": {
+    "width": 294,
+    "height": 392,
+    "format": "WEBP"
+  },
+  "public/art/portraits/fuku.webp": {
+    "width": 294,
+    "height": 392,
+    "format": "WEBP"
+  },
+  "public/art/portraits/fumi.webp": {
+    "width": 294,
+    "height": 392,
+    "format": "WEBP"
+  },
+  "public/art/portraits/haru.webp": {
+    "width": 294,
+    "height": 392,
+    "format": "WEBP"
+  },
+  "public/art/portraits/hoto.webp": {
+    "width": 294,
+    "height": 392,
+    "format": "WEBP"
+  },
+  "public/art/portraits/kana.webp": {
+    "width": 294,
+    "height": 392,
+    "format": "WEBP"
+  },
+  "public/art/portraits/maki.webp": {
+    "width": 294,
+    "height": 392,
+    "format": "WEBP"
+  },
+  "public/art/portraits/may.webp": {
+    "width": 294,
+    "height": 392,
+    "format": "WEBP"
+  },
+  "public/art/portraits/michi.webp": {
+    "width": 294,
+    "height": 392,
+    "format": "WEBP"
+  },
+  "public/art/portraits/mine.webp": {
+    "width": 294,
+    "height": 392,
+    "format": "WEBP"
+  },
+  "public/art/portraits/nao.webp": {
+    "width": 294,
+    "height": 392,
+    "format": "WEBP"
+  },
+  "public/art/portraits/nell.webp": {
+    "width": 294,
+    "height": 392,
+    "format": "WEBP"
+  },
+  "public/art/portraits/nono.webp": {
+    "width": 294,
+    "height": 392,
+    "format": "WEBP"
+  },
+  "public/art/portraits/rii.webp": {
+    "width": 294,
+    "height": 392,
+    "format": "WEBP"
+  },
+  "public/art/portraits/sei.webp": {
+    "width": 294,
+    "height": 392,
+    "format": "WEBP"
+  },
+  "public/art/portraits/towa.webp": {
+    "width": 294,
+    "height": 392,
+    "format": "WEBP"
+  },
+  "public/art/portraits/yoshi.webp": {
+    "width": 294,
+    "height": 392,
+    "format": "WEBP"
+  },
+  "public/art/portraits/yui.webp": {
+    "width": 294,
+    "height": 392,
+    "format": "WEBP"
+  },
+  "public/art/ui/asa.webp": {
+    "width": 420,
+    "height": 560,
+    "format": "WEBP"
+  },
+  "public/art/ui/card-1.webp": {
+    "width": 1024,
+    "height": 506,
+    "format": "WEBP"
+  },
+  "public/art/ui/card-2.webp": {
+    "width": 1024,
+    "height": 506,
+    "format": "WEBP"
+  },
+  "public/art/ui/card-3.webp": {
+    "width": 1024,
+    "height": 506,
+    "format": "WEBP"
+  },
+  "public/art/ui/card-4.webp": {
+    "width": 1024,
+    "height": 506,
+    "format": "WEBP"
+  },
+  "public/art/ui/card-5.webp": {
+    "width": 1024,
+    "height": 506,
+    "format": "WEBP"
+  },
+  "public/art/ui/card-6.webp": {
+    "width": 1024,
+    "height": 506,
+    "format": "WEBP"
+  },
+  "public/art/ui/ending-A.webp": {
+    "width": 724,
+    "height": 724,
+    "format": "WEBP"
+  },
+  "public/art/ui/ending-B.webp": {
+    "width": 724,
+    "height": 724,
+    "format": "WEBP"
+  },
+  "public/art/ui/ending-C.webp": {
+    "width": 724,
+    "height": 724,
+    "format": "WEBP"
+  },
+  "public/art/ui/kiri.webp": {
+    "width": 420,
+    "height": 560,
+    "format": "WEBP"
+  },
+  "public/art/ui/panorama.webp": {
+    "width": 1536,
+    "height": 1024,
+    "format": "WEBP"
+  },
+  "public/art/ui/postcard.webp": {
+    "width": 960,
+    "height": 640,
+    "format": "WEBP"
+  },
+  "art-reference/moon-cast-guide.png": {
+    "width": 1920,
+    "height": 3513,
+    "format": "PNG"
+  }
+}

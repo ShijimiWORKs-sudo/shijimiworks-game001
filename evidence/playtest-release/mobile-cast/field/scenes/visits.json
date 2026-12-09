@@ -1,0 +1,5217 @@
+{
+  "scope": "Actual main renderer crop and descriptor from normal game scenes. Fixture relocation is for photography, not a playthrough claim.",
+  "actors": [
+    {
+      "id": "kiri",
+      "name": "キリ",
+      "source": "/assets/field-cast/kiri.png",
+      "frame": "kiri.walk.up.0",
+      "scene": "chapter6"
+    },
+    {
+      "id": "chiyo",
+      "name": "チヨ",
+      "source": "/assets/field-cast/chiyo.png",
+      "frame": "chiyo.actions.bell-after-return.7",
+      "scene": "waiting-room"
+    },
+    {
+      "id": "asa",
+      "name": "アサ",
+      "source": "/assets/field-cast/asa.png",
+      "frame": "asa.walk.up.0",
+      "scene": "waiting-room"
+    },
+    {
+      "id": "eda",
+      "name": "エダ",
+      "source": "/assets/field-cast/eda.png",
+      "frame": "eda.actions.basket-adjust.0",
+      "scene": "village"
+    },
+    {
+      "id": "burt",
+      "name": "バート",
+      "source": "/assets/field-cast/burt.png",
+      "frame": "burt.actions.bird-inspect.1",
+      "scene": "village"
+    },
+    {
+      "id": "nell",
+      "name": "ネル",
+      "source": "/assets/field-cast/nell.png",
+      "frame": "nell.actions.response.3",
+      "scene": "village"
+    },
+    {
+      "id": "colin",
+      "name": "コリン",
+      "source": "/assets/field-cast/colin.png",
+      "frame": "colin.actions.response.2",
+      "scene": "village"
+    },
+    {
+      "id": "may",
+      "name": "メイ",
+      "source": "/assets/field-cast/may.png",
+      "frame": "may.actions.response.0",
+      "scene": "village"
+    },
+    {
+      "id": "haru",
+      "name": "ハル",
+      "source": "/assets/field-cast/haru.png",
+      "frame": "haru.stand",
+      "scene": "haru-home"
+    },
+    {
+      "id": "courier",
+      "name": "配達員",
+      "source": "/assets/field-cast/courier.png",
+      "frame": "courier.stand",
+      "scene": "courier-home"
+    },
+    {
+      "id": "fumi",
+      "name": "フミ",
+      "source": "/assets/field-cast/fumi.png",
+      "frame": "fumi.stand",
+      "scene": "home-fumi"
+    },
+    {
+      "id": "yoshi",
+      "name": "ヨシ",
+      "source": "/assets/field-cast/yoshi.png",
+      "frame": "yoshi.stand",
+      "scene": "home-yoshi"
+    },
+    {
+      "id": "nono",
+      "name": "ノノ",
+      "source": "/assets/field-cast/nono.png",
+      "frame": "nono.stand",
+      "scene": "home-nono"
+    },
+    {
+      "id": "kana",
+      "name": "カナ",
+      "source": "/assets/field-cast/kana.png",
+      "frame": "kana.stand",
+      "scene": "home-kana"
+    },
+    {
+      "id": "sei",
+      "name": "セイ",
+      "source": "/assets/field-cast/sei.png",
+      "frame": "sei.stand",
+      "scene": "home-sei"
+    },
+    {
+      "id": "nao",
+      "name": "ナオ",
+      "source": "/assets/field-cast/nao.png",
+      "frame": "nao.stand",
+      "scene": "home-nao"
+    },
+    {
+      "id": "en",
+      "name": "エン",
+      "source": "/assets/field-cast/en.png",
+      "frame": "en.stand",
+      "scene": "home-en"
+    },
+    {
+      "id": "maki",
+      "name": "マキ",
+      "source": "/assets/field-cast/maki.png",
+      "frame": "maki.stand",
+      "scene": "home-maki"
+    },
+    {
+      "id": "rii",
+      "name": "リイ",
+      "source": "/assets/field-cast/rii.png",
+      "frame": "rii.stand",
+      "scene": "home-rii"
+    },
+    {
+      "id": "towa",
+      "name": "トワ",
+      "source": "/assets/field-cast/towa.png",
+      "frame": "towa.stand",
+      "scene": "home-towa"
+    },
+    {
+      "id": "yui",
+      "name": "ユイ",
+      "source": "/assets/field-cast/yui.png",
+      "frame": "yui.stand",
+      "scene": "home-yui"
+    },
+    {
+      "id": "hoto",
+      "name": "ホト",
+      "source": "/assets/field-cast/hoto.png",
+      "frame": "hoto.stand",
+      "scene": "home-hoto"
+    },
+    {
+      "id": "fuku",
+      "name": "フク",
+      "source": "/assets/field-cast/fuku.png",
+      "frame": "fuku.stand",
+      "scene": "home-fuku"
+    },
+    {
+      "id": "michi",
+      "name": "ミチ",
+      "source": "/assets/field-cast/michi.png",
+      "frame": "michi.stand",
+      "scene": "home-michi"
+    },
+    {
+      "id": "mine",
+      "name": "ミネ",
+      "source": "/assets/field-cast/mine.png",
+      "frame": "mine.stand",
+      "scene": "home-mine"
+    }
+  ],
+  "visits": [
+    {
+      "id": "chiyo",
+      "passed": true,
+      "before": {
+        "descriptor": {
+          "id": "chiyo",
+          "pose": "bell-inward",
+          "frameKey": "chiyo.actions.bell-after-return.1",
+          "sourceFile": "/assets/field-cast/chiyo.png",
+          "logicalSize": [
+            18,
+            32
+          ],
+          "geometry": {
+            "x": 317,
+            "y": 146,
+            "width": 144,
+            "height": 168,
+            "footX": 389,
+            "footY": 302,
+            "zoom": 3
+          }
+        },
+        "allSprites": [
+          {
+            "id": "chiyo",
+            "pose": "bell-inward",
+            "frameKey": "chiyo.actions.bell-after-return.1",
+            "sourceFile": "/assets/field-cast/chiyo.png",
+            "logicalSize": [
+              18,
+              32
+            ],
+            "geometry": {
+              "x": 317,
+              "y": 146,
+              "width": 144,
+              "height": 168,
+              "footX": 389,
+              "footY": 302,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.left.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              20,
+              42
+            ],
+            "geometry": {
+              "x": 370,
+              "y": 228,
+              "width": 144,
+              "height": 168,
+              "footX": 442,
+              "footY": 384,
+              "zoom": 3
+            }
+          }
+        ],
+        "map": "waiting-room",
+        "position": {
+          "x": 645,
+          "y": 697
+        },
+        "camera": {
+          "x": 0,
+          "y": 136.6444444444444,
+          "width": 1536,
+          "height": 862.0854700854701,
+          "scale": 0.685546875
+        }
+      },
+      "talking": {
+        "descriptor": {
+          "id": "chiyo",
+          "pose": "bell-inward",
+          "frameKey": "chiyo.actions.bell-after-return.7",
+          "sourceFile": "/assets/field-cast/chiyo.png",
+          "logicalSize": [
+            19,
+            32
+          ],
+          "geometry": {
+            "x": 317,
+            "y": 146,
+            "width": 144,
+            "height": 168,
+            "footX": 389,
+            "footY": 302,
+            "zoom": 3
+          }
+        },
+        "allSprites": [
+          {
+            "id": "chiyo",
+            "pose": "bell-inward",
+            "frameKey": "chiyo.actions.bell-after-return.7",
+            "sourceFile": "/assets/field-cast/chiyo.png",
+            "logicalSize": [
+              19,
+              32
+            ],
+            "geometry": {
+              "x": 317,
+              "y": 146,
+              "width": 144,
+              "height": 168,
+              "footX": 389,
+              "footY": 302,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.left.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              20,
+              42
+            ],
+            "geometry": {
+              "x": 370,
+              "y": 228,
+              "width": 144,
+              "height": 168,
+              "footX": 442,
+              "footY": 384,
+              "zoom": 3
+            }
+          }
+        ],
+        "map": "waiting-room",
+        "position": {
+          "x": 645,
+          "y": 697
+        },
+        "camera": {
+          "x": 0,
+          "y": 136.6444444444444,
+          "width": 1536,
+          "height": 862.0854700854701,
+          "scale": 0.685546875
+        }
+      },
+      "portraitSource": "/assets/village/cast/chapter-01.png",
+      "idleGestures": null,
+      "conversationGestures": null
+    },
+    {
+      "id": "eda",
+      "passed": true,
+      "before": {
+        "descriptor": {
+          "id": "eda",
+          "pose": "basket-adjust-3",
+          "frameKey": "eda.actions.basket-adjust.3",
+          "sourceFile": "/assets/field-cast/eda.png",
+          "logicalSize": [
+            15,
+            31
+          ],
+          "geometry": {
+            "x": 254,
+            "y": 194,
+            "width": 144,
+            "height": 168,
+            "footX": 326,
+            "footY": 350,
+            "zoom": 3
+          }
+        },
+        "allSprites": [
+          {
+            "id": "eda",
+            "pose": "basket-adjust-3",
+            "frameKey": "eda.actions.basket-adjust.3",
+            "sourceFile": "/assets/field-cast/eda.png",
+            "logicalSize": [
+              15,
+              31
+            ],
+            "geometry": {
+              "x": 254,
+              "y": 194,
+              "width": 144,
+              "height": 168,
+              "footX": 326,
+              "footY": 350,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "burt",
+            "pose": "bird-inspect-3",
+            "frameKey": "burt.actions.bird-inspect.3",
+            "sourceFile": "/assets/field-cast/burt.png",
+            "logicalSize": [
+              20,
+              32
+            ],
+            "geometry": {
+              "x": 370,
+              "y": 197,
+              "width": 144,
+              "height": 168,
+              "footX": 442,
+              "footY": 353,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 252,
+              "y": 228,
+              "width": 144,
+              "height": 168,
+              "footX": 324,
+              "footY": 384,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "may",
+            "pose": "passing",
+            "frameKey": "may.walk.right.2",
+            "sourceFile": "/assets/field-cast/may.png",
+            "logicalSize": [
+              19,
+              37
+            ],
+            "geometry": {
+              "x": 472,
+              "y": 257,
+              "width": 144,
+              "height": 168,
+              "footX": 544,
+              "footY": 413,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "nell",
+            "pose": "passing",
+            "frameKey": "nell.walk.right.2",
+            "sourceFile": "/assets/field-cast/nell.png",
+            "logicalSize": [
+              19,
+              42
+            ],
+            "geometry": {
+              "x": 708,
+              "y": 260,
+              "width": 144,
+              "height": 168,
+              "footX": 780,
+              "footY": 416,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "colin",
+            "pose": "right-contact",
+            "frameKey": "colin.walk.right.3",
+            "sourceFile": "/assets/field-cast/colin.png",
+            "logicalSize": [
+              23,
+              41
+            ],
+            "geometry": {
+              "x": 186,
+              "y": 281,
+              "width": 144,
+              "height": 168,
+              "footX": 258,
+              "footY": 437,
+              "zoom": 3
+            }
+          }
+        ],
+        "map": "village",
+        "position": {
+          "x": 473.2,
+          "y": 690
+        },
+        "camera": {
+          "x": 0,
+          "y": 129.68702270854692,
+          "width": 1536,
+          "height": 862.0854700854701,
+          "scale": 0.685546875
+        }
+      },
+      "talking": {
+        "descriptor": {
+          "id": "eda",
+          "pose": "basket-adjust-0",
+          "frameKey": "eda.actions.basket-adjust.0",
+          "sourceFile": "/assets/field-cast/eda.png",
+          "logicalSize": [
+            15,
+            31
+          ],
+          "geometry": {
+            "x": 254,
+            "y": 194,
+            "width": 144,
+            "height": 168,
+            "footX": 326,
+            "footY": 350,
+            "zoom": 3
+          }
+        },
+        "allSprites": [
+          {
+            "id": "eda",
+            "pose": "basket-adjust-0",
+            "frameKey": "eda.actions.basket-adjust.0",
+            "sourceFile": "/assets/field-cast/eda.png",
+            "logicalSize": [
+              15,
+              31
+            ],
+            "geometry": {
+              "x": 254,
+              "y": 194,
+              "width": 144,
+              "height": 168,
+              "footX": 326,
+              "footY": 350,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "burt",
+            "pose": "bird-inspect-0",
+            "frameKey": "burt.actions.bird-inspect.0",
+            "sourceFile": "/assets/field-cast/burt.png",
+            "logicalSize": [
+              20,
+              32
+            ],
+            "geometry": {
+              "x": 370,
+              "y": 197,
+              "width": 144,
+              "height": 168,
+              "footX": 442,
+              "footY": 353,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 252,
+              "y": 228,
+              "width": 144,
+              "height": 168,
+              "footX": 324,
+              "footY": 384,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "nell",
+            "pose": "passing",
+            "frameKey": "nell.walk.right.2",
+            "sourceFile": "/assets/field-cast/nell.png",
+            "logicalSize": [
+              19,
+              42
+            ],
+            "geometry": {
+              "x": 818,
+              "y": 246,
+              "width": 144,
+              "height": 168,
+              "footX": 890,
+              "footY": 402,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "colin",
+            "pose": "left-contact",
+            "frameKey": "colin.walk.right.1",
+            "sourceFile": "/assets/field-cast/colin.png",
+            "logicalSize": [
+              23,
+              41
+            ],
+            "geometry": {
+              "x": 345,
+              "y": 258,
+              "width": 144,
+              "height": 168,
+              "footX": 417,
+              "footY": 414,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "may",
+            "pose": "stop",
+            "frameKey": "may.walk.right.0",
+            "sourceFile": "/assets/field-cast/may.png",
+            "logicalSize": [
+              17,
+              37
+            ],
+            "geometry": {
+              "x": 495,
+              "y": 275,
+              "width": 144,
+              "height": 168,
+              "footX": 567,
+              "footY": 431,
+              "zoom": 3
+            }
+          }
+        ],
+        "map": "village",
+        "position": {
+          "x": 473.2,
+          "y": 690
+        },
+        "camera": {
+          "x": 0,
+          "y": 129.68702270854692,
+          "width": 1536,
+          "height": 862.0854700854701,
+          "scale": 0.685546875
+        }
+      },
+      "portraitSource": "/assets/village/cast/ambient.png",
+      "idleGestures": {
+        "frames": [
+          "eda.actions.basket-adjust.3",
+          "eda.actions.basket-adjust.0",
+          "eda.actions.basket-adjust.1",
+          "eda.actions.basket-adjust.2"
+        ],
+        "samples": [
+          {
+            "sprite": {
+              "id": "eda",
+              "pose": "basket-adjust-3",
+              "frameKey": "eda.actions.basket-adjust.3",
+              "sourceFile": "/assets/field-cast/eda.png",
+              "logicalSize": [
+                15,
+                31
+              ],
+              "geometry": {
+                "x": 254,
+                "y": 194,
+                "width": 144,
+                "height": 168,
+                "footX": 326,
+                "footY": 350,
+                "zoom": 3
+              }
+            },
+            "physical": {
+              "x": 475,
+              "y": 620,
+              "direction": "down",
+              "leg": 1,
+              "rest": 0,
+              "phase": 2.119000000000001,
+              "moving": false
+            }
+          },
+          {
+            "sprite": {
+              "id": "eda",
+              "pose": "basket-adjust-0",
+              "frameKey": "eda.actions.basket-adjust.0",
+              "sourceFile": "/assets/field-cast/eda.png",
+              "logicalSize": [
+                15,
+                31
+              ],
+              "geometry": {
+                "x": 254,
+                "y": 194,
+                "width": 144,
+                "height": 168,
+                "footX": 326,
+                "footY": 350,
+                "zoom": 3
+              }
+            },
+            "physical": {
+              "x": 475,
+              "y": 620,
+              "direction": "down",
+              "leg": 1,
+              "rest": 0,
+              "phase": 2.7197000000000022,
+              "moving": false
+            }
+          },
+          {
+            "sprite": {
+              "id": "eda",
+              "pose": "basket-adjust-1",
+              "frameKey": "eda.actions.basket-adjust.1",
+              "sourceFile": "/assets/field-cast/eda.png",
+              "logicalSize": [
+                16,
+                30
+              ],
+              "geometry": {
+                "x": 254,
+                "y": 194,
+                "width": 144,
+                "height": 168,
+                "footX": 326,
+                "footY": 350,
+                "zoom": 3
+              }
+            },
+            "physical": {
+              "x": 475,
+              "y": 620,
+              "direction": "down",
+              "leg": 1,
+              "rest": 0,
+              "phase": 3.303300000000004,
+              "moving": false
+            }
+          },
+          {
+            "sprite": {
+              "id": "eda",
+              "pose": "basket-adjust-2",
+              "frameKey": "eda.actions.basket-adjust.2",
+              "sourceFile": "/assets/field-cast/eda.png",
+              "logicalSize": [
+                16,
+                31
+              ],
+              "geometry": {
+                "x": 254,
+                "y": 194,
+                "width": 144,
+                "height": 168,
+                "footX": 326,
+                "footY": 350,
+                "zoom": 3
+              }
+            },
+            "physical": {
+              "x": 475,
+              "y": 620,
+              "direction": "down",
+              "leg": 1,
+              "rest": 0,
+              "phase": 4.037300000000005,
+              "moving": false
+            }
+          },
+          {
+            "sprite": {
+              "id": "eda",
+              "pose": "basket-adjust-3",
+              "frameKey": "eda.actions.basket-adjust.3",
+              "sourceFile": "/assets/field-cast/eda.png",
+              "logicalSize": [
+                15,
+                31
+              ],
+              "geometry": {
+                "x": 254,
+                "y": 194,
+                "width": 144,
+                "height": 168,
+                "footX": 326,
+                "footY": 350,
+                "zoom": 3
+              }
+            },
+            "physical": {
+              "x": 475,
+              "y": 620,
+              "direction": "down",
+              "leg": 1,
+              "rest": 0,
+              "phase": 4.688000000000008,
+              "moving": false
+            }
+          },
+          {
+            "sprite": {
+              "id": "eda",
+              "pose": "basket-adjust-3",
+              "frameKey": "eda.actions.basket-adjust.3",
+              "sourceFile": "/assets/field-cast/eda.png",
+              "logicalSize": [
+                15,
+                31
+              ],
+              "geometry": {
+                "x": 254,
+                "y": 194,
+                "width": 144,
+                "height": 168,
+                "footX": 326,
+                "footY": 350,
+                "zoom": 3
+              }
+            },
+            "physical": {
+              "x": 475,
+              "y": 620,
+              "direction": "down",
+              "leg": 1,
+              "rest": 0,
+              "phase": 4.971800000000007,
+              "moving": false
+            }
+          }
+        ]
+      },
+      "conversationGestures": {
+        "frames": [
+          "eda.actions.basket-adjust.0",
+          "eda.actions.basket-adjust.1",
+          "eda.actions.basket-adjust.2",
+          "eda.actions.basket-adjust.3"
+        ],
+        "samples": [
+          {
+            "sprite": {
+              "id": "eda",
+              "pose": "basket-adjust-0",
+              "frameKey": "eda.actions.basket-adjust.0",
+              "sourceFile": "/assets/field-cast/eda.png",
+              "logicalSize": [
+                15,
+                31
+              ],
+              "geometry": {
+                "x": 254,
+                "y": 194,
+                "width": 144,
+                "height": 168,
+                "footX": 326,
+                "footY": 350,
+                "zoom": 3
+              }
+            },
+            "physical": {
+              "x": 475,
+              "y": 620,
+              "direction": "down",
+              "leg": 1,
+              "rest": 0,
+              "phase": 5.171900000000007,
+              "moving": false
+            }
+          },
+          {
+            "sprite": {
+              "id": "eda",
+              "pose": "basket-adjust-1",
+              "frameKey": "eda.actions.basket-adjust.1",
+              "sourceFile": "/assets/field-cast/eda.png",
+              "logicalSize": [
+                16,
+                30
+              ],
+              "geometry": {
+                "x": 254,
+                "y": 194,
+                "width": 144,
+                "height": 168,
+                "footX": 326,
+                "footY": 350,
+                "zoom": 3
+              }
+            },
+            "physical": {
+              "x": 475,
+              "y": 620,
+              "direction": "down",
+              "leg": 1,
+              "rest": 0,
+              "phase": 5.171900000000007,
+              "moving": false
+            }
+          },
+          {
+            "sprite": {
+              "id": "eda",
+              "pose": "basket-adjust-1",
+              "frameKey": "eda.actions.basket-adjust.1",
+              "sourceFile": "/assets/field-cast/eda.png",
+              "logicalSize": [
+                16,
+                30
+              ],
+              "geometry": {
+                "x": 254,
+                "y": 194,
+                "width": 144,
+                "height": 168,
+                "footX": 326,
+                "footY": 350,
+                "zoom": 3
+              }
+            },
+            "physical": {
+              "x": 475,
+              "y": 620,
+              "direction": "down",
+              "leg": 1,
+              "rest": 0,
+              "phase": 5.171900000000007,
+              "moving": false
+            }
+          },
+          {
+            "sprite": {
+              "id": "eda",
+              "pose": "basket-adjust-2",
+              "frameKey": "eda.actions.basket-adjust.2",
+              "sourceFile": "/assets/field-cast/eda.png",
+              "logicalSize": [
+                16,
+                31
+              ],
+              "geometry": {
+                "x": 254,
+                "y": 194,
+                "width": 144,
+                "height": 168,
+                "footX": 326,
+                "footY": 350,
+                "zoom": 3
+              }
+            },
+            "physical": {
+              "x": 475,
+              "y": 620,
+              "direction": "down",
+              "leg": 1,
+              "rest": 0,
+              "phase": 5.171900000000007,
+              "moving": false
+            }
+          },
+          {
+            "sprite": {
+              "id": "eda",
+              "pose": "basket-adjust-2",
+              "frameKey": "eda.actions.basket-adjust.2",
+              "sourceFile": "/assets/field-cast/eda.png",
+              "logicalSize": [
+                16,
+                31
+              ],
+              "geometry": {
+                "x": 254,
+                "y": 194,
+                "width": 144,
+                "height": 168,
+                "footX": 326,
+                "footY": 350,
+                "zoom": 3
+              }
+            },
+            "physical": {
+              "x": 475,
+              "y": 620,
+              "direction": "down",
+              "leg": 1,
+              "rest": 0,
+              "phase": 5.171900000000007,
+              "moving": false
+            }
+          },
+          {
+            "sprite": {
+              "id": "eda",
+              "pose": "basket-adjust-3",
+              "frameKey": "eda.actions.basket-adjust.3",
+              "sourceFile": "/assets/field-cast/eda.png",
+              "logicalSize": [
+                15,
+                31
+              ],
+              "geometry": {
+                "x": 254,
+                "y": 194,
+                "width": 144,
+                "height": 168,
+                "footX": 326,
+                "footY": 350,
+                "zoom": 3
+              }
+            },
+            "physical": {
+              "x": 475,
+              "y": 620,
+              "direction": "down",
+              "leg": 1,
+              "rest": 0,
+              "phase": 5.171900000000007,
+              "moving": false
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "burt",
+      "passed": true,
+      "before": {
+        "descriptor": {
+          "id": "burt",
+          "pose": "bird-inspect-0",
+          "frameKey": "burt.actions.bird-inspect.0",
+          "sourceFile": "/assets/field-cast/burt.png",
+          "logicalSize": [
+            20,
+            32
+          ],
+          "geometry": {
+            "x": 370,
+            "y": 197,
+            "width": 144,
+            "height": 168,
+            "footX": 442,
+            "footY": 353,
+            "zoom": 3
+          }
+        },
+        "allSprites": [
+          {
+            "id": "eda",
+            "pose": "basket-adjust-0",
+            "frameKey": "eda.actions.basket-adjust.0",
+            "sourceFile": "/assets/field-cast/eda.png",
+            "logicalSize": [
+              15,
+              31
+            ],
+            "geometry": {
+              "x": 254,
+              "y": 194,
+              "width": 144,
+              "height": 168,
+              "footX": 326,
+              "footY": 350,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "burt",
+            "pose": "bird-inspect-0",
+            "frameKey": "burt.actions.bird-inspect.0",
+            "sourceFile": "/assets/field-cast/burt.png",
+            "logicalSize": [
+              20,
+              32
+            ],
+            "geometry": {
+              "x": 370,
+              "y": 197,
+              "width": 144,
+              "height": 168,
+              "footX": 442,
+              "footY": 353,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 370,
+              "y": 228,
+              "width": 144,
+              "height": 168,
+              "footX": 442,
+              "footY": 384,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "colin",
+            "pose": "right-contact",
+            "frameKey": "colin.walk.right.3",
+            "sourceFile": "/assets/field-cast/colin.png",
+            "logicalSize": [
+              23,
+              41
+            ],
+            "geometry": {
+              "x": 512,
+              "y": 235,
+              "width": 144,
+              "height": 168,
+              "footX": 584,
+              "footY": 391,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "nell",
+            "pose": "stop",
+            "frameKey": "nell.walk.right.0",
+            "sourceFile": "/assets/field-cast/nell.png",
+            "logicalSize": [
+              18,
+              42
+            ],
+            "geometry": {
+              "x": 906,
+              "y": 235,
+              "width": 144,
+              "height": 168,
+              "footX": 978,
+              "footY": 391,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "may",
+            "pose": "stop",
+            "frameKey": "may.walk.left.0",
+            "sourceFile": "/assets/field-cast/may.png",
+            "logicalSize": [
+              17,
+              37
+            ],
+            "geometry": {
+              "x": 444,
+              "y": 309,
+              "width": 144,
+              "height": 168,
+              "footX": 516,
+              "footY": 465,
+              "zoom": 3
+            }
+          }
+        ],
+        "map": "village",
+        "position": {
+          "x": 644.1,
+          "y": 690
+        },
+        "camera": {
+          "x": 0,
+          "y": 129.64467943304794,
+          "width": 1536,
+          "height": 862.0854700854701,
+          "scale": 0.685546875
+        }
+      },
+      "talking": {
+        "descriptor": {
+          "id": "burt",
+          "pose": "bird-inspect-1",
+          "frameKey": "burt.actions.bird-inspect.1",
+          "sourceFile": "/assets/field-cast/burt.png",
+          "logicalSize": [
+            20,
+            32
+          ],
+          "geometry": {
+            "x": 370,
+            "y": 197,
+            "width": 144,
+            "height": 168,
+            "footX": 442,
+            "footY": 353,
+            "zoom": 3
+          }
+        },
+        "allSprites": [
+          {
+            "id": "eda",
+            "pose": "basket-adjust-1",
+            "frameKey": "eda.actions.basket-adjust.1",
+            "sourceFile": "/assets/field-cast/eda.png",
+            "logicalSize": [
+              16,
+              30
+            ],
+            "geometry": {
+              "x": 254,
+              "y": 194,
+              "width": 144,
+              "height": 168,
+              "footX": 326,
+              "footY": 350,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "burt",
+            "pose": "bird-inspect-1",
+            "frameKey": "burt.actions.bird-inspect.1",
+            "sourceFile": "/assets/field-cast/burt.png",
+            "logicalSize": [
+              20,
+              32
+            ],
+            "geometry": {
+              "x": 370,
+              "y": 197,
+              "width": 144,
+              "height": 168,
+              "footX": 442,
+              "footY": 353,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 370,
+              "y": 228,
+              "width": 144,
+              "height": 168,
+              "footX": 442,
+              "footY": 384,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "colin",
+            "pose": "passing",
+            "frameKey": "colin.walk.right.2",
+            "sourceFile": "/assets/field-cast/colin.png",
+            "logicalSize": [
+              18,
+              41
+            ],
+            "geometry": {
+              "x": 594,
+              "y": 243,
+              "width": 144,
+              "height": 168,
+              "footX": 666,
+              "footY": 399,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "nell",
+            "pose": "passing",
+            "frameKey": "nell.walk.left.2",
+            "sourceFile": "/assets/field-cast/nell.png",
+            "logicalSize": [
+              19,
+              42
+            ],
+            "geometry": {
+              "x": 844,
+              "y": 243,
+              "width": 144,
+              "height": 168,
+              "footX": 916,
+              "footY": 399,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "may",
+            "pose": "right-contact",
+            "frameKey": "may.walk.up.3",
+            "sourceFile": "/assets/field-cast/may.png",
+            "logicalSize": [
+              15,
+              35
+            ],
+            "geometry": {
+              "x": 443,
+              "y": 269,
+              "width": 144,
+              "height": 168,
+              "footX": 515,
+              "footY": 425,
+              "zoom": 3
+            }
+          }
+        ],
+        "map": "village",
+        "position": {
+          "x": 644.1,
+          "y": 690
+        },
+        "camera": {
+          "x": 0,
+          "y": 129.64467943304794,
+          "width": 1536,
+          "height": 862.0854700854701,
+          "scale": 0.685546875
+        }
+      },
+      "portraitSource": "/assets/village/cast/ambient.png",
+      "idleGestures": {
+        "frames": [
+          "burt.actions.bird-inspect.1",
+          "burt.actions.bird-inspect.2",
+          "burt.actions.bird-inspect.3",
+          "burt.actions.bird-inspect.0"
+        ],
+        "samples": [
+          {
+            "sprite": {
+              "id": "burt",
+              "pose": "bird-inspect-1",
+              "frameKey": "burt.actions.bird-inspect.1",
+              "sourceFile": "/assets/field-cast/burt.png",
+              "logicalSize": [
+                20,
+                32
+              ],
+              "geometry": {
+                "x": 370,
+                "y": 197,
+                "width": 144,
+                "height": 168,
+                "footX": 442,
+                "footY": 353,
+                "zoom": 3
+              }
+            },
+            "physical": {
+              "x": 645,
+              "y": 620,
+              "direction": "down",
+              "leg": 1,
+              "rest": 0,
+              "phase": 10.042900000000015,
+              "moving": false
+            }
+          },
+          {
+            "sprite": {
+              "id": "burt",
+              "pose": "bird-inspect-2",
+              "frameKey": "burt.actions.bird-inspect.2",
+              "sourceFile": "/assets/field-cast/burt.png",
+              "logicalSize": [
+                20,
+                32
+              ],
+              "geometry": {
+                "x": 370,
+                "y": 197,
+                "width": 144,
+                "height": 168,
+                "footX": 442,
+                "footY": 353,
+                "zoom": 3
+              }
+            },
+            "physical": {
+              "x": 645,
+              "y": 620,
+              "direction": "down",
+              "leg": 1,
+              "rest": 0,
+              "phase": 10.610200000000017,
+              "moving": false
+            }
+          },
+          {
+            "sprite": {
+              "id": "burt",
+              "pose": "bird-inspect-3",
+              "frameKey": "burt.actions.bird-inspect.3",
+              "sourceFile": "/assets/field-cast/burt.png",
+              "logicalSize": [
+                20,
+                32
+              ],
+              "geometry": {
+                "x": 370,
+                "y": 197,
+                "width": 144,
+                "height": 168,
+                "footX": 442,
+                "footY": 353,
+                "zoom": 3
+              }
+            },
+            "physical": {
+              "x": 645,
+              "y": 620,
+              "direction": "down",
+              "leg": 1,
+              "rest": 0,
+              "phase": 11.210900000000018,
+              "moving": false
+            }
+          },
+          {
+            "sprite": {
+              "id": "burt",
+              "pose": "bird-inspect-0",
+              "frameKey": "burt.actions.bird-inspect.0",
+              "sourceFile": "/assets/field-cast/burt.png",
+              "logicalSize": [
+                20,
+                32
+              ],
+              "geometry": {
+                "x": 370,
+                "y": 197,
+                "width": 144,
+                "height": 168,
+                "footX": 442,
+                "footY": 353,
+                "zoom": 3
+              }
+            },
+            "physical": {
+              "x": 645,
+              "y": 620,
+              "direction": "down",
+              "leg": 1,
+              "rest": 0,
+              "phase": 11.778000000000022,
+              "moving": false
+            }
+          },
+          {
+            "sprite": {
+              "id": "burt",
+              "pose": "bird-inspect-0",
+              "frameKey": "burt.actions.bird-inspect.0",
+              "sourceFile": "/assets/field-cast/burt.png",
+              "logicalSize": [
+                20,
+                32
+              ],
+              "geometry": {
+                "x": 370,
+                "y": 197,
+                "width": 144,
+                "height": 168,
+                "footX": 442,
+                "footY": 353,
+                "zoom": 3
+              }
+            },
+            "physical": {
+              "x": 645,
+              "y": 620,
+              "direction": "down",
+              "leg": 1,
+              "rest": 0,
+              "phase": 12.428600000000023,
+              "moving": false
+            }
+          },
+          {
+            "sprite": {
+              "id": "burt",
+              "pose": "bird-inspect-1",
+              "frameKey": "burt.actions.bird-inspect.1",
+              "sourceFile": "/assets/field-cast/burt.png",
+              "logicalSize": [
+                20,
+                32
+              ],
+              "geometry": {
+                "x": 370,
+                "y": 197,
+                "width": 144,
+                "height": 168,
+                "footX": 442,
+                "footY": 353,
+                "zoom": 3
+              }
+            },
+            "physical": {
+              "x": 645,
+              "y": 620,
+              "direction": "down",
+              "leg": 1,
+              "rest": 0,
+              "phase": 12.678800000000024,
+              "moving": false
+            }
+          }
+        ]
+      },
+      "conversationGestures": {
+        "frames": [
+          "burt.actions.bird-inspect.1",
+          "burt.actions.bird-inspect.2",
+          "burt.actions.bird-inspect.3",
+          "burt.actions.bird-inspect.0"
+        ],
+        "samples": [
+          {
+            "sprite": {
+              "id": "burt",
+              "pose": "bird-inspect-1",
+              "frameKey": "burt.actions.bird-inspect.1",
+              "sourceFile": "/assets/field-cast/burt.png",
+              "logicalSize": [
+                20,
+                32
+              ],
+              "geometry": {
+                "x": 370,
+                "y": 197,
+                "width": 144,
+                "height": 168,
+                "footX": 442,
+                "footY": 353,
+                "zoom": 3
+              }
+            },
+            "physical": {
+              "x": 645,
+              "y": 620,
+              "direction": "down",
+              "leg": 1,
+              "rest": 0,
+              "phase": 12.762500000000026,
+              "moving": false
+            }
+          },
+          {
+            "sprite": {
+              "id": "burt",
+              "pose": "bird-inspect-2",
+              "frameKey": "burt.actions.bird-inspect.2",
+              "sourceFile": "/assets/field-cast/burt.png",
+              "logicalSize": [
+                20,
+                32
+              ],
+              "geometry": {
+                "x": 370,
+                "y": 197,
+                "width": 144,
+                "height": 168,
+                "footX": 442,
+                "footY": 353,
+                "zoom": 3
+              }
+            },
+            "physical": {
+              "x": 645,
+              "y": 620,
+              "direction": "down",
+              "leg": 1,
+              "rest": 0,
+              "phase": 12.762500000000026,
+              "moving": false
+            }
+          },
+          {
+            "sprite": {
+              "id": "burt",
+              "pose": "bird-inspect-3",
+              "frameKey": "burt.actions.bird-inspect.3",
+              "sourceFile": "/assets/field-cast/burt.png",
+              "logicalSize": [
+                20,
+                32
+              ],
+              "geometry": {
+                "x": 370,
+                "y": 197,
+                "width": 144,
+                "height": 168,
+                "footX": 442,
+                "footY": 353,
+                "zoom": 3
+              }
+            },
+            "physical": {
+              "x": 645,
+              "y": 620,
+              "direction": "down",
+              "leg": 1,
+              "rest": 0,
+              "phase": 12.762500000000026,
+              "moving": false
+            }
+          },
+          {
+            "sprite": {
+              "id": "burt",
+              "pose": "bird-inspect-0",
+              "frameKey": "burt.actions.bird-inspect.0",
+              "sourceFile": "/assets/field-cast/burt.png",
+              "logicalSize": [
+                20,
+                32
+              ],
+              "geometry": {
+                "x": 370,
+                "y": 197,
+                "width": 144,
+                "height": 168,
+                "footX": 442,
+                "footY": 353,
+                "zoom": 3
+              }
+            },
+            "physical": {
+              "x": 645,
+              "y": 620,
+              "direction": "down",
+              "leg": 1,
+              "rest": 0,
+              "phase": 12.762500000000026,
+              "moving": false
+            }
+          },
+          {
+            "sprite": {
+              "id": "burt",
+              "pose": "bird-inspect-1",
+              "frameKey": "burt.actions.bird-inspect.1",
+              "sourceFile": "/assets/field-cast/burt.png",
+              "logicalSize": [
+                20,
+                32
+              ],
+              "geometry": {
+                "x": 370,
+                "y": 197,
+                "width": 144,
+                "height": 168,
+                "footX": 442,
+                "footY": 353,
+                "zoom": 3
+              }
+            },
+            "physical": {
+              "x": 645,
+              "y": 620,
+              "direction": "down",
+              "leg": 1,
+              "rest": 0,
+              "phase": 12.762500000000026,
+              "moving": false
+            }
+          },
+          {
+            "sprite": {
+              "id": "burt",
+              "pose": "bird-inspect-1",
+              "frameKey": "burt.actions.bird-inspect.1",
+              "sourceFile": "/assets/field-cast/burt.png",
+              "logicalSize": [
+                20,
+                32
+              ],
+              "geometry": {
+                "x": 370,
+                "y": 197,
+                "width": 144,
+                "height": 168,
+                "footX": 442,
+                "footY": 353,
+                "zoom": 3
+              }
+            },
+            "physical": {
+              "x": 645,
+              "y": 620,
+              "direction": "down",
+              "leg": 1,
+              "rest": 0,
+              "phase": 12.762500000000026,
+              "moving": false
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "nell",
+      "passed": true,
+      "before": {
+        "descriptor": {
+          "id": "nell",
+          "pose": "passing",
+          "frameKey": "nell.walk.left.2",
+          "sourceFile": "/assets/field-cast/nell.png",
+          "logicalSize": [
+            19,
+            42
+          ],
+          "geometry": {
+            "x": 687,
+            "y": 241,
+            "width": 144,
+            "height": 168,
+            "footX": 759,
+            "footY": 397,
+            "zoom": 3
+          }
+        },
+        "allSprites": [
+          {
+            "id": "eda",
+            "pose": "basket-adjust-3",
+            "frameKey": "eda.actions.basket-adjust.3",
+            "sourceFile": "/assets/field-cast/eda.png",
+            "logicalSize": [
+              15,
+              31
+            ],
+            "geometry": {
+              "x": 254,
+              "y": 172,
+              "width": 144,
+              "height": 168,
+              "footX": 326,
+              "footY": 328,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "burt",
+            "pose": "bird-inspect-3",
+            "frameKey": "burt.actions.bird-inspect.3",
+            "sourceFile": "/assets/field-cast/burt.png",
+            "logicalSize": [
+              20,
+              32
+            ],
+            "geometry": {
+              "x": 370,
+              "y": 175,
+              "width": 144,
+              "height": 168,
+              "footX": 442,
+              "footY": 331,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "may",
+            "pose": "right-contact",
+            "frameKey": "may.walk.right.3",
+            "sourceFile": "/assets/field-cast/may.png",
+            "logicalSize": [
+              19,
+              37
+            ],
+            "geometry": {
+              "x": 466,
+              "y": 232,
+              "width": 144,
+              "height": 168,
+              "footX": 538,
+              "footY": 388,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "nell",
+            "pose": "passing",
+            "frameKey": "nell.walk.left.2",
+            "sourceFile": "/assets/field-cast/nell.png",
+            "logicalSize": [
+              19,
+              42
+            ],
+            "geometry": {
+              "x": 687,
+              "y": 241,
+              "width": 144,
+              "height": 168,
+              "footX": 759,
+              "footY": 397,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "colin",
+            "pose": "right-contact",
+            "frameKey": "colin.walk.left.3",
+            "sourceFile": "/assets/field-cast/colin.png",
+            "logicalSize": [
+              23,
+              40
+            ],
+            "geometry": {
+              "x": 717,
+              "y": 274,
+              "width": 144,
+              "height": 168,
+              "footX": 789,
+              "footY": 430,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "left-contact",
+            "frameKey": "kiri.walk.down.1",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              27,
+              43
+            ],
+            "geometry": {
+              "x": 688,
+              "y": 288,
+              "width": 144,
+              "height": 168,
+              "footX": 760,
+              "footY": 444,
+              "zoom": 3
+            }
+          }
+        ],
+        "map": "village",
+        "position": {
+          "x": 1108,
+          "y": 808.9
+        },
+        "camera": {
+          "x": 0,
+          "y": 161.9145299145299,
+          "width": 1536,
+          "height": 862.0854700854701,
+          "scale": 0.685546875
+        }
+      },
+      "talking": {
+        "descriptor": {
+          "id": "nell",
+          "pose": "response-3",
+          "frameKey": "nell.actions.response.3",
+          "sourceFile": "/assets/field-cast/nell.png",
+          "logicalSize": [
+            20,
+            42
+          ],
+          "geometry": {
+            "x": 672,
+            "y": 243,
+            "width": 144,
+            "height": 168,
+            "footX": 744,
+            "footY": 399,
+            "zoom": 3
+          }
+        },
+        "allSprites": [
+          {
+            "id": "eda",
+            "pose": "basket-adjust-0",
+            "frameKey": "eda.actions.basket-adjust.0",
+            "sourceFile": "/assets/field-cast/eda.png",
+            "logicalSize": [
+              15,
+              31
+            ],
+            "geometry": {
+              "x": 254,
+              "y": 172,
+              "width": 144,
+              "height": 168,
+              "footX": 326,
+              "footY": 328,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "burt",
+            "pose": "bird-inspect-0",
+            "frameKey": "burt.actions.bird-inspect.0",
+            "sourceFile": "/assets/field-cast/burt.png",
+            "logicalSize": [
+              20,
+              32
+            ],
+            "geometry": {
+              "x": 370,
+              "y": 175,
+              "width": 144,
+              "height": 168,
+              "footX": 442,
+              "footY": 331,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "nell",
+            "pose": "response-3",
+            "frameKey": "nell.actions.response.3",
+            "sourceFile": "/assets/field-cast/nell.png",
+            "logicalSize": [
+              20,
+              42
+            ],
+            "geometry": {
+              "x": 672,
+              "y": 243,
+              "width": 144,
+              "height": 168,
+              "footX": 744,
+              "footY": 399,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "may",
+            "pose": "passing",
+            "frameKey": "may.walk.right.2",
+            "sourceFile": "/assets/field-cast/may.png",
+            "logicalSize": [
+              19,
+              37
+            ],
+            "geometry": {
+              "x": 481,
+              "y": 243,
+              "width": 144,
+              "height": 168,
+              "footX": 553,
+              "footY": 399,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "colin",
+            "pose": "passing",
+            "frameKey": "colin.walk.left.2",
+            "sourceFile": "/assets/field-cast/colin.png",
+            "logicalSize": [
+              19,
+              41
+            ],
+            "geometry": {
+              "x": 686,
+              "y": 273,
+              "width": 144,
+              "height": 168,
+              "footX": 758,
+              "footY": 429,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.left.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              20,
+              42
+            ],
+            "geometry": {
+              "x": 737,
+              "y": 280,
+              "width": 144,
+              "height": 168,
+              "footX": 809,
+              "footY": 436,
+              "zoom": 3
+            }
+          }
+        ],
+        "map": "village",
+        "position": {
+          "x": 1179.4,
+          "y": 797.5
+        },
+        "camera": {
+          "x": 0,
+          "y": 161.9145299145299,
+          "width": 1536,
+          "height": 862.0854700854701,
+          "scale": 0.685546875
+        }
+      },
+      "portraitSource": "/assets/village/cast/ambient.png",
+      "idleGestures": null,
+      "conversationGestures": null
+    },
+    {
+      "id": "colin",
+      "passed": true,
+      "before": {
+        "descriptor": {
+          "id": "colin",
+          "pose": "passing",
+          "frameKey": "colin.walk.left.2",
+          "sourceFile": "/assets/field-cast/colin.png",
+          "logicalSize": [
+            19,
+            41
+          ],
+          "geometry": {
+            "x": 649,
+            "y": 273,
+            "width": 144,
+            "height": 168,
+            "footX": 721,
+            "footY": 429,
+            "zoom": 3
+          }
+        },
+        "allSprites": [
+          {
+            "id": "eda",
+            "pose": "basket-adjust-1",
+            "frameKey": "eda.actions.basket-adjust.1",
+            "sourceFile": "/assets/field-cast/eda.png",
+            "logicalSize": [
+              16,
+              30
+            ],
+            "geometry": {
+              "x": 254,
+              "y": 172,
+              "width": 144,
+              "height": 168,
+              "footX": 326,
+              "footY": 328,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "burt",
+            "pose": "bird-inspect-1",
+            "frameKey": "burt.actions.bird-inspect.1",
+            "sourceFile": "/assets/field-cast/burt.png",
+            "logicalSize": [
+              20,
+              32
+            ],
+            "geometry": {
+              "x": 370,
+              "y": 175,
+              "width": 144,
+              "height": 168,
+              "footX": 442,
+              "footY": 331,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "nell",
+            "pose": "stop",
+            "frameKey": "nell.walk.left.0",
+            "sourceFile": "/assets/field-cast/nell.png",
+            "logicalSize": [
+              18,
+              42
+            ],
+            "geometry": {
+              "x": 667,
+              "y": 243,
+              "width": 144,
+              "height": 168,
+              "footX": 739,
+              "footY": 399,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "may",
+            "pose": "stop",
+            "frameKey": "may.walk.right.0",
+            "sourceFile": "/assets/field-cast/may.png",
+            "logicalSize": [
+              17,
+              37
+            ],
+            "geometry": {
+              "x": 495,
+              "y": 252,
+              "width": 144,
+              "height": 168,
+              "footX": 567,
+              "footY": 408,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "colin",
+            "pose": "passing",
+            "frameKey": "colin.walk.left.2",
+            "sourceFile": "/assets/field-cast/colin.png",
+            "logicalSize": [
+              19,
+              41
+            ],
+            "geometry": {
+              "x": 649,
+              "y": 273,
+              "width": 144,
+              "height": 168,
+              "footX": 721,
+              "footY": 429,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 666,
+              "y": 318,
+              "width": 144,
+              "height": 168,
+              "footX": 738,
+              "footY": 474,
+              "zoom": 3
+            }
+          }
+        ],
+        "map": "village",
+        "position": {
+          "x": 1075.9,
+          "y": 852.7
+        },
+        "camera": {
+          "x": 0,
+          "y": 161.9145299145299,
+          "width": 1536,
+          "height": 862.0854700854701,
+          "scale": 0.685546875
+        }
+      },
+      "talking": {
+        "descriptor": {
+          "id": "colin",
+          "pose": "response-2",
+          "frameKey": "colin.actions.response.2",
+          "sourceFile": "/assets/field-cast/colin.png",
+          "logicalSize": [
+            30,
+            41
+          ],
+          "geometry": {
+            "x": 631,
+            "y": 273,
+            "width": 144,
+            "height": 168,
+            "footX": 703,
+            "footY": 429,
+            "zoom": 3
+          }
+        },
+        "allSprites": [
+          {
+            "id": "eda",
+            "pose": "basket-adjust-2",
+            "frameKey": "eda.actions.basket-adjust.2",
+            "sourceFile": "/assets/field-cast/eda.png",
+            "logicalSize": [
+              16,
+              31
+            ],
+            "geometry": {
+              "x": 254,
+              "y": 172,
+              "width": 144,
+              "height": 168,
+              "footX": 326,
+              "footY": 328,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "burt",
+            "pose": "bird-inspect-2",
+            "frameKey": "burt.actions.bird-inspect.2",
+            "sourceFile": "/assets/field-cast/burt.png",
+            "logicalSize": [
+              20,
+              32
+            ],
+            "geometry": {
+              "x": 370,
+              "y": 175,
+              "width": 144,
+              "height": 168,
+              "footX": 442,
+              "footY": 331,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "nell",
+            "pose": "stop",
+            "frameKey": "nell.walk.left.0",
+            "sourceFile": "/assets/field-cast/nell.png",
+            "logicalSize": [
+              18,
+              42
+            ],
+            "geometry": {
+              "x": 667,
+              "y": 243,
+              "width": 144,
+              "height": 168,
+              "footX": 739,
+              "footY": 399,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "may",
+            "pose": "stop",
+            "frameKey": "may.walk.right.0",
+            "sourceFile": "/assets/field-cast/may.png",
+            "logicalSize": [
+              17,
+              37
+            ],
+            "geometry": {
+              "x": 495,
+              "y": 252,
+              "width": 144,
+              "height": 168,
+              "footX": 567,
+              "footY": 408,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "colin",
+            "pose": "response-2",
+            "frameKey": "colin.actions.response.2",
+            "sourceFile": "/assets/field-cast/colin.png",
+            "logicalSize": [
+              30,
+              41
+            ],
+            "geometry": {
+              "x": 631,
+              "y": 273,
+              "width": 144,
+              "height": 168,
+              "footX": 703,
+              "footY": 429,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 666,
+              "y": 318,
+              "width": 144,
+              "height": 168,
+              "footX": 738,
+              "footY": 474,
+              "zoom": 3
+            }
+          }
+        ],
+        "map": "village",
+        "position": {
+          "x": 1075.9,
+          "y": 852.7
+        },
+        "camera": {
+          "x": 0,
+          "y": 161.9145299145299,
+          "width": 1536,
+          "height": 862.0854700854701,
+          "scale": 0.685546875
+        }
+      },
+      "portraitSource": "/assets/village/cast/ambient.png",
+      "idleGestures": null,
+      "conversationGestures": null
+    },
+    {
+      "id": "may",
+      "passed": true,
+      "before": {
+        "descriptor": {
+          "id": "may",
+          "pose": "stop",
+          "frameKey": "may.walk.right.0",
+          "sourceFile": "/assets/field-cast/may.png",
+          "logicalSize": [
+            17,
+            37
+          ],
+          "geometry": {
+            "x": 495,
+            "y": 252,
+            "width": 144,
+            "height": 168,
+            "footX": 567,
+            "footY": 408,
+            "zoom": 3
+          }
+        },
+        "allSprites": [
+          {
+            "id": "eda",
+            "pose": "basket-adjust-0",
+            "frameKey": "eda.actions.basket-adjust.0",
+            "sourceFile": "/assets/field-cast/eda.png",
+            "logicalSize": [
+              15,
+              31
+            ],
+            "geometry": {
+              "x": 254,
+              "y": 172,
+              "width": 144,
+              "height": 168,
+              "footX": 326,
+              "footY": 328,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "burt",
+            "pose": "bird-inspect-0",
+            "frameKey": "burt.actions.bird-inspect.0",
+            "sourceFile": "/assets/field-cast/burt.png",
+            "logicalSize": [
+              20,
+              32
+            ],
+            "geometry": {
+              "x": 370,
+              "y": 175,
+              "width": 144,
+              "height": 168,
+              "footX": 442,
+              "footY": 331,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "nell",
+            "pose": "stop",
+            "frameKey": "nell.walk.left.0",
+            "sourceFile": "/assets/field-cast/nell.png",
+            "logicalSize": [
+              18,
+              42
+            ],
+            "geometry": {
+              "x": 667,
+              "y": 243,
+              "width": 144,
+              "height": 168,
+              "footX": 739,
+              "footY": 399,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "may",
+            "pose": "stop",
+            "frameKey": "may.walk.right.0",
+            "sourceFile": "/assets/field-cast/may.png",
+            "logicalSize": [
+              17,
+              37
+            ],
+            "geometry": {
+              "x": 495,
+              "y": 252,
+              "width": 144,
+              "height": 168,
+              "footX": 567,
+              "footY": 408,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "colin",
+            "pose": "passing",
+            "frameKey": "colin.walk.left.2",
+            "sourceFile": "/assets/field-cast/colin.png",
+            "logicalSize": [
+              19,
+              41
+            ],
+            "geometry": {
+              "x": 590,
+              "y": 272,
+              "width": 144,
+              "height": 168,
+              "footX": 662,
+              "footY": 428,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 495,
+              "y": 297,
+              "width": 144,
+              "height": 168,
+              "footX": 567,
+              "footY": 453,
+              "zoom": 3
+            }
+          }
+        ],
+        "map": "village",
+        "position": {
+          "x": 826.8,
+          "y": 822.7
+        },
+        "camera": {
+          "x": 0,
+          "y": 161.9145299145299,
+          "width": 1536,
+          "height": 862.0854700854701,
+          "scale": 0.685546875
+        }
+      },
+      "talking": {
+        "descriptor": {
+          "id": "may",
+          "pose": "response-0",
+          "frameKey": "may.actions.response.0",
+          "sourceFile": "/assets/field-cast/may.png",
+          "logicalSize": [
+            18,
+            37
+          ],
+          "geometry": {
+            "x": 495,
+            "y": 252,
+            "width": 144,
+            "height": 168,
+            "footX": 567,
+            "footY": 408,
+            "zoom": 3
+          }
+        },
+        "allSprites": [
+          {
+            "id": "eda",
+            "pose": "basket-adjust-0",
+            "frameKey": "eda.actions.basket-adjust.0",
+            "sourceFile": "/assets/field-cast/eda.png",
+            "logicalSize": [
+              15,
+              31
+            ],
+            "geometry": {
+              "x": 254,
+              "y": 172,
+              "width": 144,
+              "height": 168,
+              "footX": 326,
+              "footY": 328,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "burt",
+            "pose": "bird-inspect-0",
+            "frameKey": "burt.actions.bird-inspect.0",
+            "sourceFile": "/assets/field-cast/burt.png",
+            "logicalSize": [
+              20,
+              32
+            ],
+            "geometry": {
+              "x": 370,
+              "y": 175,
+              "width": 144,
+              "height": 168,
+              "footX": 442,
+              "footY": 331,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "nell",
+            "pose": "passing",
+            "frameKey": "nell.walk.right.2",
+            "sourceFile": "/assets/field-cast/nell.png",
+            "logicalSize": [
+              19,
+              42
+            ],
+            "geometry": {
+              "x": 679,
+              "y": 242,
+              "width": 144,
+              "height": 168,
+              "footX": 751,
+              "footY": 398,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "may",
+            "pose": "response-0",
+            "frameKey": "may.actions.response.0",
+            "sourceFile": "/assets/field-cast/may.png",
+            "logicalSize": [
+              18,
+              37
+            ],
+            "geometry": {
+              "x": 495,
+              "y": 252,
+              "width": 144,
+              "height": 168,
+              "footX": 567,
+              "footY": 408,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "colin",
+            "pose": "passing",
+            "frameKey": "colin.walk.left.2",
+            "sourceFile": "/assets/field-cast/colin.png",
+            "logicalSize": [
+              19,
+              41
+            ],
+            "geometry": {
+              "x": 571,
+              "y": 272,
+              "width": 144,
+              "height": 168,
+              "footX": 643,
+              "footY": 428,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 495,
+              "y": 297,
+              "width": 144,
+              "height": 168,
+              "footX": 567,
+              "footY": 453,
+              "zoom": 3
+            }
+          }
+        ],
+        "map": "village",
+        "position": {
+          "x": 826.8,
+          "y": 822.7
+        },
+        "camera": {
+          "x": 0,
+          "y": 161.9145299145299,
+          "width": 1536,
+          "height": 862.0854700854701,
+          "scale": 0.685546875
+        }
+      },
+      "portraitSource": "/assets/village/cast/ambient.png",
+      "idleGestures": null,
+      "conversationGestures": null
+    },
+    {
+      "id": "haru",
+      "passed": true,
+      "before": {
+        "descriptor": {
+          "id": "haru",
+          "pose": "stand",
+          "frameKey": "haru.stand",
+          "sourceFile": "/assets/field-cast/haru.png",
+          "logicalSize": [
+            16,
+            42
+          ],
+          "geometry": {
+            "x": 614,
+            "y": 275,
+            "width": 144,
+            "height": 168,
+            "footX": 686,
+            "footY": 431,
+            "zoom": 3
+          }
+        },
+        "allSprites": [
+          {
+            "id": "haru",
+            "pose": "stand",
+            "frameKey": "haru.stand",
+            "sourceFile": "/assets/field-cast/haru.png",
+            "logicalSize": [
+              16,
+              42
+            ],
+            "geometry": {
+              "x": 614,
+              "y": 275,
+              "width": 144,
+              "height": 168,
+              "footX": 686,
+              "footY": 431,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 613,
+              "y": 319,
+              "width": 144,
+              "height": 168,
+              "footX": 685,
+              "footY": 475,
+              "zoom": 3
+            }
+          }
+        ],
+        "map": "haru-home",
+        "position": {
+          "x": 999.4,
+          "y": 854.9
+        },
+        "camera": {
+          "x": 0,
+          "y": 161.9145299145299,
+          "width": 1536,
+          "height": 862.0854700854701,
+          "scale": 0.685546875
+        }
+      },
+      "talking": {
+        "descriptor": {
+          "id": "haru",
+          "pose": "stand",
+          "frameKey": "haru.stand",
+          "sourceFile": "/assets/field-cast/haru.png",
+          "logicalSize": [
+            16,
+            42
+          ],
+          "geometry": {
+            "x": 614,
+            "y": 275,
+            "width": 144,
+            "height": 168,
+            "footX": 686,
+            "footY": 431,
+            "zoom": 3
+          }
+        },
+        "allSprites": [
+          {
+            "id": "haru",
+            "pose": "stand",
+            "frameKey": "haru.stand",
+            "sourceFile": "/assets/field-cast/haru.png",
+            "logicalSize": [
+              16,
+              42
+            ],
+            "geometry": {
+              "x": 614,
+              "y": 275,
+              "width": 144,
+              "height": 168,
+              "footX": 686,
+              "footY": 431,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 613,
+              "y": 319,
+              "width": 144,
+              "height": 168,
+              "footX": 685,
+              "footY": 475,
+              "zoom": 3
+            }
+          }
+        ],
+        "map": "haru-home",
+        "position": {
+          "x": 999.4,
+          "y": 854.9
+        },
+        "camera": {
+          "x": 0,
+          "y": 161.9145299145299,
+          "width": 1536,
+          "height": 862.0854700854701,
+          "scale": 0.685546875
+        }
+      },
+      "portraitSource": "/assets/village/cast/chapter-01.png",
+      "idleGestures": null,
+      "conversationGestures": null
+    },
+    {
+      "id": "courier",
+      "passed": true,
+      "before": {
+        "descriptor": {
+          "id": "courier",
+          "pose": "stand",
+          "frameKey": "courier.stand",
+          "sourceFile": "/assets/field-cast/courier.png",
+          "logicalSize": [
+            19,
+            42
+          ],
+          "geometry": {
+            "x": 507,
+            "y": 213,
+            "width": 144,
+            "height": 168,
+            "footX": 579,
+            "footY": 369,
+            "zoom": 3
+          }
+        },
+        "allSprites": [
+          {
+            "id": "courier",
+            "pose": "stand",
+            "frameKey": "courier.stand",
+            "sourceFile": "/assets/field-cast/courier.png",
+            "logicalSize": [
+              19,
+              42
+            ],
+            "geometry": {
+              "x": 507,
+              "y": 213,
+              "width": 144,
+              "height": 168,
+              "footX": 579,
+              "footY": 369,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 506,
+              "y": 264,
+              "width": 144,
+              "height": 168,
+              "footX": 578,
+              "footY": 420,
+              "zoom": 3
+            }
+          }
+        ],
+        "map": "courier-home",
+        "position": {
+          "x": 842.7,
+          "y": 774.9
+        },
+        "camera": {
+          "x": 0,
+          "y": 161.9145299145299,
+          "width": 1536,
+          "height": 862.0854700854701,
+          "scale": 0.685546875
+        }
+      },
+      "talking": {
+        "descriptor": {
+          "id": "courier",
+          "pose": "stand",
+          "frameKey": "courier.stand",
+          "sourceFile": "/assets/field-cast/courier.png",
+          "logicalSize": [
+            19,
+            42
+          ],
+          "geometry": {
+            "x": 507,
+            "y": 213,
+            "width": 144,
+            "height": 168,
+            "footX": 579,
+            "footY": 369,
+            "zoom": 3
+          }
+        },
+        "allSprites": [
+          {
+            "id": "courier",
+            "pose": "stand",
+            "frameKey": "courier.stand",
+            "sourceFile": "/assets/field-cast/courier.png",
+            "logicalSize": [
+              19,
+              42
+            ],
+            "geometry": {
+              "x": 507,
+              "y": 213,
+              "width": 144,
+              "height": 168,
+              "footX": 579,
+              "footY": 369,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 506,
+              "y": 264,
+              "width": 144,
+              "height": 168,
+              "footX": 578,
+              "footY": 420,
+              "zoom": 3
+            }
+          }
+        ],
+        "map": "courier-home",
+        "position": {
+          "x": 842.7,
+          "y": 774.9
+        },
+        "camera": {
+          "x": 0,
+          "y": 161.9145299145299,
+          "width": 1536,
+          "height": 862.0854700854701,
+          "scale": 0.685546875
+        }
+      },
+      "portraitSource": "/assets/village/cast/chapter-01.png",
+      "idleGestures": null,
+      "conversationGestures": null
+    },
+    {
+      "id": "fumi",
+      "passed": true,
+      "before": {
+        "descriptor": {
+          "id": "fumi",
+          "pose": "stand",
+          "frameKey": "fumi.stand",
+          "sourceFile": "/assets/field-cast/fumi.png",
+          "logicalSize": [
+            22,
+            42
+          ],
+          "geometry": {
+            "x": 431,
+            "y": 257,
+            "width": 192,
+            "height": 224,
+            "footX": 527,
+            "footY": 465,
+            "zoom": 4
+          }
+        },
+        "allSprites": [
+          {
+            "id": "fumi",
+            "pose": "stand",
+            "frameKey": "fumi.stand",
+            "sourceFile": "/assets/field-cast/fumi.png",
+            "logicalSize": [
+              22,
+              42
+            ],
+            "geometry": {
+              "x": 431,
+              "y": 257,
+              "width": 192,
+              "height": 224,
+              "footX": 527,
+              "footY": 465,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 431,
+              "y": 313,
+              "width": 192,
+              "height": 224,
+              "footX": 527,
+              "footY": 521,
+              "zoom": 4
+            }
+          }
+        ],
+        "map": "home-fumi",
+        "position": {
+          "x": 780,
+          "y": 600
+        },
+        "camera": {
+          "x": 174.21319796954322,
+          "y": 0,
+          "width": 1211.5736040609136,
+          "height": 680,
+          "scale": 0.8691176470588237
+        }
+      },
+      "talking": {
+        "descriptor": {
+          "id": "fumi",
+          "pose": "stand",
+          "frameKey": "fumi.stand",
+          "sourceFile": "/assets/field-cast/fumi.png",
+          "logicalSize": [
+            22,
+            42
+          ],
+          "geometry": {
+            "x": 431,
+            "y": 257,
+            "width": 192,
+            "height": 224,
+            "footX": 527,
+            "footY": 465,
+            "zoom": 4
+          }
+        },
+        "allSprites": [
+          {
+            "id": "fumi",
+            "pose": "stand",
+            "frameKey": "fumi.stand",
+            "sourceFile": "/assets/field-cast/fumi.png",
+            "logicalSize": [
+              22,
+              42
+            ],
+            "geometry": {
+              "x": 431,
+              "y": 257,
+              "width": 192,
+              "height": 224,
+              "footX": 527,
+              "footY": 465,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 431,
+              "y": 313,
+              "width": 192,
+              "height": 224,
+              "footX": 527,
+              "footY": 521,
+              "zoom": 4
+            }
+          }
+        ],
+        "map": "home-fumi",
+        "position": {
+          "x": 780,
+          "y": 600
+        },
+        "camera": {
+          "x": 174.21319796954322,
+          "y": 0,
+          "width": 1211.5736040609136,
+          "height": 680,
+          "scale": 0.8691176470588237
+        }
+      },
+      "portraitSource": "/assets/village/cast/chapter-02.png",
+      "idleGestures": null,
+      "conversationGestures": null
+    },
+    {
+      "id": "yoshi",
+      "passed": true,
+      "before": {
+        "descriptor": {
+          "id": "yoshi",
+          "pose": "stand",
+          "frameKey": "yoshi.stand",
+          "sourceFile": "/assets/field-cast/yoshi.png",
+          "logicalSize": [
+            15,
+            40
+          ],
+          "geometry": {
+            "x": 431,
+            "y": 257,
+            "width": 192,
+            "height": 224,
+            "footX": 527,
+            "footY": 465,
+            "zoom": 4
+          }
+        },
+        "allSprites": [
+          {
+            "id": "yoshi",
+            "pose": "stand",
+            "frameKey": "yoshi.stand",
+            "sourceFile": "/assets/field-cast/yoshi.png",
+            "logicalSize": [
+              15,
+              40
+            ],
+            "geometry": {
+              "x": 431,
+              "y": 257,
+              "width": 192,
+              "height": 224,
+              "footX": 527,
+              "footY": 465,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 431,
+              "y": 313,
+              "width": 192,
+              "height": 224,
+              "footX": 527,
+              "footY": 521,
+              "zoom": 4
+            }
+          }
+        ],
+        "map": "home-yoshi",
+        "position": {
+          "x": 780,
+          "y": 600
+        },
+        "camera": {
+          "x": 174.21319796954322,
+          "y": 0,
+          "width": 1211.5736040609136,
+          "height": 680,
+          "scale": 0.8691176470588237
+        }
+      },
+      "talking": {
+        "descriptor": {
+          "id": "yoshi",
+          "pose": "stand",
+          "frameKey": "yoshi.stand",
+          "sourceFile": "/assets/field-cast/yoshi.png",
+          "logicalSize": [
+            15,
+            40
+          ],
+          "geometry": {
+            "x": 431,
+            "y": 257,
+            "width": 192,
+            "height": 224,
+            "footX": 527,
+            "footY": 465,
+            "zoom": 4
+          }
+        },
+        "allSprites": [
+          {
+            "id": "yoshi",
+            "pose": "stand",
+            "frameKey": "yoshi.stand",
+            "sourceFile": "/assets/field-cast/yoshi.png",
+            "logicalSize": [
+              15,
+              40
+            ],
+            "geometry": {
+              "x": 431,
+              "y": 257,
+              "width": 192,
+              "height": 224,
+              "footX": 527,
+              "footY": 465,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 431,
+              "y": 313,
+              "width": 192,
+              "height": 224,
+              "footX": 527,
+              "footY": 521,
+              "zoom": 4
+            }
+          }
+        ],
+        "map": "home-yoshi",
+        "position": {
+          "x": 780,
+          "y": 600
+        },
+        "camera": {
+          "x": 174.21319796954322,
+          "y": 0,
+          "width": 1211.5736040609136,
+          "height": 680,
+          "scale": 0.8691176470588237
+        }
+      },
+      "portraitSource": "/assets/village/cast/chapter-02.png",
+      "idleGestures": null,
+      "conversationGestures": null
+    },
+    {
+      "id": "nono",
+      "passed": true,
+      "before": {
+        "descriptor": {
+          "id": "nono",
+          "pose": "stand",
+          "frameKey": "nono.stand",
+          "sourceFile": "/assets/field-cast/nono.png",
+          "logicalSize": [
+            22,
+            39
+          ],
+          "geometry": {
+            "x": 431,
+            "y": 257,
+            "width": 192,
+            "height": 224,
+            "footX": 527,
+            "footY": 465,
+            "zoom": 4
+          }
+        },
+        "allSprites": [
+          {
+            "id": "nono",
+            "pose": "stand",
+            "frameKey": "nono.stand",
+            "sourceFile": "/assets/field-cast/nono.png",
+            "logicalSize": [
+              22,
+              39
+            ],
+            "geometry": {
+              "x": 431,
+              "y": 257,
+              "width": 192,
+              "height": 224,
+              "footX": 527,
+              "footY": 465,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 431,
+              "y": 313,
+              "width": 192,
+              "height": 224,
+              "footX": 527,
+              "footY": 521,
+              "zoom": 4
+            }
+          }
+        ],
+        "map": "home-nono",
+        "position": {
+          "x": 780,
+          "y": 600
+        },
+        "camera": {
+          "x": 174.21319796954322,
+          "y": 0,
+          "width": 1211.5736040609136,
+          "height": 680,
+          "scale": 0.8691176470588237
+        }
+      },
+      "talking": {
+        "descriptor": {
+          "id": "nono",
+          "pose": "stand",
+          "frameKey": "nono.stand",
+          "sourceFile": "/assets/field-cast/nono.png",
+          "logicalSize": [
+            22,
+            39
+          ],
+          "geometry": {
+            "x": 431,
+            "y": 257,
+            "width": 192,
+            "height": 224,
+            "footX": 527,
+            "footY": 465,
+            "zoom": 4
+          }
+        },
+        "allSprites": [
+          {
+            "id": "nono",
+            "pose": "stand",
+            "frameKey": "nono.stand",
+            "sourceFile": "/assets/field-cast/nono.png",
+            "logicalSize": [
+              22,
+              39
+            ],
+            "geometry": {
+              "x": 431,
+              "y": 257,
+              "width": 192,
+              "height": 224,
+              "footX": 527,
+              "footY": 465,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 431,
+              "y": 313,
+              "width": 192,
+              "height": 224,
+              "footX": 527,
+              "footY": 521,
+              "zoom": 4
+            }
+          }
+        ],
+        "map": "home-nono",
+        "position": {
+          "x": 780,
+          "y": 600
+        },
+        "camera": {
+          "x": 174.21319796954322,
+          "y": 0,
+          "width": 1211.5736040609136,
+          "height": 680,
+          "scale": 0.8691176470588237
+        }
+      },
+      "portraitSource": "/assets/village/cast/chapter-02.png",
+      "idleGestures": null,
+      "conversationGestures": null
+    },
+    {
+      "id": "kana",
+      "passed": true,
+      "before": {
+        "descriptor": {
+          "id": "kana",
+          "pose": "stand",
+          "frameKey": "kana.stand",
+          "sourceFile": "/assets/field-cast/kana.png",
+          "logicalSize": [
+            20,
+            42
+          ],
+          "geometry": {
+            "x": 431,
+            "y": 257,
+            "width": 192,
+            "height": 224,
+            "footX": 527,
+            "footY": 465,
+            "zoom": 4
+          }
+        },
+        "allSprites": [
+          {
+            "id": "kana",
+            "pose": "stand",
+            "frameKey": "kana.stand",
+            "sourceFile": "/assets/field-cast/kana.png",
+            "logicalSize": [
+              20,
+              42
+            ],
+            "geometry": {
+              "x": 431,
+              "y": 257,
+              "width": 192,
+              "height": 224,
+              "footX": 527,
+              "footY": 465,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 431,
+              "y": 313,
+              "width": 192,
+              "height": 224,
+              "footX": 527,
+              "footY": 521,
+              "zoom": 4
+            }
+          }
+        ],
+        "map": "home-kana",
+        "position": {
+          "x": 780,
+          "y": 600
+        },
+        "camera": {
+          "x": 174.21319796954322,
+          "y": 0,
+          "width": 1211.5736040609136,
+          "height": 680,
+          "scale": 0.8691176470588237
+        }
+      },
+      "talking": {
+        "descriptor": {
+          "id": "kana",
+          "pose": "stand",
+          "frameKey": "kana.stand",
+          "sourceFile": "/assets/field-cast/kana.png",
+          "logicalSize": [
+            20,
+            42
+          ],
+          "geometry": {
+            "x": 431,
+            "y": 257,
+            "width": 192,
+            "height": 224,
+            "footX": 527,
+            "footY": 465,
+            "zoom": 4
+          }
+        },
+        "allSprites": [
+          {
+            "id": "kana",
+            "pose": "stand",
+            "frameKey": "kana.stand",
+            "sourceFile": "/assets/field-cast/kana.png",
+            "logicalSize": [
+              20,
+              42
+            ],
+            "geometry": {
+              "x": 431,
+              "y": 257,
+              "width": 192,
+              "height": 224,
+              "footX": 527,
+              "footY": 465,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 431,
+              "y": 313,
+              "width": 192,
+              "height": 224,
+              "footX": 527,
+              "footY": 521,
+              "zoom": 4
+            }
+          }
+        ],
+        "map": "home-kana",
+        "position": {
+          "x": 780,
+          "y": 600
+        },
+        "camera": {
+          "x": 174.21319796954322,
+          "y": 0,
+          "width": 1211.5736040609136,
+          "height": 680,
+          "scale": 0.8691176470588237
+        }
+      },
+      "portraitSource": "/assets/village/cast/chapter-03.png",
+      "idleGestures": null,
+      "conversationGestures": null
+    },
+    {
+      "id": "sei",
+      "passed": true,
+      "before": {
+        "descriptor": {
+          "id": "sei",
+          "pose": "stand",
+          "frameKey": "sei.stand",
+          "sourceFile": "/assets/field-cast/sei.png",
+          "logicalSize": [
+            23,
+            41
+          ],
+          "geometry": {
+            "x": 614,
+            "y": 275,
+            "width": 144,
+            "height": 168,
+            "footX": 686,
+            "footY": 431,
+            "zoom": 3
+          }
+        },
+        "allSprites": [
+          {
+            "id": "sei",
+            "pose": "stand",
+            "frameKey": "sei.stand",
+            "sourceFile": "/assets/field-cast/sei.png",
+            "logicalSize": [
+              23,
+              41
+            ],
+            "geometry": {
+              "x": 614,
+              "y": 275,
+              "width": 144,
+              "height": 168,
+              "footX": 686,
+              "footY": 431,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 613,
+              "y": 319,
+              "width": 144,
+              "height": 168,
+              "footX": 685,
+              "footY": 475,
+              "zoom": 3
+            }
+          }
+        ],
+        "map": "home-sei",
+        "position": {
+          "x": 999.3,
+          "y": 854.9
+        },
+        "camera": {
+          "x": 0,
+          "y": 161.9145299145299,
+          "width": 1536,
+          "height": 862.0854700854701,
+          "scale": 0.685546875
+        }
+      },
+      "talking": {
+        "descriptor": {
+          "id": "sei",
+          "pose": "stand",
+          "frameKey": "sei.stand",
+          "sourceFile": "/assets/field-cast/sei.png",
+          "logicalSize": [
+            23,
+            41
+          ],
+          "geometry": {
+            "x": 614,
+            "y": 275,
+            "width": 144,
+            "height": 168,
+            "footX": 686,
+            "footY": 431,
+            "zoom": 3
+          }
+        },
+        "allSprites": [
+          {
+            "id": "sei",
+            "pose": "stand",
+            "frameKey": "sei.stand",
+            "sourceFile": "/assets/field-cast/sei.png",
+            "logicalSize": [
+              23,
+              41
+            ],
+            "geometry": {
+              "x": 614,
+              "y": 275,
+              "width": 144,
+              "height": 168,
+              "footX": 686,
+              "footY": 431,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 613,
+              "y": 319,
+              "width": 144,
+              "height": 168,
+              "footX": 685,
+              "footY": 475,
+              "zoom": 3
+            }
+          }
+        ],
+        "map": "home-sei",
+        "position": {
+          "x": 999.3,
+          "y": 854.9
+        },
+        "camera": {
+          "x": 0,
+          "y": 161.9145299145299,
+          "width": 1536,
+          "height": 862.0854700854701,
+          "scale": 0.685546875
+        }
+      },
+      "portraitSource": "/assets/village/cast/chapter-03.png",
+      "idleGestures": null,
+      "conversationGestures": null
+    },
+    {
+      "id": "nao",
+      "passed": true,
+      "before": {
+        "descriptor": {
+          "id": "nao",
+          "pose": "stand",
+          "frameKey": "nao.stand",
+          "sourceFile": "/assets/field-cast/nao.png",
+          "logicalSize": [
+            15,
+            42
+          ],
+          "geometry": {
+            "x": 431,
+            "y": 257,
+            "width": 192,
+            "height": 224,
+            "footX": 527,
+            "footY": 465,
+            "zoom": 4
+          }
+        },
+        "allSprites": [
+          {
+            "id": "nao",
+            "pose": "stand",
+            "frameKey": "nao.stand",
+            "sourceFile": "/assets/field-cast/nao.png",
+            "logicalSize": [
+              15,
+              42
+            ],
+            "geometry": {
+              "x": 431,
+              "y": 257,
+              "width": 192,
+              "height": 224,
+              "footX": 527,
+              "footY": 465,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 431,
+              "y": 313,
+              "width": 192,
+              "height": 224,
+              "footX": 527,
+              "footY": 521,
+              "zoom": 4
+            }
+          }
+        ],
+        "map": "home-nao",
+        "position": {
+          "x": 780,
+          "y": 600
+        },
+        "camera": {
+          "x": 174.21319796954322,
+          "y": 0,
+          "width": 1211.5736040609136,
+          "height": 680,
+          "scale": 0.8691176470588237
+        }
+      },
+      "talking": {
+        "descriptor": {
+          "id": "nao",
+          "pose": "stand",
+          "frameKey": "nao.stand",
+          "sourceFile": "/assets/field-cast/nao.png",
+          "logicalSize": [
+            15,
+            42
+          ],
+          "geometry": {
+            "x": 431,
+            "y": 257,
+            "width": 192,
+            "height": 224,
+            "footX": 527,
+            "footY": 465,
+            "zoom": 4
+          }
+        },
+        "allSprites": [
+          {
+            "id": "nao",
+            "pose": "stand",
+            "frameKey": "nao.stand",
+            "sourceFile": "/assets/field-cast/nao.png",
+            "logicalSize": [
+              15,
+              42
+            ],
+            "geometry": {
+              "x": 431,
+              "y": 257,
+              "width": 192,
+              "height": 224,
+              "footX": 527,
+              "footY": 465,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 431,
+              "y": 313,
+              "width": 192,
+              "height": 224,
+              "footX": 527,
+              "footY": 521,
+              "zoom": 4
+            }
+          }
+        ],
+        "map": "home-nao",
+        "position": {
+          "x": 780,
+          "y": 600
+        },
+        "camera": {
+          "x": 174.21319796954322,
+          "y": 0,
+          "width": 1211.5736040609136,
+          "height": 680,
+          "scale": 0.8691176470588237
+        }
+      },
+      "portraitSource": "/assets/village/cast/chapter-03.png",
+      "idleGestures": null,
+      "conversationGestures": null
+    },
+    {
+      "id": "en",
+      "passed": true,
+      "before": {
+        "descriptor": {
+          "id": "en",
+          "pose": "stand",
+          "frameKey": "en.stand",
+          "sourceFile": "/assets/field-cast/en.png",
+          "logicalSize": [
+            21,
+            41
+          ],
+          "geometry": {
+            "x": 431,
+            "y": 257,
+            "width": 192,
+            "height": 224,
+            "footX": 527,
+            "footY": 465,
+            "zoom": 4
+          }
+        },
+        "allSprites": [
+          {
+            "id": "en",
+            "pose": "stand",
+            "frameKey": "en.stand",
+            "sourceFile": "/assets/field-cast/en.png",
+            "logicalSize": [
+              21,
+              41
+            ],
+            "geometry": {
+              "x": 431,
+              "y": 257,
+              "width": 192,
+              "height": 224,
+              "footX": 527,
+              "footY": 465,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 431,
+              "y": 313,
+              "width": 192,
+              "height": 224,
+              "footX": 527,
+              "footY": 521,
+              "zoom": 4
+            }
+          }
+        ],
+        "map": "home-en",
+        "position": {
+          "x": 780,
+          "y": 600
+        },
+        "camera": {
+          "x": 174.21319796954322,
+          "y": 0,
+          "width": 1211.5736040609136,
+          "height": 680,
+          "scale": 0.8691176470588237
+        }
+      },
+      "talking": {
+        "descriptor": {
+          "id": "en",
+          "pose": "stand",
+          "frameKey": "en.stand",
+          "sourceFile": "/assets/field-cast/en.png",
+          "logicalSize": [
+            21,
+            41
+          ],
+          "geometry": {
+            "x": 431,
+            "y": 257,
+            "width": 192,
+            "height": 224,
+            "footX": 527,
+            "footY": 465,
+            "zoom": 4
+          }
+        },
+        "allSprites": [
+          {
+            "id": "en",
+            "pose": "stand",
+            "frameKey": "en.stand",
+            "sourceFile": "/assets/field-cast/en.png",
+            "logicalSize": [
+              21,
+              41
+            ],
+            "geometry": {
+              "x": 431,
+              "y": 257,
+              "width": 192,
+              "height": 224,
+              "footX": 527,
+              "footY": 465,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 431,
+              "y": 313,
+              "width": 192,
+              "height": 224,
+              "footX": 527,
+              "footY": 521,
+              "zoom": 4
+            }
+          }
+        ],
+        "map": "home-en",
+        "position": {
+          "x": 780,
+          "y": 600
+        },
+        "camera": {
+          "x": 174.21319796954322,
+          "y": 0,
+          "width": 1211.5736040609136,
+          "height": 680,
+          "scale": 0.8691176470588237
+        }
+      },
+      "portraitSource": "/assets/village/cast/chapter-04.png",
+      "idleGestures": null,
+      "conversationGestures": null
+    },
+    {
+      "id": "maki",
+      "passed": true,
+      "before": {
+        "descriptor": {
+          "id": "maki",
+          "pose": "stand",
+          "frameKey": "maki.stand",
+          "sourceFile": "/assets/field-cast/maki.png",
+          "logicalSize": [
+            19,
+            42
+          ],
+          "geometry": {
+            "x": 431,
+            "y": 257,
+            "width": 192,
+            "height": 224,
+            "footX": 527,
+            "footY": 465,
+            "zoom": 4
+          }
+        },
+        "allSprites": [
+          {
+            "id": "maki",
+            "pose": "stand",
+            "frameKey": "maki.stand",
+            "sourceFile": "/assets/field-cast/maki.png",
+            "logicalSize": [
+              19,
+              42
+            ],
+            "geometry": {
+              "x": 431,
+              "y": 257,
+              "width": 192,
+              "height": 224,
+              "footX": 527,
+              "footY": 465,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 431,
+              "y": 313,
+              "width": 192,
+              "height": 224,
+              "footX": 527,
+              "footY": 521,
+              "zoom": 4
+            }
+          }
+        ],
+        "map": "home-maki",
+        "position": {
+          "x": 780,
+          "y": 600
+        },
+        "camera": {
+          "x": 174.21319796954322,
+          "y": 0,
+          "width": 1211.5736040609136,
+          "height": 680,
+          "scale": 0.8691176470588237
+        }
+      },
+      "talking": {
+        "descriptor": {
+          "id": "maki",
+          "pose": "stand",
+          "frameKey": "maki.stand",
+          "sourceFile": "/assets/field-cast/maki.png",
+          "logicalSize": [
+            19,
+            42
+          ],
+          "geometry": {
+            "x": 431,
+            "y": 257,
+            "width": 192,
+            "height": 224,
+            "footX": 527,
+            "footY": 465,
+            "zoom": 4
+          }
+        },
+        "allSprites": [
+          {
+            "id": "maki",
+            "pose": "stand",
+            "frameKey": "maki.stand",
+            "sourceFile": "/assets/field-cast/maki.png",
+            "logicalSize": [
+              19,
+              42
+            ],
+            "geometry": {
+              "x": 431,
+              "y": 257,
+              "width": 192,
+              "height": 224,
+              "footX": 527,
+              "footY": 465,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 431,
+              "y": 313,
+              "width": 192,
+              "height": 224,
+              "footX": 527,
+              "footY": 521,
+              "zoom": 4
+            }
+          }
+        ],
+        "map": "home-maki",
+        "position": {
+          "x": 780,
+          "y": 600
+        },
+        "camera": {
+          "x": 174.21319796954322,
+          "y": 0,
+          "width": 1211.5736040609136,
+          "height": 680,
+          "scale": 0.8691176470588237
+        }
+      },
+      "portraitSource": "/assets/village/cast/chapter-04.png",
+      "idleGestures": null,
+      "conversationGestures": null
+    },
+    {
+      "id": "rii",
+      "passed": true,
+      "before": {
+        "descriptor": {
+          "id": "rii",
+          "pose": "stand",
+          "frameKey": "rii.stand",
+          "sourceFile": "/assets/field-cast/rii.png",
+          "logicalSize": [
+            16,
+            39
+          ],
+          "geometry": {
+            "x": 432,
+            "y": 257,
+            "width": 192,
+            "height": 224,
+            "footX": 528,
+            "footY": 465,
+            "zoom": 4
+          }
+        },
+        "allSprites": [
+          {
+            "id": "rii",
+            "pose": "stand",
+            "frameKey": "rii.stand",
+            "sourceFile": "/assets/field-cast/rii.png",
+            "logicalSize": [
+              16,
+              39
+            ],
+            "geometry": {
+              "x": 432,
+              "y": 257,
+              "width": 192,
+              "height": 224,
+              "footX": 528,
+              "footY": 465,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 431,
+              "y": 314,
+              "width": 192,
+              "height": 224,
+              "footX": 527,
+              "footY": 522,
+              "zoom": 4
+            }
+          }
+        ],
+        "map": "home-rii",
+        "position": {
+          "x": 648.2,
+          "y": 600
+        },
+        "camera": {
+          "x": 42.398750073114,
+          "y": 0,
+          "width": 1211.5736040609136,
+          "height": 680,
+          "scale": 0.8691176470588237
+        }
+      },
+      "talking": {
+        "descriptor": {
+          "id": "rii",
+          "pose": "stand",
+          "frameKey": "rii.stand",
+          "sourceFile": "/assets/field-cast/rii.png",
+          "logicalSize": [
+            16,
+            39
+          ],
+          "geometry": {
+            "x": 432,
+            "y": 257,
+            "width": 192,
+            "height": 224,
+            "footX": 528,
+            "footY": 465,
+            "zoom": 4
+          }
+        },
+        "allSprites": [
+          {
+            "id": "rii",
+            "pose": "stand",
+            "frameKey": "rii.stand",
+            "sourceFile": "/assets/field-cast/rii.png",
+            "logicalSize": [
+              16,
+              39
+            ],
+            "geometry": {
+              "x": 432,
+              "y": 257,
+              "width": 192,
+              "height": 224,
+              "footX": 528,
+              "footY": 465,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 431,
+              "y": 314,
+              "width": 192,
+              "height": 224,
+              "footX": 527,
+              "footY": 522,
+              "zoom": 4
+            }
+          }
+        ],
+        "map": "home-rii",
+        "position": {
+          "x": 648.2,
+          "y": 600
+        },
+        "camera": {
+          "x": 42.398750073114,
+          "y": 0,
+          "width": 1211.5736040609136,
+          "height": 680,
+          "scale": 0.8691176470588237
+        }
+      },
+      "portraitSource": "/assets/village/cast/chapter-04.png",
+      "idleGestures": null,
+      "conversationGestures": null
+    },
+    {
+      "id": "towa",
+      "passed": true,
+      "before": {
+        "descriptor": {
+          "id": "towa",
+          "pose": "stand",
+          "frameKey": "towa.stand",
+          "sourceFile": "/assets/field-cast/towa.png",
+          "logicalSize": [
+            19,
+            42
+          ],
+          "geometry": {
+            "x": 432,
+            "y": 257,
+            "width": 192,
+            "height": 224,
+            "footX": 528,
+            "footY": 465,
+            "zoom": 4
+          }
+        },
+        "allSprites": [
+          {
+            "id": "towa",
+            "pose": "stand",
+            "frameKey": "towa.stand",
+            "sourceFile": "/assets/field-cast/towa.png",
+            "logicalSize": [
+              19,
+              42
+            ],
+            "geometry": {
+              "x": 432,
+              "y": 257,
+              "width": 192,
+              "height": 224,
+              "footX": 528,
+              "footY": 465,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 431,
+              "y": 314,
+              "width": 192,
+              "height": 224,
+              "footX": 527,
+              "footY": 522,
+              "zoom": 4
+            }
+          }
+        ],
+        "map": "home-towa",
+        "position": {
+          "x": 648.2,
+          "y": 600
+        },
+        "camera": {
+          "x": 42.462726711184246,
+          "y": 0,
+          "width": 1211.5736040609136,
+          "height": 680,
+          "scale": 0.8691176470588237
+        }
+      },
+      "talking": {
+        "descriptor": {
+          "id": "towa",
+          "pose": "stand",
+          "frameKey": "towa.stand",
+          "sourceFile": "/assets/field-cast/towa.png",
+          "logicalSize": [
+            19,
+            42
+          ],
+          "geometry": {
+            "x": 432,
+            "y": 257,
+            "width": 192,
+            "height": 224,
+            "footX": 528,
+            "footY": 465,
+            "zoom": 4
+          }
+        },
+        "allSprites": [
+          {
+            "id": "towa",
+            "pose": "stand",
+            "frameKey": "towa.stand",
+            "sourceFile": "/assets/field-cast/towa.png",
+            "logicalSize": [
+              19,
+              42
+            ],
+            "geometry": {
+              "x": 432,
+              "y": 257,
+              "width": 192,
+              "height": 224,
+              "footX": 528,
+              "footY": 465,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 431,
+              "y": 314,
+              "width": 192,
+              "height": 224,
+              "footX": 527,
+              "footY": 522,
+              "zoom": 4
+            }
+          }
+        ],
+        "map": "home-towa",
+        "position": {
+          "x": 648.2,
+          "y": 600
+        },
+        "camera": {
+          "x": 42.462726711184246,
+          "y": 0,
+          "width": 1211.5736040609136,
+          "height": 680,
+          "scale": 0.8691176470588237
+        }
+      },
+      "portraitSource": "/assets/village/cast/chapter-05.png",
+      "idleGestures": null,
+      "conversationGestures": null
+    },
+    {
+      "id": "yui",
+      "passed": true,
+      "before": {
+        "descriptor": {
+          "id": "yui",
+          "pose": "stand",
+          "frameKey": "yui.stand",
+          "sourceFile": "/assets/field-cast/yui.png",
+          "logicalSize": [
+            16,
+            35
+          ],
+          "geometry": {
+            "x": 507,
+            "y": 213,
+            "width": 144,
+            "height": 168,
+            "footX": 579,
+            "footY": 369,
+            "zoom": 3
+          }
+        },
+        "allSprites": [
+          {
+            "id": "yui",
+            "pose": "stand",
+            "frameKey": "yui.stand",
+            "sourceFile": "/assets/field-cast/yui.png",
+            "logicalSize": [
+              16,
+              35
+            ],
+            "geometry": {
+              "x": 507,
+              "y": 213,
+              "width": 144,
+              "height": 168,
+              "footX": 579,
+              "footY": 369,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 506,
+              "y": 264,
+              "width": 144,
+              "height": 168,
+              "footX": 578,
+              "footY": 420,
+              "zoom": 3
+            }
+          }
+        ],
+        "map": "home-yui",
+        "position": {
+          "x": 842.8,
+          "y": 774.9
+        },
+        "camera": {
+          "x": 0,
+          "y": 161.9145299145299,
+          "width": 1536,
+          "height": 862.0854700854701,
+          "scale": 0.685546875
+        }
+      },
+      "talking": {
+        "descriptor": {
+          "id": "yui",
+          "pose": "stand",
+          "frameKey": "yui.stand",
+          "sourceFile": "/assets/field-cast/yui.png",
+          "logicalSize": [
+            16,
+            35
+          ],
+          "geometry": {
+            "x": 507,
+            "y": 213,
+            "width": 144,
+            "height": 168,
+            "footX": 579,
+            "footY": 369,
+            "zoom": 3
+          }
+        },
+        "allSprites": [
+          {
+            "id": "yui",
+            "pose": "stand",
+            "frameKey": "yui.stand",
+            "sourceFile": "/assets/field-cast/yui.png",
+            "logicalSize": [
+              16,
+              35
+            ],
+            "geometry": {
+              "x": 507,
+              "y": 213,
+              "width": 144,
+              "height": 168,
+              "footX": 579,
+              "footY": 369,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 506,
+              "y": 264,
+              "width": 144,
+              "height": 168,
+              "footX": 578,
+              "footY": 420,
+              "zoom": 3
+            }
+          }
+        ],
+        "map": "home-yui",
+        "position": {
+          "x": 842.8,
+          "y": 774.9
+        },
+        "camera": {
+          "x": 0,
+          "y": 161.9145299145299,
+          "width": 1536,
+          "height": 862.0854700854701,
+          "scale": 0.685546875
+        }
+      },
+      "portraitSource": "/assets/village/cast/chapter-05.png",
+      "idleGestures": null,
+      "conversationGestures": null
+    },
+    {
+      "id": "hoto",
+      "passed": true,
+      "before": {
+        "descriptor": {
+          "id": "hoto",
+          "pose": "stand",
+          "frameKey": "hoto.stand",
+          "sourceFile": "/assets/field-cast/hoto.png",
+          "logicalSize": [
+            18,
+            42
+          ],
+          "geometry": {
+            "x": 431,
+            "y": 257,
+            "width": 192,
+            "height": 224,
+            "footX": 527,
+            "footY": 465,
+            "zoom": 4
+          }
+        },
+        "allSprites": [
+          {
+            "id": "hoto",
+            "pose": "stand",
+            "frameKey": "hoto.stand",
+            "sourceFile": "/assets/field-cast/hoto.png",
+            "logicalSize": [
+              18,
+              42
+            ],
+            "geometry": {
+              "x": 431,
+              "y": 257,
+              "width": 192,
+              "height": 224,
+              "footX": 527,
+              "footY": 465,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 431,
+              "y": 313,
+              "width": 192,
+              "height": 224,
+              "footX": 527,
+              "footY": 521,
+              "zoom": 4
+            }
+          }
+        ],
+        "map": "home-hoto",
+        "position": {
+          "x": 780,
+          "y": 600
+        },
+        "camera": {
+          "x": 174.21319796954322,
+          "y": 0,
+          "width": 1211.5736040609136,
+          "height": 680,
+          "scale": 0.8691176470588237
+        }
+      },
+      "talking": {
+        "descriptor": {
+          "id": "hoto",
+          "pose": "stand",
+          "frameKey": "hoto.stand",
+          "sourceFile": "/assets/field-cast/hoto.png",
+          "logicalSize": [
+            18,
+            42
+          ],
+          "geometry": {
+            "x": 431,
+            "y": 257,
+            "width": 192,
+            "height": 224,
+            "footX": 527,
+            "footY": 465,
+            "zoom": 4
+          }
+        },
+        "allSprites": [
+          {
+            "id": "hoto",
+            "pose": "stand",
+            "frameKey": "hoto.stand",
+            "sourceFile": "/assets/field-cast/hoto.png",
+            "logicalSize": [
+              18,
+              42
+            ],
+            "geometry": {
+              "x": 431,
+              "y": 257,
+              "width": 192,
+              "height": 224,
+              "footX": 527,
+              "footY": 465,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 431,
+              "y": 313,
+              "width": 192,
+              "height": 224,
+              "footX": 527,
+              "footY": 521,
+              "zoom": 4
+            }
+          }
+        ],
+        "map": "home-hoto",
+        "position": {
+          "x": 780,
+          "y": 600
+        },
+        "camera": {
+          "x": 174.21319796954322,
+          "y": 0,
+          "width": 1211.5736040609136,
+          "height": 680,
+          "scale": 0.8691176470588237
+        }
+      },
+      "portraitSource": "/assets/village/cast/chapter-05.png",
+      "idleGestures": null,
+      "conversationGestures": null
+    },
+    {
+      "id": "fuku",
+      "passed": true,
+      "before": {
+        "descriptor": {
+          "id": "fuku",
+          "pose": "stand",
+          "frameKey": "fuku.stand",
+          "sourceFile": "/assets/field-cast/fuku.png",
+          "logicalSize": [
+            17,
+            38
+          ],
+          "geometry": {
+            "x": 431,
+            "y": 257,
+            "width": 192,
+            "height": 224,
+            "footX": 527,
+            "footY": 465,
+            "zoom": 4
+          }
+        },
+        "allSprites": [
+          {
+            "id": "fuku",
+            "pose": "stand",
+            "frameKey": "fuku.stand",
+            "sourceFile": "/assets/field-cast/fuku.png",
+            "logicalSize": [
+              17,
+              38
+            ],
+            "geometry": {
+              "x": 431,
+              "y": 257,
+              "width": 192,
+              "height": 224,
+              "footX": 527,
+              "footY": 465,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 431,
+              "y": 313,
+              "width": 192,
+              "height": 224,
+              "footX": 527,
+              "footY": 521,
+              "zoom": 4
+            }
+          }
+        ],
+        "map": "home-fuku",
+        "position": {
+          "x": 700,
+          "y": 600
+        },
+        "camera": {
+          "x": 94.21319796954322,
+          "y": 0,
+          "width": 1211.5736040609136,
+          "height": 680,
+          "scale": 0.8691176470588237
+        }
+      },
+      "talking": {
+        "descriptor": {
+          "id": "fuku",
+          "pose": "stand",
+          "frameKey": "fuku.stand",
+          "sourceFile": "/assets/field-cast/fuku.png",
+          "logicalSize": [
+            17,
+            38
+          ],
+          "geometry": {
+            "x": 431,
+            "y": 257,
+            "width": 192,
+            "height": 224,
+            "footX": 527,
+            "footY": 465,
+            "zoom": 4
+          }
+        },
+        "allSprites": [
+          {
+            "id": "fuku",
+            "pose": "stand",
+            "frameKey": "fuku.stand",
+            "sourceFile": "/assets/field-cast/fuku.png",
+            "logicalSize": [
+              17,
+              38
+            ],
+            "geometry": {
+              "x": 431,
+              "y": 257,
+              "width": 192,
+              "height": 224,
+              "footX": 527,
+              "footY": 465,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 431,
+              "y": 313,
+              "width": 192,
+              "height": 224,
+              "footX": 527,
+              "footY": 521,
+              "zoom": 4
+            }
+          }
+        ],
+        "map": "home-fuku",
+        "position": {
+          "x": 700,
+          "y": 600
+        },
+        "camera": {
+          "x": 94.21319796954322,
+          "y": 0,
+          "width": 1211.5736040609136,
+          "height": 680,
+          "scale": 0.8691176470588237
+        }
+      },
+      "portraitSource": "/assets/village/cast/chapter-06.png",
+      "idleGestures": null,
+      "conversationGestures": null
+    },
+    {
+      "id": "michi",
+      "passed": true,
+      "before": {
+        "descriptor": {
+          "id": "michi",
+          "pose": "stand",
+          "frameKey": "michi.stand",
+          "sourceFile": "/assets/field-cast/michi.png",
+          "logicalSize": [
+            14,
+            42
+          ],
+          "geometry": {
+            "x": 431,
+            "y": 257,
+            "width": 192,
+            "height": 224,
+            "footX": 527,
+            "footY": 465,
+            "zoom": 4
+          }
+        },
+        "allSprites": [
+          {
+            "id": "michi",
+            "pose": "stand",
+            "frameKey": "michi.stand",
+            "sourceFile": "/assets/field-cast/michi.png",
+            "logicalSize": [
+              14,
+              42
+            ],
+            "geometry": {
+              "x": 431,
+              "y": 257,
+              "width": 192,
+              "height": 224,
+              "footX": 527,
+              "footY": 465,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 431,
+              "y": 313,
+              "width": 192,
+              "height": 224,
+              "footX": 527,
+              "footY": 521,
+              "zoom": 4
+            }
+          }
+        ],
+        "map": "home-michi",
+        "position": {
+          "x": 700,
+          "y": 600
+        },
+        "camera": {
+          "x": 94.21319796954322,
+          "y": 0,
+          "width": 1211.5736040609136,
+          "height": 680,
+          "scale": 0.8691176470588237
+        }
+      },
+      "talking": {
+        "descriptor": {
+          "id": "michi",
+          "pose": "stand",
+          "frameKey": "michi.stand",
+          "sourceFile": "/assets/field-cast/michi.png",
+          "logicalSize": [
+            14,
+            42
+          ],
+          "geometry": {
+            "x": 431,
+            "y": 257,
+            "width": 192,
+            "height": 224,
+            "footX": 527,
+            "footY": 465,
+            "zoom": 4
+          }
+        },
+        "allSprites": [
+          {
+            "id": "michi",
+            "pose": "stand",
+            "frameKey": "michi.stand",
+            "sourceFile": "/assets/field-cast/michi.png",
+            "logicalSize": [
+              14,
+              42
+            ],
+            "geometry": {
+              "x": 431,
+              "y": 257,
+              "width": 192,
+              "height": 224,
+              "footX": 527,
+              "footY": 465,
+              "zoom": 4
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 431,
+              "y": 313,
+              "width": 192,
+              "height": 224,
+              "footX": 527,
+              "footY": 521,
+              "zoom": 4
+            }
+          }
+        ],
+        "map": "home-michi",
+        "position": {
+          "x": 700,
+          "y": 600
+        },
+        "camera": {
+          "x": 94.21319796954322,
+          "y": 0,
+          "width": 1211.5736040609136,
+          "height": 680,
+          "scale": 0.8691176470588237
+        }
+      },
+      "portraitSource": "/assets/village/cast/chapter-06.png",
+      "idleGestures": null,
+      "conversationGestures": null
+    },
+    {
+      "id": "mine",
+      "passed": true,
+      "before": {
+        "descriptor": {
+          "id": "mine",
+          "pose": "stand",
+          "frameKey": "mine.stand",
+          "sourceFile": "/assets/field-cast/mine.png",
+          "logicalSize": [
+            20,
+            37
+          ],
+          "geometry": {
+            "x": 507,
+            "y": 213,
+            "width": 144,
+            "height": 168,
+            "footX": 579,
+            "footY": 369,
+            "zoom": 3
+          }
+        },
+        "allSprites": [
+          {
+            "id": "mine",
+            "pose": "stand",
+            "frameKey": "mine.stand",
+            "sourceFile": "/assets/field-cast/mine.png",
+            "logicalSize": [
+              20,
+              37
+            ],
+            "geometry": {
+              "x": 507,
+              "y": 213,
+              "width": 144,
+              "height": 168,
+              "footX": 579,
+              "footY": 369,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 506,
+              "y": 264,
+              "width": 144,
+              "height": 168,
+              "footX": 578,
+              "footY": 420,
+              "zoom": 3
+            }
+          }
+        ],
+        "map": "home-mine",
+        "position": {
+          "x": 842.9,
+          "y": 774.9
+        },
+        "camera": {
+          "x": 0,
+          "y": 161.9145299145299,
+          "width": 1536,
+          "height": 862.0854700854701,
+          "scale": 0.685546875
+        }
+      },
+      "talking": {
+        "descriptor": {
+          "id": "mine",
+          "pose": "stand",
+          "frameKey": "mine.stand",
+          "sourceFile": "/assets/field-cast/mine.png",
+          "logicalSize": [
+            20,
+            37
+          ],
+          "geometry": {
+            "x": 507,
+            "y": 213,
+            "width": 144,
+            "height": 168,
+            "footX": 579,
+            "footY": 369,
+            "zoom": 3
+          }
+        },
+        "allSprites": [
+          {
+            "id": "mine",
+            "pose": "stand",
+            "frameKey": "mine.stand",
+            "sourceFile": "/assets/field-cast/mine.png",
+            "logicalSize": [
+              20,
+              37
+            ],
+            "geometry": {
+              "x": 507,
+              "y": 213,
+              "width": 144,
+              "height": 168,
+              "footX": 579,
+              "footY": 369,
+              "zoom": 3
+            }
+          },
+          {
+            "id": "kiri",
+            "pose": "stop",
+            "frameKey": "kiri.walk.up.0",
+            "sourceFile": "/assets/field-cast/kiri.png",
+            "logicalSize": [
+              25,
+              42
+            ],
+            "geometry": {
+              "x": 506,
+              "y": 264,
+              "width": 144,
+              "height": 168,
+              "footX": 578,
+              "footY": 420,
+              "zoom": 3
+            }
+          }
+        ],
+        "map": "home-mine",
+        "position": {
+          "x": 842.9,
+          "y": 774.9
+        },
+        "camera": {
+          "x": 0,
+          "y": 161.9145299145299,
+          "width": 1536,
+          "height": 862.0854700854701,
+          "scale": 0.685546875
+        }
+      },
+      "portraitSource": "/assets/village/cast/chapter-06.png",
+      "idleGestures": null,
+      "conversationGestures": null
+    }
+  ]
+}

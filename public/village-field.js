@@ -12,6 +12,13 @@ export function loadImage(url){
 }
 const face=(p,t)=>{const dx=t.x-p.x,dy=t.y-p.y;return Math.abs(dx)>Math.abs(dy)?(dx<0?'left':'right'):(dy<0?'up':'down');};
 const clone=x=>JSON.parse(JSON.stringify(x));
+// A saved street may still contain a resident who now lives inside a home.
+// Keep only actors actually placed on this map, so old saves cannot leave
+// invisible collision bodies behind after a content update.
+export function mapNpcRuntime(mapId,saved={}){
+ saved=saved&&typeof saved==='object'?saved:{};
+ return Object.fromEntries((MAPS[mapId]?.targets||[]).filter(t=>t.npc).map(t=>[t.npc,saved[t.npc]?clone(saved[t.npc]):{x:t.x,y:t.y,direction:'down',leg:1,rest:0,phase:0}]));
+}
 
 export function mountVillageField(canvas,options){
  const {playerId,resolved=[],reducedMotion=false,paused=false,activeNpc=null}=options;
@@ -19,8 +26,7 @@ export function mountVillageField(canvas,options){
  let path=[],walkingTarget=null,nearby=null,preferredTarget=null,pendingWalk=null,moving=false,phase=0,guide=options.guide||null;
  let joy={x:0,y:0};const keys=new Set(),remove=[];
  const map=MAPS[position.mapId],staticTargets=targetsFor(position.mapId,resolved);
- const runtimes=clone(options.npcRuntime||{}),local=runtimes[position.mapId]||={};
- for(const t of staticTargets.filter(t=>t.npc))local[t.npc]||={x:t.x,y:t.y,direction:'down',leg:1,rest:0,phase:0};
+ const runtimes=clone(options.npcRuntime||{}),local=runtimes[position.mapId]=mapNpcRuntime(position.mapId,runtimes[position.mapId]);
  const listen=(el,type,fn,opts)=>{el.addEventListener(type,fn,opts);remove.push(()=>el.removeEventListener(type,fn,opts));};
  const save=()=>{if(dead)return;saveAt=performance.now();options.onMove?.({...position},clone(runtimes));};
  const targetList=()=>staticTargets.map(t=>t.npc?{...t,...local[t.npc],approach:t.patrol?{x:local[t.npc].x,y:local[t.npc].y+65}:(t.approach||{x:local[t.npc].x,y:local[t.npc].y+65})}:t).filter(t=>options.isVisible?.(t)!==false);
@@ -46,12 +52,12 @@ export function mountVillageField(canvas,options){
   if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h;}
   const ctx=canvas.getContext('2d'),camera=cameraFor(position,rect.width,rect.height);ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,w,h);
   ctx.setTransform(dpr*camera.scale,0,0,dpr*camera.scale,-camera.x*dpr*camera.scale,-camera.y*dpr*camera.scale);
-  ctx.imageSmoothingEnabled=true;ctx.drawImage(images.background,0,0,1536,1024);
+  ctx.imageSmoothingEnabled=true;ctx.drawImage(images.background,0,0,1536,map.worldHeight||1024);
   const people=staticTargets.filter(t=>t.npc).map(t=>({...t,...local[t.npc]}));people.push({...position,hero:true});
   const layers=[...people.map(p=>({...p,renderY:fieldVisualPosition(p.hero?playerId:p.npc,position.mapId,p.x,p.y).y})),...(map.foreground||[]).map(f=>({...f,y:f.baseY,foreground:true}))].sort((a,b)=>(a.renderY??a.y)-(b.renderY??b.y));
   const sprites=[];
   for(const entity of layers){
-   if(entity.foreground){ctx.save();ctx.beginPath();entity.polygon.forEach(([x,y],i)=>i?ctx.lineTo(x,y):ctx.moveTo(x,y));ctx.closePath();ctx.clip();ctx.drawImage(images.background,0,0,1536,1024);ctx.restore();continue;}
+   if(entity.foreground){ctx.save();ctx.beginPath();entity.polygon.forEach(([x,y],i)=>i?ctx.lineTo(x,y):ctx.moveTo(x,y));ctx.closePath();ctx.clip();ctx.drawImage(images.background,0,0,1536,map.worldHeight||1024);ctx.restore();continue;}
    const id=entity.hero?playerId:entity.npc;
    sprites.push(drawFieldActor(ctx,cast,id,{...entity,mapId:position.mapId,moving:entity.hero?moving:entity.moving,phase:entity.hero?phase:entity.phase,time,reducedMotion,active:activeNpc===id,resolved},camera,dpr));
   }

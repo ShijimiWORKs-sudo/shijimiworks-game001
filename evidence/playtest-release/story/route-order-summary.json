@@ -1,0 +1,758 @@
+[
+  {
+    "run": "kiri-A",
+    "player": "kiri",
+    "ending": "A",
+    "passed": true,
+    "elapsedSeconds": 248.063,
+    "returned": 18,
+    "postcards": {
+      "1": 3,
+      "2": 3,
+      "3": 3,
+      "4": 3,
+      "5": 3,
+      "6": 3
+    },
+    "routeScores": {
+      "A": 10,
+      "B": 0,
+      "C": 0
+    },
+    "chapterArtChecks": 12,
+    "indoorMaps": [
+      "home-fumi",
+      "home-yoshi",
+      "home-nono",
+      "home-kana",
+      "home-sei",
+      "home-nao",
+      "home-en",
+      "home-rii",
+      "home-maki",
+      "home-towa",
+      "home-yui",
+      "home-hoto",
+      "home-fuku",
+      "home-michi",
+      "home-mine"
+    ],
+    "errors": [],
+    "chapters": [
+      {
+        "chapter": 1,
+        "name": "向かい窓駅",
+        "heard": [
+          "チヨ",
+          "ハル",
+          "配達員"
+        ],
+        "returned": [
+          "チヨ",
+          "ハル",
+          "配達員"
+        ]
+      },
+      {
+        "chapter": 2,
+        "name": "雨どい通り駅",
+        "heard": [
+          "フミ",
+          "ヨシ",
+          "ノノ"
+        ],
+        "returned": [
+          "フミ",
+          "ヨシ",
+          "ノノ"
+        ]
+      },
+      {
+        "chapter": 3,
+        "name": "縫い目横丁駅",
+        "heard": [
+          "カナ",
+          "セイ",
+          "ナオ"
+        ],
+        "returned": [
+          "カナ",
+          "セイ",
+          "ナオ"
+        ]
+      },
+      {
+        "chapter": 4,
+        "name": "潮待ち駅",
+        "heard": [
+          "エン",
+          "リイ",
+          "マキ"
+        ],
+        "returned": [
+          "エン",
+          "リイ",
+          "マキ"
+        ]
+      },
+      {
+        "chapter": 5,
+        "name": "写真坂駅",
+        "heard": [
+          "トワ",
+          "ユイ",
+          "ホト"
+        ],
+        "returned": [
+          "トワ",
+          "ユイ",
+          "ホト"
+        ]
+      },
+      {
+        "chapter": 6,
+        "name": "朝支度駅",
+        "heard": [
+          "フク",
+          "ミチ",
+          "ミネ"
+        ],
+        "returned": [
+          "フク",
+          "ミチ",
+          "ミネ"
+        ]
+      }
+    ]
+  },
+  {
+    "run": "asa-A",
+    "player": "asa",
+    "ending": "A",
+    "passed": true,
+    "elapsedSeconds": 246.928,
+    "returned": 18,
+    "postcards": {
+      "1": 3,
+      "2": 3,
+      "3": 3,
+      "4": 3,
+      "5": 3,
+      "6": 3
+    },
+    "routeScores": {
+      "A": 10,
+      "B": 0,
+      "C": 0
+    },
+    "chapterArtChecks": 12,
+    "indoorMaps": [
+      "home-fumi",
+      "home-yoshi",
+      "home-nono",
+      "home-kana",
+      "home-sei",
+      "home-nao",
+      "home-en",
+      "home-rii",
+      "home-maki",
+      "home-towa",
+      "home-yui",
+      "home-hoto",
+      "home-fuku",
+      "home-michi",
+      "home-mine"
+    ],
+    "errors": [],
+    "chapters": [
+      {
+        "chapter": 1,
+        "name": "向かい窓駅",
+        "heard": [
+          "チヨ",
+          "ハル",
+          "配達員"
+        ],
+        "returned": [
+          "チヨ",
+          "ハル",
+          "配達員"
+        ]
+      },
+      {
+        "chapter": 2,
+        "name": "雨どい通り駅",
+        "heard": [
+          "フミ",
+          "ヨシ",
+          "ノノ"
+        ],
+        "returned": [
+          "フミ",
+          "ヨシ",
+          "ノノ"
+        ]
+      },
+      {
+        "chapter": 3,
+        "name": "縫い目横丁駅",
+        "heard": [
+          "カナ",
+          "セイ",
+          "ナオ"
+        ],
+        "returned": [
+          "カナ",
+          "セイ",
+          "ナオ"
+        ]
+      },
+      {
+        "chapter": 4,
+        "name": "潮待ち駅",
+        "heard": [
+          "エン",
+          "リイ",
+          "マキ"
+        ],
+        "returned": [
+          "エン",
+          "リイ",
+          "マキ"
+        ]
+      },
+      {
+        "chapter": 5,
+        "name": "写真坂駅",
+        "heard": [
+          "トワ",
+          "ユイ",
+          "ホト"
+        ],
+        "returned": [
+          "トワ",
+          "ユイ",
+          "ホト"
+        ]
+      },
+      {
+        "chapter": 6,
+        "name": "朝支度駅",
+        "heard": [
+          "フク",
+          "ミチ",
+          "ミネ"
+        ],
+        "returned": [
+          "フク",
+          "ミチ",
+          "ミネ"
+        ]
+      }
+    ]
+  },
+  {
+    "run": "kiri-B",
+    "player": "kiri",
+    "ending": "B",
+    "passed": true,
+    "elapsedSeconds": 299.864,
+    "returned": 18,
+    "postcards": {
+      "1": 3,
+      "2": 3,
+      "3": 3,
+      "4": 3,
+      "5": 3,
+      "6": 3
+    },
+    "routeScores": {
+      "A": 0,
+      "B": 10,
+      "C": 0
+    },
+    "chapterArtChecks": 12,
+    "indoorMaps": [
+      "home-yoshi",
+      "home-fumi",
+      "home-nono",
+      "home-sei",
+      "home-kana",
+      "home-nao",
+      "home-rii",
+      "home-en",
+      "home-maki",
+      "home-towa",
+      "home-yui",
+      "home-hoto",
+      "home-fuku",
+      "home-michi",
+      "home-mine"
+    ],
+    "errors": [],
+    "chapters": [
+      {
+        "chapter": 1,
+        "name": "向かい窓駅",
+        "heard": [
+          "チヨ",
+          "配達員",
+          "ハル"
+        ],
+        "returned": [
+          "チヨ",
+          "配達員",
+          "ハル"
+        ]
+      },
+      {
+        "chapter": 2,
+        "name": "雨どい通り駅",
+        "heard": [
+          "ヨシ",
+          "フミ",
+          "ノノ"
+        ],
+        "returned": [
+          "ヨシ",
+          "フミ",
+          "ノノ"
+        ]
+      },
+      {
+        "chapter": 3,
+        "name": "縫い目横丁駅",
+        "heard": [
+          "セイ",
+          "カナ",
+          "ナオ"
+        ],
+        "returned": [
+          "セイ",
+          "カナ",
+          "ナオ"
+        ]
+      },
+      {
+        "chapter": 4,
+        "name": "潮待ち駅",
+        "heard": [
+          "リイ",
+          "エン",
+          "マキ"
+        ],
+        "returned": [
+          "リイ",
+          "エン",
+          "マキ"
+        ]
+      },
+      {
+        "chapter": 5,
+        "name": "写真坂駅",
+        "heard": [
+          "トワ",
+          "ユイ",
+          "ホト"
+        ],
+        "returned": [
+          "トワ",
+          "ユイ",
+          "ホト"
+        ]
+      },
+      {
+        "chapter": 6,
+        "name": "朝支度駅",
+        "heard": [
+          "フク",
+          "ミチ",
+          "ミネ"
+        ],
+        "returned": [
+          "フク",
+          "ミチ",
+          "ミネ"
+        ]
+      }
+    ]
+  },
+  {
+    "run": "asa-B",
+    "player": "asa",
+    "ending": "B",
+    "passed": true,
+    "elapsedSeconds": 306.755,
+    "returned": 18,
+    "postcards": {
+      "1": 3,
+      "2": 3,
+      "3": 3,
+      "4": 3,
+      "5": 3,
+      "6": 3
+    },
+    "routeScores": {
+      "A": 0,
+      "B": 10,
+      "C": 0
+    },
+    "chapterArtChecks": 12,
+    "indoorMaps": [
+      "home-yoshi",
+      "home-fumi",
+      "home-nono",
+      "home-sei",
+      "home-kana",
+      "home-nao",
+      "home-rii",
+      "home-en",
+      "home-maki",
+      "home-towa",
+      "home-yui",
+      "home-hoto",
+      "home-fuku",
+      "home-michi",
+      "home-mine"
+    ],
+    "errors": [],
+    "chapters": [
+      {
+        "chapter": 1,
+        "name": "向かい窓駅",
+        "heard": [
+          "チヨ",
+          "配達員",
+          "ハル"
+        ],
+        "returned": [
+          "チヨ",
+          "配達員",
+          "ハル"
+        ]
+      },
+      {
+        "chapter": 2,
+        "name": "雨どい通り駅",
+        "heard": [
+          "ヨシ",
+          "フミ",
+          "ノノ"
+        ],
+        "returned": [
+          "ヨシ",
+          "フミ",
+          "ノノ"
+        ]
+      },
+      {
+        "chapter": 3,
+        "name": "縫い目横丁駅",
+        "heard": [
+          "セイ",
+          "カナ",
+          "ナオ"
+        ],
+        "returned": [
+          "セイ",
+          "カナ",
+          "ナオ"
+        ]
+      },
+      {
+        "chapter": 4,
+        "name": "潮待ち駅",
+        "heard": [
+          "リイ",
+          "エン",
+          "マキ"
+        ],
+        "returned": [
+          "リイ",
+          "エン",
+          "マキ"
+        ]
+      },
+      {
+        "chapter": 5,
+        "name": "写真坂駅",
+        "heard": [
+          "トワ",
+          "ユイ",
+          "ホト"
+        ],
+        "returned": [
+          "トワ",
+          "ユイ",
+          "ホト"
+        ]
+      },
+      {
+        "chapter": 6,
+        "name": "朝支度駅",
+        "heard": [
+          "フク",
+          "ミチ",
+          "ミネ"
+        ],
+        "returned": [
+          "フク",
+          "ミチ",
+          "ミネ"
+        ]
+      }
+    ]
+  },
+  {
+    "run": "kiri-C",
+    "player": "kiri",
+    "ending": "C",
+    "passed": true,
+    "elapsedSeconds": 228.409,
+    "returned": 18,
+    "postcards": {
+      "1": 3,
+      "2": 3,
+      "3": 3,
+      "4": 3,
+      "5": 3,
+      "6": 3
+    },
+    "routeScores": {
+      "A": 0,
+      "B": 0,
+      "C": 10
+    },
+    "chapterArtChecks": 12,
+    "indoorMaps": [
+      "home-nono",
+      "home-fumi",
+      "home-yoshi",
+      "home-nao",
+      "home-kana",
+      "home-sei",
+      "home-maki",
+      "home-en",
+      "home-rii",
+      "home-towa",
+      "home-yui",
+      "home-hoto",
+      "home-fuku",
+      "home-michi",
+      "home-mine"
+    ],
+    "errors": [],
+    "chapters": [
+      {
+        "chapter": 1,
+        "name": "向かい窓駅",
+        "heard": [
+          "チヨ",
+          "ハル",
+          "配達員"
+        ],
+        "returned": [
+          "チヨ",
+          "配達員",
+          "ハル"
+        ]
+      },
+      {
+        "chapter": 2,
+        "name": "雨どい通り駅",
+        "heard": [
+          "ノノ",
+          "フミ",
+          "ヨシ"
+        ],
+        "returned": [
+          "ノノ",
+          "フミ",
+          "ヨシ"
+        ]
+      },
+      {
+        "chapter": 3,
+        "name": "縫い目横丁駅",
+        "heard": [
+          "ナオ",
+          "カナ",
+          "セイ"
+        ],
+        "returned": [
+          "ナオ",
+          "カナ",
+          "セイ"
+        ]
+      },
+      {
+        "chapter": 4,
+        "name": "潮待ち駅",
+        "heard": [
+          "マキ",
+          "エン",
+          "リイ"
+        ],
+        "returned": [
+          "マキ",
+          "エン",
+          "リイ"
+        ]
+      },
+      {
+        "chapter": 5,
+        "name": "写真坂駅",
+        "heard": [
+          "トワ",
+          "ユイ",
+          "ホト"
+        ],
+        "returned": [
+          "トワ",
+          "ユイ",
+          "ホト"
+        ]
+      },
+      {
+        "chapter": 6,
+        "name": "朝支度駅",
+        "heard": [
+          "フク",
+          "ミチ",
+          "ミネ"
+        ],
+        "returned": [
+          "フク",
+          "ミチ",
+          "ミネ"
+        ]
+      }
+    ]
+  },
+  {
+    "run": "asa-C",
+    "player": "asa",
+    "ending": "C",
+    "passed": true,
+    "elapsedSeconds": 227.589,
+    "returned": 18,
+    "postcards": {
+      "1": 3,
+      "2": 3,
+      "3": 3,
+      "4": 3,
+      "5": 3,
+      "6": 3
+    },
+    "routeScores": {
+      "A": 0,
+      "B": 0,
+      "C": 10
+    },
+    "chapterArtChecks": 12,
+    "indoorMaps": [
+      "home-nono",
+      "home-fumi",
+      "home-yoshi",
+      "home-nao",
+      "home-kana",
+      "home-sei",
+      "home-maki",
+      "home-en",
+      "home-rii",
+      "home-towa",
+      "home-yui",
+      "home-hoto",
+      "home-fuku",
+      "home-michi",
+      "home-mine"
+    ],
+    "errors": [],
+    "chapters": [
+      {
+        "chapter": 1,
+        "name": "向かい窓駅",
+        "heard": [
+          "チヨ",
+          "ハル",
+          "配達員"
+        ],
+        "returned": [
+          "チヨ",
+          "配達員",
+          "ハル"
+        ]
+      },
+      {
+        "chapter": 2,
+        "name": "雨どい通り駅",
+        "heard": [
+          "ノノ",
+          "フミ",
+          "ヨシ"
+        ],
+        "returned": [
+          "ノノ",
+          "フミ",
+          "ヨシ"
+        ]
+      },
+      {
+        "chapter": 3,
+        "name": "縫い目横丁駅",
+        "heard": [
+          "ナオ",
+          "カナ",
+          "セイ"
+        ],
+        "returned": [
+          "ナオ",
+          "カナ",
+          "セイ"
+        ]
+      },
+      {
+        "chapter": 4,
+        "name": "潮待ち駅",
+        "heard": [
+          "マキ",
+          "エン",
+          "リイ"
+        ],
+        "returned": [
+          "マキ",
+          "エン",
+          "リイ"
+        ]
+      },
+      {
+        "chapter": 5,
+        "name": "写真坂駅",
+        "heard": [
+          "トワ",
+          "ユイ",
+          "ホト"
+        ],
+        "returned": [
+          "トワ",
+          "ユイ",
+          "ホト"
+        ]
+      },
+      {
+        "chapter": 6,
+        "name": "朝支度駅",
+        "heard": [
+          "フク",
+          "ミチ",
+          "ミネ"
+        ],
+        "returned": [
+          "フク",
+          "ミチ",
+          "ミネ"
+        ]
+      }
+    ]
+  }
+]

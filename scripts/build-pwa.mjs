@@ -11,6 +11,7 @@ const posix=p=>p.split(path.sep).join('/');
 const markerName='.moon-pwa-build.json';
 const manifestName='offline-manifest.js';
 const textExtensions=new Set(['.html','.css','.js','.json','.webmanifest']);
+const canonicalTextExtensions=new Set([...textExtensions,'.svg','.txt']);
 const json=async file=>JSON.parse(await readFile(file,'utf8'));
 const cssUrls=source=>[...source.matchAll(/url\(\s*(?:"([^"]*)"|'([^']*)'|([^)]*))\s*\)/g)].map(match=>(match[1]??match[2]??match[3]).trim());
 
@@ -33,7 +34,7 @@ async function readInside(web,name,encoding){
  return readFile(file,encoding);
 }
 
-export async function collectPwaFiles({root=projectRoot,publicDir=path.join(root,'public')}={}){
+export async function collectPwaFiles({root=projectRoot,publicDir=path.join(root,'public'),normalizeText=false}={}){
  const web=await realpath(publicDir),files=new Set(),modules=new Set(),styles=new Set();
  const add=name=>{files.add(name);return name;};
  async function module(name){
@@ -61,18 +62,25 @@ export async function collectPwaFiles({root=projectRoot,publicDir=path.join(root
  const dataModule=async name=>{
   const data=await readInside(web,name);return import(pathToFileURL(path.join(web,name)).href+'?pwa='+digest(data));
  };
- const [{MAPS},{NPC_ATLAS},field]=await Promise.all([dataModule('village-world.js'),dataModule('assets/village/atlas.js'),json(path.join(web,'assets/field-cast/atlas.json'))]);
+ const [{MAPS},{NPC_ATLAS},field,{CHAPTER_ART,ENDING_ART}]=await Promise.all([dataModule('village-world.js'),dataModule('assets/village/atlas.js'),json(path.join(web,'assets/field-cast/atlas.json')),dataModule('chapter-art.js')]);
  if(Object.keys(MAPS).length<15||Object.keys(field.actors).length!==25)throw Error('Expected all chapter/ending maps and 25 field actors');
  for(const map of Object.values(MAPS))add(localName('index.html',map.file));
  for(const actor of Object.values(field.actors))add(localName('index.html',actor.file));
  for(const actor of Object.values(NPC_ATLAS))add(localName('index.html',actor.portrait?.file||actor.portraitFile||actor.file));
+ for(const art of [...CHAPTER_ART,...Object.values(ENDING_ART)])add(localName('index.html',art.src));
+ for(const hero of ['kiri','asa'])add('media/opening-'+hero+'-portrait.mp4');
  for(const name of ['assets/rpg/cast.png','assets/village/places/town-panorama.png','assets/village/postcards.png','assets/village/ending-a-farewell.png','fonts/OFL.txt','media/opening-kiri.mp4','media/opening-asa.mp4','manifest.webmanifest','icons/moon-192.png','icons/moon-512.png','icons/apple-touch-icon.png','sw.js','offline-cache.js'])add(name);
  for(const id of BGM_IDS)add('audio/bgm/'+id+'.mp3');for(const id of SE_IDS)add('audio/se/'+id+'.mp3');
- const buffers=new Map();for(const name of [...files].sort())buffers.set(name,await readInside(web,name));
  // Match server.prepareData/build:offline: root station01.json is authoritative.
  // A copied public-only QA fixture falls back to its already-served data file.
- try{const station=await readFile(path.join(root,'station01.json'));JSON.parse(station.toString());buffers.set('data/station01.json',station);}catch(error){if(error.code!=='ENOENT')throw error;}
- return {web,buffers,modules:[...modules].sort(),styles:[...styles].sort(),counts:{maps:Object.keys(MAPS).length,actors:Object.keys(field.actors).length,bgm:BGM_IDS.length,se:SE_IDS.length,movies:2},sourceBytes:[...buffers.values()].reduce((sum,data)=>sum+data.length,0)};
+ let station;try{station=await readFile(path.join(root,'station01.json'));JSON.parse(station.toString());}catch(error){if(error.code!=='ENOENT')throw error;}
+ // A distribution has stable bytes across Windows (autocrlf) and Linux. The
+ // development manifest keeps raw source bytes because public/ is served as-is.
+ const buffers=new Map();for(const name of [...files].sort()){
+  const raw=name==='data/station01.json'&&station?station:await readInside(web,name);
+  buffers.set(name,normalizeText&&canonicalTextExtensions.has(path.extname(name))?Buffer.from(raw.toString('utf8').replace(/\r\n?/g,'\n')):raw);
+ }
+ return {web,buffers,modules:[...modules].sort(),styles:[...styles].sort(),counts:{maps:Object.keys(MAPS).length,actors:Object.keys(field.actors).length,bgm:BGM_IDS.length,se:SE_IDS.length,movies:4,chapterPlates:CHAPTER_ART.length,endingPlates:Object.keys(ENDING_ART).length},sourceBytes:[...buffers.values()].reduce((sum,data)=>sum+data.length,0)};
 }
 
 export function prefixReferences(source,base='/'){
@@ -139,7 +147,7 @@ async function inspectOutput(outputDir){
 }
 
 export async function createPwaBuild({root=projectRoot,publicDir=path.join(root,'public'),outputDir=path.join(root,'dist/iphone'),base='/',dryRun=false}={}){
- base=normalizeBase(base);const collected=await collectPwaFiles({root,publicDir}),destination=path.resolve(outputDir);
+ base=normalizeBase(base);const collected=await collectPwaFiles({root,publicDir,normalizeText:true}),destination=path.resolve(outputDir);
  const relation=path.relative(collected.web,destination),reverse=path.relative(destination,collected.web);
  if(!relation||!reverse||!relation.startsWith('..'+path.sep)&&relation!=='..'||!reverse.startsWith('..'+path.sep)&&reverse!=='..')throw Error('Distribution output cannot contain or overlap public/');
  const buffers=new Map([...collected.buffers].map(([name,data])=>[name,textExtensions.has(path.extname(name))?Buffer.from(prefixReferences(data.toString(),base)):data]));

@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import { MAPS, SPEED, WORLD_WIDTH, WORLD_HEIGHT, isWalkable, sanitizePosition, movePosition, lineClear, findPath, nearbyTargets, doorAt, cameraFor } from '../public/village-world.js';
 import { NPC_ATLAS } from '../public/assets/village/atlas.js';
+import { mapNpcRuntime } from '../public/village-field.js';
 
 function assertRoute(mapId,from,to,label='') {
   assert.ok(isWalkable(mapId,from.x,from.y),`${label} safe start`);
@@ -19,16 +20,69 @@ function assertRoute(mapId,from,to,label='') {
   return route;
 }
 
-test('village world: every map has its own existing background, safe spawn and unique target ids',()=>{
+test('village world: maps have existing backgrounds, safe spawns and unique targets; later homes may share their supplied room plate',()=>{
   const files=new Set();
   for(const [id,m] of Object.entries(MAPS)) {
     assert.ok(existsSync(new URL('../public'+m.file,import.meta.url)),m.file);
-    assert.ok(!files.has(m.file),`${id} independent background`);files.add(m.file);
+    if(!id.startsWith('home-'))assert.ok(!files.has(m.file),`${id} independent original background`);files.add(m.file);
     assert.ok(isWalkable(id,m.spawn.x,m.spawn.y),id);
     assert.deepEqual(sanitizePosition({mapId:id,...m.spawn}),{mapId:id,...m.spawn});
     assert.equal(new Set(m.targets.map(t=>t.id)).size,m.targets.length,id);
     for(const t of m.targets)if(t.type==='observe')assert.equal(t.npc,undefined,`${id} ${t.id} does not become an NPC`);
   }
+});
+
+test('village homes: fifteen residents and their desks move together, while outdoor evidence stays in its chapter',()=>{
+  const homes=Object.entries(MAPS).filter(([id])=>id.startsWith('home-'));
+  assert.equal(homes.length,15);
+  const all=Object.values(MAPS).flatMap(m=>m.targets);
+  for(const [id,m] of homes){
+    const npc=m.targets.find(t=>t.npc),desk=m.targets.find(t=>t.type==='desk'),door=m.targets.find(t=>t.type==='door');
+    assert.equal(npc.npc,m.residentId);assert.equal(desk.caseId,npc.caseId);
+    assert.equal(all.filter(t=>t.id===npc.id).length,1);assert.equal(all.filter(t=>t.id===desk.id).length,1);
+    const street=MAPS[m.exterior];
+    assert.equal(door.to,m.exterior);
+    assert.ok(street.targets.some(t=>t.type==='door'&&t.to===id));
+    assert.ok(street.targets.some(t=>t.id==='observe-'+m.residentId));
+    assert.ok(!street.targets.some(t=>t.npc===m.residentId||t.type==='desk'&&t.caseId===npc.caseId));
+  }
+  assert.equal(MAPS['waiting-room'].targets.filter(t=>t.npc).length,1);
+  assert.equal(MAPS.village.targets.filter(t=>t.npc).length,5);
+  assert.equal(MAPS.village.targets.filter(t=>t.patrol).length,3);
+});
+
+test('village homes: wide room art keeps its aspect and camera bounds without changing original world dimensions',()=>{
+  for(const [id,m] of Object.entries(MAPS))for(const [width,height] of [[1365,1000],[320,540],[390,620],[430,680],[844,280]]){
+    const c=cameraFor({mapId:id,...m.spawn},width,height),worldHeight=m.worldHeight||WORLD_HEIGHT;
+    assert.ok(c.x>=0&&c.y>=0,id);
+    assert.ok(c.x+c.width<=WORLD_WIDTH+.001&&c.y+c.height<=worldHeight+.001,id);
+    assert.ok(Math.abs(c.width/c.height-width/height)<.001,id);
+    if(m.file.endsWith('.webp'))assert.equal(worldHeight,680);
+    else assert.equal(worldHeight,1024);
+  }
+  assert.deepEqual(MAPS['haru-home'].spawn,{x:245,y:780,direction:'right'});
+  assert.deepEqual(MAPS['courier-home'].spawn,{x:245,y:760,direction:'right'});
+  assert.deepEqual(MAPS.chapter2.spawn,{x:230,y:900,direction:'up'});
+  assert.equal(SPEED,320);
+  assert.match(readFileSync(new URL('../public/field-cast.js',import.meta.url),'utf8'),/WORLD_UNITS_PER_LOGICAL_PIXEL\s*=\s*5/);
+});
+
+test('village homes: existing outdoor save positions remain usable after residents move indoors',()=>{
+  const old=[['chapter2',275,780],['chapter2',1370,520],['chapter3',385,770],['chapter4',330,910],['chapter5',350,755],['chapter6',1240,765]];
+  for(const [mapId,x,y] of old){const p={mapId,x,y,direction:'up'};assert.deepEqual(sanitizePosition(p),p);}
+});
+
+test('village homes: legacy outdoor NPC runtime cannot leave invisible collision bodies, and live patrol state survives',()=>{
+  const old={fumi:{x:270,y:710,direction:'right',phase:20},yoshi:{x:1380,y:455,direction:'up'},nono:{x:290,y:455,direction:'left'}};
+  const original=structuredClone(old);
+  assert.deepEqual(mapNpcRuntime('chapter2',old),{});
+  assert.deepEqual(old,original,'the saved source record is read-only');
+  const indoors=mapNpcRuntime('home-fumi');assert.deepEqual(Object.keys(indoors),['fumi']);
+  assert.deepEqual(mapNpcRuntime('home-fumi',null),indoors);
+  assert.equal(indoors.fumi.x,MAPS['home-fumi'].targets.find(t=>t.npc).x);
+  const live={nell:{x:1120,y:720,direction:'right',leg:1,rest:1.25,phase:12},colin:{x:460,y:730,direction:'left',leg:2,rest:0,phase:3.8}};
+  const resumed=mapNpcRuntime('village',live);assert.deepEqual(resumed.nell,live.nell);assert.deepEqual(resumed.colin,live.colin);
+  resumed.nell.phase=99;assert.equal(live.nell.phase,12);
 });
 
 test('village world: all targets connect from spawn and from every other target',()=>{

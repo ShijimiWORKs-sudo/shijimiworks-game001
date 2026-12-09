@@ -1,0 +1,72 @@
+{
+  "phase": "scenes",
+  "subset": null,
+  "browser": "158.0.8127.108",
+  "origin": "http://127.0.0.1:55247",
+  "passed": true,
+  "scope": "Actual game renderer and normal UI visits. Real A-completion saves are explicitly relocated to chapters for photography; this is not another full playthrough.",
+  "ordinaryBrowserProfileUsed": false,
+  "results": [
+    {
+      "scenario": "scene-kiri-village",
+      "passed": true,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "actors": [
+        "eda"
+      ],
+      "fixture": "Real A completion relocated for photography; walks, doors and conversations use normal UI",
+      "fieldAssets": [
+        "http://127.0.0.1:55247/assets/field-cast/atlas.json",
+        "http://127.0.0.1:55247/assets/field-cast/nell.png",
+        "http://127.0.0.1:55247/assets/field-cast/kiri.png",
+        "http://127.0.0.1:55247/assets/field-cast/eda.png",
+        "http://127.0.0.1:55247/assets/field-cast/burt.png",
+        "http://127.0.0.1:55247/assets/field-cast/colin.png",
+        "http://127.0.0.1:55247/assets/field-cast/may.png"
+      ]
+    },
+    {
+      "scenario": "scene-kiri-chapter2",
+      "passed": true,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "actors": [
+        "fumi"
+      ],
+      "fixture": "Real A completion relocated for photography; walks, doors and conversations use normal UI",
+      "fieldAssets": [
+        "http://127.0.0.1:55247/assets/field-cast/atlas.json",
+        "http://127.0.0.1:55247/assets/field-cast/kiri.png",
+        "http://127.0.0.1:55247/assets/field-cast/fumi.png"
+      ]
+    },
+    {
+      "scenario": "scene-kiri-chapter5",
+      "passed": true,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "actors": [
+        "towa"
+      ],
+      "fixture": "Real A completion relocated for photography; walks, doors and conversations use normal UI",
+      "fieldAssets": [
+        "http://127.0.0.1:55247/assets/field-cast/atlas.json",
+        "http://127.0.0.1:55247/assets/field-cast/kiri.png",
+        "http://127.0.0.1:55247/assets/field-cast/towa.png"
+      ]
+    }
+  ],
+  "errors": [],
+  "notTested": [
+    "Physical iPhone",
+    "iOS Safari",
+    "VoiceOver"
+  ]
+}

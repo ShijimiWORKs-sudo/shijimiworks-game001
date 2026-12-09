@@ -24,6 +24,15 @@
 .offline-install #offline-error{color:#8b3328;overflow-wrap:anywhere}
 .offline-install .button-row button{min-height:44px;font-size:12px}
 .offline-install [hidden]{display:none}
+.chapter-illustration{margin:14px 0 24px;max-width:940px}
+.chapter-illustration img{display:block;width:100%;height:auto;border-radius:4px}
+.chapter-illustration figcaption{font-size:12px;line-height:1.8;padding:8px 0}
+.chapter-arrival{padding:8px;background:#273e43;border:1px solid #c3ab7377;border-radius:4px;margin-bottom:12px}
+.chapter-arrival .chapter-illustration{margin:0}
+.chapter-arrival img{max-height:120px;object-fit:contain}
+.chapter-arrival p{font-size:10px;line-height:1.7;margin:5px 0}
+.chapter-arrival button{min-height:44px;font-size:10px;padding:7px;background:#efe3c3;color:#20383c;border:1px solid #b19b6c}
+.chapter-arrival figcaption{font-size:10px;padding:5px 0}
 
 @media (orientation:landscape){
  html,body,#app{height:100%;min-height:0}
@@ -201,6 +210,9 @@
 }
 
 @media (orientation:portrait){
+ .talk-panel{padding-bottom:16px}
+ .talk-panel .talk-actions{grid-column:1/-1;width:100%;min-width:0;margin:0;padding-top:8px;border-top:1px solid #b7a37b}
+ .talk-panel .talk-actions button{flex:0 1 auto;min-width:44px;min-height:44px;max-width:100%;margin:0;padding:8px 12px;font-size:11px;white-space:nowrap}
  .field-layout{display:block}
  .field-sidebar{display:flex;flex-direction:column}
  .field-sidebar .field-controls{order:-1}
@@ -216,7 +228,7 @@
  .settings-actions button{flex:1;min-width:0;padding:8px;font-size:11px}
  .settings-menu{grid-template-columns:1fr;gap:9px;padding:12px 0 0}
  .settings-menu button{min-height:80px;gap:4px}
- .movie-opening video{aspect-ratio:16/9;max-height:52svh}
+ .movie-opening video{aspect-ratio:9/16;max-height:66svh}
 }
 
 /* Keep walking under the left thumb and investigation under the right thumb. */

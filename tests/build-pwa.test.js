@@ -18,22 +18,24 @@ test('PWA distribution selects the complete active game and protects original fi
  t.after(async()=>{assert.ok(path.basename(sandbox).startsWith('moon-pwa-build-test-'));await rm(sandbox,{recursive:true,force:true});});
  const source=path.join(sandbox,'source'),web=path.join(source,'public');await mkdir(web,{recursive:true});
  // A private copy permits content-update and missing-asset tests without mutating public/.
- const baseline=await collectPwaFiles({root});
+ const baseline=await collectPwaFiles({root,normalizeText:true});
  for(const [name,data]of baseline.buffers){const file=path.join(web,name);await mkdir(path.dirname(file),{recursive:true});await writeFile(file,data);}
  await writeFile(path.join(source,'package.json'),' {"type":"module"}\n');
  const options={root:source,publicDir:web},output=path.join(sandbox,'dist'),sourceEntry=await readFile(path.join(web,'village-app.js'));
  let first;
 
- await t.test('dry-run includes every chapter, ending, actor, music track and horizontal movie without writes',async()=>{
+ await t.test('dry-run includes all chapters, room maps, ending plates and four opening movies without writes',async()=>{
   first=await createPwaBuild({...options,outputDir:output,dryRun:true});
-  assert.equal(first.applied,false);assert.deepEqual(first.counts,{maps:15,actors:25,bgm:26,se:6,movies:2});
+  assert.equal(first.applied,false);assert.deepEqual(first.counts,{maps:30,actors:25,bgm:26,se:6,movies:4,chapterPlates:6,endingPlates:3});
   assert.equal(first.files.filter(f=>f.url.startsWith('./audio/bgm/')).length,26);
   assert.equal(first.files.filter(f=>f.url.startsWith('./audio/se/')).length,6);
-  assert.equal(first.files.filter(f=>f.url.startsWith('./media/')).length,2);
+  assert.equal(first.files.filter(f=>f.url.startsWith('./media/')).length,4);
+  assert.equal(first.files.filter(f=>f.url.startsWith('./assets/village/chapter-art/')).length,6);
   assert.ok(first.files.some(f=>f.url==='./assets/village/places/ending-b-six.png'));
   assert.ok(first.files.some(f=>f.url==='./assets/village/ending-a-farewell.png'));
   assert.ok(first.files.some(f=>f.url==='./fonts/OFL.txt'));
-  assert.ok(first.files.every(f=>!f.url.includes('-portrait.mp4')&&f.url!=='./assets/village/places/ending-b.png'));
+  for(const hero of ['kiri','asa'])assert.ok(first.files.some(f=>f.url==='./media/opening-'+hero+'-portrait.mp4'));
+  assert.ok(first.files.every(f=>f.url!=='./assets/village/places/ending-b.png'));
   assert.equal(first.totalBytes,first.files.reduce((n,f)=>n+f.size,0));
   await assert.rejects(()=>readdir(output),error=>error.code==='ENOENT');
   await assert.rejects(()=>readFile(path.join(web,'offline-manifest.js')),error=>error.code==='ENOENT');
@@ -81,6 +83,19 @@ test('PWA distribution selects the complete active game and protects original fi
   assert.equal((await manifestAt(output)).version,update.version);assert.match(await readFile(path.join(output,'village-app.js'),'utf8'),/Private fixture version two/);
   await writeFile(file,sourceEntry);
   assert.ok((await readdir(sandbox)).every(name=>!name.startsWith('.moon-pwa-stage-')));
+ });
+
+ await t.test('Windows CRLF and Linux LF produce identical distributions while development hashes served bytes',async()=>{
+  const textFiles=[...baseline.buffers].filter(([name])=>/\.(?:html|css|js|json|webmanifest|svg|txt)$/.test(name));
+  const lf=await createPwaBuild({...options,outputDir:path.join(sandbox,'lf'),base:'/repo/'});
+  try{
+   for(const [name,data]of textFiles)await writeFile(path.join(web,name),data.toString('utf8').replace(/\r\n?/g,'\n').replace(/\n/g,'\r\n'));
+   const crlf=await createPwaBuild({...options,outputDir:path.join(sandbox,'crlf'),base:'/repo/'});
+   assert.equal(crlf.version,lf.version);assert.deepEqual(crlf.files,lf.files);assert.equal(crlf.distributionBytes,lf.distributionBytes);
+   assert.deepEqual(await readFile(path.join(sandbox,'crlf/audio/bgm/title.mp3')),baseline.buffers.get('audio/bgm/title.mp3'));
+   const raw=await prepareOfflineManifest(options);
+   assert.equal(raw.files.find(f=>f.url==='./village-app.js').sha256,sha(await readFile(path.join(web,'village-app.js'))));
+  }finally{for(const [name,data]of textFiles)await writeFile(path.join(web,name),data);}
  });
 
  await t.test('development prepare writes only the relative manifest with the same content version',async()=>{

@@ -683,6 +683,8 @@ export const NPC_ATLAS = {
     ],
     "portrait": {
       "file": "/assets/village/cast/ambient.png",
+      "imageWidth": 1754,
+      "imageHeight": 897,
       "x": 89,
       "y": 208,
       "w": 157,
@@ -728,6 +730,8 @@ export const NPC_ATLAS = {
     ],
     "portrait": {
       "file": "/assets/village/cast/ambient.png",
+      "imageWidth": 1754,
+      "imageHeight": 897,
       "x": 291,
       "y": 156,
       "w": 270,
@@ -853,6 +857,8 @@ export const NPC_ATLAS = {
     },
     "portrait": {
       "file": "/assets/village/cast/ambient.png",
+      "imageWidth": 1754,
+      "imageHeight": 897,
       "x": 691,
       "y": 0,
       "w": 270,
@@ -977,6 +983,8 @@ export const NPC_ATLAS = {
     },
     "portrait": {
       "file": "/assets/village/cast/ambient.png",
+      "imageWidth": 1754,
+      "imageHeight": 897,
       "x": 1126,
       "y": 0,
       "w": 270,
@@ -1101,6 +1109,8 @@ export const NPC_ATLAS = {
     },
     "portrait": {
       "file": "/assets/village/cast/ambient.png",
+      "imageWidth": 1754,
+      "imageHeight": 897,
       "x": 1447,
       "y": 58,
       "w": 270,

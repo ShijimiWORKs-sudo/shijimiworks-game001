@@ -8,7 +8,7 @@ import path from 'node:path';
 import {BGM_IDS,SE_IDS} from './import-soundtrack.mjs';
 
 const base=process.env.GAME_URL||'http://127.0.0.1:5173';
-const output='evidence/audio';await mkdir(output,{recursive:true});
+const output=process.env.QA_OUTPUT||'evidence/audio';await mkdir(output,{recursive:true});
 async function writeEnvelopes(data){
  const rows=[...data.bgmPlayback.map(row=>({...row,kind:'BGM'})),...data.effectPlayback.map(row=>({...row,kind:'SE'}))];
  const width=1200,height=104+rows.length*62;

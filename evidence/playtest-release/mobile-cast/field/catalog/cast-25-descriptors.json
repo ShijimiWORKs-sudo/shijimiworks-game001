@@ -1,0 +1,479 @@
+{
+  "descriptors": [
+    {
+      "id": "kiri",
+      "pose": "stop",
+      "frameKey": "kiri.walk.down.0",
+      "sourceFile": "/assets/field-cast/kiri.png",
+      "logicalSize": [
+        26,
+        43
+      ],
+      "geometry": {
+        "x": 5,
+        "y": 65,
+        "width": 240,
+        "height": 280,
+        "footX": 125,
+        "footY": 325,
+        "zoom": 5
+      }
+    },
+    {
+      "id": "asa",
+      "pose": "stop",
+      "frameKey": "asa.walk.down.0",
+      "sourceFile": "/assets/field-cast/asa.png",
+      "logicalSize": [
+        24,
+        42
+      ],
+      "geometry": {
+        "x": 255,
+        "y": 65,
+        "width": 240,
+        "height": 280,
+        "footX": 375,
+        "footY": 325,
+        "zoom": 5
+      }
+    },
+    {
+      "id": "chiyo",
+      "pose": "sit",
+      "frameKey": "chiyo.sit",
+      "sourceFile": "/assets/field-cast/chiyo.png",
+      "logicalSize": [
+        17,
+        32
+      ],
+      "geometry": {
+        "x": 505,
+        "y": 65,
+        "width": 240,
+        "height": 280,
+        "footX": 625,
+        "footY": 325,
+        "zoom": 5
+      }
+    },
+    {
+      "id": "haru",
+      "pose": "stand",
+      "frameKey": "haru.stand",
+      "sourceFile": "/assets/field-cast/haru.png",
+      "logicalSize": [
+        16,
+        42
+      ],
+      "geometry": {
+        "x": 755,
+        "y": 65,
+        "width": 240,
+        "height": 280,
+        "footX": 875,
+        "footY": 325,
+        "zoom": 5
+      }
+    },
+    {
+      "id": "courier",
+      "pose": "stand",
+      "frameKey": "courier.stand",
+      "sourceFile": "/assets/field-cast/courier.png",
+      "logicalSize": [
+        19,
+        42
+      ],
+      "geometry": {
+        "x": 1005,
+        "y": 65,
+        "width": 240,
+        "height": 280,
+        "footX": 1125,
+        "footY": 325,
+        "zoom": 5
+      }
+    },
+    {
+      "id": "fumi",
+      "pose": "stand",
+      "frameKey": "fumi.stand",
+      "sourceFile": "/assets/field-cast/fumi.png",
+      "logicalSize": [
+        22,
+        42
+      ],
+      "geometry": {
+        "x": 5,
+        "y": 385,
+        "width": 240,
+        "height": 280,
+        "footX": 125,
+        "footY": 645,
+        "zoom": 5
+      }
+    },
+    {
+      "id": "yoshi",
+      "pose": "stand",
+      "frameKey": "yoshi.stand",
+      "sourceFile": "/assets/field-cast/yoshi.png",
+      "logicalSize": [
+        15,
+        40
+      ],
+      "geometry": {
+        "x": 255,
+        "y": 385,
+        "width": 240,
+        "height": 280,
+        "footX": 375,
+        "footY": 645,
+        "zoom": 5
+      }
+    },
+    {
+      "id": "nono",
+      "pose": "stand",
+      "frameKey": "nono.stand",
+      "sourceFile": "/assets/field-cast/nono.png",
+      "logicalSize": [
+        22,
+        39
+      ],
+      "geometry": {
+        "x": 505,
+        "y": 385,
+        "width": 240,
+        "height": 280,
+        "footX": 625,
+        "footY": 645,
+        "zoom": 5
+      }
+    },
+    {
+      "id": "kana",
+      "pose": "stand",
+      "frameKey": "kana.stand",
+      "sourceFile": "/assets/field-cast/kana.png",
+      "logicalSize": [
+        20,
+        42
+      ],
+      "geometry": {
+        "x": 755,
+        "y": 385,
+        "width": 240,
+        "height": 280,
+        "footX": 875,
+        "footY": 645,
+        "zoom": 5
+      }
+    },
+    {
+      "id": "sei",
+      "pose": "stand",
+      "frameKey": "sei.stand",
+      "sourceFile": "/assets/field-cast/sei.png",
+      "logicalSize": [
+        23,
+        41
+      ],
+      "geometry": {
+        "x": 1005,
+        "y": 385,
+        "width": 240,
+        "height": 280,
+        "footX": 1125,
+        "footY": 645,
+        "zoom": 5
+      }
+    },
+    {
+      "id": "nao",
+      "pose": "stand",
+      "frameKey": "nao.stand",
+      "sourceFile": "/assets/field-cast/nao.png",
+      "logicalSize": [
+        15,
+        42
+      ],
+      "geometry": {
+        "x": 5,
+        "y": 705,
+        "width": 240,
+        "height": 280,
+        "footX": 125,
+        "footY": 965,
+        "zoom": 5
+      }
+    },
+    {
+      "id": "en",
+      "pose": "stand",
+      "frameKey": "en.stand",
+      "sourceFile": "/assets/field-cast/en.png",
+      "logicalSize": [
+        21,
+        41
+      ],
+      "geometry": {
+        "x": 255,
+        "y": 705,
+        "width": 240,
+        "height": 280,
+        "footX": 375,
+        "footY": 965,
+        "zoom": 5
+      }
+    },
+    {
+      "id": "maki",
+      "pose": "stand",
+      "frameKey": "maki.stand",
+      "sourceFile": "/assets/field-cast/maki.png",
+      "logicalSize": [
+        19,
+        42
+      ],
+      "geometry": {
+        "x": 505,
+        "y": 705,
+        "width": 240,
+        "height": 280,
+        "footX": 625,
+        "footY": 965,
+        "zoom": 5
+      }
+    },
+    {
+      "id": "rii",
+      "pose": "stand",
+      "frameKey": "rii.stand",
+      "sourceFile": "/assets/field-cast/rii.png",
+      "logicalSize": [
+        16,
+        39
+      ],
+      "geometry": {
+        "x": 755,
+        "y": 705,
+        "width": 240,
+        "height": 280,
+        "footX": 875,
+        "footY": 965,
+        "zoom": 5
+      }
+    },
+    {
+      "id": "towa",
+      "pose": "stand",
+      "frameKey": "towa.stand",
+      "sourceFile": "/assets/field-cast/towa.png",
+      "logicalSize": [
+        19,
+        42
+      ],
+      "geometry": {
+        "x": 1005,
+        "y": 705,
+        "width": 240,
+        "height": 280,
+        "footX": 1125,
+        "footY": 965,
+        "zoom": 5
+      }
+    },
+    {
+      "id": "yui",
+      "pose": "stand",
+      "frameKey": "yui.stand",
+      "sourceFile": "/assets/field-cast/yui.png",
+      "logicalSize": [
+        16,
+        35
+      ],
+      "geometry": {
+        "x": 5,
+        "y": 1025,
+        "width": 240,
+        "height": 280,
+        "footX": 125,
+        "footY": 1285,
+        "zoom": 5
+      }
+    },
+    {
+      "id": "hoto",
+      "pose": "stand",
+      "frameKey": "hoto.stand",
+      "sourceFile": "/assets/field-cast/hoto.png",
+      "logicalSize": [
+        18,
+        42
+      ],
+      "geometry": {
+        "x": 255,
+        "y": 1025,
+        "width": 240,
+        "height": 280,
+        "footX": 375,
+        "footY": 1285,
+        "zoom": 5
+      }
+    },
+    {
+      "id": "fuku",
+      "pose": "stand",
+      "frameKey": "fuku.stand",
+      "sourceFile": "/assets/field-cast/fuku.png",
+      "logicalSize": [
+        17,
+        38
+      ],
+      "geometry": {
+        "x": 505,
+        "y": 1025,
+        "width": 240,
+        "height": 280,
+        "footX": 625,
+        "footY": 1285,
+        "zoom": 5
+      }
+    },
+    {
+      "id": "michi",
+      "pose": "stand",
+      "frameKey": "michi.stand",
+      "sourceFile": "/assets/field-cast/michi.png",
+      "logicalSize": [
+        14,
+        42
+      ],
+      "geometry": {
+        "x": 755,
+        "y": 1025,
+        "width": 240,
+        "height": 280,
+        "footX": 875,
+        "footY": 1285,
+        "zoom": 5
+      }
+    },
+    {
+      "id": "mine",
+      "pose": "stand",
+      "frameKey": "mine.stand",
+      "sourceFile": "/assets/field-cast/mine.png",
+      "logicalSize": [
+        20,
+        37
+      ],
+      "geometry": {
+        "x": 1005,
+        "y": 1025,
+        "width": 240,
+        "height": 280,
+        "footX": 1125,
+        "footY": 1285,
+        "zoom": 5
+      }
+    },
+    {
+      "id": "eda",
+      "pose": "basket-adjust-0",
+      "frameKey": "eda.actions.basket-adjust.0",
+      "sourceFile": "/assets/field-cast/eda.png",
+      "logicalSize": [
+        15,
+        31
+      ],
+      "geometry": {
+        "x": 5,
+        "y": 1345,
+        "width": 240,
+        "height": 280,
+        "footX": 125,
+        "footY": 1605,
+        "zoom": 5
+      }
+    },
+    {
+      "id": "burt",
+      "pose": "bird-inspect-0",
+      "frameKey": "burt.actions.bird-inspect.0",
+      "sourceFile": "/assets/field-cast/burt.png",
+      "logicalSize": [
+        20,
+        32
+      ],
+      "geometry": {
+        "x": 255,
+        "y": 1345,
+        "width": 240,
+        "height": 280,
+        "footX": 375,
+        "footY": 1605,
+        "zoom": 5
+      }
+    },
+    {
+      "id": "nell",
+      "pose": "stop",
+      "frameKey": "nell.walk.down.0",
+      "sourceFile": "/assets/field-cast/nell.png",
+      "logicalSize": [
+        20,
+        43
+      ],
+      "geometry": {
+        "x": 505,
+        "y": 1345,
+        "width": 240,
+        "height": 280,
+        "footX": 625,
+        "footY": 1605,
+        "zoom": 5
+      }
+    },
+    {
+      "id": "colin",
+      "pose": "stop",
+      "frameKey": "colin.walk.down.0",
+      "sourceFile": "/assets/field-cast/colin.png",
+      "logicalSize": [
+        20,
+        41
+      ],
+      "geometry": {
+        "x": 755,
+        "y": 1345,
+        "width": 240,
+        "height": 280,
+        "footX": 875,
+        "footY": 1605,
+        "zoom": 5
+      }
+    },
+    {
+      "id": "may",
+      "pose": "stop",
+      "frameKey": "may.walk.down.0",
+      "sourceFile": "/assets/field-cast/may.png",
+      "logicalSize": [
+        15,
+        37
+      ],
+      "geometry": {
+        "x": 1005,
+        "y": 1345,
+        "width": 240,
+        "height": 280,
+        "footX": 1125,
+        "footY": 1605,
+        "zoom": 5
+      }
+    }
+  ]
+}

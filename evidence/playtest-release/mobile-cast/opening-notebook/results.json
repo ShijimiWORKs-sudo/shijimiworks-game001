@@ -1,0 +1,441 @@
+{
+  "passed": true,
+  "browser": "158.0.8127.108",
+  "base": "http://127.0.0.1:55247",
+  "results": [
+    {
+      "scenario": "fresh-kiri-1365",
+      "width": 1365,
+      "height": 768,
+      "hero": "kiri",
+      "passed": true,
+      "video": {
+        "src": "/media/opening-kiri.mp4",
+        "width": 1280,
+        "height": 720,
+        "duration": 66,
+        "time": 0.2433
+      },
+      "pause": true,
+      "fullText": true,
+      "resumeVideo": true,
+      "skip": true,
+      "onlyChiyo": true,
+      "arrivalNonModal": true,
+      "hint": [
+        3,
+        2,
+        2
+      ],
+      "manualSaveResume": true,
+      "chapterOneNotebook": true
+    },
+    {
+      "scenario": "fresh-asa-1365",
+      "width": 1365,
+      "height": 768,
+      "hero": "asa",
+      "passed": true,
+      "video": {
+        "src": "/media/opening-asa.mp4",
+        "width": 1280,
+        "height": 720,
+        "duration": 66,
+        "time": 0.227
+      },
+      "pause": true,
+      "fullText": true,
+      "resumeVideo": true,
+      "skip": true,
+      "onlyChiyo": true,
+      "arrivalNonModal": true,
+      "hint": [
+        3,
+        2,
+        2
+      ],
+      "manualSaveResume": true,
+      "chapterOneNotebook": true
+    },
+    {
+      "scenario": "fresh-kiri-320",
+      "width": 320,
+      "height": 568,
+      "hero": "kiri",
+      "passed": true,
+      "video": {
+        "src": "/media/opening-kiri-portrait.mp4",
+        "width": 720,
+        "height": 1280,
+        "duration": 66,
+        "time": 0.2399
+      },
+      "pause": true,
+      "fullText": true,
+      "resumeVideo": true,
+      "skip": true,
+      "onlyChiyo": true,
+      "arrivalNonModal": true,
+      "hint": [
+        3,
+        2,
+        2
+      ],
+      "manualSaveResume": true,
+      "chapterOneNotebook": true
+    },
+    {
+      "scenario": "fresh-asa-320",
+      "width": 320,
+      "height": 568,
+      "hero": "asa",
+      "passed": true,
+      "video": {
+        "src": "/media/opening-asa-portrait.mp4",
+        "width": 720,
+        "height": 1280,
+        "duration": 66,
+        "time": 0.2405
+      },
+      "pause": true,
+      "fullText": true,
+      "resumeVideo": true,
+      "skip": true,
+      "onlyChiyo": true,
+      "arrivalNonModal": true,
+      "hint": [
+        3,
+        2,
+        2
+      ],
+      "manualSaveResume": true,
+      "chapterOneNotebook": true
+    },
+    {
+      "scenario": "fresh-kiri-390",
+      "width": 390,
+      "height": 844,
+      "hero": "kiri",
+      "passed": true,
+      "video": {
+        "src": "/media/opening-kiri-portrait.mp4",
+        "width": 720,
+        "height": 1280,
+        "duration": 66,
+        "time": 0.236
+      },
+      "pause": true,
+      "fullText": true,
+      "resumeVideo": true,
+      "skip": true,
+      "onlyChiyo": true,
+      "arrivalNonModal": true,
+      "hint": [
+        3,
+        2,
+        2
+      ],
+      "manualSaveResume": true,
+      "chapterOneNotebook": true
+    },
+    {
+      "scenario": "fresh-asa-390",
+      "width": 390,
+      "height": 844,
+      "hero": "asa",
+      "passed": true,
+      "video": {
+        "src": "/media/opening-asa-portrait.mp4",
+        "width": 720,
+        "height": 1280,
+        "duration": 66,
+        "time": 0.2184
+      },
+      "pause": true,
+      "fullText": true,
+      "resumeVideo": true,
+      "skip": true,
+      "onlyChiyo": true,
+      "arrivalNonModal": true,
+      "hint": [
+        3,
+        2,
+        2
+      ],
+      "manualSaveResume": true,
+      "chapterOneNotebook": true
+    },
+    {
+      "scenario": "fresh-kiri-430",
+      "width": 430,
+      "height": 932,
+      "hero": "kiri",
+      "passed": true,
+      "video": {
+        "src": "/media/opening-kiri-portrait.mp4",
+        "width": 720,
+        "height": 1280,
+        "duration": 66,
+        "time": 0.2314
+      },
+      "pause": true,
+      "fullText": true,
+      "resumeVideo": true,
+      "skip": true,
+      "onlyChiyo": true,
+      "arrivalNonModal": true,
+      "hint": [
+        3,
+        2,
+        2
+      ],
+      "manualSaveResume": true,
+      "chapterOneNotebook": true
+    },
+    {
+      "scenario": "fresh-asa-430",
+      "width": 430,
+      "height": 932,
+      "hero": "asa",
+      "passed": true,
+      "video": {
+        "src": "/media/opening-asa-portrait.mp4",
+        "width": 720,
+        "height": 1280,
+        "duration": 66,
+        "time": 0.2205
+      },
+      "pause": true,
+      "fullText": true,
+      "resumeVideo": true,
+      "skip": true,
+      "onlyChiyo": true,
+      "arrivalNonModal": true,
+      "hint": [
+        3,
+        2,
+        2
+      ],
+      "manualSaveResume": true,
+      "chapterOneNotebook": true
+    },
+    {
+      "scenario": "notebook-six-1365",
+      "width": 1365,
+      "height": 768,
+      "passed": true,
+      "sourceFile": "evidence/story/kiri-A-save.json",
+      "sourceSha256": "35124d9e391d889f203deb2448ea2ae480d6f576e5dcabb806a7eb14a0a4c6a1",
+      "scope": "Completed-save photography fixture; six UI tabs and current image decoding.",
+      "chapters": [
+        {
+          "chapter": 1,
+          "src": "/assets/village/chapter-art/chapter-01.webp",
+          "width": 1008,
+          "height": 500,
+          "alt": "向かい合う窓の間に小さな鈴が置かれた、夕暮れの待合室"
+        },
+        {
+          "chapter": 2,
+          "src": "/assets/village/chapter-art/chapter-02.webp",
+          "width": 1008,
+          "height": 500,
+          "alt": "雨が上がり、石橋の向こうのパン屋に灯りがともる通り"
+        },
+        {
+          "chapter": 3,
+          "src": "/assets/village/chapter-art/chapter-03.webp",
+          "width": 1008,
+          "height": 500,
+          "alt": "仕立屋の窓から見える横丁。店先には糸巻きと祭りの飾り"
+        },
+        {
+          "chapter": 4,
+          "src": "/assets/village/chapter-art/chapter-04.webp",
+          "width": 1008,
+          "height": 500,
+          "alt": "二つの灯りが水に映る、木舟をつないだ静かな港"
+        },
+        {
+          "chapter": 5,
+          "src": "/assets/village/chapter-art/chapter-05.webp",
+          "width": 1008,
+          "height": 500,
+          "alt": "石垣に囲まれた庭で、古い写真機が空いた椅子に向いている"
+        },
+        {
+          "chapter": 6,
+          "src": "/assets/village/chapter-art/chapter-06.webp",
+          "width": 1008,
+          "height": 500,
+          "alt": "鎧戸の開いた家並みの先で、夜が明ける始発のホーム"
+        }
+      ]
+    },
+    {
+      "scenario": "notebook-six-320",
+      "width": 320,
+      "height": 568,
+      "passed": true,
+      "sourceFile": "evidence/story/kiri-A-save.json",
+      "sourceSha256": "35124d9e391d889f203deb2448ea2ae480d6f576e5dcabb806a7eb14a0a4c6a1",
+      "scope": "Completed-save photography fixture; six UI tabs and current image decoding.",
+      "chapters": [
+        {
+          "chapter": 1,
+          "src": "/assets/village/chapter-art/chapter-01.webp",
+          "width": 1008,
+          "height": 500,
+          "alt": "向かい合う窓の間に小さな鈴が置かれた、夕暮れの待合室"
+        },
+        {
+          "chapter": 2,
+          "src": "/assets/village/chapter-art/chapter-02.webp",
+          "width": 1008,
+          "height": 500,
+          "alt": "雨が上がり、石橋の向こうのパン屋に灯りがともる通り"
+        },
+        {
+          "chapter": 3,
+          "src": "/assets/village/chapter-art/chapter-03.webp",
+          "width": 1008,
+          "height": 500,
+          "alt": "仕立屋の窓から見える横丁。店先には糸巻きと祭りの飾り"
+        },
+        {
+          "chapter": 4,
+          "src": "/assets/village/chapter-art/chapter-04.webp",
+          "width": 1008,
+          "height": 500,
+          "alt": "二つの灯りが水に映る、木舟をつないだ静かな港"
+        },
+        {
+          "chapter": 5,
+          "src": "/assets/village/chapter-art/chapter-05.webp",
+          "width": 1008,
+          "height": 500,
+          "alt": "石垣に囲まれた庭で、古い写真機が空いた椅子に向いている"
+        },
+        {
+          "chapter": 6,
+          "src": "/assets/village/chapter-art/chapter-06.webp",
+          "width": 1008,
+          "height": 500,
+          "alt": "鎧戸の開いた家並みの先で、夜が明ける始発のホーム"
+        }
+      ]
+    },
+    {
+      "scenario": "notebook-six-390",
+      "width": 390,
+      "height": 844,
+      "passed": true,
+      "sourceFile": "evidence/story/kiri-A-save.json",
+      "sourceSha256": "35124d9e391d889f203deb2448ea2ae480d6f576e5dcabb806a7eb14a0a4c6a1",
+      "scope": "Completed-save photography fixture; six UI tabs and current image decoding.",
+      "chapters": [
+        {
+          "chapter": 1,
+          "src": "/assets/village/chapter-art/chapter-01.webp",
+          "width": 1008,
+          "height": 500,
+          "alt": "向かい合う窓の間に小さな鈴が置かれた、夕暮れの待合室"
+        },
+        {
+          "chapter": 2,
+          "src": "/assets/village/chapter-art/chapter-02.webp",
+          "width": 1008,
+          "height": 500,
+          "alt": "雨が上がり、石橋の向こうのパン屋に灯りがともる通り"
+        },
+        {
+          "chapter": 3,
+          "src": "/assets/village/chapter-art/chapter-03.webp",
+          "width": 1008,
+          "height": 500,
+          "alt": "仕立屋の窓から見える横丁。店先には糸巻きと祭りの飾り"
+        },
+        {
+          "chapter": 4,
+          "src": "/assets/village/chapter-art/chapter-04.webp",
+          "width": 1008,
+          "height": 500,
+          "alt": "二つの灯りが水に映る、木舟をつないだ静かな港"
+        },
+        {
+          "chapter": 5,
+          "src": "/assets/village/chapter-art/chapter-05.webp",
+          "width": 1008,
+          "height": 500,
+          "alt": "石垣に囲まれた庭で、古い写真機が空いた椅子に向いている"
+        },
+        {
+          "chapter": 6,
+          "src": "/assets/village/chapter-art/chapter-06.webp",
+          "width": 1008,
+          "height": 500,
+          "alt": "鎧戸の開いた家並みの先で、夜が明ける始発のホーム"
+        }
+      ]
+    },
+    {
+      "scenario": "notebook-six-430",
+      "width": 430,
+      "height": 932,
+      "passed": true,
+      "sourceFile": "evidence/story/kiri-A-save.json",
+      "sourceSha256": "35124d9e391d889f203deb2448ea2ae480d6f576e5dcabb806a7eb14a0a4c6a1",
+      "scope": "Completed-save photography fixture; six UI tabs and current image decoding.",
+      "chapters": [
+        {
+          "chapter": 1,
+          "src": "/assets/village/chapter-art/chapter-01.webp",
+          "width": 1008,
+          "height": 500,
+          "alt": "向かい合う窓の間に小さな鈴が置かれた、夕暮れの待合室"
+        },
+        {
+          "chapter": 2,
+          "src": "/assets/village/chapter-art/chapter-02.webp",
+          "width": 1008,
+          "height": 500,
+          "alt": "雨が上がり、石橋の向こうのパン屋に灯りがともる通り"
+        },
+        {
+          "chapter": 3,
+          "src": "/assets/village/chapter-art/chapter-03.webp",
+          "width": 1008,
+          "height": 500,
+          "alt": "仕立屋の窓から見える横丁。店先には糸巻きと祭りの飾り"
+        },
+        {
+          "chapter": 4,
+          "src": "/assets/village/chapter-art/chapter-04.webp",
+          "width": 1008,
+          "height": 500,
+          "alt": "二つの灯りが水に映る、木舟をつないだ静かな港"
+        },
+        {
+          "chapter": 5,
+          "src": "/assets/village/chapter-art/chapter-05.webp",
+          "width": 1008,
+          "height": 500,
+          "alt": "石垣に囲まれた庭で、古い写真機が空いた椅子に向いている"
+        },
+        {
+          "chapter": 6,
+          "src": "/assets/village/chapter-art/chapter-06.webp",
+          "width": 1008,
+          "height": 500,
+          "alt": "鎧戸の開いた家並みの先で、夜が明ける始発のホーム"
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "notTested": [
+    "Physical iPhone",
+    "Safari",
+    "VoiceOver"
+  ]
+}

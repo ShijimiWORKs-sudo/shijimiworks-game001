@@ -1,0 +1,480 @@
+{
+  "passed": true,
+  "base": "http://127.0.0.1:51075/shijimiworks-game001/",
+  "gitHead": "1d59a81a5d63233d90813fe3e741e7ccf56ba9ee",
+  "version": "moon-5927aa985dda5335a24317bf",
+  "sourceVersionAtEnd": "moon-5927aa985dda5335a24317bf",
+  "results": [
+    {
+      "passed": true,
+      "hero": "kiri",
+      "viewport": {
+        "width": 1365,
+        "height": 768
+      },
+      "entry": "Fresh anonymous browser context; no save fixtures; actual UI movement/conversation",
+      "video": {
+        "src": "http://127.0.0.1:51075/shijimiworks-game001/media/opening-kiri.mp4",
+        "width": 1280,
+        "height": 720,
+        "duration": 66,
+        "currentTime": 0.4237,
+        "error": null
+      },
+      "chapterArt": {
+        "src": "http://127.0.0.1:51075/shijimiworks-game001/assets/village/chapter-art/chapter-01.webp",
+        "width": 1008,
+        "height": 500
+      },
+      "notebookArt": {
+        "src": "http://127.0.0.1:51075/shijimiworks-game001/assets/village/chapter-art/chapter-01.webp",
+        "width": 1008,
+        "height": 500
+      },
+      "openingPauseResume": true,
+      "openingFullText": true,
+      "openingSkip": true,
+      "input": "keyboard and mouse",
+      "movement": {
+        "before": {
+          "map": "waiting-room",
+          "x": 737,
+          "y": 819,
+          "moving": "false"
+        },
+        "after": {
+          "map": "waiting-room",
+          "x": 635.6,
+          "y": 819,
+          "moving": "false"
+        }
+      },
+      "heard": [
+        "bell"
+      ],
+      "hints": 2,
+      "manualSavedAt": "2026-12-09T05:25:39.584Z",
+      "saveReload": true,
+      "otherSlotUntouched": true,
+      "audio": {
+        "unlocked": true,
+        "disposed": false,
+        "desired": "station",
+        "currentTime": 2.66449,
+        "loop": true,
+        "crossfading": false,
+        "suspended": [],
+        "retry": false,
+        "contextState": "running",
+        "settingsError": null,
+        "errors": [],
+        "decks": [
+          {
+            "id": "station",
+            "level": 1,
+            "paused": false,
+            "currentTime": 2.66449
+          },
+          {
+            "id": null,
+            "level": 0,
+            "paused": true,
+            "currentTime": 2.168163
+          }
+        ],
+        "effects": [
+          {
+            "id": "stamp",
+            "paused": false,
+            "level": 1
+          },
+          {
+            "id": "paper",
+            "paused": false,
+            "level": 1
+          }
+        ]
+      }
+    },
+    {
+      "passed": true,
+      "hero": "asa",
+      "viewport": {
+        "width": 1365,
+        "height": 768
+      },
+      "entry": "Fresh anonymous browser context; no save fixtures; actual UI movement/conversation",
+      "video": {
+        "src": "http://127.0.0.1:51075/shijimiworks-game001/media/opening-asa.mp4",
+        "width": 1280,
+        "height": 720,
+        "duration": 66,
+        "currentTime": 0.4104,
+        "error": null
+      },
+      "chapterArt": {
+        "src": "http://127.0.0.1:51075/shijimiworks-game001/assets/village/chapter-art/chapter-01.webp",
+        "width": 1008,
+        "height": 500
+      },
+      "notebookArt": {
+        "src": "http://127.0.0.1:51075/shijimiworks-game001/assets/village/chapter-art/chapter-01.webp",
+        "width": 1008,
+        "height": 500
+      },
+      "openingPauseResume": true,
+      "openingFullText": true,
+      "openingSkip": true,
+      "input": "keyboard and mouse",
+      "movement": {
+        "before": {
+          "map": "waiting-room",
+          "x": 737,
+          "y": 819,
+          "moving": "false"
+        },
+        "after": {
+          "map": "waiting-room",
+          "x": 635.5,
+          "y": 819,
+          "moving": "false"
+        }
+      },
+      "heard": [
+        "bell"
+      ],
+      "hints": 2,
+      "manualSavedAt": "2026-12-09T05:25:46.342Z",
+      "saveReload": true,
+      "otherSlotUntouched": true,
+      "audio": {
+        "unlocked": true,
+        "disposed": false,
+        "desired": "station",
+        "currentTime": 2.62118,
+        "loop": true,
+        "crossfading": false,
+        "suspended": [],
+        "retry": false,
+        "contextState": "running",
+        "settingsError": null,
+        "errors": [],
+        "decks": [
+          {
+            "id": "station",
+            "level": 1,
+            "paused": false,
+            "currentTime": 2.62118
+          },
+          {
+            "id": null,
+            "level": 0,
+            "paused": true,
+            "currentTime": 2.097078
+          }
+        ],
+        "effects": [
+          {
+            "id": "stamp",
+            "paused": false,
+            "level": 1
+          },
+          {
+            "id": "paper",
+            "paused": false,
+            "level": 1
+          }
+        ]
+      }
+    },
+    {
+      "passed": true,
+      "hero": "kiri",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "entry": "Fresh anonymous browser context; no save fixtures; actual UI movement/conversation",
+      "video": {
+        "src": "http://127.0.0.1:51075/shijimiworks-game001/media/opening-kiri-portrait.mp4",
+        "width": 720,
+        "height": 1280,
+        "duration": 66,
+        "currentTime": 0.4156,
+        "error": null
+      },
+      "chapterArt": {
+        "src": "http://127.0.0.1:51075/shijimiworks-game001/assets/village/chapter-art/chapter-01.webp",
+        "width": 1008,
+        "height": 500
+      },
+      "notebookArt": {
+        "src": "http://127.0.0.1:51075/shijimiworks-game001/assets/village/chapter-art/chapter-01.webp",
+        "width": 1008,
+        "height": 500
+      },
+      "openingPauseResume": true,
+      "openingFullText": true,
+      "openingSkip": true,
+      "input": "touch",
+      "movement": {
+        "before": {
+          "map": "waiting-room",
+          "x": 737,
+          "y": 819,
+          "moving": "false"
+        },
+        "after": {
+          "map": "waiting-room",
+          "x": 674.3,
+          "y": 819,
+          "moving": "false"
+        }
+      },
+      "heard": [
+        "bell"
+      ],
+      "hints": 2,
+      "manualSavedAt": "2026-12-09T05:25:53.478Z",
+      "saveReload": true,
+      "otherSlotUntouched": true,
+      "audio": {
+        "unlocked": true,
+        "disposed": false,
+        "desired": "station",
+        "currentTime": 2.853152,
+        "loop": true,
+        "crossfading": false,
+        "suspended": [],
+        "retry": false,
+        "contextState": "running",
+        "settingsError": null,
+        "errors": [],
+        "decks": [
+          {
+            "id": "station",
+            "level": 1,
+            "paused": false,
+            "currentTime": 2.853152
+          },
+          {
+            "id": null,
+            "level": 0,
+            "paused": true,
+            "currentTime": 2.023039
+          }
+        ],
+        "effects": [
+          {
+            "id": "stamp",
+            "paused": false,
+            "level": 1
+          },
+          {
+            "id": "paper",
+            "paused": false,
+            "level": 1
+          }
+        ]
+      }
+    },
+    {
+      "passed": true,
+      "hero": "asa",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "entry": "Fresh anonymous browser context; no save fixtures; actual UI movement/conversation",
+      "video": {
+        "src": "http://127.0.0.1:51075/shijimiworks-game001/media/opening-asa-portrait.mp4",
+        "width": 720,
+        "height": 1280,
+        "duration": 66,
+        "currentTime": 0.4278,
+        "error": null
+      },
+      "chapterArt": {
+        "src": "http://127.0.0.1:51075/shijimiworks-game001/assets/village/chapter-art/chapter-01.webp",
+        "width": 1008,
+        "height": 500
+      },
+      "notebookArt": {
+        "src": "http://127.0.0.1:51075/shijimiworks-game001/assets/village/chapter-art/chapter-01.webp",
+        "width": 1008,
+        "height": 500
+      },
+      "openingPauseResume": true,
+      "openingFullText": true,
+      "openingSkip": true,
+      "input": "touch",
+      "movement": {
+        "before": {
+          "map": "waiting-room",
+          "x": 737,
+          "y": 819,
+          "moving": "false"
+        },
+        "after": {
+          "map": "waiting-room",
+          "x": 674.4,
+          "y": 819,
+          "moving": "false"
+        }
+      },
+      "heard": [
+        "bell"
+      ],
+      "hints": 2,
+      "manualSavedAt": "2026-12-09T05:26:00.535Z",
+      "saveReload": true,
+      "otherSlotUntouched": true,
+      "audio": {
+        "unlocked": true,
+        "disposed": false,
+        "desired": "station",
+        "currentTime": 2.702222,
+        "loop": true,
+        "crossfading": false,
+        "suspended": [],
+        "retry": false,
+        "contextState": "running",
+        "settingsError": null,
+        "errors": [],
+        "decks": [
+          {
+            "id": "station",
+            "level": 1,
+            "paused": false,
+            "currentTime": 2.702222
+          },
+          {
+            "id": null,
+            "level": 0,
+            "paused": true,
+            "currentTime": 1.994014
+          }
+        ],
+        "effects": [
+          {
+            "id": "stamp",
+            "paused": false,
+            "level": 1
+          },
+          {
+            "id": "paper",
+            "paused": false,
+            "level": 1
+          }
+        ]
+      }
+    }
+  ],
+  "errors": [],
+  "requestedUrls": [
+    "http://127.0.0.1:51075/shijimiworks-game001/",
+    "http://127.0.0.1:51075/shijimiworks-game001/art.js",
+    "http://127.0.0.1:51075/shijimiworks-game001/assets/field-cast/asa.png",
+    "http://127.0.0.1:51075/shijimiworks-game001/assets/field-cast/atlas.json",
+    "http://127.0.0.1:51075/shijimiworks-game001/assets/field-cast/chiyo.png",
+    "http://127.0.0.1:51075/shijimiworks-game001/assets/field-cast/kiri.png",
+    "http://127.0.0.1:51075/shijimiworks-game001/assets/rpg/atlas.js",
+    "http://127.0.0.1:51075/shijimiworks-game001/assets/rpg/cast.png",
+    "http://127.0.0.1:51075/shijimiworks-game001/assets/village/atlas.js",
+    "http://127.0.0.1:51075/shijimiworks-game001/assets/village/cast/chapter-01.png",
+    "http://127.0.0.1:51075/shijimiworks-game001/assets/village/chapter-art/chapter-01.webp",
+    "http://127.0.0.1:51075/shijimiworks-game001/assets/village/places/town-panorama.png",
+    "http://127.0.0.1:51075/shijimiworks-game001/assets/village/places/waiting-room.png",
+    "http://127.0.0.1:51075/shijimiworks-game001/assets/village/postcards.png",
+    "http://127.0.0.1:51075/shijimiworks-game001/audio/bgm/opening.mp3",
+    "http://127.0.0.1:51075/shijimiworks-game001/audio/bgm/station.mp3",
+    "http://127.0.0.1:51075/shijimiworks-game001/audio/bgm/title.mp3",
+    "http://127.0.0.1:51075/shijimiworks-game001/audio/se/hint.mp3",
+    "http://127.0.0.1:51075/shijimiworks-game001/audio/se/paper.mp3",
+    "http://127.0.0.1:51075/shijimiworks-game001/audio/se/stamp.mp3",
+    "http://127.0.0.1:51075/shijimiworks-game001/chapter-art.js",
+    "http://127.0.0.1:51075/shijimiworks-game001/data/opening.json",
+    "http://127.0.0.1:51075/shijimiworks-game001/data/station01.json",
+    "http://127.0.0.1:51075/shijimiworks-game001/data/village-content.json",
+    "http://127.0.0.1:51075/shijimiworks-game001/engine.js",
+    "http://127.0.0.1:51075/shijimiworks-game001/field-cast.js",
+    "http://127.0.0.1:51075/shijimiworks-game001/fonts/MochiyPopOne-Regular.ttf",
+    "http://127.0.0.1:51075/shijimiworks-game001/game-audio.js",
+    "http://127.0.0.1:51075/shijimiworks-game001/landscape.css",
+    "http://127.0.0.1:51075/shijimiworks-game001/media/opening-asa-portrait.mp4",
+    "http://127.0.0.1:51075/shijimiworks-game001/media/opening-asa.mp4",
+    "http://127.0.0.1:51075/shijimiworks-game001/media/opening-kiri-portrait.mp4",
+    "http://127.0.0.1:51075/shijimiworks-game001/media/opening-kiri.mp4",
+    "http://127.0.0.1:51075/shijimiworks-game001/offline-client.js",
+    "http://127.0.0.1:51075/shijimiworks-game001/opening-player.js",
+    "http://127.0.0.1:51075/shijimiworks-game001/raster-art.js",
+    "http://127.0.0.1:51075/shijimiworks-game001/rpg-flow.js",
+    "http://127.0.0.1:51075/shijimiworks-game001/rpg-state.js",
+    "http://127.0.0.1:51075/shijimiworks-game001/rpg.css",
+    "http://127.0.0.1:51075/shijimiworks-game001/story-state.js",
+    "http://127.0.0.1:51075/shijimiworks-game001/style.css",
+    "http://127.0.0.1:51075/shijimiworks-game001/village-app.js",
+    "http://127.0.0.1:51075/shijimiworks-game001/village-appraisal.js",
+    "http://127.0.0.1:51075/shijimiworks-game001/village-field.js",
+    "http://127.0.0.1:51075/shijimiworks-game001/village-items.js",
+    "http://127.0.0.1:51075/shijimiworks-game001/village-patrol.js",
+    "http://127.0.0.1:51075/shijimiworks-game001/village-world.js",
+    "http://127.0.0.1:51075/shijimiworks-game001/village.css",
+    "http://127.0.0.1:51075/shijimiworks-game001/world.js"
+  ],
+  "cancelledMediaRequests": [
+    {
+      "stage": "kiri-1365x768",
+      "type": "requestfailed",
+      "url": "http://127.0.0.1:51075/shijimiworks-game001/audio/bgm/opening.mp3",
+      "message": "net::ERR_ABORTED"
+    },
+    {
+      "stage": "kiri-1365x768",
+      "type": "requestfailed",
+      "url": "http://127.0.0.1:51075/shijimiworks-game001/media/opening-kiri.mp4",
+      "message": "net::ERR_ABORTED"
+    },
+    {
+      "stage": "asa-1365x768",
+      "type": "requestfailed",
+      "url": "http://127.0.0.1:51075/shijimiworks-game001/audio/bgm/opening.mp3",
+      "message": "net::ERR_ABORTED"
+    },
+    {
+      "stage": "asa-1365x768",
+      "type": "requestfailed",
+      "url": "http://127.0.0.1:51075/shijimiworks-game001/media/opening-asa.mp4",
+      "message": "net::ERR_ABORTED"
+    },
+    {
+      "stage": "kiri-390x844",
+      "type": "requestfailed",
+      "url": "http://127.0.0.1:51075/shijimiworks-game001/audio/bgm/opening.mp3",
+      "message": "net::ERR_ABORTED"
+    },
+    {
+      "stage": "kiri-390x844",
+      "type": "requestfailed",
+      "url": "http://127.0.0.1:51075/shijimiworks-game001/media/opening-kiri-portrait.mp4",
+      "message": "net::ERR_ABORTED"
+    },
+    {
+      "stage": "asa-390x844",
+      "type": "requestfailed",
+      "url": "http://127.0.0.1:51075/shijimiworks-game001/audio/bgm/opening.mp3",
+      "message": "net::ERR_ABORTED"
+    },
+    {
+      "stage": "asa-390x844",
+      "type": "requestfailed",
+      "url": "http://127.0.0.1:51075/shijimiworks-game001/media/opening-asa-portrait.mp4",
+      "message": "net::ERR_ABORTED"
+    }
+  ],
+  "limitations": [
+    "Chromium device emulation; physical iPhone, Safari, Home Screen installation and speakers are not established",
+    "Audio checks observe real media playback and effect dispatch; physical loudness is not measured",
+    "This is a fresh-start publication smoke check; the independent six-route report establishes complete story progression"
+  ]
+}

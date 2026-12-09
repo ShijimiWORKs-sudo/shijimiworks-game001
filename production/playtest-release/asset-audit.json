@@ -1,0 +1,1574 @@
+{
+  "sourceLabel": "試遊準備/moon-release",
+  "instructionSha256": "a2d4f00dde364ab796014cc36d2b8d1bcd85c6f7a464844880bf73da42b4dcb4",
+  "guide": {
+    "file": "art-reference/moon-cast-guide.png",
+    "sha256": "a97b0da405cbe6269438d97139353a038518990e63360c3292cb601e80b77bfe",
+    "dimensions": {
+      "width": 1920,
+      "height": 3513,
+      "format": "PNG"
+    }
+  },
+  "people": [
+    {
+      "id": "kiri",
+      "name": "キリ",
+      "sourcePortrait": "public/art/ui/kiri.webp",
+      "sourcePortraitSha256": "3dfc3ff59599c538f41257c7823758dd8443eba4074c48a11bebedcc40ed351b",
+      "currentPortrait": {
+        "file": "public/assets/rpg/cast.png",
+        "sha256": "0b1b719e855220604e72a94a7f89efccafb6298821f371731c202c16480b4f05",
+        "imageWidth": 1536,
+        "imageHeight": 1024,
+        "crop": [
+          0,
+          0,
+          768,
+          1024
+        ]
+      },
+      "sourceField": {
+        "atlas": "public/art/field/actors.png",
+        "keys": [
+          "kiri",
+          "kiri:down:0",
+          "kiri:down:1",
+          "kiri:down:2",
+          "kiri:up:0",
+          "kiri:up:1",
+          "kiri:up:2",
+          "kiri:left:0",
+          "kiri:left:1",
+          "kiri:left:2",
+          "kiri:right:0",
+          "kiri:right:1",
+          "kiri:right:2"
+        ],
+        "frames": 13
+      },
+      "currentField": {
+        "file": "public/assets/field-cast/kiri.png",
+        "sha256": "d0c64de37628ebc1db99b83f4a56b52b8d19f3a802b08da65c6f2a58f667ce6d",
+        "frames": 17,
+        "logicalSize": [
+          24,
+          42
+        ]
+      },
+      "decision": "retain-current-portrait-and-field"
+    },
+    {
+      "id": "asa",
+      "name": "アサ",
+      "sourcePortrait": "public/art/ui/asa.webp",
+      "sourcePortraitSha256": "7d28d999fbc9cdedd016ab6c62f336c40a615ae1ba4b1bcbf7a39bb9b0daf8e9",
+      "currentPortrait": {
+        "file": "public/assets/rpg/cast.png",
+        "sha256": "0b1b719e855220604e72a94a7f89efccafb6298821f371731c202c16480b4f05",
+        "imageWidth": 1536,
+        "imageHeight": 1024,
+        "crop": [
+          768,
+          0,
+          768,
+          1024
+        ]
+      },
+      "sourceField": {
+        "atlas": "public/art/field/actors.png",
+        "keys": [
+          "asa",
+          "asa:down:0",
+          "asa:down:1",
+          "asa:down:2",
+          "asa:up:0",
+          "asa:up:1",
+          "asa:up:2",
+          "asa:left:0",
+          "asa:left:1",
+          "asa:left:2",
+          "asa:right:0",
+          "asa:right:1",
+          "asa:right:2"
+        ],
+        "frames": 13
+      },
+      "currentField": {
+        "file": "public/assets/field-cast/asa.png",
+        "sha256": "5c0e1a75719fc30858c068a778230739139b056060cbd32dc3a1f101cd7d5ee8",
+        "frames": 17,
+        "logicalSize": [
+          24,
+          42
+        ]
+      },
+      "decision": "retain-current-portrait-and-field"
+    },
+    {
+      "id": "chiyo",
+      "name": "チヨ",
+      "sourcePortrait": "public/art/portraits/chiyo.webp",
+      "sourcePortraitSha256": "53763dca9d65d7451278bc343a316308fab44cceef3bfc20afcfaa481cbde895",
+      "currentPortrait": {
+        "file": "public/assets/village/cast/chapter-01.png",
+        "sha256": "68fbdc6230ec26c68c9196c9264d93e17b34300f081fe5576da232f7c0020529",
+        "imageWidth": 1536,
+        "imageHeight": 1024,
+        "crop": [
+          121,
+          83,
+          280,
+          300
+        ]
+      },
+      "sourceField": {
+        "atlas": "public/art/field/actors.png",
+        "keys": [
+          "chiyo",
+          "chiyo:sit",
+          "chiyo:gesture"
+        ],
+        "frames": 3
+      },
+      "currentField": {
+        "file": "public/assets/field-cast/chiyo.png",
+        "sha256": "bed38fc7730ba9b22b965e87d2a10d6c5db0c4c2ce5c94fbe5f78a70589a40ce",
+        "frames": 18,
+        "logicalSize": [
+          19,
+          38
+        ]
+      },
+      "decision": "retain-current-portrait-and-field"
+    },
+    {
+      "id": "haru",
+      "name": "ハル",
+      "sourcePortrait": "public/art/portraits/haru.webp",
+      "sourcePortraitSha256": "69927b19c97428df5dfd564a9edd759bf3f4a56f2a0632bd9fb9fbbeead15c88",
+      "currentPortrait": {
+        "file": "public/assets/village/cast/chapter-01.png",
+        "sha256": "68fbdc6230ec26c68c9196c9264d93e17b34300f081fe5576da232f7c0020529",
+        "imageWidth": 1536,
+        "imageHeight": 1024,
+        "crop": [
+          612,
+          0,
+          280,
+          300
+        ]
+      },
+      "sourceField": {
+        "atlas": "public/art/field/actors.png",
+        "keys": [
+          "haru",
+          "haru:gesture"
+        ],
+        "frames": 2
+      },
+      "currentField": {
+        "file": "public/assets/field-cast/haru.png",
+        "sha256": "e5c0f9ea381264db5dc84e2d9d9ccf9d97911d991d199c913bfe8d222fc4b406",
+        "frames": 1,
+        "logicalSize": [
+          16,
+          42
+        ]
+      },
+      "decision": "retain-current-portrait-and-field"
+    },
+    {
+      "id": "courier",
+      "name": "配達員",
+      "sourcePortrait": "public/art/portraits/courier.webp",
+      "sourcePortraitSha256": "fc51c1532ccfe77c2df1d69bcd61f3cad9cfc5adbefa491316c637cb274063be",
+      "currentPortrait": {
+        "file": "public/assets/village/cast/chapter-01.png",
+        "sha256": "68fbdc6230ec26c68c9196c9264d93e17b34300f081fe5576da232f7c0020529",
+        "imageWidth": 1536,
+        "imageHeight": 1024,
+        "crop": [
+          1101,
+          0,
+          280,
+          300
+        ]
+      },
+      "sourceField": {
+        "atlas": "public/art/field/actors.png",
+        "keys": [
+          "courier",
+          "courier:gesture"
+        ],
+        "frames": 2
+      },
+      "currentField": {
+        "file": "public/assets/field-cast/courier.png",
+        "sha256": "fac71058c7dc38d136368f74b57b839121f7bc3856eaaff836247aff72f51678",
+        "frames": 1,
+        "logicalSize": [
+          19,
+          42
+        ]
+      },
+      "decision": "retain-current-portrait-and-field"
+    },
+    {
+      "id": "fumi",
+      "name": "フミ",
+      "sourcePortrait": "public/art/portraits/fumi.webp",
+      "sourcePortraitSha256": "4c79500dc9066e8f4e4aa6a224e85f71e6fc0d34d91254a46653471b69d1f1ac",
+      "currentPortrait": {
+        "file": "public/assets/village/cast/chapter-02.png",
+        "sha256": "2a3ebcb0f0a437e97b7584f1824874d831e0bdbb437788b98d107ea3ed86185c",
+        "imageWidth": 1536,
+        "imageHeight": 1024,
+        "crop": [
+          151,
+          21,
+          280,
+          300
+        ]
+      },
+      "sourceField": {
+        "atlas": "public/art/field/actors.png",
+        "keys": [
+          "fumi",
+          "fumi:gesture"
+        ],
+        "frames": 2
+      },
+      "currentField": {
+        "file": "public/assets/field-cast/fumi.png",
+        "sha256": "a79a31ce10363e9695a2f390f3c74ea3eb4dbd191972949727ce418f43f68d87",
+        "frames": 1,
+        "logicalSize": [
+          22,
+          42
+        ]
+      },
+      "decision": "retain-current-portrait-and-field"
+    },
+    {
+      "id": "yoshi",
+      "name": "ヨシ",
+      "sourcePortrait": "public/art/portraits/yoshi.webp",
+      "sourcePortraitSha256": "5c8c91dbe934eea2749147495f353e4fd3121cedf2ef7422967e3567450f7a24",
+      "currentPortrait": {
+        "file": "public/assets/village/cast/chapter-02.png",
+        "sha256": "2a3ebcb0f0a437e97b7584f1824874d831e0bdbb437788b98d107ea3ed86185c",
+        "imageWidth": 1536,
+        "imageHeight": 1024,
+        "crop": [
+          637,
+          0,
+          280,
+          300
+        ]
+      },
+      "sourceField": {
+        "atlas": "public/art/field/actors.png",
+        "keys": [
+          "yoshi",
+          "yoshi:gesture"
+        ],
+        "frames": 2
+      },
+      "currentField": {
+        "file": "public/assets/field-cast/yoshi.png",
+        "sha256": "ab62bb3229f76dad8bffaa5dc552e8eb95cdcfc1c34d76e3041677725dcc44b4",
+        "frames": 1,
+        "logicalSize": [
+          15,
+          40
+        ]
+      },
+      "decision": "retain-current-portrait-and-field"
+    },
+    {
+      "id": "nono",
+      "name": "ノノ",
+      "sourcePortrait": "public/art/portraits/nono.webp",
+      "sourcePortraitSha256": "b1bcefbb49d7e1dc174914501bfc1e9ee1e6ee3e419bd476300eb3d8cef2ee35",
+      "currentPortrait": {
+        "file": "public/assets/village/cast/chapter-02.png",
+        "sha256": "2a3ebcb0f0a437e97b7584f1824874d831e0bdbb437788b98d107ea3ed86185c",
+        "imageWidth": 1536,
+        "imageHeight": 1024,
+        "crop": [
+          1085,
+          69,
+          280,
+          300
+        ]
+      },
+      "sourceField": {
+        "atlas": "public/art/field/actors.png",
+        "keys": [
+          "nono",
+          "nono:gesture"
+        ],
+        "frames": 2
+      },
+      "currentField": {
+        "file": "public/assets/field-cast/nono.png",
+        "sha256": "13caeec334f1f2a485bfe069c3140fdab2c11c6ea54bf704b60312ede8df11f0",
+        "frames": 1,
+        "logicalSize": [
+          22,
+          39
+        ]
+      },
+      "decision": "retain-current-portrait-and-field"
+    },
+    {
+      "id": "kana",
+      "name": "カナ",
+      "sourcePortrait": "public/art/portraits/kana.webp",
+      "sourcePortraitSha256": "a789e657a17d5a1a99174f29a0950bb05eb29be12f10dff9210f8cf196395747",
+      "currentPortrait": {
+        "file": "public/assets/village/cast/chapter-03.png",
+        "sha256": "163b12b8baf7a19969f7f928f98d936be7f718f0b03b0d5f274241b55aa3e4f6",
+        "imageWidth": 1536,
+        "imageHeight": 1024,
+        "crop": [
+          150,
+          0,
+          280,
+          300
+        ]
+      },
+      "sourceField": {
+        "atlas": "public/art/field/actors.png",
+        "keys": [
+          "kana",
+          "kana:gesture"
+        ],
+        "frames": 2
+      },
+      "currentField": {
+        "file": "public/assets/field-cast/kana.png",
+        "sha256": "0a8bf3b284c4841b9f2ad8ce6065dd79b5ec13d783d4875df66bed1154e43074",
+        "frames": 1,
+        "logicalSize": [
+          20,
+          42
+        ]
+      },
+      "decision": "retain-current-portrait-and-field"
+    },
+    {
+      "id": "sei",
+      "name": "セイ",
+      "sourcePortrait": "public/art/portraits/sei.webp",
+      "sourcePortraitSha256": "46f78566c99ca9f8563ba7fbdbac250eb2adc59b6915c559427c09c2e7da2c0b",
+      "currentPortrait": {
+        "file": "public/assets/village/cast/chapter-03.png",
+        "sha256": "163b12b8baf7a19969f7f928f98d936be7f718f0b03b0d5f274241b55aa3e4f6",
+        "imageWidth": 1536,
+        "imageHeight": 1024,
+        "crop": [
+          626,
+          0,
+          280,
+          300
+        ]
+      },
+      "sourceField": {
+        "atlas": "public/art/field/actors.png",
+        "keys": [
+          "sei",
+          "sei:gesture"
+        ],
+        "frames": 2
+      },
+      "currentField": {
+        "file": "public/assets/field-cast/sei.png",
+        "sha256": "324879bde4aaf87d983b4658da430bfd20c517ad4cb6a0306abf45bc6105d8c6",
+        "frames": 1,
+        "logicalSize": [
+          23,
+          41
+        ]
+      },
+      "decision": "retain-current-portrait-and-field"
+    },
+    {
+      "id": "nao",
+      "name": "ナオ",
+      "sourcePortrait": "public/art/portraits/nao.webp",
+      "sourcePortraitSha256": "b81112345770e350cd8b4237b24042def34f35e6095747506f0f6e9cb03fab28",
+      "currentPortrait": {
+        "file": "public/assets/village/cast/chapter-03.png",
+        "sha256": "163b12b8baf7a19969f7f928f98d936be7f718f0b03b0d5f274241b55aa3e4f6",
+        "imageWidth": 1536,
+        "imageHeight": 1024,
+        "crop": [
+          1144,
+          0,
+          280,
+          300
+        ]
+      },
+      "sourceField": {
+        "atlas": "public/art/field/actors.png",
+        "keys": [
+          "nao",
+          "nao:gesture"
+        ],
+        "frames": 2
+      },
+      "currentField": {
+        "file": "public/assets/field-cast/nao.png",
+        "sha256": "54a803f3401d2ef1d20fef3f93ffca06519df1a276c4854963b2f71d29f7e3d8",
+        "frames": 1,
+        "logicalSize": [
+          15,
+          42
+        ]
+      },
+      "decision": "retain-current-portrait-and-field"
+    },
+    {
+      "id": "en",
+      "name": "エン",
+      "sourcePortrait": "public/art/portraits/en.webp",
+      "sourcePortraitSha256": "1464e65ec46b3d5c8c9f1c741a9da563d7c85b662ef75013d7a9a0de469721ad",
+      "currentPortrait": {
+        "file": "public/assets/village/cast/chapter-04.png",
+        "sha256": "9f28b366cc8ae72caa8efbd1207a507db51e22b70866ca0cd584e77d96deb905",
+        "imageWidth": 1536,
+        "imageHeight": 1024,
+        "crop": [
+          151,
+          1,
+          280,
+          300
+        ]
+      },
+      "sourceField": {
+        "atlas": "public/art/field/actors.png",
+        "keys": [
+          "en",
+          "en:gesture"
+        ],
+        "frames": 2
+      },
+      "currentField": {
+        "file": "public/assets/field-cast/en.png",
+        "sha256": "41140de1b8509af0339ea78ce4e5c40b3051a6f8d72a6f89b063b11f7371e7e6",
+        "frames": 1,
+        "logicalSize": [
+          21,
+          41
+        ]
+      },
+      "decision": "retain-current-portrait-and-field"
+    },
+    {
+      "id": "maki",
+      "name": "マキ",
+      "sourcePortrait": "public/art/portraits/maki.webp",
+      "sourcePortraitSha256": "21db34e3a07075d10cc04a245fa9c7b05d9f0da40b3aab20be4b422b11351744",
+      "currentPortrait": {
+        "file": "public/assets/village/cast/chapter-04.png",
+        "sha256": "9f28b366cc8ae72caa8efbd1207a507db51e22b70866ca0cd584e77d96deb905",
+        "imageWidth": 1536,
+        "imageHeight": 1024,
+        "crop": [
+          643,
+          0,
+          280,
+          300
+        ]
+      },
+      "sourceField": {
+        "atlas": "public/art/field/actors.png",
+        "keys": [
+          "maki",
+          "maki:gesture"
+        ],
+        "frames": 2
+      },
+      "currentField": {
+        "file": "public/assets/field-cast/maki.png",
+        "sha256": "bbd00893c2030b4cbac7b995dc37008f0b813d72efbcabec365d8b93d17e98b3",
+        "frames": 1,
+        "logicalSize": [
+          19,
+          42
+        ]
+      },
+      "decision": "retain-current-portrait-and-field"
+    },
+    {
+      "id": "rii",
+      "name": "リイ",
+      "sourcePortrait": "public/art/portraits/rii.webp",
+      "sourcePortraitSha256": "0c885fef3793c85b4feb522ce3faedc7738bfbda18364a47c537cdd96dbdc895",
+      "currentPortrait": {
+        "file": "public/assets/village/cast/chapter-04.png",
+        "sha256": "9f28b366cc8ae72caa8efbd1207a507db51e22b70866ca0cd584e77d96deb905",
+        "imageWidth": 1536,
+        "imageHeight": 1024,
+        "crop": [
+          1128,
+          31,
+          280,
+          300
+        ]
+      },
+      "sourceField": {
+        "atlas": "public/art/field/actors.png",
+        "keys": [
+          "rii",
+          "rii:gesture"
+        ],
+        "frames": 2
+      },
+      "currentField": {
+        "file": "public/assets/field-cast/rii.png",
+        "sha256": "b913f22d4c1ad2957abe7541a2416d8752ecc51787bec0e948fb7c5f8e27a312",
+        "frames": 1,
+        "logicalSize": [
+          16,
+          39
+        ]
+      },
+      "decision": "retain-current-portrait-and-field"
+    },
+    {
+      "id": "towa",
+      "name": "トワ",
+      "sourcePortrait": "public/art/portraits/towa.webp",
+      "sourcePortraitSha256": "4a30fa435894fc35b8d85e450423607e646317319200700f1b8f664033e5c148",
+      "currentPortrait": {
+        "file": "public/assets/village/cast/chapter-05.png",
+        "sha256": "ea52dc6bf0fc6f903d53a7a15aba9ac6aaf172544269108ebe2a3ae8848ad01f",
+        "imageWidth": 1536,
+        "imageHeight": 1024,
+        "crop": [
+          179,
+          0,
+          280,
+          300
+        ]
+      },
+      "sourceField": {
+        "atlas": "public/art/field/actors.png",
+        "keys": [
+          "towa",
+          "towa:gesture"
+        ],
+        "frames": 2
+      },
+      "currentField": {
+        "file": "public/assets/field-cast/towa.png",
+        "sha256": "e603803fffd3d592c186c59d765a7c81a93918beaa0fd6ce63d336fb45803e24",
+        "frames": 1,
+        "logicalSize": [
+          19,
+          42
+        ]
+      },
+      "decision": "retain-current-portrait-and-field"
+    },
+    {
+      "id": "yui",
+      "name": "ユイ",
+      "sourcePortrait": "public/art/portraits/yui.webp",
+      "sourcePortraitSha256": "9588f7eb51e60727e490a3730889e75970049ee7d9775ae3575653c0b45d365e",
+      "currentPortrait": {
+        "file": "public/assets/village/cast/chapter-05.png",
+        "sha256": "ea52dc6bf0fc6f903d53a7a15aba9ac6aaf172544269108ebe2a3ae8848ad01f",
+        "imageWidth": 1536,
+        "imageHeight": 1024,
+        "crop": [
+          626,
+          155,
+          280,
+          300
+        ]
+      },
+      "sourceField": {
+        "atlas": "public/art/field/actors.png",
+        "keys": [
+          "yui",
+          "yui:gesture"
+        ],
+        "frames": 2
+      },
+      "currentField": {
+        "file": "public/assets/field-cast/yui.png",
+        "sha256": "ae926994de8e47334a00c14a024fc5c4624df2296e9217498f293e1727ef0d63",
+        "frames": 1,
+        "logicalSize": [
+          16,
+          35
+        ]
+      },
+      "decision": "retain-current-portrait-and-field"
+    },
+    {
+      "id": "hoto",
+      "name": "ホト",
+      "sourcePortrait": "public/art/portraits/hoto.webp",
+      "sourcePortraitSha256": "4f45bb3a629ee35b7e5c4d649060cc173c3da695830bca0c8774c36a822c745b",
+      "currentPortrait": {
+        "file": "public/assets/village/cast/chapter-05.png",
+        "sha256": "ea52dc6bf0fc6f903d53a7a15aba9ac6aaf172544269108ebe2a3ae8848ad01f",
+        "imageWidth": 1536,
+        "imageHeight": 1024,
+        "crop": [
+          1039,
+          15,
+          280,
+          300
+        ]
+      },
+      "sourceField": {
+        "atlas": "public/art/field/actors.png",
+        "keys": [
+          "hoto",
+          "hoto:gesture"
+        ],
+        "frames": 2
+      },
+      "currentField": {
+        "file": "public/assets/field-cast/hoto.png",
+        "sha256": "a38f2a75e3d976ad014e2c8548828f4ace8a16cd93edfa41eb9a7d89499a8851",
+        "frames": 1,
+        "logicalSize": [
+          18,
+          42
+        ]
+      },
+      "decision": "retain-current-portrait-and-field"
+    },
+    {
+      "id": "fuku",
+      "name": "フク",
+      "sourcePortrait": "public/art/portraits/fuku.webp",
+      "sourcePortraitSha256": "48a4612b27fc2527b2b53c17c6554f56c010638221665cbf795c50cb33f1e9a5",
+      "currentPortrait": {
+        "file": "public/assets/village/cast/chapter-06.png",
+        "sha256": "3cf7d24632ffd24b94c7972ff0f0dc59f1db14882b9257a2972ff16118b47a7f",
+        "imageWidth": 1536,
+        "imageHeight": 1024,
+        "crop": [
+          159,
+          67,
+          280,
+          300
+        ]
+      },
+      "sourceField": {
+        "atlas": "public/art/field/actors.png",
+        "keys": [
+          "fuku",
+          "fuku:gesture"
+        ],
+        "frames": 2
+      },
+      "currentField": {
+        "file": "public/assets/field-cast/fuku.png",
+        "sha256": "5f139d1bd7c63c512838c863aff93debc996066d5505ea6ebf737a9470e4bb0e",
+        "frames": 1,
+        "logicalSize": [
+          17,
+          38
+        ]
+      },
+      "decision": "retain-current-portrait-and-field"
+    },
+    {
+      "id": "michi",
+      "name": "ミチ",
+      "sourcePortrait": "public/art/portraits/michi.webp",
+      "sourcePortraitSha256": "60a07fb1b4e61c1b0ea507a0bed675f72107e9dddfe1022da51fc49d9e15608b",
+      "currentPortrait": {
+        "file": "public/assets/village/cast/chapter-06.png",
+        "sha256": "3cf7d24632ffd24b94c7972ff0f0dc59f1db14882b9257a2972ff16118b47a7f",
+        "imageWidth": 1536,
+        "imageHeight": 1024,
+        "crop": [
+          631,
+          0,
+          280,
+          300
+        ]
+      },
+      "sourceField": {
+        "atlas": "public/art/field/actors.png",
+        "keys": [
+          "michi",
+          "michi:gesture"
+        ],
+        "frames": 2
+      },
+      "currentField": {
+        "file": "public/assets/field-cast/michi.png",
+        "sha256": "cabe23e945b86205e866c0d5770b7e4d4c9b321349f4d0dd314cffa204937111",
+        "frames": 1,
+        "logicalSize": [
+          14,
+          42
+        ]
+      },
+      "decision": "retain-current-portrait-and-field"
+    },
+    {
+      "id": "mine",
+      "name": "ミネ",
+      "sourcePortrait": "public/art/portraits/mine.webp",
+      "sourcePortraitSha256": "8f9a58ee623dd6fd1f7f24b7447e6d8ccb72c6f5be370d246745450ecdae9dc9",
+      "currentPortrait": {
+        "file": "public/assets/village/cast/chapter-06.png",
+        "sha256": "3cf7d24632ffd24b94c7972ff0f0dc59f1db14882b9257a2972ff16118b47a7f",
+        "imageWidth": 1536,
+        "imageHeight": 1024,
+        "crop": [
+          1141,
+          45,
+          280,
+          300
+        ]
+      },
+      "sourceField": {
+        "atlas": "public/art/field/actors.png",
+        "keys": [
+          "mine",
+          "mine:gesture"
+        ],
+        "frames": 2
+      },
+      "currentField": {
+        "file": "public/assets/field-cast/mine.png",
+        "sha256": "05d7d10e2ab8de56b064caf94a911efdc0db3778201cff45a2c6d7824457b2d0",
+        "frames": 1,
+        "logicalSize": [
+          20,
+          37
+        ]
+      },
+      "decision": "retain-current-portrait-and-field"
+    },
+    {
+      "id": "eda",
+      "name": "エダ",
+      "sourcePortrait": "public/art/portraits/eda.webp",
+      "sourcePortraitSha256": "16ad22c28c8b44aaad6c8aef793e3d520a9978ca4013d2b6faa94c72208deb66",
+      "currentPortrait": {
+        "file": "public/assets/village/cast/ambient.png",
+        "sha256": "355d191bc6d9e590416bc73ed79269b0303affc20dd7658b2ca563e0f0614440",
+        "imageWidth": 1754,
+        "imageHeight": 897,
+        "crop": [
+          89,
+          208,
+          157,
+          183
+        ]
+      },
+      "sourceField": {
+        "atlas": "public/art/field/actors.png",
+        "keys": [
+          "eda:sit",
+          "eda:gesture"
+        ],
+        "frames": 2
+      },
+      "currentField": {
+        "file": "public/assets/field-cast/eda.png",
+        "sha256": "ac8bf9ae396bf4dfb6d3b91ad58548d0a785d1674fbb92289d00ce467a3708f4",
+        "frames": 5,
+        "logicalSize": [
+          16,
+          31
+        ]
+      },
+      "decision": "retain-current-portrait-and-field"
+    },
+    {
+      "id": "burt",
+      "name": "バート",
+      "sourcePortrait": "public/art/portraits/burt.webp",
+      "sourcePortraitSha256": "3f678c1e1dfd982ec8b5d829693bdd0e65ee6dda06a8fc6370b067d6204f0955",
+      "currentPortrait": {
+        "file": "public/assets/village/cast/ambient.png",
+        "sha256": "355d191bc6d9e590416bc73ed79269b0303affc20dd7658b2ca563e0f0614440",
+        "imageWidth": 1754,
+        "imageHeight": 897,
+        "crop": [
+          291,
+          156,
+          270,
+          300
+        ]
+      },
+      "sourceField": {
+        "atlas": "public/art/field/actors.png",
+        "keys": [
+          "burt:sit",
+          "burt:gesture"
+        ],
+        "frames": 2
+      },
+      "currentField": {
+        "file": "public/assets/field-cast/burt.png",
+        "sha256": "913ecfd70606f13244699e2887bb883e20819dc76398494d8cbdb6b4929556d6",
+        "frames": 5,
+        "logicalSize": [
+          22,
+          32
+        ]
+      },
+      "decision": "retain-current-portrait-and-field"
+    },
+    {
+      "id": "nell",
+      "name": "ネル",
+      "sourcePortrait": "public/art/portraits/nell.webp",
+      "sourcePortraitSha256": "d6b9ae7914df184dfa26e744adf9990f1c7753697f81dc998aa2416fe70e8e32",
+      "currentPortrait": {
+        "file": "public/assets/village/cast/ambient.png",
+        "sha256": "355d191bc6d9e590416bc73ed79269b0303affc20dd7658b2ca563e0f0614440",
+        "imageWidth": 1754,
+        "imageHeight": 897,
+        "crop": [
+          691,
+          0,
+          270,
+          300
+        ]
+      },
+      "sourceField": {
+        "atlas": "public/art/field/actors.png",
+        "keys": [
+          "nell",
+          "nell:right:0",
+          "nell:right:1",
+          "nell:left:0",
+          "nell:left:1"
+        ],
+        "frames": 5
+      },
+      "currentField": {
+        "file": "public/assets/field-cast/nell.png",
+        "sha256": "a940d96fd5641594957f0af41385e912363d78ac9678399da50f988ae6cbc01c",
+        "frames": 21,
+        "logicalSize": [
+          20,
+          42
+        ]
+      },
+      "decision": "retain-current-portrait-and-field"
+    },
+    {
+      "id": "colin",
+      "name": "コリン",
+      "sourcePortrait": "public/art/portraits/colin.webp",
+      "sourcePortraitSha256": "f32b64db8a85a8ef4aca9dff4f1df7a262a94cf086d8d8f340e438435952d9d6",
+      "currentPortrait": {
+        "file": "public/assets/village/cast/ambient.png",
+        "sha256": "355d191bc6d9e590416bc73ed79269b0303affc20dd7658b2ca563e0f0614440",
+        "imageWidth": 1754,
+        "imageHeight": 897,
+        "crop": [
+          1126,
+          0,
+          270,
+          300
+        ]
+      },
+      "sourceField": {
+        "atlas": "public/art/field/actors.png",
+        "keys": [
+          "colin",
+          "colin:right:0",
+          "colin:right:1",
+          "colin:left:0",
+          "colin:left:1"
+        ],
+        "frames": 5
+      },
+      "currentField": {
+        "file": "public/assets/field-cast/colin.png",
+        "sha256": "bab9f88cefdbf9c70b797eaedb01b788441be0e816d1096dce2e9703a2d6c486",
+        "frames": 21,
+        "logicalSize": [
+          24,
+          41
+        ]
+      },
+      "decision": "retain-current-portrait-and-field"
+    },
+    {
+      "id": "may",
+      "name": "メイ",
+      "sourcePortrait": "public/art/portraits/may.webp",
+      "sourcePortraitSha256": "9eb19b7b838d67fe226e8109afec926c83f29580189ff073b13e0b2c0ee4a5a3",
+      "currentPortrait": {
+        "file": "public/assets/village/cast/ambient.png",
+        "sha256": "355d191bc6d9e590416bc73ed79269b0303affc20dd7658b2ca563e0f0614440",
+        "imageWidth": 1754,
+        "imageHeight": 897,
+        "crop": [
+          1447,
+          58,
+          270,
+          300
+        ]
+      },
+      "sourceField": {
+        "atlas": "public/art/field/actors.png",
+        "keys": [
+          "may",
+          "may:right:0",
+          "may:right:1",
+          "may:left:0",
+          "may:left:1"
+        ],
+        "frames": 5
+      },
+      "currentField": {
+        "file": "public/assets/field-cast/may.png",
+        "sha256": "25964cbf886ba7003efeef9ea06f01868260b97452989e626484cdeb084981ae",
+        "frames": 21,
+        "logicalSize": [
+          19,
+          37
+        ]
+      },
+      "decision": "retain-current-portrait-and-field"
+    }
+  ],
+  "audioMovies": [
+    {
+      "file": "public/audio/bgm/bridge.mp3",
+      "bytes": 1493922,
+      "sha256": "60798b9189f77d9c7f9e0e69adf7d9cc4baabd6314236789676a49eeacfb0426",
+      "currentSha256": "60798b9189f77d9c7f9e0e69adf7d9cc4baabd6314236789676a49eeacfb0426",
+      "sourceVerificationSha256": "60798b9189f77d9c7f9e0e69adf7d9cc4baabd6314236789676a49eeacfb0426",
+      "sourceSeconds": 93.33551,
+      "matched": true
+    },
+    {
+      "file": "public/audio/bgm/district-1.mp3",
+      "bytes": 1531541,
+      "sha256": "865dad624667f76b96e91dc4e1ef62f51dc71eec1c16b38f5599c3eb9c629d2a",
+      "currentSha256": "865dad624667f76b96e91dc4e1ef62f51dc71eec1c16b38f5599c3eb9c629d2a",
+      "sourceVerificationSha256": "865dad624667f76b96e91dc4e1ef62f51dc71eec1c16b38f5599c3eb9c629d2a",
+      "sourceSeconds": 95.686531,
+      "matched": true
+    },
+    {
+      "file": "public/audio/bgm/district-2.mp3",
+      "bytes": 1529869,
+      "sha256": "46c11c48a3c410736d5ae1613c54a09b96347336c0eb48466cb30e52c4346fb2",
+      "currentSha256": "46c11c48a3c410736d5ae1613c54a09b96347336c0eb48466cb30e52c4346fb2",
+      "sourceVerificationSha256": "46c11c48a3c410736d5ae1613c54a09b96347336c0eb48466cb30e52c4346fb2",
+      "sourceSeconds": 95.582041,
+      "matched": true
+    },
+    {
+      "file": "public/audio/bgm/district-3.mp3",
+      "bytes": 1527776,
+      "sha256": "0cd8a97e535ff003335f3687ff7d38416827dc064358b7b3bf406f9f31cca332",
+      "currentSha256": "0cd8a97e535ff003335f3687ff7d38416827dc064358b7b3bf406f9f31cca332",
+      "sourceVerificationSha256": "0cd8a97e535ff003335f3687ff7d38416827dc064358b7b3bf406f9f31cca332",
+      "sourceSeconds": 95.451429,
+      "matched": true
+    },
+    {
+      "file": "public/audio/bgm/district-4.mp3",
+      "bytes": 1533213,
+      "sha256": "98b95c390bed1aa2ea250449080ab5eceda06245d5866da45d3f3ac3d7dc176c",
+      "currentSha256": "98b95c390bed1aa2ea250449080ab5eceda06245d5866da45d3f3ac3d7dc176c",
+      "sourceVerificationSha256": "98b95c390bed1aa2ea250449080ab5eceda06245d5866da45d3f3ac3d7dc176c",
+      "sourceSeconds": 95.79102,
+      "matched": true
+    },
+    {
+      "file": "public/audio/bgm/district-5.mp3",
+      "bytes": 1516494,
+      "sha256": "8dca208b32d230200f5ad2fdd80fd506af9dbd52c9aad07e0f0b01518a129d0d",
+      "currentSha256": "8dca208b32d230200f5ad2fdd80fd506af9dbd52c9aad07e0f0b01518a129d0d",
+      "sourceVerificationSha256": "8dca208b32d230200f5ad2fdd80fd506af9dbd52c9aad07e0f0b01518a129d0d",
+      "sourceSeconds": 94.746122,
+      "matched": true
+    },
+    {
+      "file": "public/audio/bgm/district-6.mp3",
+      "bytes": 1538643,
+      "sha256": "ab5dc2296654a370220e8329319a7c87f9f71da95c5b4eac01416a61a34f6445",
+      "currentSha256": "ab5dc2296654a370220e8329319a7c87f9f71da95c5b4eac01416a61a34f6445",
+      "sourceVerificationSha256": "ab5dc2296654a370220e8329319a7c87f9f71da95c5b4eac01416a61a34f6445",
+      "sourceSeconds": 96.130612,
+      "matched": true
+    },
+    {
+      "file": "public/audio/bgm/ending-A.mp3",
+      "bytes": 1501024,
+      "sha256": "c147f2084aa7886a5d7dc053c07480da03780099c572682b3daa00c4fdb30c5f",
+      "currentSha256": "c147f2084aa7886a5d7dc053c07480da03780099c572682b3daa00c4fdb30c5f",
+      "sourceVerificationSha256": "c147f2084aa7886a5d7dc053c07480da03780099c572682b3daa00c4fdb30c5f",
+      "sourceSeconds": 93.779592,
+      "matched": true
+    },
+    {
+      "file": "public/audio/bgm/ending-B.mp3",
+      "bytes": 1525272,
+      "sha256": "27bb3c23f5c8c5c3f638c07f4115ff3a125a49763af3f51366402a9b2507fda3",
+      "currentSha256": "27bb3c23f5c8c5c3f638c07f4115ff3a125a49763af3f51366402a9b2507fda3",
+      "sourceVerificationSha256": "27bb3c23f5c8c5c3f638c07f4115ff3a125a49763af3f51366402a9b2507fda3",
+      "sourceSeconds": 95.294694,
+      "matched": true
+    },
+    {
+      "file": "public/audio/bgm/ending-C.mp3",
+      "bytes": 1530284,
+      "sha256": "731200afe7ae4c846384375c0cff57c9226d81276b33f30c0691b3c8dc887ec6",
+      "currentSha256": "731200afe7ae4c846384375c0cff57c9226d81276b33f30c0691b3c8dc887ec6",
+      "sourceVerificationSha256": "731200afe7ae4c846384375c0cff57c9226d81276b33f30c0691b3c8dc887ec6",
+      "sourceSeconds": 95.608163,
+      "matched": true
+    },
+    {
+      "file": "public/audio/bgm/finale.mp3",
+      "bytes": 1505204,
+      "sha256": "51e0eabd5431a5c28e4e14006c0ce688cecbae57082af8d3b17f293a34442b8a",
+      "currentSha256": "51e0eabd5431a5c28e4e14006c0ce688cecbae57082af8d3b17f293a34442b8a",
+      "sourceVerificationSha256": "51e0eabd5431a5c28e4e14006c0ce688cecbae57082af8d3b17f293a34442b8a",
+      "sourceSeconds": 94.040816,
+      "matched": true
+    },
+    {
+      "file": "public/audio/bgm/hall.mp3",
+      "bytes": 1462575,
+      "sha256": "fe4ce1bfe326d508f21c9062c3739e60d7ee39fd0531db8184afe18a067cfd53",
+      "currentSha256": "fe4ce1bfe326d508f21c9062c3739e60d7ee39fd0531db8184afe18a067cfd53",
+      "sourceVerificationSha256": "fe4ce1bfe326d508f21c9062c3739e60d7ee39fd0531db8184afe18a067cfd53",
+      "sourceSeconds": 91.376327,
+      "matched": true
+    },
+    {
+      "file": "public/audio/bgm/home-bakery.mp3",
+      "bytes": 1526108,
+      "sha256": "d666f9c9026abeb06e4b5412dbe3917d97087a4a881bf682577cc73d681e6abb",
+      "currentSha256": "d666f9c9026abeb06e4b5412dbe3917d97087a4a881bf682577cc73d681e6abb",
+      "sourceVerificationSha256": "d666f9c9026abeb06e4b5412dbe3917d97087a4a881bf682577cc73d681e6abb",
+      "sourceSeconds": 95.346939,
+      "matched": true
+    },
+    {
+      "file": "public/audio/bgm/home-courier.mp3",
+      "bytes": 1525269,
+      "sha256": "49860a6b897926a55c55c4b278c683f6ce527e539898be3ffa899db7a028a5ed",
+      "currentSha256": "49860a6b897926a55c55c4b278c683f6ce527e539898be3ffa899db7a028a5ed",
+      "sourceVerificationSha256": "49860a6b897926a55c55c4b278c683f6ce527e539898be3ffa899db7a028a5ed",
+      "sourceSeconds": 95.294694,
+      "matched": true
+    },
+    {
+      "file": "public/audio/bgm/home-harbor.mp3",
+      "bytes": 1506881,
+      "sha256": "f92c7173eacdd82b85d1746063f19ab55bec2dfcf69b2d6788ad103cf874c11c",
+      "currentSha256": "f92c7173eacdd82b85d1746063f19ab55bec2dfcf69b2d6788ad103cf874c11c",
+      "sourceVerificationSha256": "f92c7173eacdd82b85d1746063f19ab55bec2dfcf69b2d6788ad103cf874c11c",
+      "sourceSeconds": 94.145306,
+      "matched": true
+    },
+    {
+      "file": "public/audio/bgm/home-photo.mp3",
+      "bytes": 1404487,
+      "sha256": "f3e36a0907f82f13fc40f960821e31ae9f36e0691a15e4e70f6cef989c0a0c3e",
+      "currentSha256": "f3e36a0907f82f13fc40f960821e31ae9f36e0691a15e4e70f6cef989c0a0c3e",
+      "sourceVerificationSha256": "f3e36a0907f82f13fc40f960821e31ae9f36e0691a15e4e70f6cef989c0a0c3e",
+      "sourceSeconds": 87.745306,
+      "matched": true
+    },
+    {
+      "file": "public/audio/bgm/home-railway.mp3",
+      "bytes": 1510637,
+      "sha256": "f8bb37a704104b151583f4628099fd4057361bfefd38eb4c7123576759c53d21",
+      "currentSha256": "f8bb37a704104b151583f4628099fd4057361bfefd38eb4c7123576759c53d21",
+      "sourceVerificationSha256": "f8bb37a704104b151583f4628099fd4057361bfefd38eb4c7123576759c53d21",
+      "sourceSeconds": 94.380408,
+      "matched": true
+    },
+    {
+      "file": "public/audio/bgm/home-tailor.mp3",
+      "bytes": 1275753,
+      "sha256": "ba8ddc2c445fdf9286e168d4e0379cb76ee05e364a890980fdccd143c5c335e8",
+      "currentSha256": "ba8ddc2c445fdf9286e168d4e0379cb76ee05e364a890980fdccd143c5c335e8",
+      "sourceVerificationSha256": "ba8ddc2c445fdf9286e168d4e0379cb76ee05e364a890980fdccd143c5c335e8",
+      "sourceSeconds": 79.699592,
+      "matched": true
+    },
+    {
+      "file": "public/audio/bgm/home-workshop.mp3",
+      "bytes": 1517333,
+      "sha256": "20749837e08ba2689a4c31f0d132fdb6b29dff5273cd16d0e01c3d36396271d1",
+      "currentSha256": "20749837e08ba2689a4c31f0d132fdb6b29dff5273cd16d0e01c3d36396271d1",
+      "sourceVerificationSha256": "20749837e08ba2689a4c31f0d132fdb6b29dff5273cd16d0e01c3d36396271d1",
+      "sourceSeconds": 94.798367,
+      "matched": true
+    },
+    {
+      "file": "public/audio/bgm/home.mp3",
+      "bytes": 1512309,
+      "sha256": "93ae811b1c20282eff3d5b9263ec0a81d8af23979804377e3ed637edcdc7f993",
+      "currentSha256": "93ae811b1c20282eff3d5b9263ec0a81d8af23979804377e3ed637edcdc7f993",
+      "sourceVerificationSha256": "93ae811b1c20282eff3d5b9263ec0a81d8af23979804377e3ed637edcdc7f993",
+      "sourceSeconds": 94.484898,
+      "matched": true
+    },
+    {
+      "file": "public/audio/bgm/old-stop.mp3",
+      "bytes": 1514832,
+      "sha256": "33ac0a3f837779952f10b323ce6f5ef73ce551806756163ff4d701fe18612363",
+      "currentSha256": "33ac0a3f837779952f10b323ce6f5ef73ce551806756163ff4d701fe18612363",
+      "sourceVerificationSha256": "33ac0a3f837779952f10b323ce6f5ef73ce551806756163ff4d701fe18612363",
+      "sourceSeconds": 94.641633,
+      "matched": true
+    },
+    {
+      "file": "public/audio/bgm/opening.mp3",
+      "bytes": 1057169,
+      "sha256": "a1fefe527feccdc1c29a65dde28ed465885ac8f5d4500a9ce907cb043a93788b",
+      "currentSha256": "a1fefe527feccdc1c29a65dde28ed465885ac8f5d4500a9ce907cb043a93788b",
+      "sourceVerificationSha256": "a1fefe527feccdc1c29a65dde28ed465885ac8f5d4500a9ce907cb043a93788b",
+      "sourceSeconds": 66.037551,
+      "matched": true
+    },
+    {
+      "file": "public/audio/bgm/river.mp3",
+      "bytes": 1531544,
+      "sha256": "7118a726707e87e9c71e0e803dadad5a09c0f67a816597ac4a7612204675aa08",
+      "currentSha256": "7118a726707e87e9c71e0e803dadad5a09c0f67a816597ac4a7612204675aa08",
+      "sourceVerificationSha256": "7118a726707e87e9c71e0e803dadad5a09c0f67a816597ac4a7612204675aa08",
+      "sourceSeconds": 95.686531,
+      "matched": true
+    },
+    {
+      "file": "public/audio/bgm/station.mp3",
+      "bytes": 1526102,
+      "sha256": "c744ea5117a27b56f26a5ffbfa439550752e4242183e6f99704d3ba2fc11dec7",
+      "currentSha256": "c744ea5117a27b56f26a5ffbfa439550752e4242183e6f99704d3ba2fc11dec7",
+      "sourceVerificationSha256": "c744ea5117a27b56f26a5ffbfa439550752e4242183e6f99704d3ba2fc11dec7",
+      "sourceSeconds": 95.346939,
+      "matched": true
+    },
+    {
+      "file": "public/audio/bgm/title.mp3",
+      "bytes": 1519426,
+      "sha256": "bfca5ac6d0a32ea15a180377f3cd6169b0e43b52242d3351d27046e4622bbf72",
+      "currentSha256": "bfca5ac6d0a32ea15a180377f3cd6169b0e43b52242d3351d27046e4622bbf72",
+      "sourceVerificationSha256": "bfca5ac6d0a32ea15a180377f3cd6169b0e43b52242d3351d27046e4622bbf72",
+      "sourceSeconds": 94.92898,
+      "matched": true
+    },
+    {
+      "file": "public/audio/bgm/train.mp3",
+      "bytes": 1500185,
+      "sha256": "6a96c9171f6892a1aa0c7c4cc224ba7f96ecd651fe08dcabc2b300825d5b9c3f",
+      "currentSha256": "6a96c9171f6892a1aa0c7c4cc224ba7f96ecd651fe08dcabc2b300825d5b9c3f",
+      "sourceVerificationSha256": "6a96c9171f6892a1aa0c7c4cc224ba7f96ecd651fe08dcabc2b300825d5b9c3f",
+      "sourceSeconds": 93.727347,
+      "matched": true
+    },
+    {
+      "file": "public/audio/se/bell.mp3",
+      "bytes": 63319,
+      "sha256": "bbc7947f934276d2b76a9e13a947b8e39957ad7b0b3daa81ec519e8b26d5878b",
+      "currentSha256": "bbc7947f934276d2b76a9e13a947b8e39957ad7b0b3daa81ec519e8b26d5878b",
+      "sourceVerificationSha256": "bbc7947f934276d2b76a9e13a947b8e39957ad7b0b3daa81ec519e8b26d5878b",
+      "sourceSeconds": 2.612245,
+      "matched": true
+    },
+    {
+      "file": "public/audio/se/door.mp3",
+      "bytes": 28224,
+      "sha256": "bbf77f44caf329fd03687050f8a432fbf98e79b2195b788c832b845b854c3043",
+      "currentSha256": "bbf77f44caf329fd03687050f8a432fbf98e79b2195b788c832b845b854c3043",
+      "sourceVerificationSha256": "bbf77f44caf329fd03687050f8a432fbf98e79b2195b788c832b845b854c3043",
+      "sourceSeconds": 1.152,
+      "matched": true
+    },
+    {
+      "file": "public/audio/se/hint.mp3",
+      "bytes": 28544,
+      "sha256": "65263935572acad667eda535efae72d1c1d3157185be5aab12b67439f046741a",
+      "currentSha256": "65263935572acad667eda535efae72d1c1d3157185be5aab12b67439f046741a",
+      "sourceVerificationSha256": "65263935572acad667eda535efae72d1c1d3157185be5aab12b67439f046741a",
+      "sourceSeconds": 1.07102,
+      "matched": true
+    },
+    {
+      "file": "public/audio/se/paper.mp3",
+      "bytes": 22568,
+      "sha256": "9c919a7ffbeda4cad6cbd2c445506335a2a90d18e39e96b1a9df5d40c1430650",
+      "currentSha256": "9c919a7ffbeda4cad6cbd2c445506335a2a90d18e39e96b1a9df5d40c1430650",
+      "sourceVerificationSha256": "9c919a7ffbeda4cad6cbd2c445506335a2a90d18e39e96b1a9df5d40c1430650",
+      "sourceSeconds": 0.914286,
+      "matched": true
+    },
+    {
+      "file": "public/audio/se/stamp.mp3",
+      "bytes": 12537,
+      "sha256": "bf5507016f304cbc680fec2c6ffb5b345c6f12efaeb2edcc71f9ef6f9a375e10",
+      "currentSha256": "bf5507016f304cbc680fec2c6ffb5b345c6f12efaeb2edcc71f9ef6f9a375e10",
+      "sourceVerificationSha256": "bf5507016f304cbc680fec2c6ffb5b345c6f12efaeb2edcc71f9ef6f9a375e10",
+      "sourceSeconds": 0.496327,
+      "matched": true
+    },
+    {
+      "file": "public/audio/se/train.mp3",
+      "bytes": 190336,
+      "sha256": "c5074c49a2c60da7cd1790a8cc711cb87455095875f67c07cca737050969f9c6",
+      "currentSha256": "c5074c49a2c60da7cd1790a8cc711cb87455095875f67c07cca737050969f9c6",
+      "sourceVerificationSha256": "c5074c49a2c60da7cd1790a8cc711cb87455095875f67c07cca737050969f9c6",
+      "sourceSeconds": 7.862857,
+      "matched": true
+    },
+    {
+      "file": "public/media/opening-asa-portrait.mp4",
+      "bytes": 4087197,
+      "sha256": "0d6b804bcd14790959363de9478a776c58a82c099212acf1f37f035e73e8e905",
+      "currentSha256": "0d6b804bcd14790959363de9478a776c58a82c099212acf1f37f035e73e8e905",
+      "sourceVerificationSha256": "0d6b804bcd14790959363de9478a776c58a82c099212acf1f37f035e73e8e905",
+      "sourceSeconds": 66,
+      "matched": true
+    },
+    {
+      "file": "public/media/opening-asa.mp4",
+      "bytes": 10729692,
+      "sha256": "3adc95ecf500ddb281db6a297e8b1aca519b9c38bef3a3781492485ca3f5056f",
+      "currentSha256": "3adc95ecf500ddb281db6a297e8b1aca519b9c38bef3a3781492485ca3f5056f",
+      "sourceVerificationSha256": "3adc95ecf500ddb281db6a297e8b1aca519b9c38bef3a3781492485ca3f5056f",
+      "sourceSeconds": 66,
+      "matched": true
+    },
+    {
+      "file": "public/media/opening-kiri-portrait.mp4",
+      "bytes": 4075580,
+      "sha256": "fcd08b5e0b5aa5aaf032b410530ff9018e5aba2288c0e278f7e33bae77e18f1b",
+      "currentSha256": "fcd08b5e0b5aa5aaf032b410530ff9018e5aba2288c0e278f7e33bae77e18f1b",
+      "sourceVerificationSha256": "fcd08b5e0b5aa5aaf032b410530ff9018e5aba2288c0e278f7e33bae77e18f1b",
+      "sourceSeconds": 66,
+      "matched": true
+    },
+    {
+      "file": "public/media/opening-kiri.mp4",
+      "bytes": 10726876,
+      "sha256": "9e3b36a164b76802868ffea8bb14963859ea7ac1db6a6a211e3735a534eb5436",
+      "currentSha256": "9e3b36a164b76802868ffea8bb14963859ea7ac1db6a6a211e3735a534eb5436",
+      "sourceVerificationSha256": "9e3b36a164b76802868ffea8bb14963859ea7ac1db6a6a211e3735a534eb5436",
+      "sourceSeconds": 66,
+      "matched": true
+    }
+  ],
+  "fonts": [
+    {
+      "source": "public/fonts/mochiy.ttf",
+      "current": "public/fonts/MochiyPopOne-Regular.ttf",
+      "bytes": 5163948,
+      "sha256": "9e009430e1316c271a5f34759c6b65fc343c4e806f193042528887e7235a92c6",
+      "matched": true
+    },
+    {
+      "source": "public/fonts/OFL.txt",
+      "current": "public/fonts/OFL.txt",
+      "bytes": 4387,
+      "sha256": "76be26178f13ef82866cf6a5c54272191bb583c203ad7035021c7681c9043558",
+      "matched": true
+    }
+  ],
+  "adopted": [
+    {
+      "from": "public/art/chapters/chapter-01.webp",
+      "to": "public/assets/village/chapter-art/chapter-01.webp",
+      "sha256": "43653d8383f636ef4e2eeb494164817c6002e9a07a8df8b15bcbbc01426cc9f9",
+      "bytes": 231582,
+      "dimensions": {
+        "width": 1008,
+        "height": 500,
+        "format": "WEBP"
+      }
+    },
+    {
+      "from": "public/art/chapters/chapter-02.webp",
+      "to": "public/assets/village/chapter-art/chapter-02.webp",
+      "sha256": "c97a3d43dbe79f868bdc5a73eaad066b3fa7166c0e46cc286e2da608701ac2ac",
+      "bytes": 260146,
+      "dimensions": {
+        "width": 1008,
+        "height": 500,
+        "format": "WEBP"
+      }
+    },
+    {
+      "from": "public/art/chapters/chapter-03.webp",
+      "to": "public/assets/village/chapter-art/chapter-03.webp",
+      "sha256": "bc6cb1408ab08680f884ed3a06f5fc463203503fe895cd57959e4d16c69c811e",
+      "bytes": 240956,
+      "dimensions": {
+        "width": 1008,
+        "height": 500,
+        "format": "WEBP"
+      }
+    },
+    {
+      "from": "public/art/chapters/chapter-04.webp",
+      "to": "public/assets/village/chapter-art/chapter-04.webp",
+      "sha256": "c2884972737fdde6a16ec2134bb42081fcbb5394cd6b30a4bec01790fe4268d7",
+      "bytes": 225836,
+      "dimensions": {
+        "width": 1008,
+        "height": 500,
+        "format": "WEBP"
+      }
+    },
+    {
+      "from": "public/art/chapters/chapter-05.webp",
+      "to": "public/assets/village/chapter-art/chapter-05.webp",
+      "sha256": "1842689d7c3cafffcc3a09021f4a20f33becfdf53aad9106566f4fc841febe4c",
+      "bytes": 274448,
+      "dimensions": {
+        "width": 1008,
+        "height": 500,
+        "format": "WEBP"
+      }
+    },
+    {
+      "from": "public/art/chapters/chapter-06.webp",
+      "to": "public/assets/village/chapter-art/chapter-06.webp",
+      "sha256": "7d00b0901c97347481bb8d6645967e4f52111d129193425a5823b6ad939dd313",
+      "bytes": 232094,
+      "dimensions": {
+        "width": 1008,
+        "height": 500,
+        "format": "WEBP"
+      }
+    },
+    {
+      "from": "public/art/ui/ending-B.webp",
+      "to": "public/assets/village/ending-b-final.webp",
+      "sha256": "8c8fd26a8488d963193b7d7d67d8d2899cc43cbf25206229bddc59ba0b5f2f45",
+      "bytes": 242714,
+      "dimensions": {
+        "width": 724,
+        "height": 724,
+        "format": "WEBP"
+      }
+    },
+    {
+      "from": "public/art/ui/ending-C.webp",
+      "to": "public/assets/village/ending-c-final.webp",
+      "sha256": "9e200af7ef77f6fc61d55c78362a9ed90c89691e43615fc05fc1b481ada3888a",
+      "bytes": 174138,
+      "dimensions": {
+        "width": 724,
+        "height": 724,
+        "format": "WEBP"
+      }
+    },
+    {
+      "from": "public/art/maps/workshop.webp",
+      "to": "public/assets/village/places/workshop.webp",
+      "bytes": 88104,
+      "sha256": "532e5b307a0e6c1de916ab5a83aa91577079c40ac6ca7780a3c3ae52d5c6cd88",
+      "dimensions": {
+        "width": 766,
+        "height": 339,
+        "format": "WEBP"
+      }
+    },
+    {
+      "from": "public/art/maps/bakery.webp",
+      "to": "public/assets/village/places/bakery.webp",
+      "bytes": 89544,
+      "sha256": "f009d5938525ba2ebcf4acebe062f6ce833aaed4c5b7ef20d518f975d98a5ce2",
+      "dimensions": {
+        "width": 766,
+        "height": 339,
+        "format": "WEBP"
+      }
+    },
+    {
+      "from": "public/art/maps/tailor.webp",
+      "to": "public/assets/village/places/tailor.webp",
+      "bytes": 89616,
+      "sha256": "a703057693cf74e3ce8f25a4c26f1660f728a23efbd2aca156814dd1e79214e4",
+      "dimensions": {
+        "width": 766,
+        "height": 340,
+        "format": "WEBP"
+      }
+    },
+    {
+      "from": "public/art/maps/harbor.webp",
+      "to": "public/assets/village/places/harbor.webp",
+      "bytes": 84632,
+      "sha256": "c7d815506ffdf09abfc0db709a2a0e152c8171312f5d1221484eb79246726df0",
+      "dimensions": {
+        "width": 766,
+        "height": 340,
+        "format": "WEBP"
+      }
+    },
+    {
+      "from": "public/art/maps/photo.webp",
+      "to": "public/assets/village/places/photo.webp",
+      "bytes": 83978,
+      "sha256": "9f343413675160fe98a396dd3777ebd09bda234e3ed0fe2572daf2b4fc0b5d19",
+      "dimensions": {
+        "width": 766,
+        "height": 339,
+        "format": "WEBP"
+      }
+    },
+    {
+      "from": "public/art/maps/railway.webp",
+      "to": "public/assets/village/places/railway.webp",
+      "bytes": 85088,
+      "sha256": "288336322de5fa9ab9f689329855f6ec4e5a550214da05a8d6df2599ed462efd",
+      "dimensions": {
+        "width": 766,
+        "height": 339,
+        "format": "WEBP"
+      }
+    }
+  ],
+  "postcards": [
+    {
+      "chapter": 1,
+      "source": "public/art/ui/card-1.webp",
+      "sourceSha256": "df7de40b3b59df19a20b82a06a0a805e72af3ff044324e3524e84fd1d83bdccf",
+      "sourceDimensions": {
+        "width": 1024,
+        "height": 506,
+        "format": "WEBP"
+      },
+      "current": "public/assets/village/postcards.png",
+      "currentCrop": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "decision": "retain-current-approved-six-panel-atlas"
+    },
+    {
+      "chapter": 2,
+      "source": "public/art/ui/card-2.webp",
+      "sourceSha256": "c795e0efc4a7cbdd5ae6873ddcb71c0264535143341d9f4a0a5d8da6a604d975",
+      "sourceDimensions": {
+        "width": 1024,
+        "height": 506,
+        "format": "WEBP"
+      },
+      "current": "public/assets/village/postcards.png",
+      "currentCrop": [
+        512,
+        0,
+        512,
+        512
+      ],
+      "decision": "retain-current-approved-six-panel-atlas"
+    },
+    {
+      "chapter": 3,
+      "source": "public/art/ui/card-3.webp",
+      "sourceSha256": "b38937c4ca964cb9b7f94348bf6e99ec213822cdb71229fbe20e899a460809f9",
+      "sourceDimensions": {
+        "width": 1024,
+        "height": 506,
+        "format": "WEBP"
+      },
+      "current": "public/assets/village/postcards.png",
+      "currentCrop": [
+        1024,
+        0,
+        512,
+        512
+      ],
+      "decision": "retain-current-approved-six-panel-atlas"
+    },
+    {
+      "chapter": 4,
+      "source": "public/art/ui/card-4.webp",
+      "sourceSha256": "9eca93adbc3cb60c712049fa2fb2385c0e04e252ce6a28ca63d4586dc192060c",
+      "sourceDimensions": {
+        "width": 1024,
+        "height": 506,
+        "format": "WEBP"
+      },
+      "current": "public/assets/village/postcards.png",
+      "currentCrop": [
+        0,
+        512,
+        512,
+        512
+      ],
+      "decision": "retain-current-approved-six-panel-atlas"
+    },
+    {
+      "chapter": 5,
+      "source": "public/art/ui/card-5.webp",
+      "sourceSha256": "147bea78e6c2bea3ab1f27fac7bfbbb71b3786447439ff1f1859214e1a6b8378",
+      "sourceDimensions": {
+        "width": 1024,
+        "height": 506,
+        "format": "WEBP"
+      },
+      "current": "public/assets/village/postcards.png",
+      "currentCrop": [
+        512,
+        512,
+        512,
+        512
+      ],
+      "decision": "retain-current-approved-six-panel-atlas"
+    },
+    {
+      "chapter": 6,
+      "source": "public/art/ui/card-6.webp",
+      "sourceSha256": "c9dc30895a262abe74230d1dee92b88abda2711c0d89c1370f634b648cd1d9e5",
+      "sourceDimensions": {
+        "width": 1024,
+        "height": 506,
+        "format": "WEBP"
+      },
+      "current": "public/assets/village/postcards.png",
+      "currentCrop": [
+        1024,
+        512,
+        512,
+        512
+      ],
+      "decision": "retain-current-approved-six-panel-atlas"
+    }
+  ],
+  "retained": {
+    "postcardsSha256": "25b2421b5bf841ed210b6a2e73ba69d40e07f7ab6dfd585ebab283d076e99d26",
+    "endingAFarewellSha256": "6ac5a48411eb3b238a45cc61156d385b3523509d26b8c3a6047b04fd401bade5",
+    "currentPortraitAtlasSha256": "4b0881b87a3ec36d34750650818e3e5dfde31cc6f736449f8d0c1075b996b1f1",
+    "portraitTestSha256": "97d827510a0e02a7b644fea6c8bd98a654d93c34650556034699d10cbe872aed"
+  },
+  "validation": {
+    "people": 25,
+    "conversationPortraits": 23,
+    "sourceImagesDecoded": 83,
+    "audioMovieHashMatches": 36,
+    "sourceAudioVerificationMatches": 32,
+    "sourceMovieVerificationMatches": 4,
+    "bgmProvenanceMatches": 26,
+    "copiedHashMatches": 14,
+    "portraitDimensionTest": "node --test tests/village-portraits.test.js: pass 1",
+    "humanListening": false,
+    "newMediaPlayback": false
+  }
+}

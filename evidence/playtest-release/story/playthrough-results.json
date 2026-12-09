@@ -1,0 +1,3042 @@
+[
+  {
+    "run": "asa-A",
+    "passed": true,
+    "url": "http://127.0.0.1:55247/",
+    "elapsedSeconds": 246.928,
+    "freshContext": true,
+    "resolved": 18,
+    "heardOrder": [
+      "chiyo",
+      "haru",
+      "courier",
+      "fumi",
+      "yoshi",
+      "nono",
+      "kana",
+      "sei",
+      "nao",
+      "en",
+      "rii",
+      "maki",
+      "towa",
+      "yui",
+      "hoto",
+      "fuku",
+      "michi",
+      "mine"
+    ],
+    "returnOrder": [
+      "chiyo",
+      "haru",
+      "courier",
+      "fumi",
+      "yoshi",
+      "nono",
+      "kana",
+      "sei",
+      "nao",
+      "en",
+      "rii",
+      "maki",
+      "towa",
+      "yui",
+      "hoto",
+      "fuku",
+      "michi",
+      "mine"
+    ],
+    "postcards": {
+      "1": 3,
+      "2": 3,
+      "3": 3,
+      "4": 3,
+      "5": 3,
+      "6": 3
+    },
+    "chapterArt": [
+      {
+        "chapter": 1,
+        "scope": ".chapter-arrival",
+        "src": "/assets/village/chapter-art/chapter-01.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "向かい合う窓の間に小さな鈴が置かれた、夕暮れの待合室",
+        "caption": "第1章　向かい窓駅"
+      },
+      {
+        "chapter": 1,
+        "scope": ".notebook",
+        "src": "/assets/village/chapter-art/chapter-01.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "向かい合う窓の間に小さな鈴が置かれた、夕暮れの待合室",
+        "caption": "第1章　向かい窓駅"
+      },
+      {
+        "chapter": 2,
+        "scope": ".chapter-arrival",
+        "src": "/assets/village/chapter-art/chapter-02.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "雨が上がり、石橋の向こうのパン屋に灯りがともる通り",
+        "caption": "第2章　雨どい通り駅"
+      },
+      {
+        "chapter": 2,
+        "scope": ".notebook",
+        "src": "/assets/village/chapter-art/chapter-02.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "雨が上がり、石橋の向こうのパン屋に灯りがともる通り",
+        "caption": "第2章　雨どい通り駅"
+      },
+      {
+        "chapter": 3,
+        "scope": ".chapter-arrival",
+        "src": "/assets/village/chapter-art/chapter-03.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "仕立屋の窓から見える横丁。店先には糸巻きと祭りの飾り",
+        "caption": "第3章　縫い目横丁駅"
+      },
+      {
+        "chapter": 3,
+        "scope": ".notebook",
+        "src": "/assets/village/chapter-art/chapter-03.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "仕立屋の窓から見える横丁。店先には糸巻きと祭りの飾り",
+        "caption": "第3章　縫い目横丁駅"
+      },
+      {
+        "chapter": 4,
+        "scope": ".chapter-arrival",
+        "src": "/assets/village/chapter-art/chapter-04.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "二つの灯りが水に映る、木舟をつないだ静かな港",
+        "caption": "第4章　潮待ち駅"
+      },
+      {
+        "chapter": 4,
+        "scope": ".notebook",
+        "src": "/assets/village/chapter-art/chapter-04.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "二つの灯りが水に映る、木舟をつないだ静かな港",
+        "caption": "第4章　潮待ち駅"
+      },
+      {
+        "chapter": 5,
+        "scope": ".chapter-arrival",
+        "src": "/assets/village/chapter-art/chapter-05.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "石垣に囲まれた庭で、古い写真機が空いた椅子に向いている",
+        "caption": "第5章　写真坂駅"
+      },
+      {
+        "chapter": 5,
+        "scope": ".notebook",
+        "src": "/assets/village/chapter-art/chapter-05.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "石垣に囲まれた庭で、古い写真機が空いた椅子に向いている",
+        "caption": "第5章　写真坂駅"
+      },
+      {
+        "chapter": 6,
+        "scope": ".chapter-arrival",
+        "src": "/assets/village/chapter-art/chapter-06.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "鎧戸の開いた家並みの先で、夜が明ける始発のホーム",
+        "caption": "第6章　朝支度駅"
+      },
+      {
+        "chapter": 6,
+        "scope": ".notebook",
+        "src": "/assets/village/chapter-art/chapter-06.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "鎧戸の開いた家並みの先で、夜が明ける始発のホーム",
+        "caption": "第6章　朝支度駅"
+      }
+    ],
+    "visitedMaps": [
+      "hall",
+      "waiting-room",
+      "village",
+      "haru-home",
+      "courier-home",
+      "home-fumi",
+      "chapter2",
+      "home-yoshi",
+      "home-nono",
+      "home-kana",
+      "chapter3",
+      "home-sei",
+      "home-nao",
+      "home-en",
+      "chapter4",
+      "home-rii",
+      "home-maki",
+      "home-towa",
+      "chapter5",
+      "home-yui",
+      "home-hoto",
+      "home-fuku",
+      "chapter6",
+      "home-michi",
+      "home-mine",
+      "ending-c"
+    ],
+    "endingArt": {
+      "src": "/assets/village/ending-a-farewell.png",
+      "alt": "列車の木枠の窓越しに、紫のショールのチヨが手を上げて見送る朝。",
+      "width": 1536,
+      "height": 1024
+    },
+    "proofs": [
+      {
+        "id": "bell.request",
+        "kind": "request",
+        "seq": 0
+      },
+      {
+        "id": "testimony.chiyo",
+        "text": "鈴は音を出すためでなく、離れた窓から見えるように持ち上げていたの。あれは、ハルに会いに来た冬の朝よ。",
+        "caseId": "bell",
+        "kind": "testimony",
+        "seq": 1
+      },
+      {
+        "id": "bell.silent",
+        "kind": "request",
+        "seq": 1
+      },
+      {
+        "id": "glove.request",
+        "kind": "request",
+        "seq": 2
+      },
+      {
+        "id": "testimony.haru",
+        "text": "あの冬の朝、おばあちゃんの手は、すぐには下がらなかった。向こうの窓に返事を待っていたの。",
+        "caseId": "glove",
+        "kind": "testimony",
+        "seq": 3
+      },
+      {
+        "id": "glove.thumb",
+        "kind": "request",
+        "seq": 3
+      },
+      {
+        "id": "timetable.request",
+        "kind": "request",
+        "seq": 4
+      },
+      {
+        "id": "testimony.courier",
+        "text": "古い配達図の端に「あと七歩」とあるんです。今の通りを七歩進むと、家の壁に着いてしまう。",
+        "caseId": "timetable",
+        "kind": "testimony",
+        "seq": 5
+      },
+      {
+        "id": "timetable.meeting",
+        "kind": "request",
+        "seq": 5
+      },
+      {
+        "id": "folding_umbrella.request",
+        "kind": "request",
+        "seq": 6
+      },
+      {
+        "id": "testimony.fumi",
+        "text": "見回りで立つ柵の切れ目からは、向こう岸のパン屋の窓だけが見えるんだ。昔の増水の晩も、あの窓は水より上だった。",
+        "caseId": "folding_umbrella",
+        "kind": "testimony",
+        "seq": 7
+      },
+      {
+        "id": "folding_umbrella.description",
+        "kind": "request",
+        "seq": 7
+      },
+      {
+        "id": "trace.fumi",
+        "caseId": "folding_umbrella",
+        "kind": "field",
+        "text": "持ち手の半月を丸い柵に合わせて立った。対岸のパン屋の窓が見え、川番小屋の窓は壁に隠れる。見える窓を一つ、図に留めた。",
+        "seq": 8
+      },
+      {
+        "id": "context.window_above_water",
+        "kind": "conversation",
+        "text": "上だね。柱の線と窓枠は離れている。見回りの場所から小屋が見えないのは、あいだの壁のせいだよ。",
+        "seq": 8
+      },
+      {
+        "id": "river_rule.request",
+        "kind": "request",
+        "seq": 8
+      },
+      {
+        "id": "river_rule.description",
+        "kind": "request",
+        "seq": 9
+      },
+      {
+        "id": "bread_ledger.request",
+        "kind": "request",
+        "seq": 10
+      },
+      {
+        "id": "bread_ledger.description",
+        "kind": "request",
+        "seq": 11
+      },
+      {
+        "id": "brass_thimble.request",
+        "kind": "request",
+        "seq": 12
+      },
+      {
+        "id": "testimony.kana",
+        "text": "窓の小さな幕は、室内を暗くしないためのもの。外へ見せる光だけ、手で隠せるのよ。",
+        "caseId": "brass_thimble",
+        "kind": "testimony",
+        "seq": 13
+      },
+      {
+        "id": "brass_thimble.description",
+        "kind": "request",
+        "seq": 13
+      },
+      {
+        "id": "trace.kana",
+        "caseId": "brass_thimble",
+        "kind": "field",
+        "text": "カナが出した濃紺の布切れを幕の欠けへ重ねた。輪郭が合う。幕を引いても針のそばは明るく、外から見える窓だけが暗くなる。",
+        "seq": 14
+      },
+      {
+        "id": "context.curtain_relay",
+        "kind": "conversation",
+        "text": "パン屋の窓なら見えるわ。川番小屋は見えない。幕の端を合わせて確かめてから、ここへ立ってみて。",
+        "seq": 14
+      },
+      {
+        "id": "sleeve_pattern.request",
+        "kind": "request",
+        "seq": 14
+      },
+      {
+        "id": "sleeve_pattern.description",
+        "kind": "request",
+        "seq": 15
+      },
+      {
+        "id": "festival_dress.request",
+        "kind": "request",
+        "seq": 16
+      },
+      {
+        "id": "festival_dress.description",
+        "kind": "request",
+        "seq": 17
+      },
+      {
+        "id": "binoculars.request",
+        "kind": "request",
+        "seq": 18
+      },
+      {
+        "id": "testimony.en",
+        "text": "増水の夜、岸の連中が消えたと言った窓を、船からは灯ったと見た。向きの違いだと思うんだ。",
+        "caseId": "binoculars",
+        "kind": "testimony",
+        "seq": 19
+      },
+      {
+        "id": "binoculars.description",
+        "kind": "request",
+        "seq": 19
+      },
+      {
+        "id": "trace.en",
+        "caseId": "binoculars",
+        "kind": "field",
+        "text": "舷の印に立つと窓の明かりが水路を照らす。岸の印へ移ると外壁に隠れる。同じ一つの窓を、二つの視点で確かめた。",
+        "seq": 20
+      },
+      {
+        "id": "context.same_window",
+        "kind": "conversation",
+        "text": "そう。同じ窓を違う高さから見たんだ。杭の間まで下りると、船で見た窓の位置に近づけるよ。",
+        "seq": 20
+      },
+      {
+        "id": "harbor_sketch.request",
+        "kind": "request",
+        "seq": 20
+      },
+      {
+        "id": "harbor_sketch.description",
+        "kind": "request",
+        "seq": 21
+      },
+      {
+        "id": "crate_tag.request",
+        "kind": "request",
+        "seq": 22
+      },
+      {
+        "id": "crate_tag.description",
+        "kind": "request",
+        "seq": 23
+      },
+      {
+        "id": "father_camera.request",
+        "kind": "request",
+        "seq": 24
+      },
+      {
+        "id": "testimony.towa",
+        "text": "古い試し撮りも、庭の写った写真も、ここにある。返ったカメラがあれば、同じ場所から確かめ直せるよ。",
+        "caseId": "father_camera",
+        "kind": "testimony",
+        "seq": 25
+      },
+      {
+        "id": "father_camera.description",
+        "kind": "request",
+        "seq": 25
+      },
+      {
+        "id": "family_photo.request",
+        "kind": "request",
+        "seq": 26
+      },
+      {
+        "id": "testimony.yui",
+        "text": "空けた席は、お父さんの分だよ。お父さんは今もカメラの後ろにいる。勝手に誰かを座らせないでね。",
+        "caseId": "family_photo",
+        "kind": "testimony",
+        "seq": 27
+      },
+      {
+        "id": "family_photo.description",
+        "kind": "request",
+        "seq": 27
+      },
+      {
+        "id": "timer_receipt.request",
+        "kind": "request",
+        "seq": 28
+      },
+      {
+        "id": "testimony.hoto",
+        "text": "十二秒あれば、走る前に息をつける。押してからどこへ行くかは、写る人が決めればいいよ。",
+        "caseId": "timer_receipt",
+        "kind": "testimony",
+        "seq": 29
+      },
+      {
+        "id": "timer_receipt.description",
+        "kind": "request",
+        "seq": 29
+      },
+      {
+        "id": "platform_broom.request",
+        "kind": "request",
+        "seq": 30
+      },
+      {
+        "id": "testimony.fuku",
+        "text": "石段は今も暮らしの道。端をきれいにしておくと、扉を開ける人も歩く人も足を置けるの。",
+        "caseId": "platform_broom",
+        "kind": "testimony",
+        "seq": 31
+      },
+      {
+        "id": "platform_broom.description",
+        "kind": "request",
+        "seq": 31
+      },
+      {
+        "id": "destination_board.request",
+        "kind": "request",
+        "seq": 32
+      },
+      {
+        "id": "testimony.michi",
+        "text": "古い名前の板は、使わなくなっても捨てなかった。呼び名だけでは、今通れる道までは分からないからね。",
+        "caseId": "destination_board",
+        "kind": "testimony",
+        "seq": 33
+      },
+      {
+        "id": "destination_board.description",
+        "kind": "request",
+        "seq": 33
+      },
+      {
+        "id": "night_log.request",
+        "kind": "request",
+        "seq": 34
+      },
+      {
+        "id": "testimony.mine",
+        "text": "引継簿には過去の仕事を書く。下の引き出しの翌朝の紙とは、日付も役目も違いますよ。",
+        "caseId": "night_log",
+        "kind": "testimony",
+        "seq": 35
+      },
+      {
+        "id": "night_log.description",
+        "kind": "request",
+        "seq": 35
+      }
+    ],
+    "route": "A",
+    "errors": []
+  },
+  {
+    "run": "kiri-A",
+    "passed": true,
+    "url": "http://127.0.0.1:55247/",
+    "elapsedSeconds": 248.063,
+    "freshContext": true,
+    "resolved": 18,
+    "heardOrder": [
+      "chiyo",
+      "haru",
+      "courier",
+      "fumi",
+      "yoshi",
+      "nono",
+      "kana",
+      "sei",
+      "nao",
+      "en",
+      "rii",
+      "maki",
+      "towa",
+      "yui",
+      "hoto",
+      "fuku",
+      "michi",
+      "mine"
+    ],
+    "returnOrder": [
+      "chiyo",
+      "haru",
+      "courier",
+      "fumi",
+      "yoshi",
+      "nono",
+      "kana",
+      "sei",
+      "nao",
+      "en",
+      "rii",
+      "maki",
+      "towa",
+      "yui",
+      "hoto",
+      "fuku",
+      "michi",
+      "mine"
+    ],
+    "postcards": {
+      "1": 3,
+      "2": 3,
+      "3": 3,
+      "4": 3,
+      "5": 3,
+      "6": 3
+    },
+    "chapterArt": [
+      {
+        "chapter": 1,
+        "scope": ".chapter-arrival",
+        "src": "/assets/village/chapter-art/chapter-01.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "向かい合う窓の間に小さな鈴が置かれた、夕暮れの待合室",
+        "caption": "第1章　向かい窓駅"
+      },
+      {
+        "chapter": 1,
+        "scope": ".notebook",
+        "src": "/assets/village/chapter-art/chapter-01.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "向かい合う窓の間に小さな鈴が置かれた、夕暮れの待合室",
+        "caption": "第1章　向かい窓駅"
+      },
+      {
+        "chapter": 2,
+        "scope": ".chapter-arrival",
+        "src": "/assets/village/chapter-art/chapter-02.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "雨が上がり、石橋の向こうのパン屋に灯りがともる通り",
+        "caption": "第2章　雨どい通り駅"
+      },
+      {
+        "chapter": 2,
+        "scope": ".notebook",
+        "src": "/assets/village/chapter-art/chapter-02.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "雨が上がり、石橋の向こうのパン屋に灯りがともる通り",
+        "caption": "第2章　雨どい通り駅"
+      },
+      {
+        "chapter": 3,
+        "scope": ".chapter-arrival",
+        "src": "/assets/village/chapter-art/chapter-03.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "仕立屋の窓から見える横丁。店先には糸巻きと祭りの飾り",
+        "caption": "第3章　縫い目横丁駅"
+      },
+      {
+        "chapter": 3,
+        "scope": ".notebook",
+        "src": "/assets/village/chapter-art/chapter-03.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "仕立屋の窓から見える横丁。店先には糸巻きと祭りの飾り",
+        "caption": "第3章　縫い目横丁駅"
+      },
+      {
+        "chapter": 4,
+        "scope": ".chapter-arrival",
+        "src": "/assets/village/chapter-art/chapter-04.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "二つの灯りが水に映る、木舟をつないだ静かな港",
+        "caption": "第4章　潮待ち駅"
+      },
+      {
+        "chapter": 4,
+        "scope": ".notebook",
+        "src": "/assets/village/chapter-art/chapter-04.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "二つの灯りが水に映る、木舟をつないだ静かな港",
+        "caption": "第4章　潮待ち駅"
+      },
+      {
+        "chapter": 5,
+        "scope": ".chapter-arrival",
+        "src": "/assets/village/chapter-art/chapter-05.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "石垣に囲まれた庭で、古い写真機が空いた椅子に向いている",
+        "caption": "第5章　写真坂駅"
+      },
+      {
+        "chapter": 5,
+        "scope": ".notebook",
+        "src": "/assets/village/chapter-art/chapter-05.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "石垣に囲まれた庭で、古い写真機が空いた椅子に向いている",
+        "caption": "第5章　写真坂駅"
+      },
+      {
+        "chapter": 6,
+        "scope": ".chapter-arrival",
+        "src": "/assets/village/chapter-art/chapter-06.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "鎧戸の開いた家並みの先で、夜が明ける始発のホーム",
+        "caption": "第6章　朝支度駅"
+      },
+      {
+        "chapter": 6,
+        "scope": ".notebook",
+        "src": "/assets/village/chapter-art/chapter-06.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "鎧戸の開いた家並みの先で、夜が明ける始発のホーム",
+        "caption": "第6章　朝支度駅"
+      }
+    ],
+    "visitedMaps": [
+      "hall",
+      "waiting-room",
+      "village",
+      "haru-home",
+      "courier-home",
+      "home-fumi",
+      "chapter2",
+      "home-yoshi",
+      "home-nono",
+      "home-kana",
+      "chapter3",
+      "home-sei",
+      "home-nao",
+      "home-en",
+      "chapter4",
+      "home-rii",
+      "home-maki",
+      "home-towa",
+      "chapter5",
+      "home-yui",
+      "home-hoto",
+      "home-fuku",
+      "chapter6",
+      "home-michi",
+      "home-mine",
+      "ending-c"
+    ],
+    "endingArt": {
+      "src": "/assets/village/ending-a-farewell.png",
+      "alt": "列車の木枠の窓越しに、紫のショールのチヨが手を上げて見送る朝。",
+      "width": 1536,
+      "height": 1024
+    },
+    "proofs": [
+      {
+        "id": "bell.request",
+        "kind": "request",
+        "seq": 0
+      },
+      {
+        "id": "testimony.chiyo",
+        "text": "鈴は音を出すためでなく、離れた窓から見えるように持ち上げていたの。あれは、ハルに会いに来た冬の朝よ。",
+        "caseId": "bell",
+        "kind": "testimony",
+        "seq": 1
+      },
+      {
+        "id": "bell.silent",
+        "kind": "request",
+        "seq": 1
+      },
+      {
+        "id": "glove.request",
+        "kind": "request",
+        "seq": 2
+      },
+      {
+        "id": "testimony.haru",
+        "text": "あの冬の朝、おばあちゃんの手は、すぐには下がらなかった。向こうの窓に返事を待っていたの。",
+        "caseId": "glove",
+        "kind": "testimony",
+        "seq": 3
+      },
+      {
+        "id": "glove.thumb",
+        "kind": "request",
+        "seq": 3
+      },
+      {
+        "id": "timetable.request",
+        "kind": "request",
+        "seq": 4
+      },
+      {
+        "id": "testimony.courier",
+        "text": "古い配達図の端に「あと七歩」とあるんです。今の通りを七歩進むと、家の壁に着いてしまう。",
+        "caseId": "timetable",
+        "kind": "testimony",
+        "seq": 5
+      },
+      {
+        "id": "timetable.meeting",
+        "kind": "request",
+        "seq": 5
+      },
+      {
+        "id": "folding_umbrella.request",
+        "kind": "request",
+        "seq": 6
+      },
+      {
+        "id": "testimony.fumi",
+        "text": "見回りで立つ柵の切れ目からは、向こう岸のパン屋の窓だけが見えるんだ。昔の増水の晩も、あの窓は水より上だった。",
+        "caseId": "folding_umbrella",
+        "kind": "testimony",
+        "seq": 7
+      },
+      {
+        "id": "folding_umbrella.description",
+        "kind": "request",
+        "seq": 7
+      },
+      {
+        "id": "trace.fumi",
+        "caseId": "folding_umbrella",
+        "kind": "field",
+        "text": "持ち手の半月を丸い柵に合わせて立った。対岸のパン屋の窓が見え、川番小屋の窓は壁に隠れる。見える窓を一つ、図に留めた。",
+        "seq": 8
+      },
+      {
+        "id": "context.window_above_water",
+        "kind": "conversation",
+        "text": "上だね。柱の線と窓枠は離れている。見回りの場所から小屋が見えないのは、あいだの壁のせいだよ。",
+        "seq": 8
+      },
+      {
+        "id": "river_rule.request",
+        "kind": "request",
+        "seq": 8
+      },
+      {
+        "id": "river_rule.description",
+        "kind": "request",
+        "seq": 9
+      },
+      {
+        "id": "bread_ledger.request",
+        "kind": "request",
+        "seq": 10
+      },
+      {
+        "id": "bread_ledger.description",
+        "kind": "request",
+        "seq": 11
+      },
+      {
+        "id": "brass_thimble.request",
+        "kind": "request",
+        "seq": 12
+      },
+      {
+        "id": "testimony.kana",
+        "text": "窓の小さな幕は、室内を暗くしないためのもの。外へ見せる光だけ、手で隠せるのよ。",
+        "caseId": "brass_thimble",
+        "kind": "testimony",
+        "seq": 13
+      },
+      {
+        "id": "brass_thimble.description",
+        "kind": "request",
+        "seq": 13
+      },
+      {
+        "id": "trace.kana",
+        "caseId": "brass_thimble",
+        "kind": "field",
+        "text": "カナが出した濃紺の布切れを幕の欠けへ重ねた。輪郭が合う。幕を引いても針のそばは明るく、外から見える窓だけが暗くなる。",
+        "seq": 14
+      },
+      {
+        "id": "context.curtain_relay",
+        "kind": "conversation",
+        "text": "パン屋の窓なら見えるわ。川番小屋は見えない。幕の端を合わせて確かめてから、ここへ立ってみて。",
+        "seq": 14
+      },
+      {
+        "id": "sleeve_pattern.request",
+        "kind": "request",
+        "seq": 14
+      },
+      {
+        "id": "sleeve_pattern.description",
+        "kind": "request",
+        "seq": 15
+      },
+      {
+        "id": "festival_dress.request",
+        "kind": "request",
+        "seq": 16
+      },
+      {
+        "id": "festival_dress.description",
+        "kind": "request",
+        "seq": 17
+      },
+      {
+        "id": "binoculars.request",
+        "kind": "request",
+        "seq": 18
+      },
+      {
+        "id": "testimony.en",
+        "text": "増水の夜、岸の連中が消えたと言った窓を、船からは灯ったと見た。向きの違いだと思うんだ。",
+        "caseId": "binoculars",
+        "kind": "testimony",
+        "seq": 19
+      },
+      {
+        "id": "binoculars.description",
+        "kind": "request",
+        "seq": 19
+      },
+      {
+        "id": "trace.en",
+        "caseId": "binoculars",
+        "kind": "field",
+        "text": "舷の印に立つと窓の明かりが水路を照らす。岸の印へ移ると外壁に隠れる。同じ一つの窓を、二つの視点で確かめた。",
+        "seq": 20
+      },
+      {
+        "id": "context.same_window",
+        "kind": "conversation",
+        "text": "そう。同じ窓を違う高さから見たんだ。杭の間まで下りると、船で見た窓の位置に近づけるよ。",
+        "seq": 20
+      },
+      {
+        "id": "harbor_sketch.request",
+        "kind": "request",
+        "seq": 20
+      },
+      {
+        "id": "harbor_sketch.description",
+        "kind": "request",
+        "seq": 21
+      },
+      {
+        "id": "crate_tag.request",
+        "kind": "request",
+        "seq": 22
+      },
+      {
+        "id": "crate_tag.description",
+        "kind": "request",
+        "seq": 23
+      },
+      {
+        "id": "father_camera.request",
+        "kind": "request",
+        "seq": 24
+      },
+      {
+        "id": "testimony.towa",
+        "text": "古い試し撮りも、庭の写った写真も、ここにある。返ったカメラがあれば、同じ場所から確かめ直せるよ。",
+        "caseId": "father_camera",
+        "kind": "testimony",
+        "seq": 25
+      },
+      {
+        "id": "father_camera.description",
+        "kind": "request",
+        "seq": 25
+      },
+      {
+        "id": "family_photo.request",
+        "kind": "request",
+        "seq": 26
+      },
+      {
+        "id": "testimony.yui",
+        "text": "空けた席は、お父さんの分だよ。お父さんは今もカメラの後ろにいる。勝手に誰かを座らせないでね。",
+        "caseId": "family_photo",
+        "kind": "testimony",
+        "seq": 27
+      },
+      {
+        "id": "family_photo.description",
+        "kind": "request",
+        "seq": 27
+      },
+      {
+        "id": "timer_receipt.request",
+        "kind": "request",
+        "seq": 28
+      },
+      {
+        "id": "testimony.hoto",
+        "text": "十二秒あれば、走る前に息をつける。押してからどこへ行くかは、写る人が決めればいいよ。",
+        "caseId": "timer_receipt",
+        "kind": "testimony",
+        "seq": 29
+      },
+      {
+        "id": "timer_receipt.description",
+        "kind": "request",
+        "seq": 29
+      },
+      {
+        "id": "platform_broom.request",
+        "kind": "request",
+        "seq": 30
+      },
+      {
+        "id": "testimony.fuku",
+        "text": "石段は今も暮らしの道。端をきれいにしておくと、扉を開ける人も歩く人も足を置けるの。",
+        "caseId": "platform_broom",
+        "kind": "testimony",
+        "seq": 31
+      },
+      {
+        "id": "platform_broom.description",
+        "kind": "request",
+        "seq": 31
+      },
+      {
+        "id": "destination_board.request",
+        "kind": "request",
+        "seq": 32
+      },
+      {
+        "id": "testimony.michi",
+        "text": "古い名前の板は、使わなくなっても捨てなかった。呼び名だけでは、今通れる道までは分からないからね。",
+        "caseId": "destination_board",
+        "kind": "testimony",
+        "seq": 33
+      },
+      {
+        "id": "destination_board.description",
+        "kind": "request",
+        "seq": 33
+      },
+      {
+        "id": "night_log.request",
+        "kind": "request",
+        "seq": 34
+      },
+      {
+        "id": "testimony.mine",
+        "text": "引継簿には過去の仕事を書く。下の引き出しの翌朝の紙とは、日付も役目も違いますよ。",
+        "caseId": "night_log",
+        "kind": "testimony",
+        "seq": 35
+      },
+      {
+        "id": "night_log.description",
+        "kind": "request",
+        "seq": 35
+      }
+    ],
+    "route": "A",
+    "errors": []
+  },
+  {
+    "run": "kiri-B",
+    "passed": true,
+    "url": "http://127.0.0.1:55247/",
+    "elapsedSeconds": 299.864,
+    "freshContext": true,
+    "resolved": 18,
+    "heardOrder": [
+      "chiyo",
+      "courier",
+      "haru",
+      "yoshi",
+      "fumi",
+      "nono",
+      "sei",
+      "kana",
+      "nao",
+      "rii",
+      "en",
+      "maki",
+      "towa",
+      "yui",
+      "hoto",
+      "fuku",
+      "michi",
+      "mine"
+    ],
+    "returnOrder": [
+      "chiyo",
+      "courier",
+      "haru",
+      "yoshi",
+      "fumi",
+      "nono",
+      "sei",
+      "kana",
+      "nao",
+      "rii",
+      "en",
+      "maki",
+      "towa",
+      "yui",
+      "hoto",
+      "fuku",
+      "michi",
+      "mine"
+    ],
+    "postcards": {
+      "1": 3,
+      "2": 3,
+      "3": 3,
+      "4": 3,
+      "5": 3,
+      "6": 3
+    },
+    "chapterArt": [
+      {
+        "chapter": 1,
+        "scope": ".chapter-arrival",
+        "src": "/assets/village/chapter-art/chapter-01.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "向かい合う窓の間に小さな鈴が置かれた、夕暮れの待合室",
+        "caption": "第1章　向かい窓駅"
+      },
+      {
+        "chapter": 1,
+        "scope": ".notebook",
+        "src": "/assets/village/chapter-art/chapter-01.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "向かい合う窓の間に小さな鈴が置かれた、夕暮れの待合室",
+        "caption": "第1章　向かい窓駅"
+      },
+      {
+        "chapter": 2,
+        "scope": ".chapter-arrival",
+        "src": "/assets/village/chapter-art/chapter-02.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "雨が上がり、石橋の向こうのパン屋に灯りがともる通り",
+        "caption": "第2章　雨どい通り駅"
+      },
+      {
+        "chapter": 2,
+        "scope": ".notebook",
+        "src": "/assets/village/chapter-art/chapter-02.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "雨が上がり、石橋の向こうのパン屋に灯りがともる通り",
+        "caption": "第2章　雨どい通り駅"
+      },
+      {
+        "chapter": 3,
+        "scope": ".chapter-arrival",
+        "src": "/assets/village/chapter-art/chapter-03.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "仕立屋の窓から見える横丁。店先には糸巻きと祭りの飾り",
+        "caption": "第3章　縫い目横丁駅"
+      },
+      {
+        "chapter": 3,
+        "scope": ".notebook",
+        "src": "/assets/village/chapter-art/chapter-03.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "仕立屋の窓から見える横丁。店先には糸巻きと祭りの飾り",
+        "caption": "第3章　縫い目横丁駅"
+      },
+      {
+        "chapter": 4,
+        "scope": ".chapter-arrival",
+        "src": "/assets/village/chapter-art/chapter-04.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "二つの灯りが水に映る、木舟をつないだ静かな港",
+        "caption": "第4章　潮待ち駅"
+      },
+      {
+        "chapter": 4,
+        "scope": ".notebook",
+        "src": "/assets/village/chapter-art/chapter-04.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "二つの灯りが水に映る、木舟をつないだ静かな港",
+        "caption": "第4章　潮待ち駅"
+      },
+      {
+        "chapter": 5,
+        "scope": ".chapter-arrival",
+        "src": "/assets/village/chapter-art/chapter-05.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "石垣に囲まれた庭で、古い写真機が空いた椅子に向いている",
+        "caption": "第5章　写真坂駅"
+      },
+      {
+        "chapter": 5,
+        "scope": ".notebook",
+        "src": "/assets/village/chapter-art/chapter-05.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "石垣に囲まれた庭で、古い写真機が空いた椅子に向いている",
+        "caption": "第5章　写真坂駅"
+      },
+      {
+        "chapter": 6,
+        "scope": ".chapter-arrival",
+        "src": "/assets/village/chapter-art/chapter-06.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "鎧戸の開いた家並みの先で、夜が明ける始発のホーム",
+        "caption": "第6章　朝支度駅"
+      },
+      {
+        "chapter": 6,
+        "scope": ".notebook",
+        "src": "/assets/village/chapter-art/chapter-06.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "鎧戸の開いた家並みの先で、夜が明ける始発のホーム",
+        "caption": "第6章　朝支度駅"
+      }
+    ],
+    "visitedMaps": [
+      "hall",
+      "waiting-room",
+      "village",
+      "courier-home",
+      "haru-home",
+      "home-yoshi",
+      "chapter2",
+      "home-fumi",
+      "home-nono",
+      "home-sei",
+      "chapter3",
+      "home-kana",
+      "home-nao",
+      "home-rii",
+      "chapter4",
+      "home-en",
+      "home-maki",
+      "home-towa",
+      "chapter5",
+      "home-yui",
+      "home-hoto",
+      "home-fuku",
+      "chapter6",
+      "home-michi",
+      "home-mine",
+      "ending-c"
+    ],
+    "endingArt": {
+      "src": "/assets/village/ending-b-final.webp",
+      "alt": "住民が許した庭の道が、七番目の停車場へつながる朝。",
+      "width": 724,
+      "height": 724
+    },
+    "proofs": [
+      {
+        "id": "bell.request",
+        "kind": "request",
+        "seq": 0
+      },
+      {
+        "id": "testimony.chiyo",
+        "text": "鈴は音を出すためでなく、離れた窓から見えるように持ち上げていたの。あれは、ハルに会いに来た冬の朝よ。",
+        "caseId": "bell",
+        "kind": "testimony",
+        "seq": 1
+      },
+      {
+        "id": "bell.silent",
+        "kind": "request",
+        "seq": 1
+      },
+      {
+        "id": "timetable.request",
+        "kind": "request",
+        "seq": 2
+      },
+      {
+        "id": "testimony.courier",
+        "text": "古い配達図の端に「あと七歩」とあるんです。今の通りを七歩進むと、家の壁に着いてしまう。",
+        "caseId": "timetable",
+        "kind": "testimony",
+        "seq": 3
+      },
+      {
+        "id": "timetable.meeting",
+        "kind": "request",
+        "seq": 3
+      },
+      {
+        "id": "glove.request",
+        "kind": "request",
+        "seq": 4
+      },
+      {
+        "id": "testimony.haru",
+        "text": "あの冬の朝、おばあちゃんの手は、すぐには下がらなかった。向こうの窓に返事を待っていたの。",
+        "caseId": "glove",
+        "kind": "testimony",
+        "seq": 5
+      },
+      {
+        "id": "glove.thumb",
+        "kind": "request",
+        "seq": 5
+      },
+      {
+        "id": "river_rule.request",
+        "kind": "request",
+        "seq": 6
+      },
+      {
+        "id": "testimony.yoshi",
+        "text": "昔の増水は、柱の波形の線まで来た。欄干の後ろにも同じ高さの石が残っているよ。",
+        "caseId": "river_rule",
+        "kind": "testimony",
+        "seq": 7
+      },
+      {
+        "id": "river_rule.description",
+        "kind": "request",
+        "seq": 7
+      },
+      {
+        "id": "trace.yoshi",
+        "caseId": "river_rule",
+        "kind": "field",
+        "text": "折尺の零の二刻を留め金に当て、波形の水位線を横へたどった。欄干の後ろに一段目の石と、閉じた横門の古い蝶番が見つかった。",
+        "seq": 8
+      },
+      {
+        "id": "folding_umbrella.request",
+        "kind": "request",
+        "seq": 8
+      },
+      {
+        "id": "folding_umbrella.description",
+        "kind": "request",
+        "seq": 9
+      },
+      {
+        "id": "context.high_bridge",
+        "kind": "conversation",
+        "text": "高い橋を回ったわ。受取印から線を追えば、同じ頁に道が残っている。実際の帳面でも確かめてね。",
+        "seq": 10
+      },
+      {
+        "id": "bread_ledger.request",
+        "kind": "request",
+        "seq": 10
+      },
+      {
+        "id": "bread_ledger.description",
+        "kind": "request",
+        "seq": 11
+      },
+      {
+        "id": "sleeve_pattern.request",
+        "kind": "request",
+        "seq": 12
+      },
+      {
+        "id": "testimony.sei",
+        "text": "型紙の裏は昔の地割図なの。川の両岸から描いた紙だから、上下が違って見えるのよ。",
+        "caseId": "sleeve_pattern",
+        "kind": "testimony",
+        "seq": 13
+      },
+      {
+        "id": "sleeve_pattern.description",
+        "kind": "request",
+        "seq": 13
+      },
+      {
+        "id": "trace.sei",
+        "caseId": "sleeve_pattern",
+        "kind": "field",
+        "text": "型紙を裏返し、今の川岸の図に曲がりを合わせた。向きを半回転すると、両方の紙で同じ石段と横門が重なる。石段が二つあるわけではなかった。",
+        "seq": 14
+      },
+      {
+        "id": "context.map_alignment",
+        "kind": "conversation",
+        "text": "同じかどうかは、川の曲がりを重ねれば分かるよ。向きが違うだけで石段が増えるわけではないからね。",
+        "seq": 14
+      },
+      {
+        "id": "brass_thimble.request",
+        "kind": "request",
+        "seq": 14
+      },
+      {
+        "id": "brass_thimble.description",
+        "kind": "request",
+        "seq": 15
+      },
+      {
+        "id": "festival_dress.request",
+        "kind": "request",
+        "seq": 16
+      },
+      {
+        "id": "festival_dress.description",
+        "kind": "request",
+        "seq": 17
+      },
+      {
+        "id": "harbor_sketch.request",
+        "kind": "request",
+        "seq": 18
+      },
+      {
+        "id": "testimony.rii",
+        "text": "船から描いた絵の端に、川沿いへ外れる細い線がある。岸の杭の間にしゃがめば、同じ目線になれるよ。",
+        "caseId": "harbor_sketch",
+        "kind": "testimony",
+        "seq": 19
+      },
+      {
+        "id": "harbor_sketch.description",
+        "kind": "request",
+        "seq": 19
+      },
+      {
+        "id": "trace.rii",
+        "caseId": "harbor_sketch",
+        "kind": "field",
+        "text": "二本の杭の間の低い目線にスケッチを重ねた。窓並びと川の曲がりが一致し、六駅の本線から離れる小さな支線が見えた。",
+        "seq": 20
+      },
+      {
+        "id": "context.small_branch",
+        "kind": "conversation",
+        "text": "水際の杭の向こうだ。絵の目線まで歩いて確かめてくれ。大きな駅が川の真ん中にあったわけじゃない。",
+        "seq": 20
+      },
+      {
+        "id": "binoculars.request",
+        "kind": "request",
+        "seq": 20
+      },
+      {
+        "id": "binoculars.description",
+        "kind": "request",
+        "seq": 21
+      },
+      {
+        "id": "crate_tag.request",
+        "kind": "request",
+        "seq": 22
+      },
+      {
+        "id": "crate_tag.description",
+        "kind": "request",
+        "seq": 23
+      },
+      {
+        "id": "father_camera.request",
+        "kind": "request",
+        "seq": 24
+      },
+      {
+        "id": "testimony.towa",
+        "text": "古い試し撮りも、庭の写った写真も、ここにある。返ったカメラがあれば、同じ場所から確かめ直せるよ。",
+        "caseId": "father_camera",
+        "kind": "testimony",
+        "seq": 25
+      },
+      {
+        "id": "father_camera.description",
+        "kind": "request",
+        "seq": 25
+      },
+      {
+        "id": "family_photo.request",
+        "kind": "request",
+        "seq": 26
+      },
+      {
+        "id": "testimony.yui",
+        "text": "空けた席は、お父さんの分だよ。お父さんは今もカメラの後ろにいる。勝手に誰かを座らせないでね。",
+        "caseId": "family_photo",
+        "kind": "testimony",
+        "seq": 27
+      },
+      {
+        "id": "family_photo.description",
+        "kind": "request",
+        "seq": 27
+      },
+      {
+        "id": "timer_receipt.request",
+        "kind": "request",
+        "seq": 28
+      },
+      {
+        "id": "testimony.hoto",
+        "text": "十二秒あれば、走る前に息をつける。押してからどこへ行くかは、写る人が決めればいいよ。",
+        "caseId": "timer_receipt",
+        "kind": "testimony",
+        "seq": 29
+      },
+      {
+        "id": "timer_receipt.description",
+        "kind": "request",
+        "seq": 29
+      },
+      {
+        "id": "platform_broom.request",
+        "kind": "request",
+        "seq": 30
+      },
+      {
+        "id": "testimony.fuku",
+        "text": "石段は今も暮らしの道。端をきれいにしておくと、扉を開ける人も歩く人も足を置けるの。",
+        "caseId": "platform_broom",
+        "kind": "testimony",
+        "seq": 31
+      },
+      {
+        "id": "platform_broom.description",
+        "kind": "request",
+        "seq": 31
+      },
+      {
+        "id": "destination_board.request",
+        "kind": "request",
+        "seq": 32
+      },
+      {
+        "id": "testimony.michi",
+        "text": "古い名前の板は、使わなくなっても捨てなかった。呼び名だけでは、今通れる道までは分からないからね。",
+        "caseId": "destination_board",
+        "kind": "testimony",
+        "seq": 33
+      },
+      {
+        "id": "destination_board.description",
+        "kind": "request",
+        "seq": 33
+      },
+      {
+        "id": "night_log.request",
+        "kind": "request",
+        "seq": 34
+      },
+      {
+        "id": "testimony.mine",
+        "text": "引継簿には過去の仕事を書く。下の引き出しの翌朝の紙とは、日付も役目も違いますよ。",
+        "caseId": "night_log",
+        "kind": "testimony",
+        "seq": 35
+      },
+      {
+        "id": "night_log.description",
+        "kind": "request",
+        "seq": 35
+      }
+    ],
+    "route": "B",
+    "errors": []
+  },
+  {
+    "run": "asa-B",
+    "passed": true,
+    "url": "http://127.0.0.1:55247/",
+    "elapsedSeconds": 306.755,
+    "freshContext": true,
+    "resolved": 18,
+    "heardOrder": [
+      "chiyo",
+      "courier",
+      "haru",
+      "yoshi",
+      "fumi",
+      "nono",
+      "sei",
+      "kana",
+      "nao",
+      "rii",
+      "en",
+      "maki",
+      "towa",
+      "yui",
+      "hoto",
+      "fuku",
+      "michi",
+      "mine"
+    ],
+    "returnOrder": [
+      "chiyo",
+      "courier",
+      "haru",
+      "yoshi",
+      "fumi",
+      "nono",
+      "sei",
+      "kana",
+      "nao",
+      "rii",
+      "en",
+      "maki",
+      "towa",
+      "yui",
+      "hoto",
+      "fuku",
+      "michi",
+      "mine"
+    ],
+    "postcards": {
+      "1": 3,
+      "2": 3,
+      "3": 3,
+      "4": 3,
+      "5": 3,
+      "6": 3
+    },
+    "chapterArt": [
+      {
+        "chapter": 1,
+        "scope": ".chapter-arrival",
+        "src": "/assets/village/chapter-art/chapter-01.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "向かい合う窓の間に小さな鈴が置かれた、夕暮れの待合室",
+        "caption": "第1章　向かい窓駅"
+      },
+      {
+        "chapter": 1,
+        "scope": ".notebook",
+        "src": "/assets/village/chapter-art/chapter-01.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "向かい合う窓の間に小さな鈴が置かれた、夕暮れの待合室",
+        "caption": "第1章　向かい窓駅"
+      },
+      {
+        "chapter": 2,
+        "scope": ".chapter-arrival",
+        "src": "/assets/village/chapter-art/chapter-02.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "雨が上がり、石橋の向こうのパン屋に灯りがともる通り",
+        "caption": "第2章　雨どい通り駅"
+      },
+      {
+        "chapter": 2,
+        "scope": ".notebook",
+        "src": "/assets/village/chapter-art/chapter-02.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "雨が上がり、石橋の向こうのパン屋に灯りがともる通り",
+        "caption": "第2章　雨どい通り駅"
+      },
+      {
+        "chapter": 3,
+        "scope": ".chapter-arrival",
+        "src": "/assets/village/chapter-art/chapter-03.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "仕立屋の窓から見える横丁。店先には糸巻きと祭りの飾り",
+        "caption": "第3章　縫い目横丁駅"
+      },
+      {
+        "chapter": 3,
+        "scope": ".notebook",
+        "src": "/assets/village/chapter-art/chapter-03.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "仕立屋の窓から見える横丁。店先には糸巻きと祭りの飾り",
+        "caption": "第3章　縫い目横丁駅"
+      },
+      {
+        "chapter": 4,
+        "scope": ".chapter-arrival",
+        "src": "/assets/village/chapter-art/chapter-04.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "二つの灯りが水に映る、木舟をつないだ静かな港",
+        "caption": "第4章　潮待ち駅"
+      },
+      {
+        "chapter": 4,
+        "scope": ".notebook",
+        "src": "/assets/village/chapter-art/chapter-04.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "二つの灯りが水に映る、木舟をつないだ静かな港",
+        "caption": "第4章　潮待ち駅"
+      },
+      {
+        "chapter": 5,
+        "scope": ".chapter-arrival",
+        "src": "/assets/village/chapter-art/chapter-05.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "石垣に囲まれた庭で、古い写真機が空いた椅子に向いている",
+        "caption": "第5章　写真坂駅"
+      },
+      {
+        "chapter": 5,
+        "scope": ".notebook",
+        "src": "/assets/village/chapter-art/chapter-05.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "石垣に囲まれた庭で、古い写真機が空いた椅子に向いている",
+        "caption": "第5章　写真坂駅"
+      },
+      {
+        "chapter": 6,
+        "scope": ".chapter-arrival",
+        "src": "/assets/village/chapter-art/chapter-06.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "鎧戸の開いた家並みの先で、夜が明ける始発のホーム",
+        "caption": "第6章　朝支度駅"
+      },
+      {
+        "chapter": 6,
+        "scope": ".notebook",
+        "src": "/assets/village/chapter-art/chapter-06.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "鎧戸の開いた家並みの先で、夜が明ける始発のホーム",
+        "caption": "第6章　朝支度駅"
+      }
+    ],
+    "visitedMaps": [
+      "hall",
+      "waiting-room",
+      "village",
+      "courier-home",
+      "haru-home",
+      "home-yoshi",
+      "chapter2",
+      "home-fumi",
+      "home-nono",
+      "home-sei",
+      "chapter3",
+      "home-kana",
+      "home-nao",
+      "home-rii",
+      "chapter4",
+      "home-en",
+      "home-maki",
+      "home-towa",
+      "chapter5",
+      "home-yui",
+      "home-hoto",
+      "home-fuku",
+      "chapter6",
+      "home-michi",
+      "home-mine",
+      "ending-c"
+    ],
+    "endingArt": {
+      "src": "/assets/village/ending-b-final.webp",
+      "alt": "住民が許した庭の道が、七番目の停車場へつながる朝。",
+      "width": 724,
+      "height": 724
+    },
+    "proofs": [
+      {
+        "id": "bell.request",
+        "kind": "request",
+        "seq": 0
+      },
+      {
+        "id": "testimony.chiyo",
+        "text": "鈴は音を出すためでなく、離れた窓から見えるように持ち上げていたの。あれは、ハルに会いに来た冬の朝よ。",
+        "caseId": "bell",
+        "kind": "testimony",
+        "seq": 1
+      },
+      {
+        "id": "bell.silent",
+        "kind": "request",
+        "seq": 1
+      },
+      {
+        "id": "timetable.request",
+        "kind": "request",
+        "seq": 2
+      },
+      {
+        "id": "testimony.courier",
+        "text": "古い配達図の端に「あと七歩」とあるんです。今の通りを七歩進むと、家の壁に着いてしまう。",
+        "caseId": "timetable",
+        "kind": "testimony",
+        "seq": 3
+      },
+      {
+        "id": "timetable.meeting",
+        "kind": "request",
+        "seq": 3
+      },
+      {
+        "id": "glove.request",
+        "kind": "request",
+        "seq": 4
+      },
+      {
+        "id": "testimony.haru",
+        "text": "あの冬の朝、おばあちゃんの手は、すぐには下がらなかった。向こうの窓に返事を待っていたの。",
+        "caseId": "glove",
+        "kind": "testimony",
+        "seq": 5
+      },
+      {
+        "id": "glove.thumb",
+        "kind": "request",
+        "seq": 5
+      },
+      {
+        "id": "river_rule.request",
+        "kind": "request",
+        "seq": 6
+      },
+      {
+        "id": "testimony.yoshi",
+        "text": "昔の増水は、柱の波形の線まで来た。欄干の後ろにも同じ高さの石が残っているよ。",
+        "caseId": "river_rule",
+        "kind": "testimony",
+        "seq": 7
+      },
+      {
+        "id": "river_rule.description",
+        "kind": "request",
+        "seq": 7
+      },
+      {
+        "id": "trace.yoshi",
+        "caseId": "river_rule",
+        "kind": "field",
+        "text": "折尺の零の二刻を留め金に当て、波形の水位線を横へたどった。欄干の後ろに一段目の石と、閉じた横門の古い蝶番が見つかった。",
+        "seq": 8
+      },
+      {
+        "id": "folding_umbrella.request",
+        "kind": "request",
+        "seq": 8
+      },
+      {
+        "id": "folding_umbrella.description",
+        "kind": "request",
+        "seq": 9
+      },
+      {
+        "id": "context.high_bridge",
+        "kind": "conversation",
+        "text": "高い橋を回ったわ。受取印から線を追えば、同じ頁に道が残っている。実際の帳面でも確かめてね。",
+        "seq": 10
+      },
+      {
+        "id": "bread_ledger.request",
+        "kind": "request",
+        "seq": 10
+      },
+      {
+        "id": "bread_ledger.description",
+        "kind": "request",
+        "seq": 11
+      },
+      {
+        "id": "sleeve_pattern.request",
+        "kind": "request",
+        "seq": 12
+      },
+      {
+        "id": "testimony.sei",
+        "text": "型紙の裏は昔の地割図なの。川の両岸から描いた紙だから、上下が違って見えるのよ。",
+        "caseId": "sleeve_pattern",
+        "kind": "testimony",
+        "seq": 13
+      },
+      {
+        "id": "sleeve_pattern.description",
+        "kind": "request",
+        "seq": 13
+      },
+      {
+        "id": "trace.sei",
+        "caseId": "sleeve_pattern",
+        "kind": "field",
+        "text": "型紙を裏返し、今の川岸の図に曲がりを合わせた。向きを半回転すると、両方の紙で同じ石段と横門が重なる。石段が二つあるわけではなかった。",
+        "seq": 14
+      },
+      {
+        "id": "context.map_alignment",
+        "kind": "conversation",
+        "text": "同じかどうかは、川の曲がりを重ねれば分かるよ。向きが違うだけで石段が増えるわけではないからね。",
+        "seq": 14
+      },
+      {
+        "id": "brass_thimble.request",
+        "kind": "request",
+        "seq": 14
+      },
+      {
+        "id": "brass_thimble.description",
+        "kind": "request",
+        "seq": 15
+      },
+      {
+        "id": "festival_dress.request",
+        "kind": "request",
+        "seq": 16
+      },
+      {
+        "id": "festival_dress.description",
+        "kind": "request",
+        "seq": 17
+      },
+      {
+        "id": "harbor_sketch.request",
+        "kind": "request",
+        "seq": 18
+      },
+      {
+        "id": "testimony.rii",
+        "text": "船から描いた絵の端に、川沿いへ外れる細い線がある。岸の杭の間にしゃがめば、同じ目線になれるよ。",
+        "caseId": "harbor_sketch",
+        "kind": "testimony",
+        "seq": 19
+      },
+      {
+        "id": "harbor_sketch.description",
+        "kind": "request",
+        "seq": 19
+      },
+      {
+        "id": "trace.rii",
+        "caseId": "harbor_sketch",
+        "kind": "field",
+        "text": "二本の杭の間の低い目線にスケッチを重ねた。窓並びと川の曲がりが一致し、六駅の本線から離れる小さな支線が見えた。",
+        "seq": 20
+      },
+      {
+        "id": "context.small_branch",
+        "kind": "conversation",
+        "text": "水際の杭の向こうだ。絵の目線まで歩いて確かめてくれ。大きな駅が川の真ん中にあったわけじゃない。",
+        "seq": 20
+      },
+      {
+        "id": "binoculars.request",
+        "kind": "request",
+        "seq": 20
+      },
+      {
+        "id": "binoculars.description",
+        "kind": "request",
+        "seq": 21
+      },
+      {
+        "id": "crate_tag.request",
+        "kind": "request",
+        "seq": 22
+      },
+      {
+        "id": "crate_tag.description",
+        "kind": "request",
+        "seq": 23
+      },
+      {
+        "id": "father_camera.request",
+        "kind": "request",
+        "seq": 24
+      },
+      {
+        "id": "testimony.towa",
+        "text": "古い試し撮りも、庭の写った写真も、ここにある。返ったカメラがあれば、同じ場所から確かめ直せるよ。",
+        "caseId": "father_camera",
+        "kind": "testimony",
+        "seq": 25
+      },
+      {
+        "id": "father_camera.description",
+        "kind": "request",
+        "seq": 25
+      },
+      {
+        "id": "family_photo.request",
+        "kind": "request",
+        "seq": 26
+      },
+      {
+        "id": "testimony.yui",
+        "text": "空けた席は、お父さんの分だよ。お父さんは今もカメラの後ろにいる。勝手に誰かを座らせないでね。",
+        "caseId": "family_photo",
+        "kind": "testimony",
+        "seq": 27
+      },
+      {
+        "id": "family_photo.description",
+        "kind": "request",
+        "seq": 27
+      },
+      {
+        "id": "timer_receipt.request",
+        "kind": "request",
+        "seq": 28
+      },
+      {
+        "id": "testimony.hoto",
+        "text": "十二秒あれば、走る前に息をつける。押してからどこへ行くかは、写る人が決めればいいよ。",
+        "caseId": "timer_receipt",
+        "kind": "testimony",
+        "seq": 29
+      },
+      {
+        "id": "timer_receipt.description",
+        "kind": "request",
+        "seq": 29
+      },
+      {
+        "id": "platform_broom.request",
+        "kind": "request",
+        "seq": 30
+      },
+      {
+        "id": "testimony.fuku",
+        "text": "石段は今も暮らしの道。端をきれいにしておくと、扉を開ける人も歩く人も足を置けるの。",
+        "caseId": "platform_broom",
+        "kind": "testimony",
+        "seq": 31
+      },
+      {
+        "id": "platform_broom.description",
+        "kind": "request",
+        "seq": 31
+      },
+      {
+        "id": "destination_board.request",
+        "kind": "request",
+        "seq": 32
+      },
+      {
+        "id": "testimony.michi",
+        "text": "古い名前の板は、使わなくなっても捨てなかった。呼び名だけでは、今通れる道までは分からないからね。",
+        "caseId": "destination_board",
+        "kind": "testimony",
+        "seq": 33
+      },
+      {
+        "id": "destination_board.description",
+        "kind": "request",
+        "seq": 33
+      },
+      {
+        "id": "night_log.request",
+        "kind": "request",
+        "seq": 34
+      },
+      {
+        "id": "testimony.mine",
+        "text": "引継簿には過去の仕事を書く。下の引き出しの翌朝の紙とは、日付も役目も違いますよ。",
+        "caseId": "night_log",
+        "kind": "testimony",
+        "seq": 35
+      },
+      {
+        "id": "night_log.description",
+        "kind": "request",
+        "seq": 35
+      }
+    ],
+    "route": "B",
+    "errors": []
+  },
+  {
+    "run": "asa-C",
+    "passed": true,
+    "url": "http://127.0.0.1:55247/",
+    "elapsedSeconds": 227.589,
+    "freshContext": true,
+    "resolved": 18,
+    "heardOrder": [
+      "chiyo",
+      "haru",
+      "courier",
+      "nono",
+      "fumi",
+      "yoshi",
+      "nao",
+      "kana",
+      "sei",
+      "maki",
+      "en",
+      "rii",
+      "towa",
+      "yui",
+      "hoto",
+      "fuku",
+      "michi",
+      "mine"
+    ],
+    "returnOrder": [
+      "chiyo",
+      "courier",
+      "haru",
+      "nono",
+      "fumi",
+      "yoshi",
+      "nao",
+      "kana",
+      "sei",
+      "maki",
+      "en",
+      "rii",
+      "towa",
+      "yui",
+      "hoto",
+      "fuku",
+      "michi",
+      "mine"
+    ],
+    "postcards": {
+      "1": 3,
+      "2": 3,
+      "3": 3,
+      "4": 3,
+      "5": 3,
+      "6": 3
+    },
+    "chapterArt": [
+      {
+        "chapter": 1,
+        "scope": ".chapter-arrival",
+        "src": "/assets/village/chapter-art/chapter-01.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "向かい合う窓の間に小さな鈴が置かれた、夕暮れの待合室",
+        "caption": "第1章　向かい窓駅"
+      },
+      {
+        "chapter": 1,
+        "scope": ".notebook",
+        "src": "/assets/village/chapter-art/chapter-01.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "向かい合う窓の間に小さな鈴が置かれた、夕暮れの待合室",
+        "caption": "第1章　向かい窓駅"
+      },
+      {
+        "chapter": 2,
+        "scope": ".chapter-arrival",
+        "src": "/assets/village/chapter-art/chapter-02.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "雨が上がり、石橋の向こうのパン屋に灯りがともる通り",
+        "caption": "第2章　雨どい通り駅"
+      },
+      {
+        "chapter": 2,
+        "scope": ".notebook",
+        "src": "/assets/village/chapter-art/chapter-02.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "雨が上がり、石橋の向こうのパン屋に灯りがともる通り",
+        "caption": "第2章　雨どい通り駅"
+      },
+      {
+        "chapter": 3,
+        "scope": ".chapter-arrival",
+        "src": "/assets/village/chapter-art/chapter-03.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "仕立屋の窓から見える横丁。店先には糸巻きと祭りの飾り",
+        "caption": "第3章　縫い目横丁駅"
+      },
+      {
+        "chapter": 3,
+        "scope": ".notebook",
+        "src": "/assets/village/chapter-art/chapter-03.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "仕立屋の窓から見える横丁。店先には糸巻きと祭りの飾り",
+        "caption": "第3章　縫い目横丁駅"
+      },
+      {
+        "chapter": 4,
+        "scope": ".chapter-arrival",
+        "src": "/assets/village/chapter-art/chapter-04.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "二つの灯りが水に映る、木舟をつないだ静かな港",
+        "caption": "第4章　潮待ち駅"
+      },
+      {
+        "chapter": 4,
+        "scope": ".notebook",
+        "src": "/assets/village/chapter-art/chapter-04.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "二つの灯りが水に映る、木舟をつないだ静かな港",
+        "caption": "第4章　潮待ち駅"
+      },
+      {
+        "chapter": 5,
+        "scope": ".chapter-arrival",
+        "src": "/assets/village/chapter-art/chapter-05.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "石垣に囲まれた庭で、古い写真機が空いた椅子に向いている",
+        "caption": "第5章　写真坂駅"
+      },
+      {
+        "chapter": 5,
+        "scope": ".notebook",
+        "src": "/assets/village/chapter-art/chapter-05.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "石垣に囲まれた庭で、古い写真機が空いた椅子に向いている",
+        "caption": "第5章　写真坂駅"
+      },
+      {
+        "chapter": 6,
+        "scope": ".chapter-arrival",
+        "src": "/assets/village/chapter-art/chapter-06.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "鎧戸の開いた家並みの先で、夜が明ける始発のホーム",
+        "caption": "第6章　朝支度駅"
+      },
+      {
+        "chapter": 6,
+        "scope": ".notebook",
+        "src": "/assets/village/chapter-art/chapter-06.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "鎧戸の開いた家並みの先で、夜が明ける始発のホーム",
+        "caption": "第6章　朝支度駅"
+      }
+    ],
+    "visitedMaps": [
+      "hall",
+      "waiting-room",
+      "village",
+      "haru-home",
+      "courier-home",
+      "home-nono",
+      "chapter2",
+      "home-fumi",
+      "home-yoshi",
+      "home-nao",
+      "chapter3",
+      "home-kana",
+      "home-sei",
+      "home-maki",
+      "chapter4",
+      "home-en",
+      "home-rii",
+      "home-towa",
+      "chapter5",
+      "home-yui",
+      "home-hoto",
+      "home-fuku",
+      "chapter6",
+      "home-michi",
+      "home-mine"
+    ],
+    "endingArt": {
+      "src": "/assets/village/ending-c-final.webp",
+      "alt": "翌朝の便りと、自分で選ぶ行先が残る窓口。",
+      "width": 724,
+      "height": 724
+    },
+    "proofs": [
+      {
+        "id": "bell.request",
+        "kind": "request",
+        "seq": 0
+      },
+      {
+        "id": "testimony.chiyo",
+        "text": "鈴は音を出すためでなく、離れた窓から見えるように持ち上げていたの。あれは、ハルに会いに来た冬の朝よ。",
+        "caseId": "bell",
+        "kind": "testimony",
+        "seq": 1
+      },
+      {
+        "id": "bell.silent",
+        "kind": "request",
+        "seq": 1
+      },
+      {
+        "id": "glove.request",
+        "kind": "request",
+        "seq": 2
+      },
+      {
+        "id": "testimony.haru",
+        "text": "あの冬の朝、おばあちゃんの手は、すぐには下がらなかった。向こうの窓に返事を待っていたの。",
+        "caseId": "glove",
+        "kind": "testimony",
+        "seq": 3
+      },
+      {
+        "id": "glove.thumb",
+        "kind": "request",
+        "seq": 3
+      },
+      {
+        "id": "timetable.request",
+        "kind": "request",
+        "seq": 3
+      },
+      {
+        "id": "testimony.courier",
+        "text": "古い配達図の端に「あと七歩」とあるんです。今の通りを七歩進むと、家の壁に着いてしまう。",
+        "caseId": "timetable",
+        "kind": "testimony",
+        "seq": 4
+      },
+      {
+        "id": "timetable.meeting",
+        "kind": "request",
+        "seq": 4
+      },
+      {
+        "id": "bread_ledger.request",
+        "kind": "request",
+        "seq": 6
+      },
+      {
+        "id": "testimony.nono",
+        "text": "明朝のパン籠の引換票があるの。届けるのは川番小屋だけど、受取人の名前をまだ書けていないわ。",
+        "caseId": "bread_ledger",
+        "kind": "testimony",
+        "seq": 7
+      },
+      {
+        "id": "bread_ledger.description",
+        "kind": "request",
+        "seq": 7
+      },
+      {
+        "id": "trace.nono",
+        "caseId": "bread_ledger",
+        "kind": "field",
+        "text": "昔の帳面は4:30に高い橋を渡った記録。別の紙には翌朝のパン籠と川番小屋、空いた受取人欄がある。同じ日と取り違えず、二枚を控えた。",
+        "seq": 8
+      },
+      {
+        "id": "folding_umbrella.request",
+        "kind": "request",
+        "seq": 8
+      },
+      {
+        "id": "folding_umbrella.description",
+        "kind": "request",
+        "seq": 9
+      },
+      {
+        "id": "context.basket_recipient",
+        "kind": "conversation",
+        "text": "高い橋が使えるよ。受け取るのは私だと、本人にも伝えておく。昔の水位と明朝の予定は、別々に書いてくれ。",
+        "seq": 10
+      },
+      {
+        "id": "river_rule.request",
+        "kind": "request",
+        "seq": 10
+      },
+      {
+        "id": "river_rule.description",
+        "kind": "request",
+        "seq": 11
+      },
+      {
+        "id": "festival_dress.request",
+        "kind": "request",
+        "seq": 12
+      },
+      {
+        "id": "testimony.nao",
+        "text": "明日は小さい子に晴れ着を貸すつもり。短い袖の控えもあるけど、今日の私の袖とは別の約束だよ。",
+        "caseId": "festival_dress",
+        "kind": "testimony",
+        "seq": 13
+      },
+      {
+        "id": "festival_dress.description",
+        "kind": "request",
+        "seq": 13
+      },
+      {
+        "id": "trace.nao",
+        "caseId": "festival_dress",
+        "kind": "field",
+        "text": "今日返した袖はまだ長い。翌朝の控えには短い袖と、貸し出す予定の欄がある。誰に貸すかは空白だ。間違いと決めず、ナオに尋ねる印を付けた。",
+        "seq": 14
+      },
+      {
+        "id": "context.sleeve_choice",
+        "kind": "conversation",
+        "text": "着る人の腕に合わせる仕事だもの。誰に貸すのかはナオに聞いておくれ。私が先に決めることじゃないよ。",
+        "seq": 14
+      },
+      {
+        "id": "brass_thimble.request",
+        "kind": "request",
+        "seq": 14
+      },
+      {
+        "id": "brass_thimble.description",
+        "kind": "request",
+        "seq": 15
+      },
+      {
+        "id": "sleeve_pattern.request",
+        "kind": "request",
+        "seq": 16
+      },
+      {
+        "id": "sleeve_pattern.description",
+        "kind": "request",
+        "seq": 17
+      },
+      {
+        "id": "crate_tag.request",
+        "kind": "request",
+        "seq": 18
+      },
+      {
+        "id": "testimony.maki",
+        "text": "明朝の荷札にも同じ箱の番号があるの。窓を開ける時刻は、今日の船だけで決められないね。",
+        "caseId": "crate_tag",
+        "kind": "testimony",
+        "seq": 19
+      },
+      {
+        "id": "crate_tag.description",
+        "kind": "request",
+        "seq": 19
+      },
+      {
+        "id": "trace.maki",
+        "caseId": "crate_tag",
+        "kind": "field",
+        "text": "今日の札は初回5:00から4:40への訂正。翌朝の紙は同じ箱番号で受取時刻が空いている。今日の訂正を明日の約束と決めつけないよう、別の欄に写した。",
+        "seq": 20
+      },
+      {
+        "id": "context.window_owner",
+        "kind": "conversation",
+        "text": "窓を開ければ見える。だが開ける時刻はマキが決めることだ。今日の船の訂正時刻を、明日の約束にはできない。",
+        "seq": 20
+      },
+      {
+        "id": "binoculars.request",
+        "kind": "request",
+        "seq": 20
+      },
+      {
+        "id": "binoculars.description",
+        "kind": "request",
+        "seq": 21
+      },
+      {
+        "id": "harbor_sketch.request",
+        "kind": "request",
+        "seq": 22
+      },
+      {
+        "id": "harbor_sketch.description",
+        "kind": "request",
+        "seq": 23
+      },
+      {
+        "id": "father_camera.request",
+        "kind": "request",
+        "seq": 24
+      },
+      {
+        "id": "testimony.towa",
+        "text": "古い試し撮りも、庭の写った写真も、ここにある。返ったカメラがあれば、同じ場所から確かめ直せるよ。",
+        "caseId": "father_camera",
+        "kind": "testimony",
+        "seq": 25
+      },
+      {
+        "id": "father_camera.description",
+        "kind": "request",
+        "seq": 25
+      },
+      {
+        "id": "family_photo.request",
+        "kind": "request",
+        "seq": 26
+      },
+      {
+        "id": "testimony.yui",
+        "text": "空けた席は、お父さんの分だよ。お父さんは今もカメラの後ろにいる。勝手に誰かを座らせないでね。",
+        "caseId": "family_photo",
+        "kind": "testimony",
+        "seq": 27
+      },
+      {
+        "id": "family_photo.description",
+        "kind": "request",
+        "seq": 27
+      },
+      {
+        "id": "timer_receipt.request",
+        "kind": "request",
+        "seq": 28
+      },
+      {
+        "id": "testimony.hoto",
+        "text": "十二秒あれば、走る前に息をつける。押してからどこへ行くかは、写る人が決めればいいよ。",
+        "caseId": "timer_receipt",
+        "kind": "testimony",
+        "seq": 29
+      },
+      {
+        "id": "timer_receipt.description",
+        "kind": "request",
+        "seq": 29
+      },
+      {
+        "id": "platform_broom.request",
+        "kind": "request",
+        "seq": 30
+      },
+      {
+        "id": "testimony.fuku",
+        "text": "石段は今も暮らしの道。端をきれいにしておくと、扉を開ける人も歩く人も足を置けるの。",
+        "caseId": "platform_broom",
+        "kind": "testimony",
+        "seq": 31
+      },
+      {
+        "id": "platform_broom.description",
+        "kind": "request",
+        "seq": 31
+      },
+      {
+        "id": "destination_board.request",
+        "kind": "request",
+        "seq": 32
+      },
+      {
+        "id": "testimony.michi",
+        "text": "古い名前の板は、使わなくなっても捨てなかった。呼び名だけでは、今通れる道までは分からないからね。",
+        "caseId": "destination_board",
+        "kind": "testimony",
+        "seq": 33
+      },
+      {
+        "id": "destination_board.description",
+        "kind": "request",
+        "seq": 33
+      },
+      {
+        "id": "night_log.request",
+        "kind": "request",
+        "seq": 34
+      },
+      {
+        "id": "testimony.mine",
+        "text": "引継簿には過去の仕事を書く。下の引き出しの翌朝の紙とは、日付も役目も違いますよ。",
+        "caseId": "night_log",
+        "kind": "testimony",
+        "seq": 35
+      },
+      {
+        "id": "night_log.description",
+        "kind": "request",
+        "seq": 35
+      }
+    ],
+    "route": "C",
+    "errors": []
+  },
+  {
+    "run": "kiri-C",
+    "passed": true,
+    "url": "http://127.0.0.1:55247/",
+    "elapsedSeconds": 228.409,
+    "freshContext": true,
+    "resolved": 18,
+    "heardOrder": [
+      "chiyo",
+      "haru",
+      "courier",
+      "nono",
+      "fumi",
+      "yoshi",
+      "nao",
+      "kana",
+      "sei",
+      "maki",
+      "en",
+      "rii",
+      "towa",
+      "yui",
+      "hoto",
+      "fuku",
+      "michi",
+      "mine"
+    ],
+    "returnOrder": [
+      "chiyo",
+      "courier",
+      "haru",
+      "nono",
+      "fumi",
+      "yoshi",
+      "nao",
+      "kana",
+      "sei",
+      "maki",
+      "en",
+      "rii",
+      "towa",
+      "yui",
+      "hoto",
+      "fuku",
+      "michi",
+      "mine"
+    ],
+    "postcards": {
+      "1": 3,
+      "2": 3,
+      "3": 3,
+      "4": 3,
+      "5": 3,
+      "6": 3
+    },
+    "chapterArt": [
+      {
+        "chapter": 1,
+        "scope": ".chapter-arrival",
+        "src": "/assets/village/chapter-art/chapter-01.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "向かい合う窓の間に小さな鈴が置かれた、夕暮れの待合室",
+        "caption": "第1章　向かい窓駅"
+      },
+      {
+        "chapter": 1,
+        "scope": ".notebook",
+        "src": "/assets/village/chapter-art/chapter-01.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "向かい合う窓の間に小さな鈴が置かれた、夕暮れの待合室",
+        "caption": "第1章　向かい窓駅"
+      },
+      {
+        "chapter": 2,
+        "scope": ".chapter-arrival",
+        "src": "/assets/village/chapter-art/chapter-02.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "雨が上がり、石橋の向こうのパン屋に灯りがともる通り",
+        "caption": "第2章　雨どい通り駅"
+      },
+      {
+        "chapter": 2,
+        "scope": ".notebook",
+        "src": "/assets/village/chapter-art/chapter-02.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "雨が上がり、石橋の向こうのパン屋に灯りがともる通り",
+        "caption": "第2章　雨どい通り駅"
+      },
+      {
+        "chapter": 3,
+        "scope": ".chapter-arrival",
+        "src": "/assets/village/chapter-art/chapter-03.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "仕立屋の窓から見える横丁。店先には糸巻きと祭りの飾り",
+        "caption": "第3章　縫い目横丁駅"
+      },
+      {
+        "chapter": 3,
+        "scope": ".notebook",
+        "src": "/assets/village/chapter-art/chapter-03.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "仕立屋の窓から見える横丁。店先には糸巻きと祭りの飾り",
+        "caption": "第3章　縫い目横丁駅"
+      },
+      {
+        "chapter": 4,
+        "scope": ".chapter-arrival",
+        "src": "/assets/village/chapter-art/chapter-04.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "二つの灯りが水に映る、木舟をつないだ静かな港",
+        "caption": "第4章　潮待ち駅"
+      },
+      {
+        "chapter": 4,
+        "scope": ".notebook",
+        "src": "/assets/village/chapter-art/chapter-04.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "二つの灯りが水に映る、木舟をつないだ静かな港",
+        "caption": "第4章　潮待ち駅"
+      },
+      {
+        "chapter": 5,
+        "scope": ".chapter-arrival",
+        "src": "/assets/village/chapter-art/chapter-05.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "石垣に囲まれた庭で、古い写真機が空いた椅子に向いている",
+        "caption": "第5章　写真坂駅"
+      },
+      {
+        "chapter": 5,
+        "scope": ".notebook",
+        "src": "/assets/village/chapter-art/chapter-05.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "石垣に囲まれた庭で、古い写真機が空いた椅子に向いている",
+        "caption": "第5章　写真坂駅"
+      },
+      {
+        "chapter": 6,
+        "scope": ".chapter-arrival",
+        "src": "/assets/village/chapter-art/chapter-06.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "鎧戸の開いた家並みの先で、夜が明ける始発のホーム",
+        "caption": "第6章　朝支度駅"
+      },
+      {
+        "chapter": 6,
+        "scope": ".notebook",
+        "src": "/assets/village/chapter-art/chapter-06.webp",
+        "width": 1008,
+        "height": 500,
+        "alt": "鎧戸の開いた家並みの先で、夜が明ける始発のホーム",
+        "caption": "第6章　朝支度駅"
+      }
+    ],
+    "visitedMaps": [
+      "hall",
+      "waiting-room",
+      "village",
+      "haru-home",
+      "courier-home",
+      "home-nono",
+      "chapter2",
+      "home-fumi",
+      "home-yoshi",
+      "home-nao",
+      "chapter3",
+      "home-kana",
+      "home-sei",
+      "home-maki",
+      "chapter4",
+      "home-en",
+      "home-rii",
+      "home-towa",
+      "chapter5",
+      "home-yui",
+      "home-hoto",
+      "home-fuku",
+      "chapter6",
+      "home-michi",
+      "home-mine"
+    ],
+    "endingArt": {
+      "src": "/assets/village/ending-c-final.webp",
+      "alt": "翌朝の便りと、自分で選ぶ行先が残る窓口。",
+      "width": 724,
+      "height": 724
+    },
+    "proofs": [
+      {
+        "id": "bell.request",
+        "kind": "request",
+        "seq": 0
+      },
+      {
+        "id": "testimony.chiyo",
+        "text": "鈴は音を出すためでなく、離れた窓から見えるように持ち上げていたの。あれは、ハルに会いに来た冬の朝よ。",
+        "caseId": "bell",
+        "kind": "testimony",
+        "seq": 1
+      },
+      {
+        "id": "bell.silent",
+        "kind": "request",
+        "seq": 1
+      },
+      {
+        "id": "glove.request",
+        "kind": "request",
+        "seq": 2
+      },
+      {
+        "id": "testimony.haru",
+        "text": "あの冬の朝、おばあちゃんの手は、すぐには下がらなかった。向こうの窓に返事を待っていたの。",
+        "caseId": "glove",
+        "kind": "testimony",
+        "seq": 3
+      },
+      {
+        "id": "glove.thumb",
+        "kind": "request",
+        "seq": 3
+      },
+      {
+        "id": "timetable.request",
+        "kind": "request",
+        "seq": 3
+      },
+      {
+        "id": "testimony.courier",
+        "text": "古い配達図の端に「あと七歩」とあるんです。今の通りを七歩進むと、家の壁に着いてしまう。",
+        "caseId": "timetable",
+        "kind": "testimony",
+        "seq": 4
+      },
+      {
+        "id": "timetable.meeting",
+        "kind": "request",
+        "seq": 4
+      },
+      {
+        "id": "bread_ledger.request",
+        "kind": "request",
+        "seq": 6
+      },
+      {
+        "id": "testimony.nono",
+        "text": "明朝のパン籠の引換票があるの。届けるのは川番小屋だけど、受取人の名前をまだ書けていないわ。",
+        "caseId": "bread_ledger",
+        "kind": "testimony",
+        "seq": 7
+      },
+      {
+        "id": "bread_ledger.description",
+        "kind": "request",
+        "seq": 7
+      },
+      {
+        "id": "trace.nono",
+        "caseId": "bread_ledger",
+        "kind": "field",
+        "text": "昔の帳面は4:30に高い橋を渡った記録。別の紙には翌朝のパン籠と川番小屋、空いた受取人欄がある。同じ日と取り違えず、二枚を控えた。",
+        "seq": 8
+      },
+      {
+        "id": "folding_umbrella.request",
+        "kind": "request",
+        "seq": 8
+      },
+      {
+        "id": "folding_umbrella.description",
+        "kind": "request",
+        "seq": 9
+      },
+      {
+        "id": "context.basket_recipient",
+        "kind": "conversation",
+        "text": "高い橋が使えるよ。受け取るのは私だと、本人にも伝えておく。昔の水位と明朝の予定は、別々に書いてくれ。",
+        "seq": 10
+      },
+      {
+        "id": "river_rule.request",
+        "kind": "request",
+        "seq": 10
+      },
+      {
+        "id": "river_rule.description",
+        "kind": "request",
+        "seq": 11
+      },
+      {
+        "id": "festival_dress.request",
+        "kind": "request",
+        "seq": 12
+      },
+      {
+        "id": "testimony.nao",
+        "text": "明日は小さい子に晴れ着を貸すつもり。短い袖の控えもあるけど、今日の私の袖とは別の約束だよ。",
+        "caseId": "festival_dress",
+        "kind": "testimony",
+        "seq": 13
+      },
+      {
+        "id": "festival_dress.description",
+        "kind": "request",
+        "seq": 13
+      },
+      {
+        "id": "trace.nao",
+        "caseId": "festival_dress",
+        "kind": "field",
+        "text": "今日返した袖はまだ長い。翌朝の控えには短い袖と、貸し出す予定の欄がある。誰に貸すかは空白だ。間違いと決めず、ナオに尋ねる印を付けた。",
+        "seq": 14
+      },
+      {
+        "id": "context.sleeve_choice",
+        "kind": "conversation",
+        "text": "着る人の腕に合わせる仕事だもの。誰に貸すのかはナオに聞いておくれ。私が先に決めることじゃないよ。",
+        "seq": 14
+      },
+      {
+        "id": "brass_thimble.request",
+        "kind": "request",
+        "seq": 14
+      },
+      {
+        "id": "brass_thimble.description",
+        "kind": "request",
+        "seq": 15
+      },
+      {
+        "id": "sleeve_pattern.request",
+        "kind": "request",
+        "seq": 16
+      },
+      {
+        "id": "sleeve_pattern.description",
+        "kind": "request",
+        "seq": 17
+      },
+      {
+        "id": "crate_tag.request",
+        "kind": "request",
+        "seq": 18
+      },
+      {
+        "id": "testimony.maki",
+        "text": "明朝の荷札にも同じ箱の番号があるの。窓を開ける時刻は、今日の船だけで決められないね。",
+        "caseId": "crate_tag",
+        "kind": "testimony",
+        "seq": 19
+      },
+      {
+        "id": "crate_tag.description",
+        "kind": "request",
+        "seq": 19
+      },
+      {
+        "id": "trace.maki",
+        "caseId": "crate_tag",
+        "kind": "field",
+        "text": "今日の札は初回5:00から4:40への訂正。翌朝の紙は同じ箱番号で受取時刻が空いている。今日の訂正を明日の約束と決めつけないよう、別の欄に写した。",
+        "seq": 20
+      },
+      {
+        "id": "context.window_owner",
+        "kind": "conversation",
+        "text": "窓を開ければ見える。だが開ける時刻はマキが決めることだ。今日の船の訂正時刻を、明日の約束にはできない。",
+        "seq": 20
+      },
+      {
+        "id": "binoculars.request",
+        "kind": "request",
+        "seq": 20
+      },
+      {
+        "id": "binoculars.description",
+        "kind": "request",
+        "seq": 21
+      },
+      {
+        "id": "harbor_sketch.request",
+        "kind": "request",
+        "seq": 22
+      },
+      {
+        "id": "harbor_sketch.description",
+        "kind": "request",
+        "seq": 23
+      },
+      {
+        "id": "father_camera.request",
+        "kind": "request",
+        "seq": 24
+      },
+      {
+        "id": "testimony.towa",
+        "text": "古い試し撮りも、庭の写った写真も、ここにある。返ったカメラがあれば、同じ場所から確かめ直せるよ。",
+        "caseId": "father_camera",
+        "kind": "testimony",
+        "seq": 25
+      },
+      {
+        "id": "father_camera.description",
+        "kind": "request",
+        "seq": 25
+      },
+      {
+        "id": "family_photo.request",
+        "kind": "request",
+        "seq": 26
+      },
+      {
+        "id": "testimony.yui",
+        "text": "空けた席は、お父さんの分だよ。お父さんは今もカメラの後ろにいる。勝手に誰かを座らせないでね。",
+        "caseId": "family_photo",
+        "kind": "testimony",
+        "seq": 27
+      },
+      {
+        "id": "family_photo.description",
+        "kind": "request",
+        "seq": 27
+      },
+      {
+        "id": "timer_receipt.request",
+        "kind": "request",
+        "seq": 28
+      },
+      {
+        "id": "testimony.hoto",
+        "text": "十二秒あれば、走る前に息をつける。押してからどこへ行くかは、写る人が決めればいいよ。",
+        "caseId": "timer_receipt",
+        "kind": "testimony",
+        "seq": 29
+      },
+      {
+        "id": "timer_receipt.description",
+        "kind": "request",
+        "seq": 29
+      },
+      {
+        "id": "platform_broom.request",
+        "kind": "request",
+        "seq": 30
+      },
+      {
+        "id": "testimony.fuku",
+        "text": "石段は今も暮らしの道。端をきれいにしておくと、扉を開ける人も歩く人も足を置けるの。",
+        "caseId": "platform_broom",
+        "kind": "testimony",
+        "seq": 31
+      },
+      {
+        "id": "platform_broom.description",
+        "kind": "request",
+        "seq": 31
+      },
+      {
+        "id": "destination_board.request",
+        "kind": "request",
+        "seq": 32
+      },
+      {
+        "id": "testimony.michi",
+        "text": "古い名前の板は、使わなくなっても捨てなかった。呼び名だけでは、今通れる道までは分からないからね。",
+        "caseId": "destination_board",
+        "kind": "testimony",
+        "seq": 33
+      },
+      {
+        "id": "destination_board.description",
+        "kind": "request",
+        "seq": 33
+      },
+      {
+        "id": "night_log.request",
+        "kind": "request",
+        "seq": 34
+      },
+      {
+        "id": "testimony.mine",
+        "text": "引継簿には過去の仕事を書く。下の引き出しの翌朝の紙とは、日付も役目も違いますよ。",
+        "caseId": "night_log",
+        "kind": "testimony",
+        "seq": 35
+      },
+      {
+        "id": "night_log.description",
+        "kind": "request",
+        "seq": 35
+      }
+    ],
+    "route": "C",
+    "errors": []
+  }
+]

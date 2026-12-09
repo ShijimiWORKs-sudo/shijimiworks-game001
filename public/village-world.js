@@ -75,6 +75,57 @@ MAPS['ending-b'].targets.push(s('transfer-record','七番停車場の移管控�
 Object.assign(MAPS['ending-c'],{walkablePolygons:[[[65,810],[500,725],[510,610],[1470,610],[1470,970],[65,970]]],blocks:[]});
 setTarget('ending-c','drawer',450,780,{x:500,y:835});setTarget('ending-c','boarding',1250,650,{x:1250,y:710});
 
+// Each later resident keeps the same conversation/desk IDs, now inside their
+// own home. Outdoor testimony landmarks and saved street coordinates stay put.
+const homes=[
+ [2,'fumi','橋詰の家','workshop',145,850,145,920],
+ [2,'yoshi','川番の家','workshop',1380,455,1370,555],
+ [2,'nono','石窯のパン屋','bakery',180,455,200,550],
+ [3,'kana','針町の縫い場','tailor',355,640,355,735],
+ [3,'sei','白布坂の家','haru-home',725,645,725,745],
+ [3,'nao','晴れ着の家','tailor',1255,630,1255,740],
+ [4,'en','船見台の家','harbor',160,610,280,690],
+ [4,'maki','荷受け人の家','harbor',970,610,970,710],
+ [4,'rii','灯守小路の画室','photo',1305,610,1305,710],
+ [5,'towa','写真館の庭口','photo',320,635,320,745],
+ [5,'yui','写真館の小部屋','courier-home',790,625,790,735],
+ [5,'hoto','時計修理の家','workshop',1405,665,1405,775],
+ [6,'fuku','駅裏の家','railway',185,630,260,735],
+ [6,'michi','旧改札の宿舎','railway',650,645,650,755],
+ [6,'mine','明け方小路の家','courier-home',1220,650,1220,760]
+];
+// Narrow door thresholds extend only into visible entrances, never the river.
+MAPS.chapter3.walkablePolygons.push([[320,610],[390,610],[415,740],[320,740]],[[1200,600],[1310,600],[1330,750],[1190,750]]);
+MAPS.chapter6.walkablePolygons.push([[600,610],[710,610],[720,720],[590,720]],[[1160,620],[1280,620],[1300,730],[1140,730]]);
+for(const [chapter,id,name,background,x,y,returnX,returnY] of homes){
+ const streetId='chapter'+chapter,street=MAPS[streetId],mapId='home-'+id;
+ const original=street.targets.find(t=>t.id==='npc-'+id),caseId=original.caseId;
+ const desk=street.targets.find(t=>t.id==='desk-'+caseId);
+ street.targets=street.targets.filter(t=>t!==original&&t!==desk);
+ let room;
+ if(background==='haru-home'||background==='courier-home'){
+  const base=MAPS[background],baseNpc=base.targets.find(t=>t.npc),baseDesk=base.targets.find(t=>t.type==='desk'),baseDoor=base.targets.find(t=>t.type==='door');
+  room={...base,name,background,chapter,residentId:id,exterior:streetId,targets:[
+   s(original.id,original.name,'npc',baseNpc.x,baseNpc.y,{npc:id,caseId,approach:{...baseNpc.approach}}),
+   s(desk.id,desk.name,'desk',baseDesk.x,baseDesk.y,{caseId,approach:{...baseDesk.approach}}),
+   s('to-street',name+'から通りへ','door',baseDoor.x,baseDoor.y,{approach:{...baseDoor.approach},to:streetId,spawn:{x:returnX,y:returnY,direction:'down'}})
+  ]};
+ }else{
+  const photo=background==='photo',railway=background==='railway';
+  const npcX=photo?650:railway?700:780;
+  const deskX=photo?1080:railway?1020:1125,deskY=photo||railway?630:585;
+  const approach=photo?{x:1000,y:650}:railway?{x:945,y:650}:{x:1030,y:620};
+  const blocks=photo?[[750,350,880,505],[970,350,1080,600],[1110,400,1536,680]]:railway?[[930,450,1010,610],[1010,370,1536,680]]:[[1100,350,1536,680]];
+  room=map(name,background,{x:280,y:610,direction:'right'},[110,500,1430,675],[
+   s(original.id,original.name,'npc',npcX,535,{npc:id,caseId,approach:{x:npcX,y:600}}),
+   s(desk.id,desk.name,'desk',deskX,deskY,{caseId,approach}),
+   s('to-street',name+'から通りへ','door',165,520,{approach:{x:190,y:580},to:streetId,spawn:{x:returnX,y:returnY,direction:'down'}})
+  ],{file:'/assets/village/places/'+background+'.webp',worldHeight:680,background,chapter,residentId:id,exterior:streetId,blocks});
+ }
+ MAPS[mapId]=room;
+ street.targets.push(s('to-home-'+id,name+'に入る','door',x,y,{approach:{x,y:y+55},to:mapId,spawn:{...room.spawn}}));
+}
+
 const inside=(r,x,y)=>x>=r[0]&&x<=r[2]&&y>=r[1]&&y<=r[3];
 export function targetsFor(mapId,resolvedCaseIds=[]) { return MAPS[mapId]?.targets || []; }
 export function pointInPolygon(x,y,polygon) {
@@ -174,7 +225,7 @@ export function findPath(mapId,start,end,returnedIds=[]) {
   return result;
 }
 export function cameraFor(position,width,height) {
-  const aspect=width/height;
-  const vw=aspect<.9?Math.min(630,1024*aspect):Math.min(1536,1024*aspect),vh=vw/aspect;
-  return {x:clamp(position.x-vw/2,0,WORLD_WIDTH-vw),y:clamp(position.y-vh*.65,0,WORLD_HEIGHT-vh),width:vw,height:vh,scale:width/vw};
+  const aspect=width/height,worldHeight=MAPS[position.mapId]?.worldHeight||WORLD_HEIGHT;
+  const vw=aspect<.9?Math.min(630,worldHeight*aspect):Math.min(WORLD_WIDTH,worldHeight*aspect),vh=vw/aspect;
+  return {x:clamp(position.x-vw/2,0,WORLD_WIDTH-vw),y:clamp(position.y-vh*.65,0,worldHeight-vh),width:vw,height:vh,scale:width/vw};
 }

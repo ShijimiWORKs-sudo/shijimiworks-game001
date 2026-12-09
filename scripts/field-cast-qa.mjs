@@ -9,8 +9,13 @@ import {NPC_ATLAS} from '../public/assets/village/atlas.js';
 const phase=process.argv[2]||'baseline';
 assert.ok(['baseline','preview','after','scenes','animation','missing','pairs','catalog','comparison'].includes(phase),'Use baseline, preview, after, scenes, animation, missing, pairs, catalog or comparison');
 const base=process.env.GAME_URL||'http://127.0.0.1:5173';
-const output='evidence/field-cast',dir=`${output}/${phase}`;
+const output=process.env.QA_OUTPUT||'evidence/field-cast',dir=`${output}/${phase}`;
+const storyFixtures=process.env.QA_STORY_FIXTURES||'evidence/story';
+const content=JSON.parse(await readFile('public/data/village-content.json','utf8'));
+const chapterPeople=n=>content.residents.filter(p=>p.chapter===n&&p.kind==='quest').map(p=>p.id);
 const sizes=[[1365,1000],[320,568],[390,844],[430,932]];
+const sceneViewport=(process.env.QA_SCENE_VIEWPORT||'1365x1000').split('x').map(Number);
+assert.ok(sceneViewport.length===2&&sceneViewport.every(n=>Number.isInteger(n)&&n>=240),'QA_SCENE_VIEWPORT must be WIDTHxHEIGHT');
 const browser=await chromium.launch({executablePath:process.env.CHROME_PATH||'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true});
 const results=[],errors=[];
 await mkdir(dir,{recursive:true});await mkdir(`${output}/fixtures`,{recursive:true});
@@ -109,6 +114,7 @@ async function run(hero,width,height){
 }
 async function runScenes(){
  const onlyMap=process.argv[3];
+ const actorFilter=process.env.QA_ACTOR_IDS?.split(',').filter(Boolean);
  const atlas=JSON.parse(await readFile('public/assets/field-cast/atlas.json','utf8'));
  const people=[...new Set(Object.values(MAPS).flatMap(map=>map.targets.filter(t=>t.npc).map(t=>t.npc)))];
  assert.equal(people.length,23);assert.deepEqual(Object.keys(atlas.actors).sort(),['kiri','asa',...people].sort());
@@ -116,7 +122,7 @@ async function runScenes(){
  if(onlyMap){
   const previous=JSON.parse(await readFile(`${dir}/visits.json`,'utf8').catch(()=>'null')),priorResults=JSON.parse(await readFile(`${dir}/results.json`,'utf8').catch(()=>'null'));
   if(previous&&priorResults?.passed){
-   const refreshed=onlyMap==='village'?['eda','burt','nell','colin','may','haru','courier']:MAPS[onlyMap].targets.filter(t=>t.npc).map(t=>t.npc);
+   const refreshed=onlyMap==='village'?['eda','burt','nell','colin','may','haru','courier']:onlyMap.startsWith('chapter')?chapterPeople(Number(onlyMap.slice(7))):MAPS[onlyMap].targets.filter(t=>t.npc).map(t=>t.npc);
    visits.push(...previous.visits.filter(v=>!refreshed.includes(v.id)));
    for(const actor of previous.actors){const file=`${dir}/actors/${['kiri','asa'].includes(actor.id)?actor.id:actor.id+'-talking'}.png`;contact.set(actor.id,{...actor,crop:(await readFile(file)).toString('base64')});}
    results.push(...priorResults.results.filter(r=>!r.scenario.endsWith('-'+onlyMap)));
@@ -126,12 +132,13 @@ async function runScenes(){
  async function contextFor(hero,mapId,chapter){
   // Explicit photography fixture: the real completed save is relocated to the
   // scene being reviewed; progress, event order and awarded hints are retained.
-  const state=JSON.parse(await readFile(`evidence/story/${hero}-A-save.json`,'utf8'));
+  const state=JSON.parse(await readFile(`${storyFixtures}/${hero}-A-save.json`,'utf8'));
   Object.assign(state,{mode:'field',chapter,position:{mapId,...MAPS[mapId].spawn},activeNpc:null,npcRuntime:{},dialogueProgress:{},readyReturns:[]});
   state.hints.visible=false;state.hints.active=null;
   const fixture={cookies:[],origins:[{origin:new URL(base).origin,localStorage:[{name:key(hero),value:JSON.stringify(state)}]}]};
   await writeFile(`${output}/fixtures/${hero}-${mapId}-photography.json`,JSON.stringify(fixture,null,2));
-  const context=await browser.newContext({viewport:{width:1365,height:1000},deviceScaleFactor:1,reducedMotion:'no-preference',storageState:fixture});
+  const [width,height]=sceneViewport,phone=width<1000;
+  const context=await browser.newContext({viewport:{width,height},deviceScaleFactor:phone?2:1,isMobile:phone,hasTouch:phone,reducedMotion:'no-preference',storageState:fixture});
   const page=await context.newPage();page.setDefaultTimeout(20000);const requested=[];
   page.on('pageerror',error=>errors.push({scene:mapId,message:error.message}));
   page.on('response',response=>{if(response.url().includes('/assets/field-cast/'))requested.push(response.url());if(response.status()>=400)errors.push({scene:mapId,status:response.status(),url:response.url()});});
@@ -165,12 +172,21 @@ async function runScenes(){
    return {frames:[...seen],samples};
   }
   const before=await collect(page,id);await fieldShot(page,`${dir}/${id}-field.png`);const idleGestures=await chairSequence('idle');
+  const geometry=await page.locator('#world').evaluate(canvas=>{const r=canvas.getBoundingClientRect();return {mapId:canvas.dataset.map,camera:JSON.parse(canvas.dataset.camera),rect:{x:r.x,y:r.y,width:r.width,height:r.height},viewport:{width:innerWidth,height:innerHeight},overflow:document.documentElement.scrollWidth>innerWidth};});
+  const worldHeight=MAPS[geometry.mapId].worldHeight||1024;
+  assert.ok(geometry.camera.y>=-.01&&geometry.camera.y+geometry.camera.height<=worldHeight+.01,`${id} camera bounded to actual room height`);
+  assert.ok(!geometry.overflow,`${id} no horizontal page overflow`);
+  if(worldHeight===680)await page.screenshot({path:`${dir}/${id}-room-viewport.png`,fullPage:true});
   await cmd(page,'interact').click();await page.locator('.talk-panel').waitFor();await ready(page);
   const portrait=await page.locator('.talk-portrait image').getAttribute('href'),a=NPC_ATLAS[id];
   assert.equal(portrait,a.portrait?.file||a.portraitFile||a.file,`${id} dialogue source retained`);
+  await page.evaluate(async source=>{const image=new Image();image.src=source;await image.decode();await document.fonts.ready;await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));},portrait);
+  const actionsLayout=await page.locator('.talk-actions').evaluate(el=>{const r=el.getBoundingClientRect();return {width:r.width,buttons:[...el.querySelectorAll('button')].map(b=>{const x=b.getBoundingClientRect();return {text:b.textContent,width:x.width,height:x.height,whiteSpace:getComputedStyle(b).whiteSpace};})};});
+  assert.ok(actionsLayout.width>=190,`${id} conversation actions span the panel columns`);
+  assert.ok(actionsLayout.buttons.every(b=>b.width>=44&&b.height>=44),`${id} conversation action touch targets`);
   const talking=await collect(page,id,id+'-talking');const conversationGestures=await chairSequence('conversation');await page.screenshot({path:`${dir}/${id}-talk.png`,fullPage:true});
   await cmd(page,'close-talk').click();await ready(page);
-  const value={id,passed:true,before,talking,portraitSource:portrait,idleGestures,conversationGestures};visits.push(value);console.log(`PASS field visit ${id}`);
+  const value={id,passed:true,before,talking,portraitSource:portrait,actionsLayout,geometry,idleGestures,conversationGestures};visits.push(value);console.log(`PASS field visit ${id}`);
  }
  async function use(page,id){await walk(page,id);await cmd(page,'interact').click();await ready(page);}
  async function go(page,destination){
@@ -181,17 +197,18 @@ async function runScenes(){
   for(const door of path){await use(page,door.id);await page.waitForFunction(id=>document.querySelector('#world')?.dataset.map===id,door.to);await ready(page);}
  }
  async function group(mapId,chapter,ids,hero='kiri'){
+  if(actorFilter){ids=ids.filter(id=>actorFilter.includes(id));if(!ids.length)return;}
   const {context,page,initial,requested}=await contextFor(hero,mapId,chapter);
   try{
    await collect(page,hero);await fieldShot(page,`${dir}/${hero}-${mapId}-overview.png`);for(const id of ids){const targetMap=Object.entries(MAPS).find(([,m])=>m.targets.some(t=>t.npc===id))[0];await go(page,targetMap);await visit(page,id);}
    const final=await stateOf(page,hero);assert.deepEqual(final.events,initial.events,'photography does not modify order');assert.deepEqual(final.resolved,initial.resolved);assert.deepEqual(final.hints,initial.hints);
-   results.push({scenario:`scene-${hero}-${mapId}`,passed:true,actors:ids,fixture:'Real A completion relocated for photography; walks, doors and conversations use normal UI',fieldAssets:[...new Set(requested)]});
+   results.push({scenario:`scene-${hero}-${mapId}`,passed:true,viewport:{width:sceneViewport[0],height:sceneViewport[1]},actors:ids,fixture:'Real A completion relocated for photography; walks, doors and conversations use normal UI',fieldAssets:[...new Set(requested)]});
   }catch(error){await page.screenshot({path:`${dir}/${hero}-${mapId}-failure.png`,fullPage:true}).catch(()=>{});throw error;}finally{await context.close();}
  }
  if(!onlyMap||onlyMap==='waiting-room'){await group('waiting-room',1,['chiyo']);await group('waiting-room',1,[],'asa');}
  if(!onlyMap||onlyMap==='village')await group('village',1,['eda','burt','nell','colin','may','haru','courier']);
- for(let n=2;n<=6;n++)if(!onlyMap||onlyMap==='chapter'+n)await group('chapter'+n,n,MAPS['chapter'+n].targets.filter(t=>t.npc).map(t=>t.npc));
- if(!onlyMap)assert.equal(contact.size,25);await writeFile(`${dir}/visits.json`,JSON.stringify({scope:'Actual main renderer crop and descriptor from normal game scenes. Fixture relocation is for photography, not a playthrough claim.',actors:[...contact.values()].map(({crop,...rest})=>rest),visits},null,2));
+ for(let n=2;n<=6;n++)if(!onlyMap||onlyMap==='chapter'+n)await group('chapter'+n,n,chapterPeople(n));
+ if(!onlyMap&&!actorFilter)assert.equal(contact.size,25);if(actorFilter)assert.deepEqual(visits.map(v=>v.id).sort(),actorFilter.slice().sort());await writeFile(`${dir}/visits.json`,JSON.stringify({scope:'Actual main renderer crop and descriptor from normal game scenes. Fixture relocation is for photography, not a playthrough claim.',actorFilter,actors:[...contact.values()].map(({crop,...rest})=>rest),visits},null,2));
  const sheet=await browser.newPage({viewport:{width:1150,height:900},deviceScaleFactor:1});
  await sheet.setContent('<!doctype html><meta charset="utf-8"><style>body{margin:0;padding:20px;background:#e9ddc1;color:#28333c;font:13px sans-serif}h1{font-size:24px}main{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}article{padding:12px;background:#f7f0df;border:1px solid #b8aa90;text-align:center}img{display:block;max-width:100%;height:182px;object-fit:contain;margin:auto;image-rendering:pixelated}b{display:block;margin-top:6px}small{display:block;overflow-wrap:anywhere;font-size:10px}</style><h1>本編描画から採取した25人 — 同じ整数倍率</h1><p>実プレイ完走保存を撮影用に各場面へ移動。各人への歩行・会話は通常 UI。立ち絵一覧専用の描画器は使用していません。</p><main></main>');
  await sheet.evaluate(items=>{for(const x of items){const a=document.createElement('article'),i=document.createElement('img');i.src='data:image/png;base64,'+x.crop;const b=document.createElement('b');b.textContent=x.name+' / '+x.id;const t=document.createElement('small');t.textContent=x.scene+' · '+x.frame;a.append(i,b,t);document.querySelector('main').append(a);}},[...contact.values()]);

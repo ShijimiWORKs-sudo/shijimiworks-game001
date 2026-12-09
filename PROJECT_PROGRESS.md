@@ -1,5 +1,11 @@
 # PROJECT_PROGRESS — 2026-12-09
 
+## 今回の完成版統合と試遊公開
+
+最新指示は `release-kit/CODEX_PLAYTEST_RELEASE.md`。別展開の完成版と現行を比較し、手元の改修を維持して、6章扉絵、B/C結末絵、後半15軒の室内と曲、縦横4本のOPを通常入口へ統合しました。旧保存の屋外NPCが見えない障害物になる点を修正し、街5人の手元の肖像画寸法補正も取り込みました。
+
+今回の検証・公開結果は [PLAYTEST_RELEASE_REPORT.md](PLAYTEST_RELEASE_REPORT.md)、統合判断は [INTEGRATION_NOTES.md](production/playtest-release/INTEGRATION_NOTES.md) を正本とします。以下は過去の各改修時の記録として保持します。PWAの収録OPは現在4本で、旧記録の「2本」「6室内曲は試聴のみ」は今回更新されています。
+
 ## 今回のiPhone単体起動対応
 
 ホーム画面に追加して初回保存後はPC/通信なしで遊ぶPWAを実装しました。通常設定に端末への保存・進捗・一時停止・再試行・更新確認を追加。全6章の現役素材、26曲・6SE・横動画2本を約155MBへ選別し、root/subpath双方の公開用ビルダーを追加しました。保存キーと既存の未コミット制作物は保全しています。

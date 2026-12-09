@@ -1,0 +1,183 @@
+{
+  "phase": "scenes",
+  "subset": null,
+  "browser": "158.0.8127.108",
+  "origin": "http://127.0.0.1:55247",
+  "passed": true,
+  "scope": "Actual game renderer and normal UI visits. Real A-completion saves are explicitly relocated to chapters for photography; this is not another full playthrough.",
+  "ordinaryBrowserProfileUsed": false,
+  "results": [
+    {
+      "scenario": "scene-kiri-waiting-room",
+      "passed": true,
+      "viewport": {
+        "width": 430,
+        "height": 932
+      },
+      "actors": [
+        "chiyo"
+      ],
+      "fixture": "Real A completion relocated for photography; walks, doors and conversations use normal UI",
+      "fieldAssets": [
+        "http://127.0.0.1:55247/assets/field-cast/atlas.json",
+        "http://127.0.0.1:55247/assets/field-cast/chiyo.png",
+        "http://127.0.0.1:55247/assets/field-cast/kiri.png"
+      ]
+    },
+    {
+      "scenario": "scene-asa-waiting-room",
+      "passed": true,
+      "viewport": {
+        "width": 430,
+        "height": 932
+      },
+      "actors": [],
+      "fixture": "Real A completion relocated for photography; walks, doors and conversations use normal UI",
+      "fieldAssets": [
+        "http://127.0.0.1:55247/assets/field-cast/atlas.json",
+        "http://127.0.0.1:55247/assets/field-cast/asa.png",
+        "http://127.0.0.1:55247/assets/field-cast/chiyo.png"
+      ]
+    },
+    {
+      "scenario": "scene-kiri-village",
+      "passed": true,
+      "viewport": {
+        "width": 430,
+        "height": 932
+      },
+      "actors": [
+        "eda",
+        "burt",
+        "nell",
+        "colin",
+        "may",
+        "haru",
+        "courier"
+      ],
+      "fixture": "Real A completion relocated for photography; walks, doors and conversations use normal UI",
+      "fieldAssets": [
+        "http://127.0.0.1:55247/assets/field-cast/atlas.json",
+        "http://127.0.0.1:55247/assets/field-cast/kiri.png",
+        "http://127.0.0.1:55247/assets/field-cast/eda.png",
+        "http://127.0.0.1:55247/assets/field-cast/burt.png",
+        "http://127.0.0.1:55247/assets/field-cast/nell.png",
+        "http://127.0.0.1:55247/assets/field-cast/colin.png",
+        "http://127.0.0.1:55247/assets/field-cast/may.png",
+        "http://127.0.0.1:55247/assets/field-cast/haru.png",
+        "http://127.0.0.1:55247/assets/field-cast/courier.png"
+      ]
+    },
+    {
+      "scenario": "scene-kiri-chapter2",
+      "passed": true,
+      "viewport": {
+        "width": 430,
+        "height": 932
+      },
+      "actors": [
+        "fumi",
+        "yoshi",
+        "nono"
+      ],
+      "fixture": "Real A completion relocated for photography; walks, doors and conversations use normal UI",
+      "fieldAssets": [
+        "http://127.0.0.1:55247/assets/field-cast/atlas.json",
+        "http://127.0.0.1:55247/assets/field-cast/kiri.png",
+        "http://127.0.0.1:55247/assets/field-cast/fumi.png",
+        "http://127.0.0.1:55247/assets/field-cast/yoshi.png",
+        "http://127.0.0.1:55247/assets/field-cast/nono.png"
+      ]
+    },
+    {
+      "scenario": "scene-kiri-chapter3",
+      "passed": true,
+      "viewport": {
+        "width": 430,
+        "height": 932
+      },
+      "actors": [
+        "kana",
+        "sei",
+        "nao"
+      ],
+      "fixture": "Real A completion relocated for photography; walks, doors and conversations use normal UI",
+      "fieldAssets": [
+        "http://127.0.0.1:55247/assets/field-cast/atlas.json",
+        "http://127.0.0.1:55247/assets/field-cast/kiri.png",
+        "http://127.0.0.1:55247/assets/field-cast/kana.png",
+        "http://127.0.0.1:55247/assets/field-cast/sei.png",
+        "http://127.0.0.1:55247/assets/field-cast/nao.png"
+      ]
+    },
+    {
+      "scenario": "scene-kiri-chapter4",
+      "passed": true,
+      "viewport": {
+        "width": 430,
+        "height": 932
+      },
+      "actors": [
+        "en",
+        "maki",
+        "rii"
+      ],
+      "fixture": "Real A completion relocated for photography; walks, doors and conversations use normal UI",
+      "fieldAssets": [
+        "http://127.0.0.1:55247/assets/field-cast/atlas.json",
+        "http://127.0.0.1:55247/assets/field-cast/kiri.png",
+        "http://127.0.0.1:55247/assets/field-cast/en.png",
+        "http://127.0.0.1:55247/assets/field-cast/maki.png",
+        "http://127.0.0.1:55247/assets/field-cast/rii.png"
+      ]
+    },
+    {
+      "scenario": "scene-kiri-chapter5",
+      "passed": true,
+      "viewport": {
+        "width": 430,
+        "height": 932
+      },
+      "actors": [
+        "towa",
+        "yui",
+        "hoto"
+      ],
+      "fixture": "Real A completion relocated for photography; walks, doors and conversations use normal UI",
+      "fieldAssets": [
+        "http://127.0.0.1:55247/assets/field-cast/atlas.json",
+        "http://127.0.0.1:55247/assets/field-cast/kiri.png",
+        "http://127.0.0.1:55247/assets/field-cast/towa.png",
+        "http://127.0.0.1:55247/assets/field-cast/yui.png",
+        "http://127.0.0.1:55247/assets/field-cast/hoto.png"
+      ]
+    },
+    {
+      "scenario": "scene-kiri-chapter6",
+      "passed": true,
+      "viewport": {
+        "width": 430,
+        "height": 932
+      },
+      "actors": [
+        "fuku",
+        "michi",
+        "mine"
+      ],
+      "fixture": "Real A completion relocated for photography; walks, doors and conversations use normal UI",
+      "fieldAssets": [
+        "http://127.0.0.1:55247/assets/field-cast/atlas.json",
+        "http://127.0.0.1:55247/assets/field-cast/kiri.png",
+        "http://127.0.0.1:55247/assets/field-cast/fuku.png",
+        "http://127.0.0.1:55247/assets/field-cast/michi.png",
+        "http://127.0.0.1:55247/assets/field-cast/mine.png"
+      ]
+    }
+  ],
+  "errors": [],
+  "notTested": [
+    "Physical iPhone",
+    "iOS Safari",
+    "VoiceOver"
+  ]
+}

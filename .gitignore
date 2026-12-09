@@ -15,3 +15,12 @@ evidence/field-cast/preview/
 # Generated, deployable PWA package and its content-hashed asset inventory.
 /dist/iphone/
 /public/offline-manifest.js
+
+# Playtest browser records stay local; publish reports and pictures only.
+/evidence/playtest-release/**/fixtures/
+/evidence/playtest-release/**/*-browser.json
+/evidence/playtest-release/**/*-save.json
+/evidence/playtest-release/**/*-fixture.json
+# Full capture sets remain available locally; selected review images are tracked explicitly.
+/evidence/playtest-release/**/*.png
+/evidence/playtest-release/**/development/

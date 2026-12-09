@@ -1,5 +1,7 @@
 # 検証記録 — 町の探索と順序で変わる三つの物語
 
+**2026-12-09の完成版統合・6経路再検証・試遊公開（v0.6.0）は [PLAYTEST_RELEASE_REPORT.md](PLAYTEST_RELEASE_REPORT.md) を参照してください。以下の件数・画面は各改修当時の記録です。**
+
 **iPhone単体起動対応（v0.5.0）の実測は [IPHONE_PWA_REPORT.md](IPHONE_PWA_REPORT.md) です。**
 
 **横画面・設定改修（v0.4.1）の実測は [LAYOUT_SETTINGS_REPORT.md](LAYOUT_SETTINGS_REPORT.md) です。**

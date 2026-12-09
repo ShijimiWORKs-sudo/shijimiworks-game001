@@ -1,0 +1,11 @@
+{
+  "temporary": "C:\\制作データ\\24_GAME\\001\\.qa\\pwa-integration-48AYie",
+  "version": "moon-69cde2e0b211df772488b7c9",
+  "files": {
+    "village-app.js": "5b1148ce06796690a9cbf9b769b0c961c27f6781870e3f549067ee0c47b3f257",
+    "offline-client.js": "bd2b90218b4d0686786bd4cbe01dd108951fc10e52126bce00185c90c484707b",
+    "sw.js": "860eaf3b515cab6024650be2046151dbd2fa22912d366d0e1781061617a6f079",
+    "offline-cache.js": "8e97a5d84062d4a151612d5e8b5e4ef5ce79a7ed7b9132cc1b8ffabfcf3892f5",
+    "index.html": "2e33ad9d5fe5a7ec17c8ef73b57b69925bf3e2dfab513826582279b537dd7911"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "source": "試遊準備/moon-release",
+  "copied": [
+    {
+      "from": "public/art/chapters/chapter-01.webp",
+      "to": "public/assets/village/chapter-art/chapter-01.webp",
+      "sha256": "43653d8383f636ef4e2eeb494164817c6002e9a07a8df8b15bcbbc01426cc9f9",
+      "bytes": 231582
+    },
+    {
+      "from": "public/art/chapters/chapter-02.webp",
+      "to": "public/assets/village/chapter-art/chapter-02.webp",
+      "sha256": "c97a3d43dbe79f868bdc5a73eaad066b3fa7166c0e46cc286e2da608701ac2ac",
+      "bytes": 260146
+    },
+    {
+      "from": "public/art/chapters/chapter-03.webp",
+      "to": "public/assets/village/chapter-art/chapter-03.webp",
+      "sha256": "bc6cb1408ab08680f884ed3a06f5fc463203503fe895cd57959e4d16c69c811e",
+      "bytes": 240956
+    },
+    {
+      "from": "public/art/chapters/chapter-04.webp",
+      "to": "public/assets/village/chapter-art/chapter-04.webp",
+      "sha256": "c2884972737fdde6a16ec2134bb42081fcbb5394cd6b30a4bec01790fe4268d7",
+      "bytes": 225836
+    },
+    {
+      "from": "public/art/chapters/chapter-05.webp",
+      "to": "public/assets/village/chapter-art/chapter-05.webp",
+      "sha256": "1842689d7c3cafffcc3a09021f4a20f33becfdf53aad9106566f4fc841febe4c",
+      "bytes": 274448
+    },
+    {
+      "from": "public/art/chapters/chapter-06.webp",
+      "to": "public/assets/village/chapter-art/chapter-06.webp",
+      "sha256": "7d00b0901c97347481bb8d6645967e4f52111d129193425a5823b6ad939dd313",
+      "bytes": 232094
+    },
+    {
+      "from": "public/art/ui/ending-B.webp",
+      "to": "public/assets/village/ending-b-final.webp",
+      "sha256": "8c8fd26a8488d963193b7d7d67d8d2899cc43cbf25206229bddc59ba0b5f2f45",
+      "bytes": 242714
+    },
+    {
+      "from": "public/art/ui/ending-C.webp",
+      "to": "public/assets/village/ending-c-final.webp",
+      "sha256": "9e200af7ef77f6fc61d55c78362a9ed90c89691e43615fc05fc1b481ada3888a",
+      "bytes": 174138
+    },
+    {
+      "from": "public/art/maps/workshop.webp",
+      "to": "public/assets/village/places/workshop.webp",
+      "bytes": 88104,
+      "sha256": "532e5b307a0e6c1de916ab5a83aa91577079c40ac6ca7780a3c3ae52d5c6cd88"
+    },
+    {
+      "from": "public/art/maps/bakery.webp",
+      "to": "public/assets/village/places/bakery.webp",
+      "bytes": 89544,
+      "sha256": "f009d5938525ba2ebcf4acebe062f6ce833aaed4c5b7ef20d518f975d98a5ce2"
+    },
+    {
+      "from": "public/art/maps/tailor.webp",
+      "to": "public/assets/village/places/tailor.webp",
+      "bytes": 89616,
+      "sha256": "a703057693cf74e3ce8f25a4c26f1660f728a23efbd2aca156814dd1e79214e4"
+    },
+    {
+      "from": "public/art/maps/harbor.webp",
+      "to": "public/assets/village/places/harbor.webp",
+      "bytes": 84632,
+      "sha256": "c7d815506ffdf09abfc0db709a2a0e152c8171312f5d1221484eb79246726df0"
+    },
+    {
+      "from": "public/art/maps/photo.webp",
+      "to": "public/assets/village/places/photo.webp",
+      "bytes": 83978,
+      "sha256": "9f343413675160fe98a396dd3777ebd09bda234e3ed0fe2572daf2b4fc0b5d19"
+    },
+    {
+      "from": "public/art/maps/railway.webp",
+      "to": "public/assets/village/places/railway.webp",
+      "bytes": 85088,
+      "sha256": "288336322de5fa9ab9f689329855f6ec4e5a550214da05a8d6df2599ed462efd"
+    }
+  ]
+}

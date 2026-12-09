@@ -4,7 +4,7 @@ import {chromium} from '../.qa/node_modules/playwright/index.mjs';
 import {readFile,mkdir,writeFile} from 'node:fs/promises';
 import assert from 'node:assert/strict';
 import {MAPS} from '../public/village-world.js';
-const base=process.env.GAME_URL||'http://127.0.0.1:5173',output='evidence/audio';
+const base=process.env.GAME_URL||'http://127.0.0.1:5173',output=process.env.QA_OUTPUT||'evidence/audio';
 await mkdir(output,{recursive:true});
 const content=JSON.parse(await readFile('public/data/village-content.json','utf8'));
 const browser=await chromium.launch({executablePath:process.env.CHROME_PATH||'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true});

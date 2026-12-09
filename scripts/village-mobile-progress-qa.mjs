@@ -4,8 +4,9 @@
 import {chromium} from '../.qa/node_modules/playwright/index.mjs';
 import {readFile,mkdir,writeFile} from 'node:fs/promises';
 import assert from 'node:assert/strict';
+import {MAPS} from '../public/village-world.js';
 
-const base=process.env.GAME_URL||'http://127.0.0.1:5173',output='evidence/village-mobile-progress';
+const base=process.env.GAME_URL||'http://127.0.0.1:5173',output=process.env.QA_OUTPUT||'evidence/village-mobile-progress';
 await mkdir(output,{recursive:true});
 const source=JSON.parse(await readFile('evidence/baseline/legacy-browser-complete.json','utf8'));
 const old=source.origins[0].localStorage.find(item=>item.name==='moon-station:v1:asa');
@@ -20,7 +21,16 @@ const ready=page=>page.locator('#world[data-ready="true"]').waitFor();
 const foot=page=>page.locator('#world').evaluate(el=>({mapId:el.dataset.map,x:Number(el.dataset.x),y:Number(el.dataset.y)}));
 async function noOverflow(page){assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'no horizontal overflow');}
 async function travelToTarget(page,id){
-  await ready(page);const before=await foot(page);
+  await ready(page);
+  const mapId=(await foot(page)).mapId;
+  if(!MAPS[mapId].targets.some(t=>t.id===id)){
+    const destination=Object.entries(MAPS).find(([,map])=>map.targets.some(t=>t.id===id))?.[0];assert.ok(destination,'target map '+id);
+    const queue=[{map:mapId,path:[]}],seen=new Set();let route;
+    while(queue.length){const n=queue.shift();if(seen.has(n.map))continue;seen.add(n.map);if(n.map===destination){route=n.path;break;}for(const door of MAPS[n.map].targets.filter(t=>t.type==='door'))queue.push({map:door.to,path:[...n.path,door]});}
+    assert.ok(route,`door route ${mapId} to ${destination}`);
+    for(const door of route){await travelToTarget(page,door.id);await page.waitForFunction(map=>document.querySelector('#world')?.dataset.map===map,door.to);await ready(page);}
+  }
+  const before=await foot(page);
   for(let attempt=0;attempt<3;attempt++){
     const details=page.locator('.travel-assist');if(!await details.evaluate(el=>el.open))await details.locator('summary').tap();
     await tap(page,'walk-to',`[data-target="${id}"]`);

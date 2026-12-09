@@ -32,6 +32,7 @@ function rig(saved,{webAudio=false,storageFailure=false}={}){
 
 test('current maps choose their landscape, while dialogue, desks and notebook retain it',()=>{
  const picks={ 'waiting-room':'station',hall:'hall',platform:'train',village:'district-1','haru-home':'home','courier-home':'home-courier',river:'river',chapter2:'district-2',chapter3:'district-3',chapter4:'district-4',chapter5:'district-5',chapter6:'district-6','ending-a':'bridge','ending-b':'old-stop','ending-c':'finale'};
+ Object.assign(picks,{'home-fumi':'home-workshop','home-yoshi':'home-workshop','home-nono':'home-bakery','home-kana':'home-tailor','home-sei':'home','home-nao':'home-tailor','home-en':'home-harbor','home-maki':'home-harbor','home-rii':'home-photo','home-towa':'home-photo','home-yui':'home-courier','home-hoto':'home-workshop','home-fuku':'home-railway','home-michi':'home-railway','home-mine':'home-courier'});
  assert.deepEqual(Object.keys(picks).sort(),Object.keys(MAPS).sort());
  for(const [mapId,id]of Object.entries(picks))for(const mode of ['field','dialogue','desk','notebook','postcard','returned'])assert.equal(resolveAudioScene({screen:'game',mapId,mode,chapter:6,route:'A'}),id,`${mapId} ${mode}`);
  assert.equal(resolveAudioScene({screen:'game',mapId:'river',position:{x:850,y:599}}),'bridge');

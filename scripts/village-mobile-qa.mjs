@@ -58,15 +58,17 @@ async function walkTo(page,id){
 }
 async function scrollTalk(page,context){
   const panel=page.locator('.talk-panel');
-  const initial=await panel.evaluate(el=>({height:el.clientHeight,total:el.scrollHeight,top:el.scrollTop,overflow:getComputedStyle(el).overflowY}));
+  const scrollSelector=await panel.evaluate(el=>{const content=el.querySelector('.talk-content');return content&&/auto|scroll/.test(getComputedStyle(content).overflowY)?'.talk-content':'.talk-panel';});
+  const scroll=page.locator(scrollSelector);
+  const initial=await scroll.evaluate(el=>({height:el.clientHeight,total:el.scrollHeight,top:el.scrollTop,overflow:getComputedStyle(el).overflowY}));
   let scrolled=false;
   if(initial.total>initial.height+5){
-    const bounds=await panel.boundingBox(),cdp=await context.newCDPSession(page);
+    const bounds=await scroll.boundingBox(),cdp=await context.newCDPSession(page);
     const start={x:bounds.x+bounds.width*.58,y:Math.min(bounds.y+bounds.height-45,bounds.y+initial.height*.8)};
     await touch(cdp,'touchStart',start);
     for(let i=1;i<=5;i++){await touch(cdp,'touchMove',{x:start.x,y:start.y-i*35});await pause(30);}
     await touch(cdp,'touchEnd');await pause(250);
-    scrolled=await panel.evaluate(el=>el.scrollTop>0);
+    scrolled=await scroll.evaluate(el=>el.scrollTop>0);
     assert.equal(scrolled,true,'long conversation is scrollable by touch');
   }
   const close=page.locator('[data-cmd="close-talk"]');
@@ -76,12 +78,13 @@ async function scrollTalk(page,context){
   const overlappingChoices=await panel.evaluate(el=>{
     const close=el.querySelector('[data-cmd="close-talk"]').getBoundingClientRect();
     return [...el.querySelectorAll('.dialogue-options button,.connected-questions button')].filter(button=>{
-      const rect=button.getBoundingClientRect();
-      return Math.min(close.right,rect.right)-Math.max(close.left,rect.left)>1&&Math.min(close.bottom,rect.bottom)-Math.max(close.top,rect.top)>1;
+      const rect=button.getBoundingClientRect(),content=button.closest('.talk-content'),clip=content&&/auto|scroll|hidden/.test(getComputedStyle(content).overflowY)?content.getBoundingClientRect():el.getBoundingClientRect();
+      const left=Math.max(rect.left,clip.left),right=Math.min(rect.right,clip.right),top=Math.max(rect.top,clip.top),bottom=Math.min(rect.bottom,clip.bottom);
+      return Math.min(close.right,right)-Math.max(close.left,left)>1&&Math.min(close.bottom,bottom)-Math.max(close.top,top)>1;
     }).map(button=>button.textContent.trim());
   });
   assert.deepEqual(overlappingChoices,[],'close control must not cover a dialogue choice');
-  return {...initial,touchScrolled:scrolled,overlappingChoices};
+  return {...initial,scrollSelector,touchScrolled:scrolled,overlappingChoices};
 }
 
 try{

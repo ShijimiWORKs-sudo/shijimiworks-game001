@@ -1,0 +1,161 @@
+{
+  "base": "http://127.0.0.1:55247",
+  "results": [
+    {
+      "kind": "fresh-chapter1",
+      "hero": "kiri",
+      "width": 1365,
+      "returns": 3,
+      "hintRecovered": true,
+      "allSixEffectActions": true,
+      "saveResume": true,
+      "nativeTabHidden": false,
+      "audioErrors": []
+    },
+    {
+      "kind": "fresh-chapter1",
+      "hero": "asa",
+      "width": 390,
+      "returns": 3,
+      "hintRecovered": true,
+      "allSixEffectActions": true,
+      "saveResume": true,
+      "nativeTabHidden": false,
+      "audioErrors": []
+    },
+    {
+      "kind": "relocated-captured-save",
+      "mapId": "village",
+      "music": "district-1",
+      "chapter": 1
+    },
+    {
+      "kind": "relocated-captured-save",
+      "mapId": "chapter2",
+      "music": "district-2",
+      "chapter": 2
+    },
+    {
+      "kind": "relocated-captured-save",
+      "mapId": "chapter3",
+      "music": "district-3",
+      "chapter": 3
+    },
+    {
+      "kind": "relocated-captured-save",
+      "mapId": "chapter4",
+      "music": "district-4",
+      "chapter": 4
+    },
+    {
+      "kind": "relocated-captured-save",
+      "mapId": "chapter5",
+      "music": "district-5",
+      "chapter": 5
+    },
+    {
+      "kind": "relocated-captured-save",
+      "mapId": "chapter6",
+      "music": "district-6",
+      "chapter": 6
+    },
+    {
+      "kind": "relocated-captured-save",
+      "mapId": "hall",
+      "music": "hall",
+      "chapter": 1
+    },
+    {
+      "kind": "relocated-captured-save",
+      "mapId": "haru-home",
+      "music": "home",
+      "chapter": 1
+    },
+    {
+      "kind": "relocated-captured-save",
+      "mapId": "courier-home",
+      "music": "home-courier",
+      "chapter": 1
+    },
+    {
+      "kind": "relocated-captured-save",
+      "mapId": "river",
+      "music": "river",
+      "chapter": 1
+    },
+    {
+      "kind": "relocated-captured-save",
+      "mapId": "river",
+      "music": "bridge",
+      "chapter": 1
+    },
+    {
+      "kind": "relocated-captured-save",
+      "mapId": "platform",
+      "music": "train",
+      "chapter": 1
+    },
+    {
+      "kind": "relocated-captured-save",
+      "mapId": "ending-a",
+      "music": "bridge",
+      "chapter": 6
+    },
+    {
+      "kind": "relocated-captured-save",
+      "mapId": "ending-b",
+      "music": "old-stop",
+      "chapter": 6
+    },
+    {
+      "kind": "relocated-captured-save",
+      "mapId": "ending-c",
+      "music": "finale",
+      "chapter": 6
+    },
+    {
+      "kind": "existing-real-ending-resume",
+      "hero": "kiri",
+      "route": "A"
+    },
+    {
+      "kind": "existing-real-ending-resume",
+      "hero": "kiri",
+      "route": "B"
+    },
+    {
+      "kind": "existing-real-ending-resume",
+      "hero": "kiri",
+      "route": "C"
+    },
+    {
+      "kind": "existing-real-ending-resume",
+      "hero": "asa",
+      "route": "A"
+    },
+    {
+      "kind": "existing-real-ending-resume",
+      "hero": "asa",
+      "route": "B"
+    },
+    {
+      "kind": "existing-real-ending-resume",
+      "hero": "asa",
+      "route": "C"
+    },
+    {
+      "kind": "touch-settings-save",
+      "width": 320
+    },
+    {
+      "kind": "touch-settings-save",
+      "width": 390
+    },
+    {
+      "kind": "touch-settings-save",
+      "width": 430
+    }
+  ],
+  "errors": [],
+  "limitations": "Completed scene and ending checks reuse explicitly identified real captured saves. This is not six new full playthroughs. Physical iPhone, Safari, VoiceOver and subjective listening were not tested."
+}
