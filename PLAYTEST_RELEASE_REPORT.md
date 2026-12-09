@@ -1,5 +1,7 @@
 # 試遊準備版の統合・公開検証 — 2026-12-09
 
+**現在公開中の横画面版v0.6.1は [LANDSCAPE_ONLY_REPORT.md](LANDSCAPE_ONLY_REPORT.md) を参照してください。以下はv0.6.0の全章統合・初回公開時の記録です。**
+
 **確認済み試遊URL：[忘れ物は、月の駅で](https://shijimiworks-sudo.github.io/shijimiworks-game001/)**
 
 - リポジトリ：[ShijimiWORKs-sudo/shijimiworks-game001](https://github.com/ShijimiWORKs-sudo/shijimiworks-game001)

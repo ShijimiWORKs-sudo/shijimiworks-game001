@@ -1,0 +1,853 @@
+{
+  "passed": true,
+  "base": "https://shijimiworks-sudo.github.io/shijimiworks-game001/",
+  "version": "moon-52cb502bd9b5f56d5ee5f4cd",
+  "totalBytes": 165213712,
+  "files": [
+    {
+      "url": "./active-wait.js",
+      "size": 1430,
+      "sha256": "f0bd60ca85d6a538f700cb059141f4f32e7f35a92dbf6656d99671d61c667f99",
+      "mime": "application/javascript; charset=utf-8"
+    },
+    {
+      "url": "./art.js",
+      "size": 18828,
+      "sha256": "ae53dbde1dfeb7025b1250eed063fd7b72de2a03f4a52dbfc15118582d01e351",
+      "mime": "application/javascript; charset=utf-8"
+    },
+    {
+      "url": "./assets/field-cast/asa.png",
+      "size": 31375,
+      "sha256": "5c0e1a75719fc30858c068a778230739139b056060cbd32dc3a1f101cd7d5ee8",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/field-cast/atlas.json",
+      "size": 87923,
+      "sha256": "cba7de486df0096a4f590416f1d7be7999e54aac87c7059ae835ea7952d4082e",
+      "mime": "application/json; charset=utf-8"
+    },
+    {
+      "url": "./assets/field-cast/burt.png",
+      "size": 7949,
+      "sha256": "913ecfd70606f13244699e2887bb883e20819dc76398494d8cbdb6b4929556d6",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/field-cast/chiyo.png",
+      "size": 25623,
+      "sha256": "bed38fc7730ba9b22b965e87d2a10d6c5db0c4c2ce5c94fbe5f78a70589a40ce",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/field-cast/colin.png",
+      "size": 35956,
+      "sha256": "bab9f88cefdbf9c70b797eaedb01b788441be0e816d1096dce2e9703a2d6c486",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/field-cast/courier.png",
+      "size": 1766,
+      "sha256": "fac71058c7dc38d136368f74b57b839121f7bc3856eaaff836247aff72f51678",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/field-cast/eda.png",
+      "size": 5995,
+      "sha256": "ac8bf9ae396bf4dfb6d3b91ad58548d0a785d1674fbb92289d00ce467a3708f4",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/field-cast/en.png",
+      "size": 1966,
+      "sha256": "41140de1b8509af0339ea78ce4e5c40b3051a6f8d72a6f89b063b11f7371e7e6",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/field-cast/fuku.png",
+      "size": 1641,
+      "sha256": "5f139d1bd7c63c512838c863aff93debc996066d5505ea6ebf737a9470e4bb0e",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/field-cast/fumi.png",
+      "size": 1963,
+      "sha256": "a79a31ce10363e9695a2f390f3c74ea3eb4dbd191972949727ce418f43f68d87",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/field-cast/haru.png",
+      "size": 1478,
+      "sha256": "e5c0f9ea381264db5dc84e2d9d9ccf9d97911d991d199c913bfe8d222fc4b406",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/field-cast/hoto.png",
+      "size": 1677,
+      "sha256": "a38f2a75e3d976ad014e2c8548828f4ace8a16cd93edfa41eb9a7d89499a8851",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/field-cast/kana.png",
+      "size": 1815,
+      "sha256": "0a8bf3b284c4841b9f2ad8ce6065dd79b5ec13d783d4875df66bed1154e43074",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/field-cast/kiri.png",
+      "size": 32444,
+      "sha256": "d0c64de37628ebc1db99b83f4a56b52b8d19f3a802b08da65c6f2a58f667ce6d",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/field-cast/maki.png",
+      "size": 1804,
+      "sha256": "bbd00893c2030b4cbac7b995dc37008f0b813d72efbcabec365d8b93d17e98b3",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/field-cast/may.png",
+      "size": 31527,
+      "sha256": "25964cbf886ba7003efeef9ea06f01868260b97452989e626484cdeb084981ae",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/field-cast/michi.png",
+      "size": 1531,
+      "sha256": "cabe23e945b86205e866c0d5770b7e4d4c9b321349f4d0dd314cffa204937111",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/field-cast/mine.png",
+      "size": 1595,
+      "sha256": "05d7d10e2ab8de56b064caf94a911efdc0db3778201cff45a2c6d7824457b2d0",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/field-cast/nao.png",
+      "size": 1557,
+      "sha256": "54a803f3401d2ef1d20fef3f93ffca06519df1a276c4854963b2f71d29f7e3d8",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/field-cast/nell.png",
+      "size": 37074,
+      "sha256": "a940d96fd5641594957f0af41385e912363d78ac9678399da50f988ae6cbc01c",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/field-cast/nono.png",
+      "size": 2066,
+      "sha256": "13caeec334f1f2a485bfe069c3140fdab2c11c6ea54bf704b60312ede8df11f0",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/field-cast/rii.png",
+      "size": 1615,
+      "sha256": "b913f22d4c1ad2957abe7541a2416d8752ecc51787bec0e948fb7c5f8e27a312",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/field-cast/sei.png",
+      "size": 1661,
+      "sha256": "324879bde4aaf87d983b4658da430bfd20c517ad4cb6a0306abf45bc6105d8c6",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/field-cast/towa.png",
+      "size": 1800,
+      "sha256": "e603803fffd3d592c186c59d765a7c81a93918beaa0fd6ce63d336fb45803e24",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/field-cast/yoshi.png",
+      "size": 1547,
+      "sha256": "ab62bb3229f76dad8bffaa5dc552e8eb95cdcfc1c34d76e3041677725dcc44b4",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/field-cast/yui.png",
+      "size": 1359,
+      "sha256": "ae926994de8e47334a00c14a024fc5c4624df2296e9217498f293e1727ef0d63",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/rpg/atlas.js",
+      "size": 3607,
+      "sha256": "d3a21741cb1a578be555af46fe5062cde6a382fe2652097645447085fe7f0e6c",
+      "mime": "application/javascript; charset=utf-8"
+    },
+    {
+      "url": "./assets/rpg/cast.png",
+      "size": 2520198,
+      "sha256": "0b1b719e855220604e72a94a7f89efccafb6298821f371731c202c16480b4f05",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/village/atlas.js",
+      "size": 20518,
+      "sha256": "7f1201eacecfba3b73d27bc643f91c62d16aeadcfac6405f2fbd0bd86467fdda",
+      "mime": "application/javascript; charset=utf-8"
+    },
+    {
+      "url": "./assets/village/cast/ambient.png",
+      "size": 3237230,
+      "sha256": "355d191bc6d9e590416bc73ed79269b0303affc20dd7658b2ca563e0f0614440",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/village/cast/chapter-01.png",
+      "size": 3015007,
+      "sha256": "68fbdc6230ec26c68c9196c9264d93e17b34300f081fe5576da232f7c0020529",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/village/cast/chapter-02.png",
+      "size": 3228442,
+      "sha256": "2a3ebcb0f0a437e97b7584f1824874d831e0bdbb437788b98d107ea3ed86185c",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/village/cast/chapter-03.png",
+      "size": 3041636,
+      "sha256": "163b12b8baf7a19969f7f928f98d936be7f718f0b03b0d5f274241b55aa3e4f6",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/village/cast/chapter-04.png",
+      "size": 3117936,
+      "sha256": "9f28b366cc8ae72caa8efbd1207a507db51e22b70866ca0cd584e77d96deb905",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/village/cast/chapter-05.png",
+      "size": 2916773,
+      "sha256": "ea52dc6bf0fc6f903d53a7a15aba9ac6aaf172544269108ebe2a3ae8848ad01f",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/village/cast/chapter-06.png",
+      "size": 3044600,
+      "sha256": "3cf7d24632ffd24b94c7972ff0f0dc59f1db14882b9257a2972ff16118b47a7f",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/village/chapter-art/chapter-01.webp",
+      "size": 231582,
+      "sha256": "43653d8383f636ef4e2eeb494164817c6002e9a07a8df8b15bcbbc01426cc9f9",
+      "mime": "image/webp"
+    },
+    {
+      "url": "./assets/village/chapter-art/chapter-02.webp",
+      "size": 260146,
+      "sha256": "c97a3d43dbe79f868bdc5a73eaad066b3fa7166c0e46cc286e2da608701ac2ac",
+      "mime": "image/webp"
+    },
+    {
+      "url": "./assets/village/chapter-art/chapter-03.webp",
+      "size": 240956,
+      "sha256": "bc6cb1408ab08680f884ed3a06f5fc463203503fe895cd57959e4d16c69c811e",
+      "mime": "image/webp"
+    },
+    {
+      "url": "./assets/village/chapter-art/chapter-04.webp",
+      "size": 225836,
+      "sha256": "c2884972737fdde6a16ec2134bb42081fcbb5394cd6b30a4bec01790fe4268d7",
+      "mime": "image/webp"
+    },
+    {
+      "url": "./assets/village/chapter-art/chapter-05.webp",
+      "size": 274448,
+      "sha256": "1842689d7c3cafffcc3a09021f4a20f33becfdf53aad9106566f4fc841febe4c",
+      "mime": "image/webp"
+    },
+    {
+      "url": "./assets/village/chapter-art/chapter-06.webp",
+      "size": 232094,
+      "sha256": "7d00b0901c97347481bb8d6645967e4f52111d129193425a5823b6ad939dd313",
+      "mime": "image/webp"
+    },
+    {
+      "url": "./assets/village/ending-a-farewell.png",
+      "size": 3352886,
+      "sha256": "6ac5a48411eb3b238a45cc61156d385b3523509d26b8c3a6047b04fd401bade5",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/village/ending-b-final.webp",
+      "size": 242714,
+      "sha256": "8c8fd26a8488d963193b7d7d67d8d2899cc43cbf25206229bddc59ba0b5f2f45",
+      "mime": "image/webp"
+    },
+    {
+      "url": "./assets/village/ending-c-final.webp",
+      "size": 174138,
+      "sha256": "9e200af7ef77f6fc61d55c78362a9ed90c89691e43615fc05fc1b481ada3888a",
+      "mime": "image/webp"
+    },
+    {
+      "url": "./assets/village/places/bakery.webp",
+      "size": 89544,
+      "sha256": "f009d5938525ba2ebcf4acebe062f6ce833aaed4c5b7ef20d518f975d98a5ce2",
+      "mime": "image/webp"
+    },
+    {
+      "url": "./assets/village/places/chapter2.png",
+      "size": 3565246,
+      "sha256": "4fb1613a381404dc6a1590dbd06f5f45a9ee1a6f400b80cd27c4edebd832d66f",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/village/places/chapter3.png",
+      "size": 3514351,
+      "sha256": "34df43789c13fde0b117ff533560db75ad6a4f368cbb78160366ba700c09de1a",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/village/places/chapter4.png",
+      "size": 3381485,
+      "sha256": "47fda940e8fd719f329510f9aac240e9f2650fcfe9b20ecf35998d3c048b894f",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/village/places/chapter5.png",
+      "size": 3451339,
+      "sha256": "69e6fd4ac310215e358474ba576d8401cf0a0aaef11f78426c62827191aebac9",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/village/places/chapter6.png",
+      "size": 3486986,
+      "sha256": "9b852a587cc87fe747990a8b919f6a991db92eb37bfaf81f3b539763381e487d",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/village/places/courier-home.png",
+      "size": 3525351,
+      "sha256": "97c0d9a1ce717159c1acf12021142ab37e7b0b0508d278ebca67dca386775ed3",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/village/places/ending-a.png",
+      "size": 3501473,
+      "sha256": "54d8fadf808e5791fe7b35189f02d379bf0f27f42604c04b2df7aeaf0c3f7b1c",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/village/places/ending-b-six.png",
+      "size": 3466239,
+      "sha256": "b4f40224e2c7588d04a4c0d08a579dcb55f60fe1d523a256e2f1b3d2a09008ad",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/village/places/ending-c.png",
+      "size": 3167170,
+      "sha256": "d3b568fe2b8925866df2ea76a4e5e5e15bdb3513f3cbe59b3a5ff3ddff4c49a6",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/village/places/harbor.webp",
+      "size": 84632,
+      "sha256": "c7d815506ffdf09abfc0db709a2a0e152c8171312f5d1221484eb79246726df0",
+      "mime": "image/webp"
+    },
+    {
+      "url": "./assets/village/places/haru-home.png",
+      "size": 3507756,
+      "sha256": "ed1895a3cbce4f957f444a299b5b43f1886e92b3c1af1f9b833dadd403be23e5",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/village/places/photo.webp",
+      "size": 83978,
+      "sha256": "9f343413675160fe98a396dd3777ebd09bda234e3ed0fe2572daf2b4fc0b5d19",
+      "mime": "image/webp"
+    },
+    {
+      "url": "./assets/village/places/railway.webp",
+      "size": 85088,
+      "sha256": "288336322de5fa9ab9f689329855f6ec4e5a550214da05a8d6df2599ed462efd",
+      "mime": "image/webp"
+    },
+    {
+      "url": "./assets/village/places/river-bridge.png",
+      "size": 4034401,
+      "sha256": "6e80073100ca032ce430905fb6016f7fd03a9a2651a8677975cd523200a5bc96",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/village/places/station-hall.png",
+      "size": 3267282,
+      "sha256": "68ba84a60a52c9931ae3253aafa45e96007232a12a6b6768c7b1d562207201e3",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/village/places/station-platform.png",
+      "size": 3571009,
+      "sha256": "5e4d5ac046c37015c0619e5d46b13b12db87c78aa39d34738e565a56324fcf0c",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/village/places/tailor.webp",
+      "size": 89616,
+      "sha256": "a703057693cf74e3ce8f25a4c26f1660f728a23efbd2aca156814dd1e79214e4",
+      "mime": "image/webp"
+    },
+    {
+      "url": "./assets/village/places/town-panorama.png",
+      "size": 3900111,
+      "sha256": "358dcbf0ca835d5b2c3864a0834384811e94538369b5167e37340a86759974ce",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/village/places/village-street.png",
+      "size": 3464173,
+      "sha256": "e6b8eecf3a089188ea8146b3dababba72f2f20779c15da5d49b534ca11decb4d",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/village/places/waiting-room.png",
+      "size": 3609980,
+      "sha256": "92767f1ad289722061d04cc36d46a29d7ba479a9bd1129c18176bce6c06b63ee",
+      "mime": "image/png"
+    },
+    {
+      "url": "./assets/village/places/workshop.webp",
+      "size": 88104,
+      "sha256": "532e5b307a0e6c1de916ab5a83aa91577079c40ac6ca7780a3c3ae52d5c6cd88",
+      "mime": "image/webp"
+    },
+    {
+      "url": "./assets/village/postcards.png",
+      "size": 4094184,
+      "sha256": "25b2421b5bf841ed210b6a2e73ba69d40e07f7ab6dfd585ebab283d076e99d26",
+      "mime": "image/png"
+    },
+    {
+      "url": "./audio/bgm/bridge.mp3",
+      "size": 1493922,
+      "sha256": "60798b9189f77d9c7f9e0e69adf7d9cc4baabd6314236789676a49eeacfb0426",
+      "mime": "audio/mp3"
+    },
+    {
+      "url": "./audio/bgm/district-1.mp3",
+      "size": 1531541,
+      "sha256": "865dad624667f76b96e91dc4e1ef62f51dc71eec1c16b38f5599c3eb9c629d2a",
+      "mime": "audio/mp3"
+    },
+    {
+      "url": "./audio/bgm/district-2.mp3",
+      "size": 1529869,
+      "sha256": "46c11c48a3c410736d5ae1613c54a09b96347336c0eb48466cb30e52c4346fb2",
+      "mime": "audio/mp3"
+    },
+    {
+      "url": "./audio/bgm/district-3.mp3",
+      "size": 1527776,
+      "sha256": "0cd8a97e535ff003335f3687ff7d38416827dc064358b7b3bf406f9f31cca332",
+      "mime": "audio/mp3"
+    },
+    {
+      "url": "./audio/bgm/district-4.mp3",
+      "size": 1533213,
+      "sha256": "98b95c390bed1aa2ea250449080ab5eceda06245d5866da45d3f3ac3d7dc176c",
+      "mime": "audio/mp3"
+    },
+    {
+      "url": "./audio/bgm/district-5.mp3",
+      "size": 1516494,
+      "sha256": "8dca208b32d230200f5ad2fdd80fd506af9dbd52c9aad07e0f0b01518a129d0d",
+      "mime": "audio/mp3"
+    },
+    {
+      "url": "./audio/bgm/district-6.mp3",
+      "size": 1538643,
+      "sha256": "ab5dc2296654a370220e8329319a7c87f9f71da95c5b4eac01416a61a34f6445",
+      "mime": "audio/mp3"
+    },
+    {
+      "url": "./audio/bgm/ending-A.mp3",
+      "size": 1501024,
+      "sha256": "c147f2084aa7886a5d7dc053c07480da03780099c572682b3daa00c4fdb30c5f",
+      "mime": "audio/mp3"
+    },
+    {
+      "url": "./audio/bgm/ending-B.mp3",
+      "size": 1525272,
+      "sha256": "27bb3c23f5c8c5c3f638c07f4115ff3a125a49763af3f51366402a9b2507fda3",
+      "mime": "audio/mp3"
+    },
+    {
+      "url": "./audio/bgm/ending-C.mp3",
+      "size": 1530284,
+      "sha256": "731200afe7ae4c846384375c0cff57c9226d81276b33f30c0691b3c8dc887ec6",
+      "mime": "audio/mp3"
+    },
+    {
+      "url": "./audio/bgm/finale.mp3",
+      "size": 1505204,
+      "sha256": "51e0eabd5431a5c28e4e14006c0ce688cecbae57082af8d3b17f293a34442b8a",
+      "mime": "audio/mp3"
+    },
+    {
+      "url": "./audio/bgm/hall.mp3",
+      "size": 1462575,
+      "sha256": "fe4ce1bfe326d508f21c9062c3739e60d7ee39fd0531db8184afe18a067cfd53",
+      "mime": "audio/mp3"
+    },
+    {
+      "url": "./audio/bgm/home-bakery.mp3",
+      "size": 1526108,
+      "sha256": "d666f9c9026abeb06e4b5412dbe3917d97087a4a881bf682577cc73d681e6abb",
+      "mime": "audio/mp3"
+    },
+    {
+      "url": "./audio/bgm/home-courier.mp3",
+      "size": 1525269,
+      "sha256": "49860a6b897926a55c55c4b278c683f6ce527e539898be3ffa899db7a028a5ed",
+      "mime": "audio/mp3"
+    },
+    {
+      "url": "./audio/bgm/home-harbor.mp3",
+      "size": 1506881,
+      "sha256": "f92c7173eacdd82b85d1746063f19ab55bec2dfcf69b2d6788ad103cf874c11c",
+      "mime": "audio/mp3"
+    },
+    {
+      "url": "./audio/bgm/home-photo.mp3",
+      "size": 1404487,
+      "sha256": "f3e36a0907f82f13fc40f960821e31ae9f36e0691a15e4e70f6cef989c0a0c3e",
+      "mime": "audio/mp3"
+    },
+    {
+      "url": "./audio/bgm/home-railway.mp3",
+      "size": 1510637,
+      "sha256": "f8bb37a704104b151583f4628099fd4057361bfefd38eb4c7123576759c53d21",
+      "mime": "audio/mp3"
+    },
+    {
+      "url": "./audio/bgm/home-tailor.mp3",
+      "size": 1275753,
+      "sha256": "ba8ddc2c445fdf9286e168d4e0379cb76ee05e364a890980fdccd143c5c335e8",
+      "mime": "audio/mp3"
+    },
+    {
+      "url": "./audio/bgm/home-workshop.mp3",
+      "size": 1517333,
+      "sha256": "20749837e08ba2689a4c31f0d132fdb6b29dff5273cd16d0e01c3d36396271d1",
+      "mime": "audio/mp3"
+    },
+    {
+      "url": "./audio/bgm/home.mp3",
+      "size": 1512309,
+      "sha256": "93ae811b1c20282eff3d5b9263ec0a81d8af23979804377e3ed637edcdc7f993",
+      "mime": "audio/mp3"
+    },
+    {
+      "url": "./audio/bgm/old-stop.mp3",
+      "size": 1514832,
+      "sha256": "33ac0a3f837779952f10b323ce6f5ef73ce551806756163ff4d701fe18612363",
+      "mime": "audio/mp3"
+    },
+    {
+      "url": "./audio/bgm/opening.mp3",
+      "size": 1057169,
+      "sha256": "a1fefe527feccdc1c29a65dde28ed465885ac8f5d4500a9ce907cb043a93788b",
+      "mime": "audio/mp3"
+    },
+    {
+      "url": "./audio/bgm/river.mp3",
+      "size": 1531544,
+      "sha256": "7118a726707e87e9c71e0e803dadad5a09c0f67a816597ac4a7612204675aa08",
+      "mime": "audio/mp3"
+    },
+    {
+      "url": "./audio/bgm/station.mp3",
+      "size": 1526102,
+      "sha256": "c744ea5117a27b56f26a5ffbfa439550752e4242183e6f99704d3ba2fc11dec7",
+      "mime": "audio/mp3"
+    },
+    {
+      "url": "./audio/bgm/title.mp3",
+      "size": 1519426,
+      "sha256": "bfca5ac6d0a32ea15a180377f3cd6169b0e43b52242d3351d27046e4622bbf72",
+      "mime": "audio/mp3"
+    },
+    {
+      "url": "./audio/bgm/train.mp3",
+      "size": 1500185,
+      "sha256": "6a96c9171f6892a1aa0c7c4cc224ba7f96ecd651fe08dcabc2b300825d5b9c3f",
+      "mime": "audio/mp3"
+    },
+    {
+      "url": "./audio/se/bell.mp3",
+      "size": 63319,
+      "sha256": "bbc7947f934276d2b76a9e13a947b8e39957ad7b0b3daa81ec519e8b26d5878b",
+      "mime": "audio/mp3"
+    },
+    {
+      "url": "./audio/se/door.mp3",
+      "size": 28224,
+      "sha256": "bbf77f44caf329fd03687050f8a432fbf98e79b2195b788c832b845b854c3043",
+      "mime": "audio/mp3"
+    },
+    {
+      "url": "./audio/se/hint.mp3",
+      "size": 28544,
+      "sha256": "65263935572acad667eda535efae72d1c1d3157185be5aab12b67439f046741a",
+      "mime": "audio/mp3"
+    },
+    {
+      "url": "./audio/se/paper.mp3",
+      "size": 22568,
+      "sha256": "9c919a7ffbeda4cad6cbd2c445506335a2a90d18e39e96b1a9df5d40c1430650",
+      "mime": "audio/mp3"
+    },
+    {
+      "url": "./audio/se/stamp.mp3",
+      "size": 12537,
+      "sha256": "bf5507016f304cbc680fec2c6ffb5b345c6f12efaeb2edcc71f9ef6f9a375e10",
+      "mime": "audio/mp3"
+    },
+    {
+      "url": "./audio/se/train.mp3",
+      "size": 190336,
+      "sha256": "c5074c49a2c60da7cd1790a8cc711cb87455095875f67c07cca737050969f9c6",
+      "mime": "audio/mp3"
+    },
+    {
+      "url": "./chapter-art.js",
+      "size": 1220,
+      "sha256": "c7ed565519f8d8d23034055a0b84ffe2758e79c6078a9012b065e2412bce6a3d",
+      "mime": "application/javascript; charset=utf-8"
+    },
+    {
+      "url": "./data/opening.json",
+      "size": 1238,
+      "sha256": "e83cd8ed818a9741ab2f8fdae44e6140aa02b332d2728ee6ba816255db192dc1",
+      "mime": "application/json; charset=utf-8"
+    },
+    {
+      "url": "./data/station01.json",
+      "size": 15697,
+      "sha256": "686fc99259ccb20a56c96c735b3be268b81c112cfe15d2c68c9e89207526f908",
+      "mime": "application/json; charset=utf-8"
+    },
+    {
+      "url": "./data/village-content.json",
+      "size": 354394,
+      "sha256": "2ff7738860d3ee07d7f39898576335bdd741bf3791bb1bdfe26e18b121a6e47f",
+      "mime": "application/json; charset=utf-8"
+    },
+    {
+      "url": "./engine.js",
+      "size": 14960,
+      "sha256": "f120fb70ebc22f623da6df7fa22adcac3c30666f3f82d54e3e2e9c06889ab0f3",
+      "mime": "application/javascript; charset=utf-8"
+    },
+    {
+      "url": "./field-cast.js",
+      "size": 4984,
+      "sha256": "1f0b6bad970bd53d3c64fc9429af5ccd69cf5cb91ccd123c6158eeeda924369c",
+      "mime": "application/javascript; charset=utf-8"
+    },
+    {
+      "url": "./fonts/MochiyPopOne-Regular.ttf",
+      "size": 5163948,
+      "sha256": "9e009430e1316c271a5f34759c6b65fc343c4e806f193042528887e7235a92c6",
+      "mime": "font/ttf"
+    },
+    {
+      "url": "./fonts/OFL.txt",
+      "size": 4387,
+      "sha256": "76be26178f13ef82866cf6a5c54272191bb583c203ad7035021c7681c9043558",
+      "mime": "text/plain; charset=utf-8"
+    },
+    {
+      "url": "./game-audio.js",
+      "size": 12917,
+      "sha256": "08f4a6795eb2057602d873d99b5b3d0d5367cc5da2d43e2a1fff3aee87474837",
+      "mime": "application/javascript; charset=utf-8"
+    },
+    {
+      "url": "./icons/apple-touch-icon.png",
+      "size": 4806,
+      "sha256": "596a464a23cc3e5fd95a2474ed17707ab37689c3fd444ced5b2dfa6c4646bd6d",
+      "mime": "image/png"
+    },
+    {
+      "url": "./icons/moon-192.png",
+      "size": 5240,
+      "sha256": "babcccbad571fc7b6410401e1d20114413fd86faaf70b8c706791d24db463f0e",
+      "mime": "image/png"
+    },
+    {
+      "url": "./icons/moon-512.png",
+      "size": 16322,
+      "sha256": "910cb94aa1532168ef9643c46e1dfb12d185fd3df4de5b1aaab41905d27587d5",
+      "mime": "image/png"
+    },
+    {
+      "url": "./index.html",
+      "size": 1877,
+      "sha256": "0b7441c4945de99974777970847111d36dc9d38acbf89d277a38ee094eed0541",
+      "mime": "text/html; charset=utf-8"
+    },
+    {
+      "url": "./landscape.css",
+      "size": 18710,
+      "sha256": "cf309bae9aa4c44e24790b19ce5c6cdb3860c94ac3b289b529eb23ecbfa5c754",
+      "mime": "text/css; charset=utf-8"
+    },
+    {
+      "url": "./manifest.webmanifest",
+      "size": 583,
+      "sha256": "f5963803f291a8c329728eefc75566a26d3cae58343731692f6ddb66be71fdef",
+      "mime": "application/manifest+json; charset=utf-8"
+    },
+    {
+      "url": "./media/opening-asa-portrait.mp4",
+      "size": 4087197,
+      "sha256": "0d6b804bcd14790959363de9478a776c58a82c099212acf1f37f035e73e8e905",
+      "mime": "video/mp4"
+    },
+    {
+      "url": "./media/opening-asa.mp4",
+      "size": 10729692,
+      "sha256": "3adc95ecf500ddb281db6a297e8b1aca519b9c38bef3a3781492485ca3f5056f",
+      "mime": "video/mp4"
+    },
+    {
+      "url": "./media/opening-kiri-portrait.mp4",
+      "size": 4075580,
+      "sha256": "fcd08b5e0b5aa5aaf032b410530ff9018e5aba2288c0e278f7e33bae77e18f1b",
+      "mime": "video/mp4"
+    },
+    {
+      "url": "./media/opening-kiri.mp4",
+      "size": 10726876,
+      "sha256": "9e3b36a164b76802868ffea8bb14963859ea7ac1db6a6a211e3735a534eb5436",
+      "mime": "video/mp4"
+    },
+    {
+      "url": "./offline-cache.js",
+      "size": 15726,
+      "sha256": "8e97a5d84062d4a151612d5e8b5e4ef5ce79a7ed7b9132cc1b8ffabfcf3892f5",
+      "mime": "application/javascript; charset=utf-8"
+    },
+    {
+      "url": "./offline-client.js",
+      "size": 5493,
+      "sha256": "bd2b90218b4d0686786bd4cbe01dd108951fc10e52126bce00185c90c484707b",
+      "mime": "application/javascript; charset=utf-8"
+    },
+    {
+      "url": "./opening-player.js",
+      "size": 1847,
+      "sha256": "1467299c7f251b8010eb18bf3d14d8228f36c59fa3f2ce4672592e75206b62ff",
+      "mime": "application/javascript; charset=utf-8"
+    },
+    {
+      "url": "./raster-art.js",
+      "size": 1633,
+      "sha256": "ae68038ccd479afaaa923fdf106b8d42072ab44e1502728c134081b4ad4f5c0e",
+      "mime": "application/javascript; charset=utf-8"
+    },
+    {
+      "url": "./rpg-flow.js",
+      "size": 7525,
+      "sha256": "1cea70f5356eb16d9458e6eec8631127f06cbcf42a84c74d315830bf2067b164",
+      "mime": "application/javascript; charset=utf-8"
+    },
+    {
+      "url": "./rpg-state.js",
+      "size": 9086,
+      "sha256": "75007b0c829fa48f126b55c59d368bddef2cdc872e0390e3b51b4057e0194119",
+      "mime": "application/javascript; charset=utf-8"
+    },
+    {
+      "url": "./rpg.css",
+      "size": 5540,
+      "sha256": "9f5844c5528f36578324bdcb8a9a4c3f2ff70ba2370bdf056438833bfe0f4fd7",
+      "mime": "text/css; charset=utf-8"
+    },
+    {
+      "url": "./story-state.js",
+      "size": 19631,
+      "sha256": "ae9386d78f37af460ef573165cfe68e6e556eec0bcf8f2bf52d4fd1b6fd12b9f",
+      "mime": "application/javascript; charset=utf-8"
+    },
+    {
+      "url": "./style.css",
+      "size": 20419,
+      "sha256": "7f8c881afd5a74bf206cc403ddd4593ba5c21c78da592b4be1a2b44801f82eec",
+      "mime": "text/css; charset=utf-8"
+    },
+    {
+      "url": "./village-app.js",
+      "size": 78828,
+      "sha256": "2cc05a7dc2e7c9021c7746bfc23e4c2ad694774e4c9cc48dfa7b72e3d0007b5c",
+      "mime": "application/javascript; charset=utf-8"
+    },
+    {
+      "url": "./village-appraisal.js",
+      "size": 10243,
+      "sha256": "efccf89e94b5cc57e784a74b76d2317a9d9db90d48c051a9e990f19553237083",
+      "mime": "application/javascript; charset=utf-8"
+    },
+    {
+      "url": "./village-field.js",
+      "size": 12272,
+      "sha256": "46e93460ed085a0170608dc705fafa282c03468662bf96f53364d4389c619b3d",
+      "mime": "application/javascript; charset=utf-8"
+    },
+    {
+      "url": "./village-items.js",
+      "size": 8906,
+      "sha256": "6de83df8ccc8ffc12ec971b6092df3eb94e0ff75c2781bce384b3e728050ea6f",
+      "mime": "application/javascript; charset=utf-8"
+    },
+    {
+      "url": "./village-patrol.js",
+      "size": 3393,
+      "sha256": "5137a60af3d4098674518e1d6e6372e5f38e7f50956e9c2bf197a18c4804eb03",
+      "mime": "application/javascript; charset=utf-8"
+    },
+    {
+      "url": "./village-world.js",
+      "size": 23485,
+      "sha256": "42a1a540cdaa856d29e4fe9199acd0592c425de4c4f8e6fe0bd0d824df54ecdc",
+      "mime": "application/javascript; charset=utf-8"
+    },
+    {
+      "url": "./village.css",
+      "size": 14313,
+      "sha256": "12c96c5e11cc5ce860f8e799af14c5d619e321c6f8482223df2cd841ec9496f7",
+      "mime": "text/css; charset=utf-8"
+    },
+    {
+      "url": "./world.js",
+      "size": 10154,
+      "sha256": "0d7d55f4f8dc5fa407c299d1f1947f72fa6c14b6b0ecb1d21e75698d03edbb36",
+      "mime": "application/javascript; charset=utf-8"
+    }
+  ],
+  "ranges": [
+    {
+      "file": "audio/bgm/title.mp3",
+      "status": 206,
+      "contentRange": "bytes 0-63/1519426"
+    },
+    {
+      "file": "media/opening-kiri.mp4",
+      "status": 206,
+      "contentRange": "bytes 0-63/10726876"
+    },
+    {
+      "file": "media/opening-asa.mp4",
+      "status": 206,
+      "contentRange": "bytes 0-63/10729692"
+    }
+  ]
+}
