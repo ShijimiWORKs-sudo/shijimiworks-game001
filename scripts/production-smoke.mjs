@@ -63,7 +63,10 @@ async function auditLiveAssets(){
   const bytes=Buffer.from(await r.arrayBuffer());assert.equal(bytes.length,entry.size,entry.url+' actual size');assert.equal(hash(bytes),entry.sha256,entry.url+' SHA');
   const mime=r.headers.get('content-type')||'';
   const expected=entry.url.endsWith('.mp3')?'audio/mpeg':entry.url.endsWith('.mp4')?'video/mp4':entry.url.endsWith('.webp')?'image/webp':entry.url.endsWith('.png')?'image/png':entry.url.endsWith('.js')?'javascript':null;
-  if(expected)assert.ok(mime.includes(expected),entry.url+' MIME '+mime);
+  // Pages serves MP3 as audio/mp3; the local server uses audio/mpeg.
+  // Both still require the exact binary hash and native media playback below.
+  if(entry.url.endsWith('.mp3'))assert.match(mime,/^audio\/(?:mpeg|mp3)(?:;|$)/,entry.url+' MIME '+mime);
+  else if(expected)assert.ok(mime.includes(expected),entry.url+' MIME '+mime);
   actual.push({url:entry.url,size:bytes.length,sha256:entry.sha256,mime});
   if(actual.length%25===0)console.log('HTTP assets checked: '+actual.length+'/'+manifest.files.length);
  }}));

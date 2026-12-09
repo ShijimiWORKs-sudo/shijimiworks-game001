@@ -1,6 +1,13 @@
 # 試遊準備版の統合・公開検証 — 2026-12-09
 
-対象は `ShijimiWORKs-sudo/shijimiworks-game001` の通常入口 `public/index.html`、v0.6.0。統合元は別展開の `試遊準備/moon-release`。公開URL・検証コミット・Actionsの結果は、公開後の実測を本書に追記する。
+**確認済み試遊URL：[忘れ物は、月の駅で](https://shijimiworks-sudo.github.io/shijimiworks-game001/)**
+
+- リポジトリ：[ShijimiWORKs-sudo/shijimiworks-game001](https://github.com/ShijimiWORKs-sudo/shijimiworks-game001)
+- 公開・検証したゲームコミット：`a892d404e4b16dd89b22279442a70bb2db1d33cc`
+- 成功した手動実行：[Publish verified playtest #48236735166](https://github.com/ShijimiWORKs-sudo/shijimiworks-game001/actions/runs/48236735166)
+- Pagesの方式：GitHub Actions、HTTPS、一般公開。実URLはPages APIと成功したdeploymentの `environment_url` から取得。
+
+対象は通常入口 `public/index.html`、v0.6.0。統合元は別展開の `試遊準備/moon-release`。公開後に加えた文書・検証記録・検証ツールの更新は、公開済みのゲーム内容を変更しない。
 
 ## 統合した内容
 
@@ -30,6 +37,8 @@ Windows、Node.js 24.21.0、Chrome 158.0.8127.108。ブラウザーは普段の�
 
 公開用の版は `moon-5927aa985dda5335a24317bf`、139ファイル・165,233,250 bytes。4 OP・26 BGM・6 SE・6章絵・3結末絵・25人のフィールド素材を含む。これをWindowsとLinuxで同じ配布バイトへ再現する。
 
+ゲームコミット `a892d404e4b16dd89b22279442a70bb2db1d33cc` を `main` と `codex/playtest-release` へpushした後、別の空のworktreeから同じSHAをチェックアウトして再生成・再テストした。227件成功、作業ツリーの追跡ファイル変更なし。配布版・ファイル数・全体サイズは元の検証版と一致した。[別チェックアウトのテスト](evidence/playtest-release/verified-unit-tests.txt)／[別チェックアウトの配布監査](evidence/playtest-release/verified-package-audit.json)。
+
 画面確認で見つかった縦向き会話の下部ボタンの折返しと、到着札ボタンの文字色を修正した。SVG顔画像の撮影はデコード完了後に待つようQAを修正し、320／390／430／横844pxで再撮影した。実行中の取得・JavaScriptエラーは最終成功記録で0件。試験中に意図的に発生させたPWA通信切断などは結果内で別記している。
 
 ## 画面の記録
@@ -40,6 +49,18 @@ Windows、Node.js 24.21.0、Chrome 158.0.8127.108。ブラウザーは普段の�
 - [第1章の到着札](evidence/playtest-release/mobile-cast/arrival-final/fresh-kiri-320-arrival-hint.png)／[第6章の手帳絵](evidence/playtest-release/mobile-cast/arrival-final/notebook-six-320-chapter-6.png)
 
 全撮影は手元の `evidence/playtest-release/` に保存し、Gitには代表画面と結果を選別して記録する。テスト勤務札・browser保存・撮影用fixtureはローカルに保持し、今回のpush対象から除外した。以下の過去の報告とは別の新規実測である。
+
+## 公開先の実測
+
+手動実行は1回、verify/deploy両ジョブとも成功。GitHub側でもNode.js 24の標準227件を通した。入力SHA、ActionsのheadSha、deploymentのSHAが上記ゲームコミットで一致した。[Actions記録](evidence/playtest-release/actions-run.json)／[Pages設定](evidence/playtest-release/pages-settings.json)／[deployment結果](evidence/playtest-release/deployment-status.json)。
+
+実URLを、ログイン情報・Cookie・既存勤務札のない新規Chrome contextで開いた。PC1365×768と携帯390×844の各キリ／アサ、計4経路で、主人公選択→OP→歩行→チヨへの質問→ヒント→手帳の章絵→手動セーブ→再読込を成功させた。BGMの実再生、効果音、OPの停止・再開・全文・スキップ、移動入力を離した時の停止、主人公間の保存分離も確認した。JS例外・404等の予期しないエラーは0件。
+
+公開HTTPから137素材すべてのサイズとSHA、manifest全内容、service workerを元の検証版と照合した。MP3・縦横MP4のRange206も成功。PagesはMP3を `audio/mp3` と返すため、ローカルの `audio/mpeg` だけを許していた検証側を補正して再実行した。バイナリーSHAとブラウザーの実再生の検査は維持している。
+
+[公開先4経路の結果](evidence/playtest-release/production/results.json)／[HTTP素材照合](evidence/playtest-release/production/assets.json)／[PCの会話](evidence/playtest-release/production/kiri-1365x768-conversation.png)／[携帯幅での保存再開](evidence/playtest-release/production/asa-390x844-resumed.png)。公開先で6周を再プレイしたという意味ではなく、同一配布内容を照合した上で4つの開始・保存経路を追加確認した。
+
+友人へ送る本文は [FRIEND_PLAYTEST_READY.md](release-kit/FRIEND_PLAYTEST_READY.md) に確認済みURLを入れて保存した。送信は行っていない。
 
 ## 保存・公開について
 

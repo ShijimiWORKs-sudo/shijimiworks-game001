@@ -1,5 +1,7 @@
 # 忘れ物は、月の駅で
 
+**[ブラウザーで試遊する](https://shijimiworks-sudo.github.io/shijimiworks-game001/)** — 2026-12-09、未ログインのPC・携帯幅で開始／音声／保存再開を確認済み。[公開したコミットと検証結果](PLAYTEST_RELEASE_REPORT.md)。
+
 ShijimiWORKS制作。キリまたはアサを自分で動かし、町を歩き、住民の話と忘れ物の物証を結び付ける、戦闘のない2.5D探索・謎解きRPGです。
 
 ![横画面の探索と右側の操作](evidence/layout-settings/1365x768-field.png)

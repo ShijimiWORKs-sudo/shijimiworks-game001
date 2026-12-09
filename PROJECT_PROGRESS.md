@@ -6,6 +6,8 @@
 
 今回の検証・公開結果は [PLAYTEST_RELEASE_REPORT.md](PLAYTEST_RELEASE_REPORT.md)、統合判断は [INTEGRATION_NOTES.md](production/playtest-release/INTEGRATION_NOTES.md) を正本とします。以下は過去の各改修時の記録として保持します。PWAの収録OPは現在4本で、旧記録の「2本」「6室内曲は試聴のみ」は今回更新されています。
 
+全6経路・標準227件・PCと携帯幅の検証を終え、ゲームコミット `a892d404e4b16dd89b22279442a70bb2db1d33cc` をpushし、手動でPagesへ公開しました。[実URL](https://shijimiworks-sudo.github.io/shijimiworks-game001/)でも匿名の新規4経路、音、章絵、セーブと再開、全素材SHAを確認済みです。次の確認は実物のiPhoneでのホーム画面追加・機内モード起動・Safari/VoiceOverと、友人による初見試遊です。
+
 ## 今回のiPhone単体起動対応
 
 ホーム画面に追加して初回保存後はPC/通信なしで遊ぶPWAを実装しました。通常設定に端末への保存・進捗・一時停止・再試行・更新確認を追加。全6章の現役素材、26曲・6SE・横動画2本を約155MBへ選別し、root/subpath双方の公開用ビルダーを追加しました。保存キーと既存の未コミット制作物は保全しています。
