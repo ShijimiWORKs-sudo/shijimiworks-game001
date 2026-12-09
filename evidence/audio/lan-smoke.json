@@ -1,0 +1,53 @@
+{
+  "from": "same Windows host, not an iPhone",
+  "results": [
+    {
+      "url": "http://127.0.0.1:5182/",
+      "method": "GET",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "range": null,
+      "length": "1358"
+    },
+    {
+      "url": "http://127.0.0.1:5182/audio/bgm/title.mp3",
+      "method": "GET",
+      "status": 206,
+      "type": "audio/mpeg",
+      "range": "bytes 0-1023/1519426",
+      "length": "1024"
+    },
+    {
+      "url": "http://127.0.0.1:5182/media/opening-kiri.mp4",
+      "method": "HEAD",
+      "status": 200,
+      "type": "video/mp4",
+      "range": null,
+      "length": "10726876"
+    },
+    {
+      "url": "http://192.168.10.106:5182/",
+      "method": "GET",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "range": null,
+      "length": "1358"
+    },
+    {
+      "url": "http://192.168.10.106:5182/audio/bgm/title.mp3",
+      "method": "GET",
+      "status": 206,
+      "type": "audio/mpeg",
+      "range": "bytes 0-1023/1519426",
+      "length": "1024"
+    },
+    {
+      "url": "http://192.168.10.106:5182/media/opening-kiri.mp4",
+      "method": "HEAD",
+      "status": 200,
+      "type": "video/mp4",
+      "range": null,
+      "length": "10726876"
+    }
+  ]
+}

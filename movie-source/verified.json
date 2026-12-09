@@ -1,0 +1,82 @@
+[
+  {
+    "file": "opening-kiri.mp4",
+    "durationSeconds": 66,
+    "width": 1280,
+    "height": 720,
+    "frames": 1584,
+    "codec": "h264",
+    "fastStart": true,
+    "decoded": true,
+    "paneBrightnessRanges": [
+      81.3,
+      49.9,
+      55.9,
+      73.0,
+      80.1
+    ],
+    "paragraphs": 7,
+    "bytes": 10726876,
+    "sha256": "9e3b36a164b76802868ffea8bb14963859ea7ac1db6a6a211e3735a534eb5436"
+  },
+  {
+    "file": "opening-kiri-portrait.mp4",
+    "durationSeconds": 66,
+    "width": 720,
+    "height": 1280,
+    "frames": 1584,
+    "codec": "h264",
+    "fastStart": true,
+    "decoded": true,
+    "paneBrightnessRanges": [
+      90.4,
+      72.3,
+      66.1,
+      77.6,
+      80.4
+    ],
+    "paragraphs": 7,
+    "bytes": 4075580,
+    "sha256": "fcd08b5e0b5aa5aaf032b410530ff9018e5aba2288c0e278f7e33bae77e18f1b"
+  },
+  {
+    "file": "opening-asa.mp4",
+    "durationSeconds": 66,
+    "width": 1280,
+    "height": 720,
+    "frames": 1584,
+    "codec": "h264",
+    "fastStart": true,
+    "decoded": true,
+    "paneBrightnessRanges": [
+      81.3,
+      49.9,
+      55.9,
+      73.0,
+      80.1
+    ],
+    "paragraphs": 7,
+    "bytes": 10729692,
+    "sha256": "3adc95ecf500ddb281db6a297e8b1aca519b9c38bef3a3781492485ca3f5056f"
+  },
+  {
+    "file": "opening-asa-portrait.mp4",
+    "durationSeconds": 66,
+    "width": 720,
+    "height": 1280,
+    "frames": 1584,
+    "codec": "h264",
+    "fastStart": true,
+    "decoded": true,
+    "paneBrightnessRanges": [
+      90.4,
+      72.3,
+      66.1,
+      77.6,
+      80.4
+    ],
+    "paragraphs": 7,
+    "bytes": 4087197,
+    "sha256": "0d6b804bcd14790959363de9478a776c58a82c099212acf1f37f035e73e8e905"
+  }
+]

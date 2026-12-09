@@ -8,3 +8,17 @@ html,body,button,input,select,textarea,#app *,svg text{font-family:MoonPOP,sans-
 .talk-panel .talk-close{position:static;grid-column:1/-1;justify-self:end;margin-top:1rem}
 .tool-icon{width:18px;height:18px;display:inline-block;vertical-align:middle;margin-right:5px;fill:none;stroke:currentColor;stroke-width:1.8}.hint-control small{display:block;font-size:10px;line-height:1.2}
 .ending-art img{display:block;width:100%;height:auto}.ending-art.train-window{border:0;border-radius:0;max-width:760px}
+/* Sound controls use the same local POP face and remain usable at 320px. */
+.sound-settings{min-width:0;margin:18px 0;padding:16px;border:1px solid #a6936d}
+.sound-settings label{display:block;margin:12px 0;font-size:13px}
+.sound-settings input[type=range]{display:block;width:100%;min-height:44px;accent-color:#705a42}
+.sound-settings select{display:block;width:100%;max-width:100%;font:inherit;font-size:12px;padding:10px;background:#f7edd7;color:#253a41}
+.sound-settings output{float:right}.sound-settings p{font-size:12px}.soundtrack{margin-top:14px}
+.soundtrack summary{cursor:pointer;min-height:44px;line-height:2}
+.movie-opening{padding:0 0 82px;min-height:0;background:#132832}
+.movie-opening video{display:block;width:100%;max-height:70svh;object-fit:contain;background:#132832}
+.opening-transcript{padding:22px;max-height:55svh;overflow:auto;color:#fff4d7;font-size:16px;line-height:2.1}
+.opening-error{color:#fff4d7;padding:0 15px;font-size:12px}
+@media(max-width:720px){.movie-opening{padding-bottom:110px}.movie-opening video{max-height:68svh}.opening-transcript{font-size:14px}.sound-settings{padding:10px}.sound-settings .button-row{flex-wrap:wrap}}
+
+.audio-global-notice:empty{display:none}.audio-global-notice{padding:12px;border:1px solid #d0a565;font-size:12px}

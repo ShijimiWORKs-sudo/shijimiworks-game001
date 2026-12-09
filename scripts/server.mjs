@@ -1,5 +1,6 @@
 import http from 'node:http';
 import net from 'node:net';
+import { createReadStream } from 'node:fs';
 import { readFile, writeFile, mkdir, realpath, stat } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -22,6 +23,10 @@ const mimeTypes = {
   '.ico': 'image/x-icon',
   '.wav': 'audio/wav',
   '.mp3': 'audio/mpeg',
+  '.mp4': 'video/mp4',
+  '.webm': 'video/webm',
+  '.m4a': 'audio/mp4',
+  '.ogg': 'audio/ogg',
   '.woff2': 'font/woff2',
   '.ttf': 'font/ttf',
   '.txt': 'text/plain; charset=utf-8'
@@ -74,12 +79,41 @@ export function createGameServer({ publicDir = publicRoot } = {}) {
     try {
       const [resolvedRoot, resolvedFile] = await Promise.all([realpath(root), realpath(candidate)]);
       if (!isInside(resolvedRoot, resolvedFile)) return error(403, 'この場所は公開していません。');
-      if (!(await stat(resolvedFile)).isFile()) return error(404, 'ページが見つかりません。');
+      const info = await stat(resolvedFile);
+      if (!info.isFile()) return error(404, 'ページが見つかりません。');
       const mime = mimeTypes[path.extname(resolvedFile).toLowerCase()];
       if (!mime) return error(404, 'この種類のファイルは公開していません。');
-      const body = await readFile(resolvedFile);
-      res.writeHead(200, { 'Content-Type': mime, 'Content-Length': body.length });
-      res.end(req.method === 'HEAD' ? undefined : body);
+      res.setHeader('Accept-Ranges', 'bytes');
+      let start = 0, end = info.size - 1, status = 200;
+      // Media elements request small prefixes and seek ranges. Never buffer an
+      // entire movie in memory. HEAD describes the complete representation.
+      if (req.method === 'GET' && req.headers.range && !req.headers['if-range']) {
+        const match = /^bytes=(\d*)-(\d*)$/.exec(req.headers.range);
+        const invalid = () => {
+          res.setHeader('Content-Range', `bytes */${info.size}`);
+          return error(416, '指定したファイル範囲を読み込めません。');
+        };
+        if (!match || (!match[1] && !match[2]) || !info.size) return invalid();
+        const first = match[1] ? Number(match[1]) : null;
+        const last = match[2] ? Number(match[2]) : null;
+        if ((first !== null && !Number.isSafeInteger(first)) || (last !== null && !Number.isSafeInteger(last))) return invalid();
+        if (first === null) {
+          if (!last) return invalid();
+          start = Math.max(0, info.size - last);
+        } else {
+          start = first;
+          if (last !== null) end = Math.min(end, last);
+        }
+        if (start > end || start >= info.size) return invalid();
+        status = 206;
+        res.setHeader('Content-Range', `bytes ${start}-${end}/${info.size}`);
+      }
+      res.writeHead(status, { 'Content-Type': mime, 'Content-Length': Math.max(0, end - start + 1) });
+      if (req.method === 'HEAD' || !info.size) return res.end();
+      const stream = createReadStream(resolvedFile, { start, end });
+      stream.once('error', cause => res.destroy(cause));
+      res.once('close', () => stream.destroy());
+      stream.pipe(res);
     } catch (cause) {
       if (cause.code === 'ENOENT' || cause.code === 'ENOTDIR') return error(404, 'ページが見つかりません。');
       console.error('ファイルの配信に失敗しました:', cause.message);

@@ -1,0 +1,555 @@
+{
+  "platform": "Linux WebKitGTK 4.1, HTTP and local file, 390 × 844",
+  "input": "Final 26 Suno game masters, verified against the installed provenance record by SHA-256 and against browser-reported track durations.",
+  "method": "試験用勤務札で、20種類のフィールド背景に加えてタイトル・序章・終章・3結末を確認。26曲すべてでデコード波形の非ゼロサンプルを採取。HTTPとHTML直接起動の通常操作ではキリを選び、チヨを解決し町とハルの家に入った。HTTPはオープニングを66秒再生し自動移行、直接起動はスキップ。試験はブラウザーでの再生と音声信号が対象で、実機スピーカーでの聴感は含まれない。",
+  "sha256": {
+    "title": "bfca5ac6d0a32ea15a180377f3cd6169b0e43b52242d3351d27046e4622bbf72",
+    "opening": "a1fefe527feccdc1c29a65dde28ed465885ac8f5d4500a9ce907cb043a93788b",
+    "station": "c744ea5117a27b56f26a5ffbfa439550752e4242183e6f99704d3ba2fc11dec7",
+    "district-1": "865dad624667f76b96e91dc4e1ef62f51dc71eec1c16b38f5599c3eb9c629d2a",
+    "district-2": "46c11c48a3c410736d5ae1613c54a09b96347336c0eb48466cb30e52c4346fb2",
+    "district-3": "0cd8a97e535ff003335f3687ff7d38416827dc064358b7b3bf406f9f31cca332",
+    "district-4": "98b95c390bed1aa2ea250449080ab5eceda06245d5866da45d3f3ac3d7dc176c",
+    "district-5": "8dca208b32d230200f5ad2fdd80fd506af9dbd52c9aad07e0f0b01518a129d0d",
+    "district-6": "ab5dc2296654a370220e8329319a7c87f9f71da95c5b4eac01416a61a34f6445",
+    "home": "93ae811b1c20282eff3d5b9263ec0a81d8af23979804377e3ed637edcdc7f993",
+    "river": "7118a726707e87e9c71e0e803dadad5a09c0f67a816597ac4a7612204675aa08",
+    "bridge": "60798b9189f77d9c7f9e0e69adf7d9cc4baabd6314236789676a49eeacfb0426",
+    "old-stop": "33ac0a3f837779952f10b323ce6f5ef73ce551806756163ff4d701fe18612363",
+    "train": "6a96c9171f6892a1aa0c7c4cc224ba7f96ecd651fe08dcabc2b300825d5b9c3f",
+    "finale": "51e0eabd5431a5c28e4e14006c0ce688cecbae57082af8d3b17f293a34442b8a",
+    "ending-A": "c147f2084aa7886a5d7dc053c07480da03780099c572682b3daa00c4fdb30c5f",
+    "ending-B": "27bb3c23f5c8c5c3f638c07f4115ff3a125a49763af3f51366402a9b2507fda3",
+    "ending-C": "731200afe7ae4c846384375c0cff57c9226d81276b33f30c0691b3c8dc887ec6",
+    "hall": "fe4ce1bfe326d508f21c9062c3739e60d7ee39fd0531db8184afe18a067cfd53",
+    "home-courier": "49860a6b897926a55c55c4b278c683f6ce527e539898be3ffa899db7a028a5ed",
+    "home-bakery": "d666f9c9026abeb06e4b5412dbe3917d97087a4a881bf682577cc73d681e6abb",
+    "home-workshop": "20749837e08ba2689a4c31f0d132fdb6b29dff5273cd16d0e01c3d36396271d1",
+    "home-tailor": "ba8ddc2c445fdf9286e168d4e0379cb76ee05e364a890980fdccd143c5c335e8",
+    "home-harbor": "f92c7173eacdd82b85d1746063f19ab55bec2dfcf69b2d6788ad103cf874c11c",
+    "home-photo": "f3e36a0907f82f13fc40f960821e31ae9f36e0691a15e4e70f6cef989c0a0c3e",
+    "home-railway": "f8bb37a704104b151583f4628099fd4057361bfefd38eb4c7123576759c53d21"
+  },
+  "cases": {
+    "allTracks": {
+      "result": {
+        "tracks": [
+          {
+            "id": "title",
+            "seconds": 2.795101936,
+            "duration": 94.928979591,
+            "peak": 0.007518733851611614
+          },
+          {
+            "id": "opening",
+            "seconds": 2.403265216,
+            "duration": 66.03755102,
+            "peak": 8.857827924657613e-05
+          },
+          {
+            "id": "station",
+            "seconds": 2.298775424,
+            "duration": 95.346938775,
+            "peak": 0.001275752205401659
+          },
+          {
+            "id": "hall",
+            "seconds": 1.802448912,
+            "duration": 91.37632653,
+            "peak": 8.00344132585451e-05
+          },
+          {
+            "id": "train",
+            "seconds": 1.802448912,
+            "duration": 93.727346938,
+            "peak": 0.002443762496113777
+          },
+          {
+            "id": "river",
+            "seconds": 2.194285632,
+            "duration": 95.686530612,
+            "peak": 0.0016902727074921131
+          },
+          {
+            "id": "bridge",
+            "seconds": 2.403265216,
+            "duration": 93.335510204,
+            "peak": 0.0031215676572173834
+          },
+          {
+            "id": "home",
+            "seconds": 1.802448912,
+            "duration": 94.484897959,
+            "peak": 0.003456820733845234
+          },
+          {
+            "id": "home-courier",
+            "seconds": 0.992653024,
+            "duration": 95.294693877,
+            "peak": 1.920436625368893e-05
+          },
+          {
+            "id": "home-bakery",
+            "seconds": 2.011428496,
+            "duration": 95.346938775,
+            "peak": 0.0024164258502423763
+          },
+          {
+            "id": "home-workshop",
+            "seconds": 1.802448912,
+            "duration": 94.798367346,
+            "peak": 6.617335748160258e-05
+          },
+          {
+            "id": "home-tailor",
+            "seconds": 2.403265216,
+            "duration": 79.699591836,
+            "peak": 0.027507660910487175
+          },
+          {
+            "id": "home-harbor",
+            "seconds": 1.802448912,
+            "duration": 94.145306122,
+            "peak": 0.003288660431280732
+          },
+          {
+            "id": "home-photo",
+            "seconds": 1.410612192,
+            "duration": 87.745306122,
+            "peak": 1.7269498130190186e-05
+          },
+          {
+            "id": "home-railway",
+            "seconds": 1.593469328,
+            "duration": 94.380408163,
+            "peak": 6.753332854714245e-05
+          },
+          {
+            "id": "district-1",
+            "seconds": 1.593469328,
+            "duration": 95.686530612,
+            "peak": 5.7872835895977914e-05
+          },
+          {
+            "id": "district-2",
+            "seconds": 1.593469328,
+            "duration": 95.582040816,
+            "peak": 0.0038617029786109924
+          },
+          {
+            "id": "district-3",
+            "seconds": 2.194285632,
+            "duration": 95.451428571,
+            "peak": 0.002145069185644388
+          },
+          {
+            "id": "district-4",
+            "seconds": 1.410612192,
+            "duration": 95.791020408,
+            "peak": 1.9061304556089453e-05
+          },
+          {
+            "id": "district-5",
+            "seconds": 1.802448912,
+            "duration": 94.746122448,
+            "peak": 0.0019406485371291637
+          },
+          {
+            "id": "district-6",
+            "seconds": 2.403265216,
+            "duration": 96.130612244,
+            "peak": 0.0008125273161567748
+          },
+          {
+            "id": "old-stop",
+            "seconds": 1.201632608,
+            "duration": 94.641632653,
+            "peak": 1.733928729663603e-05
+          },
+          {
+            "id": "finale",
+            "seconds": 3.00408152,
+            "duration": 94.040816326,
+            "peak": 0.0027031293138861656
+          },
+          {
+            "id": "ending-A",
+            "seconds": 2.011428496,
+            "duration": 93.779591836,
+            "peak": 0.0037648435682058334
+          },
+          {
+            "id": "ending-B",
+            "seconds": 3.213061104,
+            "duration": 95.294693877,
+            "peak": 0.0003504646010696888
+          },
+          {
+            "id": "ending-C",
+            "seconds": 1.410612192,
+            "duration": 95.608163265,
+            "peak": 1.1746620657504536e-05
+          }
+        ],
+        "effects": [],
+        "verifiedBackgrounds": 20,
+        "errors": [],
+        "ok": true
+      },
+      "errors": [],
+      "step": "ending-C"
+    },
+    "http": {
+      "result": {
+        "protocol": "http:",
+        "screens": [
+          {
+            "track": "title",
+            "time": 1.201632608,
+            "duration": 94.928979591
+          },
+          {
+            "track": "title",
+            "time": 1.201632608,
+            "duration": 94.928979591
+          },
+          {
+            "track": "opening",
+            "time": 0.26122448,
+            "duration": 66.03755102
+          },
+          {
+            "track": "opening",
+            "time": 2.194285632,
+            "duration": 66.03755102
+          },
+          {
+            "track": "station",
+            "time": 2.011428496,
+            "duration": 95.346938775
+          },
+          {
+            "track": "district-1",
+            "time": 1.802448912,
+            "duration": 95.686530612
+          },
+          {
+            "track": "home",
+            "time": 0.679183648,
+            "duration": 94.484897959
+          },
+          {
+            "track": "district-1",
+            "time": 50.41632464,
+            "duration": 95.686530612
+          },
+          {
+            "track": "station",
+            "time": 1.802448912,
+            "duration": 95.346938775
+          },
+          {
+            "track": "hall",
+            "time": 2.194285632,
+            "duration": 91.37632653
+          },
+          {
+            "track": "train",
+            "time": 1.410612192,
+            "duration": 93.727346938
+          }
+        ],
+        "effects": [
+          "paper",
+          "hint",
+          "stamp",
+          "bell",
+          "door",
+          "door",
+          "door",
+          "door",
+          "door",
+          "door"
+        ],
+        "checked": [
+          "no music before gesture",
+          "saved volume",
+          "mute stops music",
+          "notebook keeps the field music running",
+          "settings remain on field",
+          "decoded effect paper",
+          "decoded effect hint",
+          "decoded effect stamp",
+          "decoded effect door",
+          "decoded effect bell"
+        ],
+        "openingExit": "natural",
+        "ok": true
+      },
+      "errors": [],
+      "step": "#panel [data-action=sound]"
+    },
+    "offline": {
+      "result": {
+        "protocol": "file:",
+        "screens": [
+          {
+            "track": "title",
+            "time": 0.2,
+            "duration": 94.928979591
+          },
+          {
+            "track": "title",
+            "time": 0.2,
+            "duration": 94.928979591
+          },
+          {
+            "track": "opening",
+            "time": 0.2,
+            "duration": 66.03755102
+          },
+          {
+            "track": "opening",
+            "time": 0.8,
+            "duration": 66.03755102
+          },
+          {
+            "track": "station",
+            "time": 1,
+            "duration": 95.346938775
+          },
+          {
+            "track": "district-1",
+            "time": 0.444081616,
+            "duration": 95.686530612
+          },
+          {
+            "track": "home",
+            "time": 0.4,
+            "duration": 94.484897959
+          },
+          {
+            "track": "district-1",
+            "time": 44.3,
+            "duration": 95.686530612
+          },
+          {
+            "track": "station",
+            "time": 0.444081616,
+            "duration": 95.346938775
+          },
+          {
+            "track": "hall",
+            "time": 1,
+            "duration": 91.37632653
+          },
+          {
+            "track": "train",
+            "time": 0.626938752,
+            "duration": 93.727346938
+          }
+        ],
+        "effects": [
+          "paper",
+          "hint",
+          "stamp",
+          "bell",
+          "door",
+          "door",
+          "door",
+          "door",
+          "door",
+          "door"
+        ],
+        "checked": [
+          "no music before gesture",
+          "saved volume",
+          "mute stops music",
+          "notebook keeps the field music running",
+          "settings remain on field",
+          "decoded effect paper",
+          "decoded effect hint",
+          "decoded effect stamp",
+          "decoded effect door",
+          "decoded effect bell"
+        ],
+        "openingExit": "skip",
+        "ok": true
+      },
+      "errors": [],
+      "step": "#panel [data-action=sound]"
+    },
+    "combinedRepeat": {
+      "result": {
+        "tracks": [
+          {
+            "id": "title",
+            "seconds": 1.410612192,
+            "duration": 94.928979591,
+            "peak": 0.00011007205466739833
+          },
+          {
+            "id": "opening",
+            "seconds": 2.011428496,
+            "duration": 66.03755102,
+            "peak": 3.822042344836518e-05
+          },
+          {
+            "id": "station",
+            "seconds": 2.011428496,
+            "duration": 95.346938775,
+            "peak": 0.001275752205401659
+          },
+          {
+            "id": "hall",
+            "seconds": 2.037550944,
+            "duration": 91.37632653,
+            "peak": 0.003588123247027397
+          },
+          {
+            "id": "train",
+            "seconds": 1.410612192,
+            "duration": 93.727346938,
+            "peak": 3.697679494507611e-05
+          },
+          {
+            "id": "river",
+            "seconds": 2.403265216,
+            "duration": 95.686530612,
+            "peak": 0.0016902727074921131
+          },
+          {
+            "id": "bridge",
+            "seconds": 2.638367248,
+            "duration": 93.335510204,
+            "peak": 0.0019487484823912382
+          },
+          {
+            "id": "home",
+            "seconds": 2.429387664,
+            "duration": 94.484897959,
+            "peak": 0.003456820733845234
+          },
+          {
+            "id": "home-courier",
+            "seconds": 2.011428496,
+            "duration": 95.294693877,
+            "peak": 0.002572971163317561
+          },
+          {
+            "id": "home-bakery",
+            "seconds": 1.410612192,
+            "duration": 95.346938775,
+            "peak": 4.712731242761947e-05
+          },
+          {
+            "id": "home-workshop",
+            "seconds": 1.593469328,
+            "duration": 94.798367346,
+            "peak": 6.617335748160258e-05
+          },
+          {
+            "id": "home-tailor",
+            "seconds": 1.593469328,
+            "duration": 79.699591836,
+            "peak": 0.0017020434606820345
+          },
+          {
+            "id": "home-harbor",
+            "seconds": 1.802448912,
+            "duration": 94.145306122,
+            "peak": 0.00020132701320108026
+          },
+          {
+            "id": "home-photo",
+            "seconds": 1.593469328,
+            "duration": 87.745306122,
+            "peak": 1.7269498130190186e-05
+          },
+          {
+            "id": "home-railway",
+            "seconds": 1.410612192,
+            "duration": 94.380408163,
+            "peak": 2.2782211090088822e-05
+          },
+          {
+            "id": "district-1",
+            "seconds": 2.011428496,
+            "duration": 95.686530612,
+            "peak": 0.0034770683851093054
+          },
+          {
+            "id": "district-2",
+            "seconds": 1.593469328,
+            "duration": 95.582040816,
+            "peak": 4.897159669781104e-05
+          },
+          {
+            "id": "district-3",
+            "seconds": 2.899591728,
+            "duration": 95.451428571,
+            "peak": 0.002145069185644388
+          },
+          {
+            "id": "district-4",
+            "seconds": 2.194285632,
+            "duration": 95.791020408,
+            "peak": 0.0017141002463176847
+          },
+          {
+            "id": "district-5",
+            "seconds": 2.403265216,
+            "duration": 94.746122448,
+            "peak": 0.0019406485371291637
+          },
+          {
+            "id": "district-6",
+            "seconds": 1.802448912,
+            "duration": 96.130612244,
+            "peak": 2.423675687168725e-05
+          },
+          {
+            "id": "old-stop",
+            "seconds": 1.802448912,
+            "duration": 94.641632653,
+            "peak": 8.50106735015288e-05
+          },
+          {
+            "id": "finale",
+            "seconds": 2.925714176,
+            "duration": 94.040816326,
+            "peak": 0.0027031293138861656
+          },
+          {
+            "id": "ending-A",
+            "seconds": 2.6122448,
+            "duration": 93.779591836,
+            "peak": 0.0037648435682058334
+          },
+          {
+            "id": "ending-B",
+            "seconds": 2.298775424,
+            "duration": 95.294693877,
+            "peak": 0.0010798885487020016
+          },
+          {
+            "id": "ending-C",
+            "seconds": 2.22040808,
+            "duration": 95.608163265,
+            "peak": 7.6626158261206e-05
+          }
+        ],
+        "effects": [
+          "bell",
+          "train"
+        ],
+        "verifiedBackgrounds": 20,
+        "errors": [],
+        "ok": true
+      },
+      "errors": [],
+      "step": "whistle playback"
+    }
+  },
+  "trialNote": "同時に6プロセスを起動した測定の1回は、26曲を再生したあと鈴のイベントを待つ試験ブラウザーがタイムアウト。単独プロセスで同じ26候補・鈴・汽笛を最後まで再実行して全項目成功。インゲームの初回返却でも両起動法、各通しプレイで鈴の再生に成功。"
+}

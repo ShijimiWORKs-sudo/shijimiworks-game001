@@ -1,0 +1,15 @@
+{
+  "result": {
+    "ok": true,
+    "tracks": 26,
+    "selected": "朝支度の路地",
+    "marked": {
+      "district-6": true
+    },
+    "visibleAfterFilter": 25,
+    "copyMessage": "指示をコピーしました。　MP3取得済み 1 / 26曲"
+  },
+  "capture": null,
+  "errors": [],
+  "step": ""
+}

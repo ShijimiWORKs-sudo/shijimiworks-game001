@@ -4,9 +4,17 @@ ShijimiWORKS制作。キリまたはアサを自分で動かし、町を歩き�
 
 ![町の五人と探索する本編](evidence/field-cast/scenes/kiri-village-overview.png)
 
-[フィールド人物の比較](FIELD_CAST_REPORT.md) · [物語の検証結果](TEST_REPORT.md) · [制作進捗](PROJECT_PROGRESS.md) · [新しい歩行の実フレーム](evidence/field-cast/animation/)
+[サウンド取り込み・検証](AUDIO_REPORT.md) · [フィールド人物の比較](FIELD_CAST_REPORT.md) · [物語の検証結果](TEST_REPORT.md) · [制作進捗](PROJECT_PROGRESS.md) · [新しい歩行の実フレーム](evidence/field-cast/animation/)
 
 フィールドの25人を専用ドット絵へ更新しました。人物ごとの原画、追加した歩行と所作、同倍率の待合室、会話画面の改修前後は [フィールド人物の検証](FIELD_CAST_REPORT.md) を参照してください。会話・主人公選択・勤務札・手帳の紹介絵は従来の参照を維持しています。
+
+## 音楽と序章
+
+採用済みの **Suno 26曲・効果音ラボ6点**を通常の本編へ組み込みました。曲は場面に合わせて約1.1秒でクロスフェードし、会話や手帳を開いても同じ曲が続きます。設定にBGM音量・効果音音量・全体消音があり、主人公の進行とは別にブラウザーへ保存します。最初のクリックまたはキー操作で再生が始まります。
+
+序章は同梱の66秒の映像と採用曲を使います。主人公別・縦横別の4本を使い、一時停止・全文表示・スキップ、タブ非表示からの再開に対応します。動きを減らす設定では全文表示になります。
+
+現在の背景に対応する20曲は場面へ割り当て済みです。現行Windows版には独立マップがないパン屋・工房・仕立て・船見台・写真館・駅裏の6室内曲も取り込み、設定の「サウンドトラック・全26曲」で聴けます。既存の屋外会話や鑑定を、室内曲に置き換えていません。採用曲の作品リンクは [SUNO_TAKES.md](audio-source/SUNO_TAKES.md)、検証の範囲は [AUDIO_REPORT.md](AUDIO_REPORT.md) を参照してください。
 
 ## 遊べる内容
 
@@ -51,7 +59,15 @@ npm.cmd test
 npm.cmd run dev
 ```
 
-ブラウザーで **http://127.0.0.1:5173/** を開きます。停止は `Ctrl+C`。5173番が使用中なら先に起動した本ゲームのサーバーを停止してください。HTMLファイルを直接ダブルクリックする方式は使いません。
+ブラウザーで **http://127.0.0.1:5173/** を開きます。停止は `Ctrl+C`。5173番が使用中なら先に起動した本ゲームのサーバーを停止してください。すでに起動しているサーバーは、更新した音声・動画配信処理を使うため一度終了してから起動し直してください。
+
+## ダブルクリックで起動する
+
+```powershell
+npm.cmd run build:offline
+```
+
+プロジェクト直下に生成される **「ゲームを開く.html」** をダブルクリックします。同じ場所に `public` フォルダーが必要です。生成物はGitへ含めず、現在の本編から再生成します。サーバー版と同じ人物・物語・音源を使いますが、file:// と http:// の勤務札・音量設定はブラウザーの別領域です。動作や保存が制限される環境ではサーバー起動を使ってください。
 
 ## 同じWi-FiのiPhone
 
@@ -92,6 +108,11 @@ node scripts/village-npc-qa.mjs
 node scripts/village-save-qa.mjs
 node scripts/village-ending-qa.mjs
 npm.cmd run test:field-cast
+npm.cmd run test:audio
+node scripts/audio-opening-qa.mjs
+node scripts/audio-media-qa.mjs
+node scripts/audio-edge-qa.mjs
+node scripts/offline-qa.mjs
 node scripts/field-cast-qa.mjs pairs
 node scripts/field-cast-qa.mjs scenes
 node scripts/field-cast-qa.mjs animation
@@ -102,6 +123,10 @@ Chromeが標準位置にない場合は `$env:CHROME_PATH = '実行ファイル�
 
 ## ファイル構成と美術
 
+- `public/game-audio.js` / `public/audio/`：採用音源の再生、クロスフェード、独立音量、消音。
+- `public/opening-player.js` / `public/media/`：66秒の映像と別音源の同期・停止・再開。
+- `scripts/build-offline.mjs`：現行本編から直接起動HTMLを作成。
+- `audio-source/` / `movie-source/`：出典・SHA・配布元の台帳。
 - `public/village-app.js`：通常本編の序章、会話、鑑定、手帳、終幕。
 - `public/story-state.js`：順序イベント、分岐、ヒント、主人公別保存と移行。
 - `public/village-world.js` / `village-field.js` / `village-patrol.js`：地形、経路、歩行、遮蔽、住民巡回。

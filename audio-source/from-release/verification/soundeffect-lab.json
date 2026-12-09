@@ -1,0 +1,128 @@
+{
+  "provider": "効果音ラボ",
+  "usage": "本編の操作に組み込んで使用",
+  "sourceTerms": "https://soundeffect-lab.info/agreement/",
+  "checks": [
+    {
+      "id": "door",
+      "sourceTitle": "ドアを開ける2",
+      "listingPage": "https://soundeffect-lab.info/sound/various/",
+      "use": "扉を通る",
+      "bytes": 28224,
+      "durationSeconds": 1.152,
+      "sha256": "bbf77f44caf329fd03687050f8a432fbf98e79b2195b788c832b845b854c3043",
+      "codec": "mp3",
+      "sampleRate": 48000,
+      "channels": 2,
+      "fullDecode": true
+    },
+    {
+      "id": "paper",
+      "sourceTitle": "ページをめくる1",
+      "listingPage": "https://soundeffect-lab.info/sound/various/various2.html",
+      "use": "手帳を開く",
+      "bytes": 22568,
+      "durationSeconds": 0.914,
+      "sha256": "9c919a7ffbeda4cad6cbd2c445506335a2a90d18e39e96b1a9df5d40c1430650",
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "fullDecode": true
+    },
+    {
+      "id": "stamp",
+      "sourceTitle": "ブロックを置く",
+      "listingPage": "https://soundeffect-lab.info/sound/various/various3.html",
+      "use": "返却記録に押印する音の演出",
+      "bytes": 12537,
+      "durationSeconds": 0.496,
+      "sha256": "bf5507016f304cbc680fec2c6ffb5b345c6f12efaeb2edcc71f9ef6f9a375e10",
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "fullDecode": true
+    },
+    {
+      "id": "bell",
+      "sourceTitle": "鈴が鳴る",
+      "listingPage": "https://soundeffect-lab.info/sound/various/various3.html",
+      "use": "チヨの鈴を返す",
+      "bytes": 63319,
+      "durationSeconds": 2.612,
+      "sha256": "bbc7947f934276d2b76a9e13a947b8e39957ad7b0b3daa81ec519e8b26d5878b",
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "fullDecode": true
+    },
+    {
+      "id": "hint",
+      "sourceTitle": "決定ボタンを押す28",
+      "listingPage": "https://soundeffect-lab.info/sound/button/",
+      "use": "ヒントの道案内",
+      "bytes": 28544,
+      "durationSeconds": 1.071,
+      "sha256": "65263935572acad667eda535efae72d1c1d3157185be5aab12b67439f046741a",
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "fullDecode": true
+    },
+    {
+      "id": "train",
+      "sourceTitle": "蒸気機関車の汽笛1",
+      "listingPage": "https://soundeffect-lab.info/sound/machine/",
+      "use": "列車で次の町に向かう",
+      "bytes": 190336,
+      "durationSeconds": 7.863,
+      "sha256": "c5074c49a2c60da7cd1790a8cc711cb87455095875f67c07cca737050969f9c6",
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "fullDecode": true
+    }
+  ],
+  "browserPlayback": {
+    "environment": "Linux WebKitGTK 4.1 / HTMLAudioElement / HTTP",
+    "result": "同梱サーバーで6音の再生終了イベントを確認。音声デバイスは仮想出力。",
+    "files": [
+      {
+        "id": "door",
+        "duration": 1.1254375,
+        "currentTime": 1.1254375,
+        "ended": true
+      },
+      {
+        "id": "paper",
+        "duration": 0.8761678,
+        "currentTime": 0.8761678,
+        "ended": true
+      },
+      {
+        "id": "stamp",
+        "duration": 0.458208616,
+        "currentTime": 0.458208616,
+        "ended": true
+      },
+      {
+        "id": "bell",
+        "duration": 2.580498866,
+        "currentTime": 2.580498866,
+        "ended": true
+      },
+      {
+        "id": "hint",
+        "duration": 1.042970521,
+        "currentTime": 1.042970521,
+        "ended": true
+      },
+      {
+        "id": "train",
+        "duration": 7.815351473,
+        "currentTime": 7.815351473,
+        "ended": true
+      }
+    ],
+    "errors": []
+  }
+}

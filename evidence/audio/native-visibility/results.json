@@ -1,0 +1,205 @@
+{
+  "origin": "http://127.0.0.1:5181",
+  "browser": "158.0.8127.108",
+  "headless": false,
+  "ignoreDefaultArgs": [
+    "--disable-backgrounding-occluded-windows",
+    "--disable-renderer-backgrounding",
+    "--disable-background-timer-throttling"
+  ],
+  "syntheticVisibility": false,
+  "hardwareVerified": false,
+  "before": {
+    "hidden": false,
+    "visibility": "visible",
+    "video": {
+      "time": 1.011,
+      "paused": false
+    },
+    "audio": {
+      "unlocked": true,
+      "disposed": false,
+      "desired": "opening",
+      "currentTime": 0.960726,
+      "loop": false,
+      "crossfading": true,
+      "suspended": [],
+      "retry": false,
+      "contextState": "running",
+      "settingsError": null,
+      "errors": [],
+      "decks": [
+        {
+          "id": "title",
+          "level": 0.0013064876032392835,
+          "paused": false,
+          "currentTime": 0.960726
+        },
+        {
+          "id": "opening",
+          "level": 0.8935454545508732,
+          "paused": false,
+          "currentTime": 0.960726
+        }
+      ],
+      "effects": [
+        {
+          "id": null,
+          "paused": true,
+          "level": 0
+        },
+        {
+          "id": null,
+          "paused": true,
+          "level": 0
+        }
+      ]
+    }
+  },
+  "hiddenStart": {
+    "hidden": false,
+    "visibility": "visible",
+    "video": {
+      "time": 2.2507,
+      "paused": false
+    },
+    "audio": {
+      "unlocked": true,
+      "disposed": false,
+      "desired": "opening",
+      "currentTime": 2.202993,
+      "loop": false,
+      "crossfading": false,
+      "suspended": [],
+      "retry": false,
+      "contextState": "running",
+      "settingsError": null,
+      "errors": [],
+      "decks": [
+        {
+          "id": null,
+          "level": 0,
+          "paused": true,
+          "currentTime": 1.073923
+        },
+        {
+          "id": "opening",
+          "level": 1,
+          "paused": false,
+          "currentTime": 2.202993
+        }
+      ],
+      "effects": [
+        {
+          "id": null,
+          "paused": true,
+          "level": 0
+        },
+        {
+          "id": null,
+          "paused": true,
+          "level": 0
+        }
+      ]
+    }
+  },
+  "hiddenEnd": {
+    "hidden": false,
+    "visibility": "visible",
+    "video": {
+      "time": 3.6676,
+      "paused": false
+    },
+    "audio": {
+      "unlocked": true,
+      "disposed": false,
+      "desired": "opening",
+      "currentTime": 3.619961,
+      "loop": false,
+      "crossfading": false,
+      "suspended": [],
+      "retry": false,
+      "contextState": "running",
+      "settingsError": null,
+      "errors": [],
+      "decks": [
+        {
+          "id": null,
+          "level": 0,
+          "paused": true,
+          "currentTime": 1.073923
+        },
+        {
+          "id": "opening",
+          "level": 1,
+          "paused": false,
+          "currentTime": 3.619961
+        }
+      ],
+      "effects": [
+        {
+          "id": null,
+          "paused": true,
+          "level": 0
+        },
+        {
+          "id": null,
+          "paused": true,
+          "level": 0
+        }
+      ]
+    }
+  },
+  "method": "native-window-minimize",
+  "resumed": {
+    "hidden": false,
+    "visibility": "visible",
+    "video": {
+      "time": 5.3557,
+      "paused": false
+    },
+    "audio": {
+      "unlocked": true,
+      "disposed": false,
+      "desired": "opening",
+      "currentTime": 5.302857,
+      "loop": false,
+      "crossfading": false,
+      "suspended": [],
+      "retry": false,
+      "contextState": "running",
+      "settingsError": null,
+      "errors": [],
+      "decks": [
+        {
+          "id": null,
+          "level": 0,
+          "paused": true,
+          "currentTime": 1.073923
+        },
+        {
+          "id": "opening",
+          "level": 1,
+          "paused": false,
+          "currentTime": 5.302857
+        }
+      ],
+      "effects": [
+        {
+          "id": null,
+          "paused": true,
+          "level": 0
+        },
+        {
+          "id": null,
+          "paused": true,
+          "level": 0
+        }
+      ]
+    }
+  },
+  "visibilityVerified": false,
+  "passed": false,
+  "errors": [],
+  "limitation": "Chrome kept document.hidden false for both native tab activation and window minimize despite restored backgrounding switches. This environment cannot verify native background interruption."
+}

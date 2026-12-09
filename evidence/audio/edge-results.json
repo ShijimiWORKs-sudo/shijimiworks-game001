@@ -1,0 +1,157 @@
+{
+  "results": [
+    {
+      "kind": "injected-visibility-event",
+      "held": {
+        "audio": {
+          "unlocked": true,
+          "disposed": false,
+          "desired": "opening",
+          "currentTime": 1.001361,
+          "loop": false,
+          "crossfading": false,
+          "suspended": [
+            "hidden"
+          ],
+          "retry": false,
+          "contextState": "running",
+          "settingsError": null,
+          "errors": [],
+          "decks": [
+            {
+              "id": "title",
+              "level": 0.00201719008240818,
+              "paused": true,
+              "currentTime": 0.998458
+            },
+            {
+              "id": "opening",
+              "level": 0.9075454545562918,
+              "paused": true,
+              "currentTime": 1.001361
+            }
+          ],
+          "effects": [
+            {
+              "id": null,
+              "paused": true,
+              "level": 0
+            },
+            {
+              "id": null,
+              "paused": true,
+              "level": 0
+            }
+          ]
+        },
+        "video": {
+          "time": 1.012,
+          "paused": true
+        }
+      },
+      "still": {
+        "audio": {
+          "unlocked": true,
+          "disposed": false,
+          "desired": "opening",
+          "currentTime": 1.001361,
+          "loop": false,
+          "crossfading": false,
+          "suspended": [
+            "hidden"
+          ],
+          "retry": false,
+          "contextState": "running",
+          "settingsError": null,
+          "errors": [],
+          "decks": [
+            {
+              "id": "title",
+              "level": 0.00201719008240818,
+              "paused": true,
+              "currentTime": 0.998458
+            },
+            {
+              "id": "opening",
+              "level": 0.9075454545562918,
+              "paused": true,
+              "currentTime": 1.001361
+            }
+          ],
+          "effects": [
+            {
+              "id": null,
+              "paused": true,
+              "level": 0
+            },
+            {
+              "id": null,
+              "paused": true,
+              "level": 0
+            }
+          ]
+        },
+        "video": {
+          "time": 1.012,
+          "paused": true
+        }
+      },
+      "resumed": {
+        "audio": {
+          "unlocked": true,
+          "disposed": false,
+          "desired": "opening",
+          "currentTime": 1.311927,
+          "loop": false,
+          "crossfading": true,
+          "suspended": [],
+          "retry": false,
+          "contextState": "running",
+          "settingsError": null,
+          "errors": [],
+          "decks": [
+            {
+              "id": "title",
+              "level": 0.0014523768593338894,
+              "paused": false,
+              "currentTime": 1.309025
+            },
+            {
+              "id": "opening",
+              "level": 0.9334327272805301,
+              "paused": false,
+              "currentTime": 1.311927
+            }
+          ],
+          "effects": [
+            {
+              "id": null,
+              "paused": true,
+              "level": 0
+            },
+            {
+              "id": null,
+              "paused": true,
+              "level": 0
+            }
+          ]
+        },
+        "video": {
+          "time": 1.3225,
+          "paused": false
+        }
+      },
+      "nativeOSVerified": false
+    },
+    {
+      "kind": "injected-audio-settings-write-failure",
+      "visible": true
+    },
+    {
+      "kind": "injected-missing-title-mp3",
+      "filenameShown": true,
+      "gameContinues": true
+    }
+  ],
+  "passed": true
+}

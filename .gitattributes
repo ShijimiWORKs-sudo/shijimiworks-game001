@@ -1,0 +1,6 @@
+# Imported provenance is byte-checked against the supplied release.
+audio-source/** -text
+movie-source/** -text
+movie-source/README.md text eol=lf
+public/audio/** -text
+public/media/** -text

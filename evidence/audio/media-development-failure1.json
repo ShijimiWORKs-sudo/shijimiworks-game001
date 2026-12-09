@@ -1,0 +1,5287 @@
+{
+  "startedAt": "2026-12-09T01:38:12.341Z",
+  "base": "http://127.0.0.1:5181",
+  "environment": "win32",
+  "method": "Native Chrome decoders; production BGM preview controls; actual post-gain AudioContext output",
+  "humanListening": false,
+  "decoded": [
+    {
+      "id": "title",
+      "kind": "bgm",
+      "sha256": "bfca5ac6d0a32ea15a180377f3cd6169b0e43b52242d3351d27046e4622bbf72",
+      "bytes": 1519426,
+      "duration": 94.9,
+      "sampleRate": 44100,
+      "channels": 2,
+      "samples": 4185090,
+      "nonZero": 8370177,
+      "rms": 0.08303736845680178,
+      "peak": 0.4535360634326935,
+      "channelMeasurements": [
+        {
+          "rms": 0.08114077163010033,
+          "pcmFloat32Sha256": "4a7a91bd74ab877f0ca8cd9746c17408e5003b87ac56224a5363e031f25470fd"
+        },
+        {
+          "rms": 0.08489160323455568,
+          "pcmFloat32Sha256": "62f05d6e3d22914b49f2281a2e296fb87db900e19949f27007511ac721d27712"
+        }
+      ]
+    },
+    {
+      "id": "opening",
+      "kind": "bgm",
+      "sha256": "a1fefe527feccdc1c29a65dde28ed465885ac8f5d4500a9ce907cb043a93788b",
+      "bytes": 1057169,
+      "duration": 66,
+      "sampleRate": 44100,
+      "channels": 2,
+      "samples": 2910600,
+      "nonZero": 5821102,
+      "rms": 0.08021632236168001,
+      "peak": 0.4738314747810364,
+      "channelMeasurements": [
+        {
+          "rms": 0.08622891580904057,
+          "pcmFloat32Sha256": "36c1f5fe60c58099624d254a04022421022cfb7ac1136d869dd27b490d58bbea"
+        },
+        {
+          "rms": 0.07371492945708708,
+          "pcmFloat32Sha256": "1ddf93f0639a5a9e58d70df0073d174bddc61504789ad3ffbdad7f888e7ee4fd"
+        }
+      ]
+    },
+    {
+      "id": "station",
+      "kind": "bgm",
+      "sha256": "c744ea5117a27b56f26a5ffbfa439550752e4242183e6f99704d3ba2fc11dec7",
+      "bytes": 1526102,
+      "duration": 95.3,
+      "sampleRate": 44100,
+      "channels": 2,
+      "samples": 4202730,
+      "nonZero": 8405456,
+      "rms": 0.07962709022263541,
+      "peak": 0.4439445436000824,
+      "channelMeasurements": [
+        {
+          "rms": 0.08532165477258181,
+          "pcmFloat32Sha256": "5b37ec36d86f263663c8c8af4bdf61ff7251f3331c82eeca1694c125b71b1091"
+        },
+        {
+          "rms": 0.07349259977382624,
+          "pcmFloat32Sha256": "cd0ddbdfff322d21be7e610ebd12e4e401abe55064c232f306ae987ca12bbd32"
+        }
+      ]
+    },
+    {
+      "id": "district-1",
+      "kind": "bgm",
+      "sha256": "865dad624667f76b96e91dc4e1ef62f51dc71eec1c16b38f5599c3eb9c629d2a",
+      "bytes": 1531541,
+      "duration": 95.66,
+      "sampleRate": 44100,
+      "channels": 2,
+      "samples": 4218606,
+      "nonZero": 8437208,
+      "rms": 0.0806086047958805,
+      "peak": 0.4461286664009094,
+      "channelMeasurements": [
+        {
+          "rms": 0.08531748754165258,
+          "pcmFloat32Sha256": "736ce526716df47475335b62d8ebeb6d21db39df0d005c62a9334bf46414ea1f"
+        },
+        {
+          "rms": 0.07560701458103508,
+          "pcmFloat32Sha256": "3950baaa4cc3dece463b2493be5f2e8713d086269ba0dec05a1247f70583428b"
+        }
+      ]
+    },
+    {
+      "id": "district-2",
+      "kind": "bgm",
+      "sha256": "46c11c48a3c410736d5ae1613c54a09b96347336c0eb48466cb30e52c4346fb2",
+      "bytes": 1529869,
+      "duration": 95.54,
+      "sampleRate": 44100,
+      "channels": 2,
+      "samples": 4213314,
+      "nonZero": 8426627,
+      "rms": 0.0816234496070812,
+      "peak": 0.44654443860054016,
+      "channelMeasurements": [
+        {
+          "rms": 0.0866032906777624,
+          "pcmFloat32Sha256": "1ee3c599b68453ed09e326320a203563bb0c15a6d68a90d20de1624da481244d"
+        },
+        {
+          "rms": 0.07631936251897313,
+          "pcmFloat32Sha256": "aee998cd8f00d810a7eee3363c4bd02851d14a51a346ebe5b24d3f54aefdd872"
+        }
+      ]
+    },
+    {
+      "id": "district-3",
+      "kind": "bgm",
+      "sha256": "0cd8a97e535ff003335f3687ff7d38416827dc064358b7b3bf406f9f31cca332",
+      "bytes": 1527776,
+      "duration": 95.40024943310658,
+      "sampleRate": 44100,
+      "channels": 2,
+      "samples": 4207151,
+      "nonZero": 8414300,
+      "rms": 0.08409798850822327,
+      "peak": 0.4860003590583801,
+      "channelMeasurements": [
+        {
+          "rms": 0.08976873804137353,
+          "pcmFloat32Sha256": "ccd96579117dc0dcbdad62b50baab99d43c1404eaa84cb2cf2bee20edc40a6f0"
+        },
+        {
+          "rms": 0.07801613302848175,
+          "pcmFloat32Sha256": "26dad24be9c9e72a47a126c4b38f9dffb5fc5bc93ecae799fc72959110e464c9"
+        }
+      ]
+    },
+    {
+      "id": "district-4",
+      "kind": "bgm",
+      "sha256": "98b95c390bed1aa2ea250449080ab5eceda06245d5866da45d3f3ac3d7dc176c",
+      "bytes": 1533213,
+      "duration": 95.75,
+      "sampleRate": 44100,
+      "channels": 2,
+      "samples": 4222575,
+      "nonZero": 8445149,
+      "rms": 0.08352549630377851,
+      "peak": 0.45596569776535034,
+      "channelMeasurements": [
+        {
+          "rms": 0.08654698942607536,
+          "pcmFloat32Sha256": "de3410525c20c9837ec765392e1604ef82c42994ab721d986915cbe065c62e93"
+        },
+        {
+          "rms": 0.0803905198818109,
+          "pcmFloat32Sha256": "c81df637e9d0a9fd5fb0288919082b296dcd67e49537f968f11082d422f230ac"
+        }
+      ]
+    },
+    {
+      "id": "district-5",
+      "kind": "bgm",
+      "sha256": "8dca208b32d230200f5ad2fdd80fd506af9dbd52c9aad07e0f0b01518a129d0d",
+      "bytes": 1516494,
+      "duration": 94.7,
+      "sampleRate": 44100,
+      "channels": 2,
+      "samples": 4176270,
+      "nonZero": 8352540,
+      "rms": 0.08044606595707947,
+      "peak": 0.4282046854496002,
+      "channelMeasurements": [
+        {
+          "rms": 0.08687460703988269,
+          "pcmFloat32Sha256": "d4c249be0e05874eb54b849c1b0633bfaaa691e7028a97f7f1bf0accc77781e8"
+        },
+        {
+          "rms": 0.07345707391128185,
+          "pcmFloat32Sha256": "97659a83fddd0344d692a8413ddc4d6ea6c16d0918228f46a4c4cf9a2c1cd546"
+        }
+      ]
+    },
+    {
+      "id": "district-6",
+      "kind": "bgm",
+      "sha256": "ab5dc2296654a370220e8329319a7c87f9f71da95c5b4eac01416a61a34f6445",
+      "bytes": 1538643,
+      "duration": 96.1,
+      "sampleRate": 44100,
+      "channels": 2,
+      "samples": 4238010,
+      "nonZero": 8476015,
+      "rms": 0.08221803057440337,
+      "peak": 0.49277082085609436,
+      "channelMeasurements": [
+        {
+          "rms": 0.08749550865022483,
+          "pcmFloat32Sha256": "2e26125a6a825d3309980badd054e95de56ab998f74c3f6aa7978135fa431181"
+        },
+        {
+          "rms": 0.0765777060841175,
+          "pcmFloat32Sha256": "9404c85951b941cb0d4cecc4a0dbe4ae3d59c33d7fe50ebf436af490fdc5df84"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "kind": "bgm",
+      "sha256": "93ae811b1c20282eff3d5b9263ec0a81d8af23979804377e3ed637edcdc7f993",
+      "bytes": 1512309,
+      "duration": 94.45,
+      "sampleRate": 44100,
+      "channels": 2,
+      "samples": 4165245,
+      "nonZero": 8330488,
+      "rms": 0.08379734332771566,
+      "peak": 0.4668046534061432,
+      "channelMeasurements": [
+        {
+          "rms": 0.09224209226795407,
+          "pcmFloat32Sha256": "6ed16c4e2a503ba259acb54310f1e7dd59f9edcc98c97fe770051276a0f80e66"
+        },
+        {
+          "rms": 0.07440017413686845,
+          "pcmFloat32Sha256": "02d3c5bfa874387bcb6962882f6a0ddadf706643a982206c19ea2d755f242bf9"
+        }
+      ]
+    },
+    {
+      "id": "river",
+      "kind": "bgm",
+      "sha256": "7118a726707e87e9c71e0e803dadad5a09c0f67a816597ac4a7612204675aa08",
+      "bytes": 1531544,
+      "duration": 95.66,
+      "sampleRate": 44100,
+      "channels": 2,
+      "samples": 4218606,
+      "nonZero": 8437212,
+      "rms": 0.08344108119039635,
+      "peak": 0.44473740458488464,
+      "channelMeasurements": [
+        {
+          "rms": 0.08430363951248189,
+          "pcmFloat32Sha256": "64b3d5595d68ac72cd38ff7e1645bc5441db4fbfc9292b85a841a1d674a060d3"
+        },
+        {
+          "rms": 0.0825695126871543,
+          "pcmFloat32Sha256": "2f58840fc452950213949511262367b0465f30a53ba79f892e3fc0c2197e6e95"
+        }
+      ]
+    },
+    {
+      "id": "bridge",
+      "kind": "bgm",
+      "sha256": "60798b9189f77d9c7f9e0e69adf7d9cc4baabd6314236789676a49eeacfb0426",
+      "bytes": 1493922,
+      "duration": 93.3,
+      "sampleRate": 44100,
+      "channels": 2,
+      "samples": 4114530,
+      "nonZero": 8229059,
+      "rms": 0.0868343594855395,
+      "peak": 0.4027448892593384,
+      "channelMeasurements": [
+        {
+          "rms": 0.08877728746967052,
+          "pcmFloat32Sha256": "8ad680f6c97a563fdf4d2e3181e376e88e74304d44bf369b55d3389c73a13404"
+        },
+        {
+          "rms": 0.08484695164857303,
+          "pcmFloat32Sha256": "a992aec748ca52760024b457bb549fd0630f932f7a1bf2884efd3a44f6c79b5f"
+        }
+      ]
+    },
+    {
+      "id": "old-stop",
+      "kind": "bgm",
+      "sha256": "33ac0a3f837779952f10b323ce6f5ef73ce551806756163ff4d701fe18612363",
+      "bytes": 1514832,
+      "duration": 94.6,
+      "sampleRate": 44100,
+      "channels": 2,
+      "samples": 4171860,
+      "nonZero": 8343715,
+      "rms": 0.0838411426601448,
+      "peak": 0.42725956439971924,
+      "channelMeasurements": [
+        {
+          "rms": 0.0884711556535475,
+          "pcmFloat32Sha256": "0ba3dc7fce60597cfd36103342041f360e44036cbf8a43a7272f12ceeeacd241"
+        },
+        {
+          "rms": 0.07894003434533882,
+          "pcmFloat32Sha256": "64c6dde4e652c703ef36c7fc9677ef62822abb63b2920080f9ba3b59573e69e0"
+        }
+      ]
+    },
+    {
+      "id": "train",
+      "kind": "bgm",
+      "sha256": "6a96c9171f6892a1aa0c7c4cc224ba7f96ecd651fe08dcabc2b300825d5b9c3f",
+      "bytes": 1500185,
+      "duration": 93.7,
+      "sampleRate": 44100,
+      "channels": 2,
+      "samples": 4132170,
+      "nonZero": 8264339,
+      "rms": 0.08393421302837674,
+      "peak": 0.49864378571510315,
+      "channelMeasurements": [
+        {
+          "rms": 0.08265427637752851,
+          "pcmFloat32Sha256": "aff596de7823d57935847e780c689dd0ea8c22ca0a58cc99e235336a5c6ea442"
+        },
+        {
+          "rms": 0.08519492255934616,
+          "pcmFloat32Sha256": "3eda4147a579b8ee6932242bdcb3865662318fe5e297a03ff01930634fd1e0d8"
+        }
+      ]
+    },
+    {
+      "id": "finale",
+      "kind": "bgm",
+      "sha256": "51e0eabd5431a5c28e4e14006c0ce688cecbae57082af8d3b17f293a34442b8a",
+      "bytes": 1505204,
+      "duration": 94,
+      "sampleRate": 44100,
+      "channels": 2,
+      "samples": 4145400,
+      "nonZero": 8290799,
+      "rms": 0.081223606204872,
+      "peak": 0.45484885573387146,
+      "channelMeasurements": [
+        {
+          "rms": 0.0839882255189808,
+          "pcmFloat32Sha256": "ce710917528fffe4685c5edb27fea8ce59aa7533af5475fc34dd66a4ee92a55a"
+        },
+        {
+          "rms": 0.07836151085846332,
+          "pcmFloat32Sha256": "d0163bc263b555e7ec64297b1866d5798c52f022eaef9087f8f0b1b4063691d6"
+        }
+      ]
+    },
+    {
+      "id": "ending-A",
+      "kind": "bgm",
+      "sha256": "c147f2084aa7886a5d7dc053c07480da03780099c572682b3daa00c4fdb30c5f",
+      "bytes": 1501024,
+      "duration": 93.75,
+      "sampleRate": 44100,
+      "channels": 2,
+      "samples": 4134375,
+      "nonZero": 8268746,
+      "rms": 0.0833527141850286,
+      "peak": 0.4370667338371277,
+      "channelMeasurements": [
+        {
+          "rms": 0.08901965715062571,
+          "pcmFloat32Sha256": "39b03c680541a139436dd4a525d0afba752e39fe9191d44c167518630af167d8"
+        },
+        {
+          "rms": 0.07727127904213305,
+          "pcmFloat32Sha256": "c73f0c784181ff4d1b930a2a22627b3ba5b8df21bf397e8fcc4144c3a086cf82"
+        }
+      ]
+    },
+    {
+      "id": "ending-B",
+      "kind": "bgm",
+      "sha256": "27bb3c23f5c8c5c3f638c07f4115ff3a125a49763af3f51366402a9b2507fda3",
+      "bytes": 1525272,
+      "duration": 95.25,
+      "sampleRate": 44100,
+      "channels": 2,
+      "samples": 4200525,
+      "nonZero": 8401050,
+      "rms": 0.08167488001298091,
+      "peak": 0.48575106263160706,
+      "channelMeasurements": [
+        {
+          "rms": 0.08535309844728617,
+          "pcmFloat32Sha256": "fa50a53d61aa85bff6fc5b871ea26a3bdd47378c18f4b805321dd6cfaa54e3df"
+        },
+        {
+          "rms": 0.07782300839544519,
+          "pcmFloat32Sha256": "1fcff49ee764f0c81443bcaa2197b4c1e0a47998a702ce0685e226804082c7e6"
+        }
+      ]
+    },
+    {
+      "id": "ending-C",
+      "kind": "bgm",
+      "sha256": "731200afe7ae4c846384375c0cff57c9226d81276b33f30c0691b3c8dc887ec6",
+      "bytes": 1530284,
+      "duration": 95.56,
+      "sampleRate": 44100,
+      "channels": 2,
+      "samples": 4214196,
+      "nonZero": 8428341,
+      "rms": 0.08041718096206998,
+      "peak": 0.41497790813446045,
+      "channelMeasurements": [
+        {
+          "rms": 0.08250158871269994,
+          "pcmFloat32Sha256": "ee6fc5c8dacc15ccdd79652e9d56f96324181bb436fced2a74c2e2adf19dbf98"
+        },
+        {
+          "rms": 0.07827728819813011,
+          "pcmFloat32Sha256": "5601b9c48c536db1956c8a7442d62f81d51e428410c89719e4653caaeff2dce3"
+        }
+      ]
+    },
+    {
+      "id": "hall",
+      "kind": "bgm",
+      "sha256": "fe4ce1bfe326d508f21c9062c3739e60d7ee39fd0531db8184afe18a067cfd53",
+      "bytes": 1462575,
+      "duration": 91.35,
+      "sampleRate": 44100,
+      "channels": 2,
+      "samples": 4028535,
+      "nonZero": 8057066,
+      "rms": 0.08425550269462115,
+      "peak": 0.43303099274635315,
+      "channelMeasurements": [
+        {
+          "rms": 0.0842607875292596,
+          "pcmFloat32Sha256": "abcb57a8218e9df34f213c463fe04e311768df1289750d9e3fed3799ce0b6287"
+        },
+        {
+          "rms": 0.0842502175284764,
+          "pcmFloat32Sha256": "ee67ff2d94968e1819225d393b10c3c4fcb6e72feebfee5828887178575122f9"
+        }
+      ]
+    },
+    {
+      "id": "home-courier",
+      "kind": "bgm",
+      "sha256": "49860a6b897926a55c55c4b278c683f6ce527e539898be3ffa899db7a028a5ed",
+      "bytes": 1525269,
+      "duration": 95.26,
+      "sampleRate": 44100,
+      "channels": 2,
+      "samples": 4200966,
+      "nonZero": 8401930,
+      "rms": 0.08150405220586739,
+      "peak": 0.42531678080558777,
+      "channelMeasurements": [
+        {
+          "rms": 0.08444113550845188,
+          "pcmFloat32Sha256": "0ffd4a95815100b10f613157e9b04370e0920d735f471c4fdfd940259153d154"
+        },
+        {
+          "rms": 0.07845709455490164,
+          "pcmFloat32Sha256": "71568e4ea9e1c140f0b4fd7f8734bf6c5bdc75b089ec39c03cd692ec001539b0"
+        }
+      ]
+    },
+    {
+      "id": "home-bakery",
+      "kind": "bgm",
+      "sha256": "d666f9c9026abeb06e4b5412dbe3917d97087a4a881bf682577cc73d681e6abb",
+      "bytes": 1526108,
+      "duration": 95.3,
+      "sampleRate": 44100,
+      "channels": 2,
+      "samples": 4202730,
+      "nonZero": 8405460,
+      "rms": 0.08146207794130231,
+      "peak": 0.424100399017334,
+      "channelMeasurements": [
+        {
+          "rms": 0.08532103168710337,
+          "pcmFloat32Sha256": "36db61141d06f1f322d9ab5990b3c22dfe3067a0ff182d4e69a000bfd3f09dbb"
+        },
+        {
+          "rms": 0.07741099299762229,
+          "pcmFloat32Sha256": "8aade0d21e51b53cd31ae8e7a0df3d5506adc9b939cfc1de4ad8e67ae48de606"
+        }
+      ]
+    },
+    {
+      "id": "home-workshop",
+      "kind": "bgm",
+      "sha256": "20749837e08ba2689a4c31f0d132fdb6b29dff5273cd16d0e01c3d36396271d1",
+      "bytes": 1517333,
+      "duration": 94.75,
+      "sampleRate": 44100,
+      "channels": 2,
+      "samples": 4178475,
+      "nonZero": 8356946,
+      "rms": 0.0863598492881864,
+      "peak": 0.4888658821582794,
+      "channelMeasurements": [
+        {
+          "rms": 0.08887556164135962,
+          "pcmFloat32Sha256": "8347986c0d3df52744a0f778e9ae36233d19f9aef5e4cf8809b5b56ef86350d1"
+        },
+        {
+          "rms": 0.08376861990679699,
+          "pcmFloat32Sha256": "d94b1e8aa91bf9f0343e1cba01e26e2dcccd64666fb356ae5c654a45e68eaa6a"
+        }
+      ]
+    },
+    {
+      "id": "home-tailor",
+      "kind": "bgm",
+      "sha256": "ba8ddc2c445fdf9286e168d4e0379cb76ee05e364a890980fdccd143c5c335e8",
+      "bytes": 1275753,
+      "duration": 79.66,
+      "sampleRate": 44100,
+      "channels": 2,
+      "samples": 3513006,
+      "nonZero": 7026012,
+      "rms": 0.08325092929264638,
+      "peak": 0.4476243853569031,
+      "channelMeasurements": [
+        {
+          "rms": 0.08230868488902425,
+          "pcmFloat32Sha256": "f387ec8cf2b59b48526f2276e63f138c303cbbb0a9f44e9c7aba38de2cd61909"
+        },
+        {
+          "rms": 0.08418262794673095,
+          "pcmFloat32Sha256": "44111e6de387577b07b929912d4da1213521097580858aa13276586467e82bbd"
+        }
+      ]
+    },
+    {
+      "id": "home-harbor",
+      "kind": "bgm",
+      "sha256": "f92c7173eacdd82b85d1746063f19ab55bec2dfcf69b2d6788ad103cf874c11c",
+      "bytes": 1506881,
+      "duration": 94.1,
+      "sampleRate": 44100,
+      "channels": 2,
+      "samples": 4149810,
+      "nonZero": 8299618,
+      "rms": 0.08614833221228639,
+      "peak": 0.39462313055992126,
+      "channelMeasurements": [
+        {
+          "rms": 0.08680080088937799,
+          "pcmFloat32Sha256": "c58fe911dbe350fa0440e62898f1bf2a37b6dfed3f5693a59369d69c7af334d3"
+        },
+        {
+          "rms": 0.08549088402209606,
+          "pcmFloat32Sha256": "c923ee619bb75a825ed6c9743b295478a41fda86261fcbc4f7c6a97110d8c02b"
+        }
+      ]
+    },
+    {
+      "id": "home-photo",
+      "kind": "bgm",
+      "sha256": "f3e36a0907f82f13fc40f960821e31ae9f36e0691a15e4e70f6cef989c0a0c3e",
+      "bytes": 1404487,
+      "duration": 87.7,
+      "sampleRate": 44100,
+      "channels": 2,
+      "samples": 3867570,
+      "nonZero": 7735139,
+      "rms": 0.08759525444565355,
+      "peak": 0.4352480471134186,
+      "channelMeasurements": [
+        {
+          "rms": 0.08834160668961955,
+          "pcmFloat32Sha256": "7a6f1b305b496ddc75dcdfbb4593921bb9d69f2c129b944d32b20312dafff9dd"
+        },
+        {
+          "rms": 0.0868424880475804,
+          "pcmFloat32Sha256": "dafdade26f3d7a9d05547a8628c4ac63bc15fc60bc7a813a07d9099b05ad8d29"
+        }
+      ]
+    },
+    {
+      "id": "home-railway",
+      "kind": "bgm",
+      "sha256": "f8bb37a704104b151583f4628099fd4057361bfefd38eb4c7123576759c53d21",
+      "bytes": 1510637,
+      "duration": 94.35,
+      "sampleRate": 44100,
+      "channels": 2,
+      "samples": 4160835,
+      "nonZero": 8321669,
+      "rms": 0.08272801597329393,
+      "peak": 0.4423438310623169,
+      "channelMeasurements": [
+        {
+          "rms": 0.08909306588348875,
+          "pcmFloat32Sha256": "fa86130c02c813af9f81c4dde09d9c9e2260e8f866267ba300aa08d93462280e"
+        },
+        {
+          "rms": 0.0758305668265475,
+          "pcmFloat32Sha256": "0c8de81895de201c5151756b6261cce31e955522a140883146d604012e249bb7"
+        }
+      ]
+    },
+    {
+      "id": "door",
+      "kind": "se",
+      "sha256": "bbf77f44caf329fd03687050f8a432fbf98e79b2195b788c832b845b854c3043",
+      "bytes": 28224,
+      "duration": 1.1254195011337869,
+      "sampleRate": 44100,
+      "channels": 2,
+      "samples": 49631,
+      "nonZero": 51591,
+      "rms": 0.08606447524591467,
+      "peak": 0.5485713481903076,
+      "channelMeasurements": [
+        {
+          "rms": 0.0895536283512352,
+          "pcmFloat32Sha256": "6865aa91d8413cd54902abaf3201ee015642e6d161ab5dcccf8f4ba4727ea651"
+        },
+        {
+          "rms": 0.08242775896406597,
+          "pcmFloat32Sha256": "c2ec62a990ab69d7dc62f10ab9bd5f290fe340a22ac30ad5440813eabe5ff617"
+        }
+      ]
+    },
+    {
+      "id": "paper",
+      "kind": "se",
+      "sha256": "9c919a7ffbeda4cad6cbd2c445506335a2a90d18e39e96b1a9df5d40c1430650",
+      "bytes": 22568,
+      "duration": 0.8761678004535147,
+      "sampleRate": 44100,
+      "channels": 2,
+      "samples": 38639,
+      "nonZero": 77248,
+      "rms": 0.02857560820912166,
+      "peak": 0.4766463041305542,
+      "channelMeasurements": [
+        {
+          "rms": 0.03557816002344663,
+          "pcmFloat32Sha256": "1afd32ead08e78b8fb1388b872d437be6bb9553c97a371670447fcae2f169cbe"
+        },
+        {
+          "rms": 0.01916573239895794,
+          "pcmFloat32Sha256": "94cd2b68367cc91f6f503bdcb52ab563ef86ca6a31c4f2850fc37d0c31dd7099"
+        }
+      ]
+    },
+    {
+      "id": "stamp",
+      "kind": "se",
+      "sha256": "bf5507016f304cbc680fec2c6ffb5b345c6f12efaeb2edcc71f9ef6f9a375e10",
+      "bytes": 12537,
+      "duration": 0.4582086167800454,
+      "sampleRate": 44100,
+      "channels": 2,
+      "samples": 20207,
+      "nonZero": 39739,
+      "rms": 0.07231518071054893,
+      "peak": 0.541144847869873,
+      "channelMeasurements": [
+        {
+          "rms": 0.07039496708643009,
+          "pcmFloat32Sha256": "cc4216902c821d46905647945c24d695b7489162f3966dbfef6d57c0f11ce8ec"
+        },
+        {
+          "rms": 0.07418570840329775,
+          "pcmFloat32Sha256": "614a1929c52341604d6c40993a118b8c8d4aff03467e35672363ebb2c524a709"
+        }
+      ]
+    },
+    {
+      "id": "bell",
+      "kind": "se",
+      "sha256": "bbc7947f934276d2b76a9e13a947b8e39957ad7b0b3daa81ec519e8b26d5878b",
+      "bytes": 63319,
+      "duration": 2.580498866213152,
+      "sampleRate": 44100,
+      "channels": 2,
+      "samples": 113800,
+      "nonZero": 227596,
+      "rms": 0.012672325879456355,
+      "peak": 0.23457981646060944,
+      "channelMeasurements": [
+        {
+          "rms": 0.012532122649698153,
+          "pcmFloat32Sha256": "bd48f6cef4f94c846d5eee92f3a89f307c64587d6a05812a2825dcae0f3d79e9"
+        },
+        {
+          "rms": 0.012810994820200386,
+          "pcmFloat32Sha256": "9e88be5e1340f47f60349f4273d7629c43f5b637604ccf225085697f7591c290"
+        }
+      ]
+    },
+    {
+      "id": "hint",
+      "kind": "se",
+      "sha256": "65263935572acad667eda535efae72d1c1d3157185be5aab12b67439f046741a",
+      "bytes": 28544,
+      "duration": 1.04297052154195,
+      "sampleRate": 44100,
+      "channels": 2,
+      "samples": 45995,
+      "nonZero": 33016,
+      "rms": 0.03602351213675443,
+      "peak": 0.3544570207595825,
+      "channelMeasurements": [
+        {
+          "rms": 0.0353123400902189,
+          "pcmFloat32Sha256": "425d717f24a0ce000d3fefaa24d4b3e08d40f1a6f7a03495f11f86098e112b00"
+        },
+        {
+          "rms": 0.036720913532842646,
+          "pcmFloat32Sha256": "91066157d270df3e30144694f54e96ee225a4d730a307f5c347b6117d4cc40de"
+        }
+      ]
+    },
+    {
+      "id": "train",
+      "kind": "se",
+      "sha256": "c5074c49a2c60da7cd1790a8cc711cb87455095875f67c07cca737050969f9c6",
+      "bytes": 190336,
+      "duration": 7.815351473922902,
+      "sampleRate": 44100,
+      "channels": 2,
+      "samples": 344657,
+      "nonZero": 361252,
+      "rms": 0.03760805113768117,
+      "peak": 0.3729565143585205,
+      "channelMeasurements": [
+        {
+          "rms": 0.04088289784587917,
+          "pcmFloat32Sha256": "121a6b5a26c4f1453e97f7fc9a4f335879b72bcb903e892cbf091b58276bf60c"
+        },
+        {
+          "rms": 0.03401940158897995,
+          "pcmFloat32Sha256": "b0a05b6c68fb50e40dcc6b47515e63d3e2c1b79a2de02b713ccb1ce379b92421"
+        }
+      ]
+    }
+  ],
+  "bgmPlayback": [
+    {
+      "id": "title",
+      "via": "normal settings soundtrack preview",
+      "currentTime": 19.720618,
+      "duration": 94.9,
+      "url": "http://127.0.0.1:5181/audio/bgm/title.mp3",
+      "after": {
+        "currentTime": 20.691882,
+        "paused": false
+      },
+      "output": {
+        "state": "running",
+        "sampleRate": 48000,
+        "links": 4,
+        "maxRms": 0.05848259577939147,
+        "peak": 0.13474273681640625,
+        "points": [
+          {
+            "ms": 0,
+            "rms": 0.03661689344774856,
+            "peak": 0.09671182930469513
+          },
+          {
+            "ms": 49,
+            "rms": 0.03689448010446714,
+            "peak": 0.10201293975114822
+          },
+          {
+            "ms": 97,
+            "rms": 0.0358072466992541,
+            "peak": 0.09066616743803024
+          },
+          {
+            "ms": 149,
+            "rms": 0.03396723258059223,
+            "peak": 0.0840185284614563
+          },
+          {
+            "ms": 193,
+            "rms": 0.0334184032947319,
+            "peak": 0.07930251955986023
+          },
+          {
+            "ms": 242,
+            "rms": 0.025918740788745946,
+            "peak": 0.06750491261482239
+          },
+          {
+            "ms": 287,
+            "rms": 0.025915773080958292,
+            "peak": 0.07570309937000275
+          },
+          {
+            "ms": 335,
+            "rms": 0.02543807285933191,
+            "peak": 0.06279066205024719
+          },
+          {
+            "ms": 383,
+            "rms": 0.024277022414485115,
+            "peak": 0.06548476964235306
+          },
+          {
+            "ms": 429,
+            "rms": 0.021805027416992404,
+            "peak": 0.0524759367108345
+          },
+          {
+            "ms": 476,
+            "rms": 0.05351987520601844,
+            "peak": 0.13474273681640625
+          },
+          {
+            "ms": 524,
+            "rms": 0.05652359210590686,
+            "peak": 0.13058707118034363
+          },
+          {
+            "ms": 570,
+            "rms": 0.05848259577939147,
+            "peak": 0.12262378633022308
+          },
+          {
+            "ms": 616,
+            "rms": 0.046111314256861824,
+            "peak": 0.08188240230083466
+          },
+          {
+            "ms": 663,
+            "rms": 0.03923851509946083,
+            "peak": 0.07501061260700226
+          },
+          {
+            "ms": 711,
+            "rms": 0.03964463640928549,
+            "peak": 0.09716757386922836
+          },
+          {
+            "ms": 758,
+            "rms": 0.04133913148712766,
+            "peak": 0.09326114505529404
+          },
+          {
+            "ms": 806,
+            "rms": 0.033806651055403196,
+            "peak": 0.06834456324577332
+          },
+          {
+            "ms": 851,
+            "rms": 0.02420162270724866,
+            "peak": 0.05619183927774429
+          },
+          {
+            "ms": 897,
+            "rms": 0.0321876623742467,
+            "peak": 0.09846611320972443
+          }
+        ]
+      }
+    },
+    {
+      "id": "opening",
+      "via": "normal settings soundtrack preview",
+      "currentTime": 1.552834,
+      "duration": 66,
+      "url": "http://127.0.0.1:5181/audio/bgm/opening.mp3",
+      "after": {
+        "currentTime": 2.533878,
+        "paused": false
+      },
+      "output": {
+        "state": "running",
+        "sampleRate": 48000,
+        "links": 4,
+        "maxRms": 0.04719416050328278,
+        "peak": 0.11951613426208496,
+        "points": [
+          {
+            "ms": 0,
+            "rms": 0.04719416050328278,
+            "peak": 0.11470295488834381
+          },
+          {
+            "ms": 56,
+            "rms": 0.03887762789060731,
+            "peak": 0.07971788197755814
+          },
+          {
+            "ms": 111,
+            "rms": 0.031221693762837597,
+            "peak": 0.08043262362480164
+          },
+          {
+            "ms": 157,
+            "rms": 0.028433788527077283,
+            "peak": 0.06705367565155029
+          },
+          {
+            "ms": 203,
+            "rms": 0.02615423723030763,
+            "peak": 0.06859549880027771
+          },
+          {
+            "ms": 251,
+            "rms": 0.02452341656068549,
+            "peak": 0.05832304060459137
+          },
+          {
+            "ms": 298,
+            "rms": 0.02328544281783922,
+            "peak": 0.05407905578613281
+          },
+          {
+            "ms": 345,
+            "rms": 0.021644205162472504,
+            "peak": 0.05280423164367676
+          },
+          {
+            "ms": 392,
+            "rms": 0.022256957675678205,
+            "peak": 0.05750312656164169
+          },
+          {
+            "ms": 440,
+            "rms": 0.021682651458511552,
+            "peak": 0.056674715131521225
+          },
+          {
+            "ms": 491,
+            "rms": 0.018866646529174625,
+            "peak": 0.04358382523059845
+          },
+          {
+            "ms": 533,
+            "rms": 0.014861860631668878,
+            "peak": 0.04075177013874054
+          },
+          {
+            "ms": 583,
+            "rms": 0.012715099772315813,
+            "peak": 0.03593147546052933
+          },
+          {
+            "ms": 629,
+            "rms": 0.010623926557552685,
+            "peak": 0.027134103700518608
+          },
+          {
+            "ms": 676,
+            "rms": 0.040680215895803326,
+            "peak": 0.11951613426208496
+          },
+          {
+            "ms": 720,
+            "rms": 0.037096154688386965,
+            "peak": 0.0890231654047966
+          },
+          {
+            "ms": 768,
+            "rms": 0.03097750079438824,
+            "peak": 0.07037428021430969
+          },
+          {
+            "ms": 824,
+            "rms": 0.028793133106640136,
+            "peak": 0.06419279426336288
+          },
+          {
+            "ms": 877,
+            "rms": 0.023234962496004208,
+            "peak": 0.05466971546411514
+          }
+        ]
+      }
+    },
+    {
+      "id": "station",
+      "via": "normal settings soundtrack preview",
+      "currentTime": 1.532517,
+      "duration": 95.3,
+      "url": "http://127.0.0.1:5181/audio/bgm/station.mp3",
+      "after": {
+        "currentTime": 2.531124,
+        "paused": false
+      },
+      "output": {
+        "state": "running",
+        "sampleRate": 48000,
+        "links": 4,
+        "maxRms": 0.05660828526243007,
+        "peak": 0.14034835994243622,
+        "points": [
+          {
+            "ms": 0,
+            "rms": 0.007833866921912964,
+            "peak": 0.017427802085876465
+          },
+          {
+            "ms": 49,
+            "rms": 0.00824035057201336,
+            "peak": 0.01771211251616478
+          },
+          {
+            "ms": 91,
+            "rms": 0.00729193167255589,
+            "peak": 0.01624198630452156
+          },
+          {
+            "ms": 142,
+            "rms": 0.05301246094920018,
+            "peak": 0.09667395055294037
+          },
+          {
+            "ms": 198,
+            "rms": 0.05065637065938103,
+            "peak": 0.09389814734458923
+          },
+          {
+            "ms": 243,
+            "rms": 0.04601883262651647,
+            "peak": 0.07771691679954529
+          },
+          {
+            "ms": 300,
+            "rms": 0.03875780757113867,
+            "peak": 0.0697820782661438
+          },
+          {
+            "ms": 359,
+            "rms": 0.03562960263110872,
+            "peak": 0.0649421215057373
+          },
+          {
+            "ms": 415,
+            "rms": 0.03205941332567037,
+            "peak": 0.05914594233036041
+          },
+          {
+            "ms": 459,
+            "rms": 0.02819735120010827,
+            "peak": 0.052941665053367615
+          },
+          {
+            "ms": 505,
+            "rms": 0.027952686072364716,
+            "peak": 0.05156737193465233
+          },
+          {
+            "ms": 560,
+            "rms": 0.023704200355261006,
+            "peak": 0.04456806927919388
+          },
+          {
+            "ms": 613,
+            "rms": 0.05660828526243007,
+            "peak": 0.14034835994243622
+          },
+          {
+            "ms": 660,
+            "rms": 0.044768098567657774,
+            "peak": 0.11348840594291687
+          },
+          {
+            "ms": 705,
+            "rms": 0.03629181113110456,
+            "peak": 0.08702480792999268
+          },
+          {
+            "ms": 753,
+            "rms": 0.0293120276780175,
+            "peak": 0.07373413443565369
+          },
+          {
+            "ms": 798,
+            "rms": 0.022515892373079143,
+            "peak": 0.053393952548503876
+          },
+          {
+            "ms": 845,
+            "rms": 0.017247480396832788,
+            "peak": 0.04144013673067093
+          },
+          {
+            "ms": 892,
+            "rms": 0.01364527890244474,
+            "peak": 0.03667085990309715
+          }
+        ]
+      }
+    },
+    {
+      "id": "district-1",
+      "via": "normal settings soundtrack preview",
+      "currentTime": 1.511473,
+      "duration": 95.66,
+      "url": "http://127.0.0.1:5181/audio/bgm/district-1.mp3",
+      "after": {
+        "currentTime": 2.452608,
+        "paused": false
+      },
+      "output": {
+        "state": "running",
+        "sampleRate": 48000,
+        "links": 4,
+        "maxRms": 0.060837577606710276,
+        "peak": 0.13565069437026978,
+        "points": [
+          {
+            "ms": 0,
+            "rms": 0.016408412969788358,
+            "peak": 0.042360320687294006
+          },
+          {
+            "ms": 51,
+            "rms": 0.017678167350398184,
+            "peak": 0.04452736675739288
+          },
+          {
+            "ms": 95,
+            "rms": 0.017630411832466858,
+            "peak": 0.04452736675739288
+          },
+          {
+            "ms": 141,
+            "rms": 0.01590936094491567,
+            "peak": 0.04261276125907898
+          },
+          {
+            "ms": 186,
+            "rms": 0.031694673355244125,
+            "peak": 0.1222333237528801
+          },
+          {
+            "ms": 228,
+            "rms": 0.060837577606710276,
+            "peak": 0.1222333237528801
+          },
+          {
+            "ms": 279,
+            "rms": 0.04321316825808243,
+            "peak": 0.09036210924386978
+          },
+          {
+            "ms": 327,
+            "rms": 0.02909961231031248,
+            "peak": 0.0614677295088768
+          },
+          {
+            "ms": 371,
+            "rms": 0.026957860354249248,
+            "peak": 0.05688561499118805
+          },
+          {
+            "ms": 418,
+            "rms": 0.02373293125450489,
+            "peak": 0.05898582190275192
+          },
+          {
+            "ms": 466,
+            "rms": 0.014818882567383526,
+            "peak": 0.04361793398857117
+          },
+          {
+            "ms": 511,
+            "rms": 0.030388395611228847,
+            "peak": 0.10040456801652908
+          },
+          {
+            "ms": 557,
+            "rms": 0.05977850034704396,
+            "peak": 0.13565069437026978
+          },
+          {
+            "ms": 603,
+            "rms": 0.050646474770231514,
+            "peak": 0.11228452622890472
+          },
+          {
+            "ms": 650,
+            "rms": 0.04232824560578172,
+            "peak": 0.0948501005768776
+          },
+          {
+            "ms": 697,
+            "rms": 0.03545439803200495,
+            "peak": 0.07755343616008759
+          },
+          {
+            "ms": 743,
+            "rms": 0.03731511476133164,
+            "peak": 0.07629336416721344
+          },
+          {
+            "ms": 791,
+            "rms": 0.030872915563186137,
+            "peak": 0.07017065584659576
+          },
+          {
+            "ms": 836,
+            "rms": 0.0325635407908207,
+            "peak": 0.06988635659217834
+          },
+          {
+            "ms": 883,
+            "rms": 0.026476585764111143,
+            "peak": 0.07964006811380386
+          }
+        ]
+      }
+    },
+    {
+      "id": "district-2",
+      "via": "normal settings soundtrack preview",
+      "currentTime": 1.422222,
+      "duration": 95.54,
+      "url": "http://127.0.0.1:5181/audio/bgm/district-2.mp3",
+      "after": {
+        "currentTime": 2.33941,
+        "paused": false
+      },
+      "output": {
+        "state": "running",
+        "sampleRate": 48000,
+        "links": 4,
+        "maxRms": 0.03666927536720341,
+        "peak": 0.09916841238737106,
+        "points": [
+          {
+            "ms": 0,
+            "rms": 0.03191309962358328,
+            "peak": 0.07568154484033585
+          },
+          {
+            "ms": 40,
+            "rms": 0.030773404966814105,
+            "peak": 0.06704489886760712
+          },
+          {
+            "ms": 88,
+            "rms": 0.03198803465152921,
+            "peak": 0.06786520034074783
+          },
+          {
+            "ms": 133,
+            "rms": 0.03201078824615049,
+            "peak": 0.06456398963928223
+          },
+          {
+            "ms": 180,
+            "rms": 0.03002149636888627,
+            "peak": 0.05829905346035957
+          },
+          {
+            "ms": 227,
+            "rms": 0.026891115748024698,
+            "peak": 0.055098287761211395
+          },
+          {
+            "ms": 274,
+            "rms": 0.02952718944718893,
+            "peak": 0.08020693063735962
+          },
+          {
+            "ms": 316,
+            "rms": 0.02996505730539481,
+            "peak": 0.07728724181652069
+          },
+          {
+            "ms": 367,
+            "rms": 0.02758777007865983,
+            "peak": 0.06891991943120956
+          },
+          {
+            "ms": 414,
+            "rms": 0.02736054188342241,
+            "peak": 0.06408585608005524
+          },
+          {
+            "ms": 454,
+            "rms": 0.02585601896333337,
+            "peak": 0.06408585608005524
+          },
+          {
+            "ms": 495,
+            "rms": 0.024863812577639408,
+            "peak": 0.060795847326517105
+          },
+          {
+            "ms": 535,
+            "rms": 0.019423055705115634,
+            "peak": 0.04751830920577049
+          },
+          {
+            "ms": 575,
+            "rms": 0.01666398834670581,
+            "peak": 0.04159097746014595
+          },
+          {
+            "ms": 616,
+            "rms": 0.03666927536720341,
+            "peak": 0.09916841238737106
+          },
+          {
+            "ms": 656,
+            "rms": 0.033400301380338074,
+            "peak": 0.07713164389133453
+          },
+          {
+            "ms": 711,
+            "rms": 0.029339451632635776,
+            "peak": 0.0703483372926712
+          },
+          {
+            "ms": 752,
+            "rms": 0.028496055578453146,
+            "peak": 0.0692635327577591
+          },
+          {
+            "ms": 792,
+            "rms": 0.02695146106742517,
+            "peak": 0.061635978519916534
+          },
+          {
+            "ms": 833,
+            "rms": 0.025679303339136827,
+            "peak": 0.050439201295375824
+          },
+          {
+            "ms": 874,
+            "rms": 0.024158676285249224,
+            "peak": 0.04531146585941315
+          }
+        ]
+      }
+    },
+    {
+      "id": "district-3",
+      "via": "normal settings soundtrack preview",
+      "currentTime": 1.422222,
+      "duration": 95.400249,
+      "url": "http://127.0.0.1:5181/audio/bgm/district-3.mp3",
+      "after": {
+        "currentTime": 2.35102,
+        "paused": false
+      },
+      "output": {
+        "state": "running",
+        "sampleRate": 48000,
+        "links": 4,
+        "maxRms": 0.08327513190852873,
+        "peak": 0.160928413271904,
+        "points": [
+          {
+            "ms": 0,
+            "rms": 0.025456730518356493,
+            "peak": 0.05992273986339569
+          },
+          {
+            "ms": 41,
+            "rms": 0.020260192439195884,
+            "peak": 0.040294572710990906
+          },
+          {
+            "ms": 82,
+            "rms": 0.018337760513289177,
+            "peak": 0.036731064319610596
+          },
+          {
+            "ms": 123,
+            "rms": 0.0158971506850609,
+            "peak": 0.0270858071744442
+          },
+          {
+            "ms": 164,
+            "rms": 0.014184267618280863,
+            "peak": 0.02553299069404602
+          },
+          {
+            "ms": 206,
+            "rms": 0.012152781724771933,
+            "peak": 0.023821398615837097
+          },
+          {
+            "ms": 247,
+            "rms": 0.016783363357596507,
+            "peak": 0.059596046805381775
+          },
+          {
+            "ms": 288,
+            "rms": 0.013476405190414504,
+            "peak": 0.03888828307390213
+          },
+          {
+            "ms": 329,
+            "rms": 0.010718429782014182,
+            "peak": 0.022656917572021484
+          },
+          {
+            "ms": 370,
+            "rms": 0.00921438568354427,
+            "peak": 0.020629940554499626
+          },
+          {
+            "ms": 413,
+            "rms": 0.003691696894071118,
+            "peak": 0.012677835300564766
+          },
+          {
+            "ms": 456,
+            "rms": 0.0038593714403329553,
+            "peak": 0.01235667522996664
+          },
+          {
+            "ms": 498,
+            "rms": 0.010749826564382768,
+            "peak": 0.055245883762836456
+          },
+          {
+            "ms": 539,
+            "rms": 0.08327513190852873,
+            "peak": 0.160928413271904
+          },
+          {
+            "ms": 579,
+            "rms": 0.05753668613410431,
+            "peak": 0.10630873590707779
+          },
+          {
+            "ms": 621,
+            "rms": 0.04245069368604679,
+            "peak": 0.08018912374973297
+          },
+          {
+            "ms": 667,
+            "rms": 0.03244451621581178,
+            "peak": 0.06125160679221153
+          },
+          {
+            "ms": 716,
+            "rms": 0.022853098116429545,
+            "peak": 0.05176088213920593
+          },
+          {
+            "ms": 760,
+            "rms": 0.021728763233623116,
+            "peak": 0.04433482885360718
+          },
+          {
+            "ms": 806,
+            "rms": 0.024228716966038434,
+            "peak": 0.05892825871706009
+          },
+          {
+            "ms": 855,
+            "rms": 0.017937025105755726,
+            "peak": 0.05002545192837715
+          }
+        ]
+      }
+    },
+    {
+      "id": "district-4",
+      "via": "normal settings soundtrack preview",
+      "currentTime": 1.429829,
+      "duration": 95.75,
+      "url": "http://127.0.0.1:5181/audio/bgm/district-4.mp3",
+      "after": {
+        "currentTime": 2.339442,
+        "paused": false
+      },
+      "output": {
+        "state": "running",
+        "sampleRate": 48000,
+        "links": 4,
+        "maxRms": 0.061281615357005575,
+        "peak": 0.15029415488243103,
+        "points": [
+          {
+            "ms": 0,
+            "rms": 0.024888534710168955,
+            "peak": 0.05918135493993759
+          },
+          {
+            "ms": 42,
+            "rms": 0.02387863353721452,
+            "peak": 0.05729467049241066
+          },
+          {
+            "ms": 82,
+            "rms": 0.02303488775641486,
+            "peak": 0.054408520460128784
+          },
+          {
+            "ms": 123,
+            "rms": 0.021882067586590268,
+            "peak": 0.05214761197566986
+          },
+          {
+            "ms": 164,
+            "rms": 0.02060328800109931,
+            "peak": 0.048383839428424835
+          },
+          {
+            "ms": 204,
+            "rms": 0.02027435999564123,
+            "peak": 0.042099323123693466
+          },
+          {
+            "ms": 246,
+            "rms": 0.019852398244952933,
+            "peak": 0.04241902381181717
+          },
+          {
+            "ms": 286,
+            "rms": 0.016335455105019814,
+            "peak": 0.03574162349104881
+          },
+          {
+            "ms": 327,
+            "rms": 0.022936004813081837,
+            "peak": 0.049490995705127716
+          },
+          {
+            "ms": 368,
+            "rms": 0.024038599956852605,
+            "peak": 0.04441610723733902
+          },
+          {
+            "ms": 408,
+            "rms": 0.022978793238346264,
+            "peak": 0.044253021478652954
+          },
+          {
+            "ms": 449,
+            "rms": 0.02087700672893834,
+            "peak": 0.03990434110164642
+          },
+          {
+            "ms": 493,
+            "rms": 0.01913109690004857,
+            "peak": 0.03813605010509491
+          },
+          {
+            "ms": 537,
+            "rms": 0.017355710667484606,
+            "peak": 0.034946050494909286
+          },
+          {
+            "ms": 584,
+            "rms": 0.018239932008914102,
+            "peak": 0.03399915620684624
+          },
+          {
+            "ms": 624,
+            "rms": 0.01590917429746319,
+            "peak": 0.03219078481197357
+          },
+          {
+            "ms": 666,
+            "rms": 0.04711793210964385,
+            "peak": 0.15029415488243103
+          },
+          {
+            "ms": 706,
+            "rms": 0.061281615357005575,
+            "peak": 0.11959454417228699
+          },
+          {
+            "ms": 747,
+            "rms": 0.05204231752531764,
+            "peak": 0.10084112733602524
+          },
+          {
+            "ms": 787,
+            "rms": 0.04238766031163929,
+            "peak": 0.08507583290338516
+          },
+          {
+            "ms": 828,
+            "rms": 0.03705511741950826,
+            "peak": 0.07684783637523651
+          },
+          {
+            "ms": 868,
+            "rms": 0.03475266786631708,
+            "peak": 0.07088874280452728
+          }
+        ]
+      }
+    },
+    {
+      "id": "district-5",
+      "via": "normal settings soundtrack preview",
+      "currentTime": 1.43093,
+      "duration": 94.7,
+      "url": "http://127.0.0.1:5181/audio/bgm/district-5.mp3",
+      "after": {
+        "currentTime": 2.378788,
+        "paused": false
+      },
+      "output": {
+        "state": "running",
+        "sampleRate": 48000,
+        "links": 4,
+        "maxRms": 0.04801560885775038,
+        "peak": 0.11693428456783295,
+        "points": [
+          {
+            "ms": 0,
+            "rms": 0.01602551431718109,
+            "peak": 0.08742359280586243
+          },
+          {
+            "ms": 41,
+            "rms": 0.04801560885775038,
+            "peak": 0.11693428456783295
+          },
+          {
+            "ms": 83,
+            "rms": 0.03526997757981659,
+            "peak": 0.0844489112496376
+          },
+          {
+            "ms": 124,
+            "rms": 0.029106411332177125,
+            "peak": 0.07038525491952896
+          },
+          {
+            "ms": 164,
+            "rms": 0.0248138257392515,
+            "peak": 0.06504812836647034
+          },
+          {
+            "ms": 205,
+            "rms": 0.02200979328526925,
+            "peak": 0.053834401071071625
+          },
+          {
+            "ms": 246,
+            "rms": 0.019947265576155487,
+            "peak": 0.0456622838973999
+          },
+          {
+            "ms": 286,
+            "rms": 0.01944133798813011,
+            "peak": 0.048319652676582336
+          },
+          {
+            "ms": 327,
+            "rms": 0.018785272907868668,
+            "peak": 0.050065163522958755
+          },
+          {
+            "ms": 367,
+            "rms": 0.017565037925265058,
+            "peak": 0.0396813303232193
+          },
+          {
+            "ms": 407,
+            "rms": 0.016433939305404377,
+            "peak": 0.03804546594619751
+          },
+          {
+            "ms": 448,
+            "rms": 0.017988626525135467,
+            "peak": 0.05529176816344261
+          },
+          {
+            "ms": 489,
+            "rms": 0.01709676224133724,
+            "peak": 0.04723802208900452
+          },
+          {
+            "ms": 529,
+            "rms": 0.01538119797967412,
+            "peak": 0.040193118155002594
+          },
+          {
+            "ms": 570,
+            "rms": 0.014985068660053847,
+            "peak": 0.04035529866814613
+          },
+          {
+            "ms": 611,
+            "rms": 0.016506787893723198,
+            "peak": 0.0430634580552578
+          },
+          {
+            "ms": 651,
+            "rms": 0.01325962397408666,
+            "peak": 0.03141847252845764
+          },
+          {
+            "ms": 692,
+            "rms": 0.011887622248585068,
+            "peak": 0.029838060960173607
+          },
+          {
+            "ms": 733,
+            "rms": 0.011562353893157415,
+            "peak": 0.028796833008527756
+          },
+          {
+            "ms": 775,
+            "rms": 0.01038447020694554,
+            "peak": 0.027191203087568283
+          },
+          {
+            "ms": 815,
+            "rms": 0.02061146613320871,
+            "peak": 0.0730975791811943
+          },
+          {
+            "ms": 856,
+            "rms": 0.041025090463282336,
+            "peak": 0.09378798305988312
+          },
+          {
+            "ms": 896,
+            "rms": 0.029317223376517623,
+            "peak": 0.0608539804816246
+          }
+        ]
+      }
+    },
+    {
+      "id": "district-6",
+      "via": "normal settings soundtrack preview",
+      "currentTime": 1.44254,
+      "duration": 96.1,
+      "url": "http://127.0.0.1:5181/audio/bgm/district-6.mp3",
+      "after": {
+        "currentTime": 2.380045,
+        "paused": false
+      },
+      "output": {
+        "state": "running",
+        "sampleRate": 48000,
+        "links": 4,
+        "maxRms": 0.06775169154141181,
+        "peak": 0.13895487785339355,
+        "points": [
+          {
+            "ms": 0,
+            "rms": 0.026675663566914504,
+            "peak": 0.06759180128574371
+          },
+          {
+            "ms": 47,
+            "rms": 0.019465654968031935,
+            "peak": 0.05359215289354324
+          },
+          {
+            "ms": 88,
+            "rms": 0.0166891122749668,
+            "peak": 0.048348113894462585
+          },
+          {
+            "ms": 129,
+            "rms": 0.018044304497484783,
+            "peak": 0.042517099529504776
+          },
+          {
+            "ms": 170,
+            "rms": 0.02203506925768882,
+            "peak": 0.05341633781790733
+          },
+          {
+            "ms": 210,
+            "rms": 0.020907206759226468,
+            "peak": 0.05232444405555725
+          },
+          {
+            "ms": 252,
+            "rms": 0.018891673481399765,
+            "peak": 0.04394806921482086
+          },
+          {
+            "ms": 293,
+            "rms": 0.018321563189496817,
+            "peak": 0.0394144281744957
+          },
+          {
+            "ms": 345,
+            "rms": 0.015665122932913837,
+            "peak": 0.031980790197849274
+          },
+          {
+            "ms": 388,
+            "rms": 0.013523931318539692,
+            "peak": 0.031487856060266495
+          },
+          {
+            "ms": 429,
+            "rms": 0.01074947570766138,
+            "peak": 0.024208620190620422
+          },
+          {
+            "ms": 470,
+            "rms": 0.036508435633186384,
+            "peak": 0.09312915056943893
+          },
+          {
+            "ms": 511,
+            "rms": 0.03633390073889693,
+            "peak": 0.07797127962112427
+          },
+          {
+            "ms": 564,
+            "rms": 0.028063942942444464,
+            "peak": 0.059921830892562866
+          },
+          {
+            "ms": 604,
+            "rms": 0.022731856430494694,
+            "peak": 0.04852629452943802
+          },
+          {
+            "ms": 645,
+            "rms": 0.020292280147553722,
+            "peak": 0.03978351876139641
+          },
+          {
+            "ms": 686,
+            "rms": 0.019636252770505753,
+            "peak": 0.03925072401762009
+          },
+          {
+            "ms": 726,
+            "rms": 0.017805203325670756,
+            "peak": 0.03638173267245293
+          },
+          {
+            "ms": 767,
+            "rms": 0.01727567737254544,
+            "peak": 0.03602594509720802
+          },
+          {
+            "ms": 808,
+            "rms": 0.031437955391364195,
+            "peak": 0.13895487785339355
+          },
+          {
+            "ms": 848,
+            "rms": 0.06775169154141181,
+            "peak": 0.13895487785339355
+          },
+          {
+            "ms": 890,
+            "rms": 0.04941638727725816,
+            "peak": 0.11362597346305847
+          }
+        ]
+      }
+    },
+    {
+      "id": "home",
+      "via": "normal settings soundtrack preview",
+      "currentTime": 1.425037,
+      "duration": 94.45,
+      "url": "http://127.0.0.1:5181/audio/bgm/home.mp3",
+      "after": {
+        "currentTime": 2.373369,
+        "paused": false
+      },
+      "output": {
+        "state": "running",
+        "sampleRate": 48000,
+        "links": 4,
+        "maxRms": 0.04957031087206113,
+        "peak": 0.11467580497264862,
+        "points": [
+          {
+            "ms": 0,
+            "rms": 0.04957031087206113,
+            "peak": 0.11467580497264862
+          },
+          {
+            "ms": 41,
+            "rms": 0.04625179335819806,
+            "peak": 0.10172615945339203
+          },
+          {
+            "ms": 84,
+            "rms": 0.04422509303332045,
+            "peak": 0.08471918106079102
+          },
+          {
+            "ms": 125,
+            "rms": 0.038996665011568815,
+            "peak": 0.0790756493806839
+          },
+          {
+            "ms": 166,
+            "rms": 0.03620905407856436,
+            "peak": 0.08127732574939728
+          },
+          {
+            "ms": 210,
+            "rms": 0.0352838554217224,
+            "peak": 0.08236798644065857
+          },
+          {
+            "ms": 251,
+            "rms": 0.03299040573431965,
+            "peak": 0.0743972510099411
+          },
+          {
+            "ms": 293,
+            "rms": 0.030971679216908254,
+            "peak": 0.063774473965168
+          },
+          {
+            "ms": 351,
+            "rms": 0.029377245115689152,
+            "peak": 0.06857374310493469
+          },
+          {
+            "ms": 396,
+            "rms": 0.029077590119966846,
+            "peak": 0.07293738424777985
+          },
+          {
+            "ms": 436,
+            "rms": 0.026551223670309067,
+            "peak": 0.06704703718423843
+          },
+          {
+            "ms": 477,
+            "rms": 0.026047958850431048,
+            "peak": 0.06053357571363449
+          },
+          {
+            "ms": 517,
+            "rms": 0.02648047868939889,
+            "peak": 0.052728213369846344
+          },
+          {
+            "ms": 585,
+            "rms": 0.023488326580589008,
+            "peak": 0.05077948421239853
+          },
+          {
+            "ms": 641,
+            "rms": 0.021374308954811128,
+            "peak": 0.045056868344545364
+          },
+          {
+            "ms": 684,
+            "rms": 0.023037694628473146,
+            "peak": 0.05938874930143356
+          },
+          {
+            "ms": 727,
+            "rms": 0.024772346646349527,
+            "peak": 0.06499717384576797
+          },
+          {
+            "ms": 778,
+            "rms": 0.023620743908168103,
+            "peak": 0.0660761371254921
+          },
+          {
+            "ms": 818,
+            "rms": 0.021133051870989603,
+            "peak": 0.06253547966480255
+          },
+          {
+            "ms": 859,
+            "rms": 0.021050374229381625,
+            "peak": 0.062080733478069305
+          },
+          {
+            "ms": 899,
+            "rms": 0.02136018175117754,
+            "peak": 0.057380665093660355
+          }
+        ]
+      }
+    },
+    {
+      "id": "river",
+      "via": "normal settings soundtrack preview",
+      "currentTime": 1.43093,
+      "duration": 95.66,
+      "url": "http://127.0.0.1:5181/audio/bgm/river.mp3",
+      "after": {
+        "currentTime": 2.378122,
+        "paused": false
+      },
+      "output": {
+        "state": "running",
+        "sampleRate": 48000,
+        "links": 4,
+        "maxRms": 0.04251036907639576,
+        "peak": 0.10022521764039993,
+        "points": [
+          {
+            "ms": 0,
+            "rms": 0.016868428966974953,
+            "peak": 0.038780152797698975
+          },
+          {
+            "ms": 40,
+            "rms": 0.015447816855595271,
+            "peak": 0.03682911396026611
+          },
+          {
+            "ms": 82,
+            "rms": 0.013863831603382695,
+            "peak": 0.031081192195415497
+          },
+          {
+            "ms": 128,
+            "rms": 0.011912668357457714,
+            "peak": 0.027748089283704758
+          },
+          {
+            "ms": 170,
+            "rms": 0.008752855453410105,
+            "peak": 0.02207675762474537
+          },
+          {
+            "ms": 221,
+            "rms": 0.039433851936292785,
+            "peak": 0.10022521764039993
+          },
+          {
+            "ms": 262,
+            "rms": 0.04251036907639576,
+            "peak": 0.08469130098819733
+          },
+          {
+            "ms": 303,
+            "rms": 0.03687751970005243,
+            "peak": 0.07484395802021027
+          },
+          {
+            "ms": 344,
+            "rms": 0.03061591547052014,
+            "peak": 0.06188987195491791
+          },
+          {
+            "ms": 386,
+            "rms": 0.02688064724491981,
+            "peak": 0.056885428726673126
+          },
+          {
+            "ms": 427,
+            "rms": 0.024333849024454523,
+            "peak": 0.054246023297309875
+          },
+          {
+            "ms": 467,
+            "rms": 0.02287082805192969,
+            "peak": 0.05281440541148186
+          },
+          {
+            "ms": 508,
+            "rms": 0.022373088033841842,
+            "peak": 0.04914321005344391
+          },
+          {
+            "ms": 549,
+            "rms": 0.020145597969852963,
+            "peak": 0.051396265625953674
+          },
+          {
+            "ms": 590,
+            "rms": 0.021833333802483687,
+            "peak": 0.048995327204465866
+          },
+          {
+            "ms": 631,
+            "rms": 0.020930158392887636,
+            "peak": 0.04866713285446167
+          },
+          {
+            "ms": 671,
+            "rms": 0.01805776586539079,
+            "peak": 0.04151683300733566
+          },
+          {
+            "ms": 713,
+            "rms": 0.01899956305446437,
+            "peak": 0.05059035122394562
+          },
+          {
+            "ms": 753,
+            "rms": 0.01696752633701355,
+            "peak": 0.03942364454269409
+          },
+          {
+            "ms": 810,
+            "rms": 0.019867127713128898,
+            "peak": 0.047518834471702576
+          },
+          {
+            "ms": 852,
+            "rms": 0.017115715873996056,
+            "peak": 0.039274320006370544
+          },
+          {
+            "ms": 892,
+            "rms": 0.01560422639425082,
+            "peak": 0.042528800666332245
+          }
+        ]
+      }
+    },
+    {
+      "id": "bridge",
+      "via": "normal settings soundtrack preview",
+      "currentTime": 1.471565,
+      "duration": 93.3,
+      "url": "http://127.0.0.1:5181/audio/bgm/bridge.mp3",
+      "after": {
+        "currentTime": 2.411973,
+        "paused": false
+      },
+      "output": {
+        "state": "running",
+        "sampleRate": 48000,
+        "links": 4,
+        "maxRms": 0.055992904787434676,
+        "peak": 0.13186296820640564,
+        "points": [
+          {
+            "ms": 0,
+            "rms": 0.02137186421446511,
+            "peak": 0.047385744750499725
+          },
+          {
+            "ms": 54,
+            "rms": 0.018506023576807924,
+            "peak": 0.04242769628763199
+          },
+          {
+            "ms": 95,
+            "rms": 0.015049281946387888,
+            "peak": 0.03402308374643326
+          },
+          {
+            "ms": 151,
+            "rms": 0.018960725427730234,
+            "peak": 0.05058488994836807
+          },
+          {
+            "ms": 191,
+            "rms": 0.020429017154737595,
+            "peak": 0.05187547951936722
+          },
+          {
+            "ms": 249,
+            "rms": 0.016934720078693722,
+            "peak": 0.03923723101615906
+          },
+          {
+            "ms": 290,
+            "rms": 0.01542834781206509,
+            "peak": 0.03519025444984436
+          },
+          {
+            "ms": 337,
+            "rms": 0.014172588474863256,
+            "peak": 0.03251403197646141
+          },
+          {
+            "ms": 385,
+            "rms": 0.011845331233157131,
+            "peak": 0.02777501940727234
+          },
+          {
+            "ms": 432,
+            "rms": 0.011492115622489692,
+            "peak": 0.026777856051921844
+          },
+          {
+            "ms": 475,
+            "rms": 0.014336906598727958,
+            "peak": 0.032619912177324295
+          },
+          {
+            "ms": 532,
+            "rms": 0.013077324963186938,
+            "peak": 0.03188519552350044
+          },
+          {
+            "ms": 573,
+            "rms": 0.012364720390462903,
+            "peak": 0.028075311332941055
+          },
+          {
+            "ms": 614,
+            "rms": 0.04180446659571589,
+            "peak": 0.13186296820640564
+          },
+          {
+            "ms": 660,
+            "rms": 0.055992904787434676,
+            "peak": 0.11810092628002167
+          },
+          {
+            "ms": 714,
+            "rms": 0.05000518757788389,
+            "peak": 0.10557534545660019
+          },
+          {
+            "ms": 757,
+            "rms": 0.04653422628894134,
+            "peak": 0.09906438738107681
+          },
+          {
+            "ms": 809,
+            "rms": 0.04360717889196133,
+            "peak": 0.08420777320861816
+          },
+          {
+            "ms": 849,
+            "rms": 0.043109383282965215,
+            "peak": 0.0885554850101471
+          },
+          {
+            "ms": 890,
+            "rms": 0.0425077911205641,
+            "peak": 0.08746456354856491
+          }
+        ]
+      }
+    },
+    {
+      "id": "old-stop",
+      "via": "normal settings soundtrack preview",
+      "currentTime": 1.43093,
+      "duration": 94.6,
+      "url": "http://127.0.0.1:5181/audio/bgm/old-stop.mp3",
+      "after": {
+        "currentTime": 2.348922,
+        "paused": false
+      },
+      "output": {
+        "state": "running",
+        "sampleRate": 48000,
+        "links": 4,
+        "maxRms": 0.07233066696180368,
+        "peak": 0.1497139036655426,
+        "points": [
+          {
+            "ms": 0,
+            "rms": 0.015375659204692626,
+            "peak": 0.03631257638335228
+          },
+          {
+            "ms": 40,
+            "rms": 0.014114764277360619,
+            "peak": 0.0315682590007782
+          },
+          {
+            "ms": 82,
+            "rms": 0.012889254709607018,
+            "peak": 0.027165517210960388
+          },
+          {
+            "ms": 122,
+            "rms": 0.01109072081652824,
+            "peak": 0.026179490610957146
+          },
+          {
+            "ms": 164,
+            "rms": 0.01005124694381506,
+            "peak": 0.02302013710141182
+          },
+          {
+            "ms": 205,
+            "rms": 0.011351948526406516,
+            "peak": 0.026035048067569733
+          },
+          {
+            "ms": 245,
+            "rms": 0.014176130761129278,
+            "peak": 0.03855050727725029
+          },
+          {
+            "ms": 286,
+            "rms": 0.013726079555444044,
+            "peak": 0.03355518355965614
+          },
+          {
+            "ms": 328,
+            "rms": 0.012944866674689862,
+            "peak": 0.033439479768276215
+          },
+          {
+            "ms": 368,
+            "rms": 0.011835776175108037,
+            "peak": 0.03240934759378433
+          },
+          {
+            "ms": 408,
+            "rms": 0.010257047903793053,
+            "peak": 0.02527131699025631
+          },
+          {
+            "ms": 449,
+            "rms": 0.009060513431761206,
+            "peak": 0.023376550525426865
+          },
+          {
+            "ms": 490,
+            "rms": 0.008853803545473259,
+            "peak": 0.023153819143772125
+          },
+          {
+            "ms": 531,
+            "rms": 0.008997841606415917,
+            "peak": 0.02065698802471161
+          },
+          {
+            "ms": 583,
+            "rms": 0.008905988981879415,
+            "peak": 0.019303709268569946
+          },
+          {
+            "ms": 624,
+            "rms": 0.01152994809194366,
+            "peak": 0.05021551251411438
+          },
+          {
+            "ms": 664,
+            "rms": 0.07233066696180368,
+            "peak": 0.1497139036655426
+          },
+          {
+            "ms": 705,
+            "rms": 0.06820493063807544,
+            "peak": 0.13044801354408264
+          },
+          {
+            "ms": 745,
+            "rms": 0.05896326472449181,
+            "peak": 0.11951883137226105
+          },
+          {
+            "ms": 786,
+            "rms": 0.051795529874519894,
+            "peak": 0.0997593104839325
+          },
+          {
+            "ms": 827,
+            "rms": 0.04557473616325012,
+            "peak": 0.08683717250823975
+          },
+          {
+            "ms": 868,
+            "rms": 0.04153031200458004,
+            "peak": 0.08130217343568802
+          }
+        ]
+      }
+    },
+    {
+      "id": "train",
+      "via": "normal settings soundtrack preview",
+      "currentTime": 1.432019,
+      "duration": 93.7,
+      "url": "http://127.0.0.1:5181/audio/bgm/train.mp3",
+      "after": {
+        "currentTime": 2.37424,
+        "paused": false
+      },
+      "output": {
+        "state": "running",
+        "sampleRate": 48000,
+        "links": 4,
+        "maxRms": 0.06184328252350699,
+        "peak": 0.11484824120998383,
+        "points": [
+          {
+            "ms": 0,
+            "rms": 0.06184328252350699,
+            "peak": 0.11484824120998383
+          },
+          {
+            "ms": 40,
+            "rms": 0.035412730296239946,
+            "peak": 0.07147137075662613
+          },
+          {
+            "ms": 81,
+            "rms": 0.02641238035653604,
+            "peak": 0.056474342942237854
+          },
+          {
+            "ms": 121,
+            "rms": 0.02217460497914193,
+            "peak": 0.04930911213159561
+          },
+          {
+            "ms": 162,
+            "rms": 0.017412410773225553,
+            "peak": 0.03908620774745941
+          },
+          {
+            "ms": 204,
+            "rms": 0.02025300334792004,
+            "peak": 0.052930645644664764
+          },
+          {
+            "ms": 244,
+            "rms": 0.039615282593931773,
+            "peak": 0.10165037214756012
+          },
+          {
+            "ms": 285,
+            "rms": 0.039977662137516634,
+            "peak": 0.09375728666782379
+          },
+          {
+            "ms": 326,
+            "rms": 0.02470622166218284,
+            "peak": 0.05604581534862518
+          },
+          {
+            "ms": 366,
+            "rms": 0.018816605967208806,
+            "peak": 0.04204186052083969
+          },
+          {
+            "ms": 406,
+            "rms": 0.015784897136473512,
+            "peak": 0.03474348038434982
+          },
+          {
+            "ms": 448,
+            "rms": 0.012982251153980844,
+            "peak": 0.028259262442588806
+          },
+          {
+            "ms": 489,
+            "rms": 0.009871704839971806,
+            "peak": 0.02397965081036091
+          },
+          {
+            "ms": 529,
+            "rms": 0.04686887433230081,
+            "peak": 0.114744171500206
+          },
+          {
+            "ms": 570,
+            "rms": 0.056376118199088075,
+            "peak": 0.10288599133491516
+          },
+          {
+            "ms": 610,
+            "rms": 0.03891938831018032,
+            "peak": 0.08657284080982208
+          },
+          {
+            "ms": 651,
+            "rms": 0.027776882874591347,
+            "peak": 0.06440696120262146
+          },
+          {
+            "ms": 692,
+            "rms": 0.02469127653700581,
+            "peak": 0.051327306777238846
+          },
+          {
+            "ms": 733,
+            "rms": 0.024656268608803614,
+            "peak": 0.04941555857658386
+          },
+          {
+            "ms": 773,
+            "rms": 0.022231049102807297,
+            "peak": 0.05052483081817627
+          },
+          {
+            "ms": 814,
+            "rms": 0.017229553152830167,
+            "peak": 0.040426917374134064
+          },
+          {
+            "ms": 855,
+            "rms": 0.0129650632901128,
+            "peak": 0.0308898463845253
+          },
+          {
+            "ms": 896,
+            "rms": 0.013081072147795067,
+            "peak": 0.02788279578089714
+          }
+        ]
+      }
+    },
+    {
+      "id": "finale",
+      "via": "normal settings soundtrack preview",
+      "currentTime": 1.422222,
+      "duration": 94,
+      "url": "http://127.0.0.1:5181/audio/bgm/finale.mp3",
+      "after": {
+        "currentTime": 2.353923,
+        "paused": false
+      },
+      "output": {
+        "state": "running",
+        "sampleRate": 48000,
+        "links": 4,
+        "maxRms": 0.023583380418398883,
+        "peak": 0.04990541189908981,
+        "points": [
+          {
+            "ms": 0,
+            "rms": 0.006528707435129399,
+            "peak": 0.017361966893076897
+          },
+          {
+            "ms": 41,
+            "rms": 0.0067499509091217685,
+            "peak": 0.020088717341423035
+          },
+          {
+            "ms": 83,
+            "rms": 0.011705052690991424,
+            "peak": 0.045519955456256866
+          },
+          {
+            "ms": 123,
+            "rms": 0.023583380418398883,
+            "peak": 0.04990541189908981
+          },
+          {
+            "ms": 164,
+            "rms": 0.022278478513467707,
+            "peak": 0.04574368894100189
+          },
+          {
+            "ms": 204,
+            "rms": 0.02247087454148271,
+            "peak": 0.041015833616256714
+          },
+          {
+            "ms": 245,
+            "rms": 0.021292868161722624,
+            "peak": 0.04021850600838661
+          },
+          {
+            "ms": 286,
+            "rms": 0.01894073359296802,
+            "peak": 0.033944882452487946
+          },
+          {
+            "ms": 328,
+            "rms": 0.015929952610760884,
+            "peak": 0.03167620301246643
+          },
+          {
+            "ms": 379,
+            "rms": 0.014011748041593412,
+            "peak": 0.032777175307273865
+          },
+          {
+            "ms": 420,
+            "rms": 0.015582803466336198,
+            "peak": 0.032982099801301956
+          },
+          {
+            "ms": 460,
+            "rms": 0.014868372701960496,
+            "peak": 0.03387349098920822
+          },
+          {
+            "ms": 500,
+            "rms": 0.012560549989876737,
+            "peak": 0.028451133519411087
+          },
+          {
+            "ms": 541,
+            "rms": 0.01143804098290975,
+            "peak": 0.03240448608994484
+          },
+          {
+            "ms": 581,
+            "rms": 0.012252526449466283,
+            "peak": 0.03350554034113884
+          },
+          {
+            "ms": 621,
+            "rms": 0.011427894629117844,
+            "peak": 0.032061126083135605
+          },
+          {
+            "ms": 662,
+            "rms": 0.012147791713601596,
+            "peak": 0.026066329330205917
+          },
+          {
+            "ms": 702,
+            "rms": 0.011912208411981998,
+            "peak": 0.03239056095480919
+          },
+          {
+            "ms": 742,
+            "rms": 0.010962727392367628,
+            "peak": 0.02981700748205185
+          },
+          {
+            "ms": 782,
+            "rms": 0.01001965479461569,
+            "peak": 0.024932492524385452
+          },
+          {
+            "ms": 859,
+            "rms": 0.010202073566664978,
+            "peak": 0.02777697890996933
+          }
+        ]
+      }
+    },
+    {
+      "id": "ending-A",
+      "via": "normal settings soundtrack preview",
+      "currentTime": 1.43093,
+      "duration": 93.75,
+      "url": "http://127.0.0.1:5181/audio/bgm/ending-A.mp3",
+      "after": {
+        "currentTime": 2.33941,
+        "paused": false
+      },
+      "output": {
+        "state": "running",
+        "sampleRate": 48000,
+        "links": 4,
+        "maxRms": 0.05993991865522388,
+        "peak": 0.166757270693779,
+        "points": [
+          {
+            "ms": 0,
+            "rms": 0.019947030804525832,
+            "peak": 0.04185139760375023
+          },
+          {
+            "ms": 41,
+            "rms": 0.01793140644058209,
+            "peak": 0.04180898889899254
+          },
+          {
+            "ms": 82,
+            "rms": 0.02456429900594936,
+            "peak": 0.10973098874092102
+          },
+          {
+            "ms": 122,
+            "rms": 0.0477753781914942,
+            "peak": 0.11090371012687683
+          },
+          {
+            "ms": 163,
+            "rms": 0.03556845066177702,
+            "peak": 0.08178383111953735
+          },
+          {
+            "ms": 204,
+            "rms": 0.03130050070182793,
+            "peak": 0.06859938055276871
+          },
+          {
+            "ms": 244,
+            "rms": 0.029153396081299625,
+            "peak": 0.05981381982564926
+          },
+          {
+            "ms": 285,
+            "rms": 0.026504061036396485,
+            "peak": 0.053095221519470215
+          },
+          {
+            "ms": 326,
+            "rms": 0.02653519339934663,
+            "peak": 0.05158413201570511
+          },
+          {
+            "ms": 378,
+            "rms": 0.024390277553002507,
+            "peak": 0.050975389778614044
+          },
+          {
+            "ms": 418,
+            "rms": 0.022704024704753037,
+            "peak": 0.050975389778614044
+          },
+          {
+            "ms": 459,
+            "rms": 0.020756423450568842,
+            "peak": 0.05227620154619217
+          },
+          {
+            "ms": 499,
+            "rms": 0.038913667320156047,
+            "peak": 0.166757270693779
+          },
+          {
+            "ms": 540,
+            "rms": 0.05993991865522388,
+            "peak": 0.166757270693779
+          },
+          {
+            "ms": 580,
+            "rms": 0.04648653648252984,
+            "peak": 0.102339006960392
+          },
+          {
+            "ms": 621,
+            "rms": 0.03944446454131736,
+            "peak": 0.08574291318655014
+          },
+          {
+            "ms": 661,
+            "rms": 0.03430070628681804,
+            "peak": 0.07292796671390533
+          },
+          {
+            "ms": 702,
+            "rms": 0.025058751411730137,
+            "peak": 0.05324435234069824
+          },
+          {
+            "ms": 742,
+            "rms": 0.03519772941859088,
+            "peak": 0.085735023021698
+          },
+          {
+            "ms": 784,
+            "rms": 0.03438386050448514,
+            "peak": 0.07476089894771576
+          },
+          {
+            "ms": 825,
+            "rms": 0.031235827100984898,
+            "peak": 0.06397140026092529
+          },
+          {
+            "ms": 866,
+            "rms": 0.0289750555177867,
+            "peak": 0.0581732913851738
+          }
+        ]
+      }
+    },
+    {
+      "id": "ending-B",
+      "via": "normal settings soundtrack preview",
+      "currentTime": 1.43093,
+      "duration": 95.25,
+      "url": "http://127.0.0.1:5181/audio/bgm/ending-B.mp3",
+      "after": {
+        "currentTime": 2.389162,
+        "paused": false
+      },
+      "output": {
+        "state": "running",
+        "sampleRate": 48000,
+        "links": 4,
+        "maxRms": 0.05059912136970789,
+        "peak": 0.13575592637062073,
+        "points": [
+          {
+            "ms": 0,
+            "rms": 0.01802188309605746,
+            "peak": 0.036467842757701874
+          },
+          {
+            "ms": 42,
+            "rms": 0.01769671826029172,
+            "peak": 0.044254668056964874
+          },
+          {
+            "ms": 83,
+            "rms": 0.021990230038961896,
+            "peak": 0.05240257456898689
+          },
+          {
+            "ms": 124,
+            "rms": 0.022315594711324695,
+            "peak": 0.05650291591882706
+          },
+          {
+            "ms": 165,
+            "rms": 0.021459984353285482,
+            "peak": 0.05399871617555618
+          },
+          {
+            "ms": 207,
+            "rms": 0.020597056662242267,
+            "peak": 0.04650937020778656
+          },
+          {
+            "ms": 248,
+            "rms": 0.019972825334084048,
+            "peak": 0.046603135764598846
+          },
+          {
+            "ms": 288,
+            "rms": 0.020833127140908295,
+            "peak": 0.04995403438806534
+          },
+          {
+            "ms": 333,
+            "rms": 0.01971206905826094,
+            "peak": 0.047891765832901
+          },
+          {
+            "ms": 373,
+            "rms": 0.017812553228387408,
+            "peak": 0.042184922844171524
+          },
+          {
+            "ms": 414,
+            "rms": 0.015771649077586197,
+            "peak": 0.04110594093799591
+          },
+          {
+            "ms": 455,
+            "rms": 0.03524407976804285,
+            "peak": 0.13575592637062073
+          },
+          {
+            "ms": 496,
+            "rms": 0.05059912136970789,
+            "peak": 0.09668467193841934
+          },
+          {
+            "ms": 536,
+            "rms": 0.04163972424145915,
+            "peak": 0.08031041920185089
+          },
+          {
+            "ms": 577,
+            "rms": 0.039506317968203135,
+            "peak": 0.08231940865516663
+          },
+          {
+            "ms": 617,
+            "rms": 0.03563432358986328,
+            "peak": 0.0748639777302742
+          },
+          {
+            "ms": 657,
+            "rms": 0.035594744942715806,
+            "peak": 0.07849422097206116
+          },
+          {
+            "ms": 697,
+            "rms": 0.03337584924090703,
+            "peak": 0.07137489318847656
+          },
+          {
+            "ms": 738,
+            "rms": 0.03123180973691694,
+            "peak": 0.06858974695205688
+          },
+          {
+            "ms": 778,
+            "rms": 0.030518992827115336,
+            "peak": 0.06060849130153656
+          },
+          {
+            "ms": 818,
+            "rms": 0.030085470893627682,
+            "peak": 0.057014625519514084
+          },
+          {
+            "ms": 859,
+            "rms": 0.025756519440668164,
+            "peak": 0.051682841032743454
+          }
+        ]
+      }
+    },
+    {
+      "id": "ending-C",
+      "via": "normal settings soundtrack preview",
+      "currentTime": 1.422222,
+      "duration": 95.56,
+      "url": "http://127.0.0.1:5181/audio/bgm/ending-C.mp3",
+      "after": {
+        "currentTime": 2.33941,
+        "paused": false
+      },
+      "output": {
+        "state": "running",
+        "sampleRate": 48000,
+        "links": 4,
+        "maxRms": 0.05224165989980908,
+        "peak": 0.13728342950344086,
+        "points": [
+          {
+            "ms": 0,
+            "rms": 0.03917419814202624,
+            "peak": 0.08203436434268951
+          },
+          {
+            "ms": 41,
+            "rms": 0.04420849696188419,
+            "peak": 0.1014087051153183
+          },
+          {
+            "ms": 82,
+            "rms": 0.036027140372866306,
+            "peak": 0.08598851412534714
+          },
+          {
+            "ms": 123,
+            "rms": 0.03692491294925234,
+            "peak": 0.10367831587791443
+          },
+          {
+            "ms": 164,
+            "rms": 0.05224165989980908,
+            "peak": 0.13728342950344086
+          },
+          {
+            "ms": 205,
+            "rms": 0.04844908898633943,
+            "peak": 0.11873920261859894
+          },
+          {
+            "ms": 246,
+            "rms": 0.0421158097338963,
+            "peak": 0.11202289164066315
+          },
+          {
+            "ms": 286,
+            "rms": 0.04126470955685759,
+            "peak": 0.0932687520980835
+          },
+          {
+            "ms": 327,
+            "rms": 0.03689857855723872,
+            "peak": 0.0832863450050354
+          },
+          {
+            "ms": 382,
+            "rms": 0.0314633723651382,
+            "peak": 0.07320874184370041
+          },
+          {
+            "ms": 423,
+            "rms": 0.02719862456827861,
+            "peak": 0.06370629370212555
+          },
+          {
+            "ms": 463,
+            "rms": 0.027236674252771948,
+            "peak": 0.06501054763793945
+          },
+          {
+            "ms": 504,
+            "rms": 0.02445788737127937,
+            "peak": 0.05735677480697632
+          },
+          {
+            "ms": 544,
+            "rms": 0.021884388282585498,
+            "peak": 0.0600319504737854
+          },
+          {
+            "ms": 584,
+            "rms": 0.027641271092297838,
+            "peak": 0.07396221905946732
+          },
+          {
+            "ms": 624,
+            "rms": 0.02793248493927046,
+            "peak": 0.07372142374515533
+          },
+          {
+            "ms": 665,
+            "rms": 0.028602340625291028,
+            "peak": 0.07206836342811584
+          },
+          {
+            "ms": 706,
+            "rms": 0.026961883944270196,
+            "peak": 0.06654847413301468
+          },
+          {
+            "ms": 746,
+            "rms": 0.02681857459158621,
+            "peak": 0.06654847413301468
+          },
+          {
+            "ms": 787,
+            "rms": 0.02591268685798114,
+            "peak": 0.06363463401794434
+          },
+          {
+            "ms": 828,
+            "rms": 0.02393760607492721,
+            "peak": 0.056908220052719116
+          },
+          {
+            "ms": 869,
+            "rms": 0.020838702197980393,
+            "peak": 0.05937796086072922
+          }
+        ]
+      }
+    },
+    {
+      "id": "hall",
+      "via": "normal settings soundtrack preview",
+      "currentTime": 1.410612,
+      "duration": 91.35,
+      "url": "http://127.0.0.1:5181/audio/bgm/hall.mp3",
+      "after": {
+        "currentTime": 2.348633,
+        "paused": false
+      },
+      "output": {
+        "state": "running",
+        "sampleRate": 48000,
+        "links": 4,
+        "maxRms": 0.05080111730467721,
+        "peak": 0.13524273037910461,
+        "points": [
+          {
+            "ms": 0,
+            "rms": 0.01774264619858872,
+            "peak": 0.042040176689624786
+          },
+          {
+            "ms": 41,
+            "rms": 0.014001863176228289,
+            "peak": 0.03185858577489853
+          },
+          {
+            "ms": 81,
+            "rms": 0.01156699336369935,
+            "peak": 0.02431540936231613
+          },
+          {
+            "ms": 123,
+            "rms": 0.009312364660988467,
+            "peak": 0.023599818348884583
+          },
+          {
+            "ms": 164,
+            "rms": 0.007599682231676199,
+            "peak": 0.016015443950891495
+          },
+          {
+            "ms": 205,
+            "rms": 0.005601355681280366,
+            "peak": 0.013725344091653824
+          },
+          {
+            "ms": 245,
+            "rms": 0.025732226010436635,
+            "peak": 0.07686157524585724
+          },
+          {
+            "ms": 286,
+            "rms": 0.05059051153936404,
+            "peak": 0.10789959877729416
+          },
+          {
+            "ms": 328,
+            "rms": 0.03421308389756929,
+            "peak": 0.0802052691578865
+          },
+          {
+            "ms": 369,
+            "rms": 0.02348670693228814,
+            "peak": 0.05795777961611748
+          },
+          {
+            "ms": 410,
+            "rms": 0.020748817512646834,
+            "peak": 0.04693939909338951
+          },
+          {
+            "ms": 451,
+            "rms": 0.01883324022684301,
+            "peak": 0.05638858303427696
+          },
+          {
+            "ms": 492,
+            "rms": 0.017061458289390083,
+            "peak": 0.046799249947071075
+          },
+          {
+            "ms": 532,
+            "rms": 0.01271431063507828,
+            "peak": 0.031110964715480804
+          },
+          {
+            "ms": 573,
+            "rms": 0.012234377343712594,
+            "peak": 0.031110964715480804
+          },
+          {
+            "ms": 613,
+            "rms": 0.03902655537472924,
+            "peak": 0.11411397159099579
+          },
+          {
+            "ms": 654,
+            "rms": 0.05080111730467721,
+            "peak": 0.13524273037910461
+          },
+          {
+            "ms": 694,
+            "rms": 0.02020428524290802,
+            "peak": 0.06789396703243256
+          },
+          {
+            "ms": 736,
+            "rms": 0.008973225216879106,
+            "peak": 0.027707956731319427
+          },
+          {
+            "ms": 776,
+            "rms": 0.01160509418372123,
+            "peak": 0.03109881654381752
+          },
+          {
+            "ms": 826,
+            "rms": 0.010964068643601901,
+            "peak": 0.027258191257715225
+          },
+          {
+            "ms": 868,
+            "rms": 0.009910214530784571,
+            "peak": 0.027258191257715225
+          }
+        ]
+      }
+    },
+    {
+      "id": "home-courier",
+      "via": "normal settings soundtrack preview",
+      "currentTime": 1.413515,
+      "duration": 95.26,
+      "url": "http://127.0.0.1:5181/audio/bgm/home-courier.mp3",
+      "after": {
+        "currentTime": 2.351087,
+        "paused": false
+      },
+      "output": {
+        "state": "running",
+        "sampleRate": 48000,
+        "links": 4,
+        "maxRms": 0.06901424234058404,
+        "peak": 0.16830866038799286,
+        "points": [
+          {
+            "ms": 0,
+            "rms": 0.029354370899022916,
+            "peak": 0.051841169595718384
+          },
+          {
+            "ms": 41,
+            "rms": 0.027903473371831973,
+            "peak": 0.049632519483566284
+          },
+          {
+            "ms": 86,
+            "rms": 0.03556318319648174,
+            "peak": 0.14166593551635742
+          },
+          {
+            "ms": 127,
+            "rms": 0.06901424234058404,
+            "peak": 0.16830866038799286
+          },
+          {
+            "ms": 169,
+            "rms": 0.04531179631367028,
+            "peak": 0.11330987513065338
+          },
+          {
+            "ms": 210,
+            "rms": 0.0411800667336761,
+            "peak": 0.09724828600883484
+          },
+          {
+            "ms": 250,
+            "rms": 0.029353789102848863,
+            "peak": 0.08338421583175659
+          },
+          {
+            "ms": 304,
+            "rms": 0.018079518159490354,
+            "peak": 0.04883294180035591
+          },
+          {
+            "ms": 351,
+            "rms": 0.016871763577105466,
+            "peak": 0.03959782421588898
+          },
+          {
+            "ms": 392,
+            "rms": 0.013795603779796778,
+            "peak": 0.0386163592338562
+          },
+          {
+            "ms": 433,
+            "rms": 0.02389189884903533,
+            "peak": 0.07271359860897064
+          },
+          {
+            "ms": 473,
+            "rms": 0.03184351888267486,
+            "peak": 0.086057648062706
+          },
+          {
+            "ms": 513,
+            "rms": 0.02419933488706651,
+            "peak": 0.05270259827375412
+          },
+          {
+            "ms": 554,
+            "rms": 0.023108586308535354,
+            "peak": 0.05601213127374649
+          },
+          {
+            "ms": 595,
+            "rms": 0.023689607767164365,
+            "peak": 0.05688408017158508
+          },
+          {
+            "ms": 636,
+            "rms": 0.021650502428562347,
+            "peak": 0.05996827781200409
+          },
+          {
+            "ms": 676,
+            "rms": 0.018196179073503408,
+            "peak": 0.049847573041915894
+          },
+          {
+            "ms": 718,
+            "rms": 0.015868302161680756,
+            "peak": 0.044387925416231155
+          },
+          {
+            "ms": 758,
+            "rms": 0.031008655200287442,
+            "peak": 0.09575249254703522
+          },
+          {
+            "ms": 799,
+            "rms": 0.04387189635845964,
+            "peak": 0.09815521538257599
+          },
+          {
+            "ms": 840,
+            "rms": 0.026957928485782868,
+            "peak": 0.06032424420118332
+          },
+          {
+            "ms": 881,
+            "rms": 0.021201051592580407,
+            "peak": 0.055685050785541534
+          }
+        ]
+      }
+    },
+    {
+      "id": "home-bakery",
+      "via": "normal settings soundtrack preview",
+      "currentTime": 1.483175,
+      "duration": 95.3,
+      "url": "http://127.0.0.1:5181/audio/bgm/home-bakery.mp3",
+      "after": {
+        "currentTime": 2.423583,
+        "paused": false
+      },
+      "output": {
+        "state": "running",
+        "sampleRate": 48000,
+        "links": 4,
+        "maxRms": 0.061691105016379165,
+        "peak": 0.17354536056518555,
+        "points": [
+          {
+            "ms": 0,
+            "rms": 0.024840258327508066,
+            "peak": 0.0513332262635231
+          },
+          {
+            "ms": 41,
+            "rms": 0.02013966685119484,
+            "peak": 0.048370905220508575
+          },
+          {
+            "ms": 82,
+            "rms": 0.017315798734358224,
+            "peak": 0.03699880093336105
+          },
+          {
+            "ms": 123,
+            "rms": 0.0160429821526746,
+            "peak": 0.036213286221027374
+          },
+          {
+            "ms": 163,
+            "rms": 0.015939236755383734,
+            "peak": 0.0329473502933979
+          },
+          {
+            "ms": 209,
+            "rms": 0.018580141818373565,
+            "peak": 0.04654046520590782
+          },
+          {
+            "ms": 249,
+            "rms": 0.019878962581096664,
+            "peak": 0.04318496212363243
+          },
+          {
+            "ms": 303,
+            "rms": 0.017308347320298713,
+            "peak": 0.038805440068244934
+          },
+          {
+            "ms": 344,
+            "rms": 0.024461369461529724,
+            "peak": 0.08666341006755829
+          },
+          {
+            "ms": 384,
+            "rms": 0.02549042332810148,
+            "peak": 0.09173949062824249
+          },
+          {
+            "ms": 425,
+            "rms": 0.019654270138945037,
+            "peak": 0.05018720030784607
+          },
+          {
+            "ms": 466,
+            "rms": 0.017392770958440953,
+            "peak": 0.042065225541591644
+          },
+          {
+            "ms": 506,
+            "rms": 0.01543112573364979,
+            "peak": 0.0359121598303318
+          },
+          {
+            "ms": 547,
+            "rms": 0.014180543642394398,
+            "peak": 0.03439376503229141
+          },
+          {
+            "ms": 587,
+            "rms": 0.012890080893187307,
+            "peak": 0.03584937006235123
+          },
+          {
+            "ms": 634,
+            "rms": 0.010046734051801787,
+            "peak": 0.026125997304916382
+          },
+          {
+            "ms": 676,
+            "rms": 0.029631244843904416,
+            "peak": 0.17354536056518555
+          },
+          {
+            "ms": 728,
+            "rms": 0.061691105016379165,
+            "peak": 0.14024409651756287
+          },
+          {
+            "ms": 768,
+            "rms": 0.047122745114289794,
+            "peak": 0.08919787406921387
+          },
+          {
+            "ms": 809,
+            "rms": 0.04115040417814,
+            "peak": 0.07615788280963898
+          },
+          {
+            "ms": 849,
+            "rms": 0.03518989196352301,
+            "peak": 0.0663110539317131
+          },
+          {
+            "ms": 889,
+            "rms": 0.03183304256040756,
+            "peak": 0.06352376937866211
+          }
+        ]
+      }
+    },
+    {
+      "id": "home-workshop",
+      "via": "normal settings soundtrack preview",
+      "currentTime": 1.413515,
+      "duration": 94.75,
+      "url": "http://127.0.0.1:5181/audio/bgm/home-workshop.mp3",
+      "after": {
+        "currentTime": 2.351712,
+        "paused": false
+      },
+      "output": {
+        "state": "running",
+        "sampleRate": 48000,
+        "links": 4,
+        "maxRms": 0.0458123161536985,
+        "peak": 0.11947394162416458,
+        "points": [
+          {
+            "ms": 0,
+            "rms": 0.013078165811501691,
+            "peak": 0.048403218388557434
+          },
+          {
+            "ms": 41,
+            "rms": 0.03253505036040272,
+            "peak": 0.06712841987609863
+          },
+          {
+            "ms": 81,
+            "rms": 0.025912713957215994,
+            "peak": 0.05321173369884491
+          },
+          {
+            "ms": 134,
+            "rms": 0.02022484734633772,
+            "peak": 0.0424569770693779
+          },
+          {
+            "ms": 175,
+            "rms": 0.0161062218240185,
+            "peak": 0.03508184850215912
+          },
+          {
+            "ms": 216,
+            "rms": 0.011579815907135752,
+            "peak": 0.03022199496626854
+          },
+          {
+            "ms": 256,
+            "rms": 0.011267320459134221,
+            "peak": 0.02699039876461029
+          },
+          {
+            "ms": 296,
+            "rms": 0.010914192449701519,
+            "peak": 0.030223298817873
+          },
+          {
+            "ms": 338,
+            "rms": 0.023348715248163694,
+            "peak": 0.05365684628486633
+          },
+          {
+            "ms": 383,
+            "rms": 0.02356503458535359,
+            "peak": 0.044906165450811386
+          },
+          {
+            "ms": 423,
+            "rms": 0.018244340441831066,
+            "peak": 0.03294377774000168
+          },
+          {
+            "ms": 464,
+            "rms": 0.0192227754713339,
+            "peak": 0.03826534003019333
+          },
+          {
+            "ms": 505,
+            "rms": 0.017362085699810386,
+            "peak": 0.0328102670609951
+          },
+          {
+            "ms": 545,
+            "rms": 0.014397582035197119,
+            "peak": 0.0328102670609951
+          },
+          {
+            "ms": 586,
+            "rms": 0.010195426135577532,
+            "peak": 0.020877495408058167
+          },
+          {
+            "ms": 628,
+            "rms": 0.02400370677376631,
+            "peak": 0.11947394162416458
+          },
+          {
+            "ms": 668,
+            "rms": 0.0458123161536985,
+            "peak": 0.11947394162416458
+          },
+          {
+            "ms": 709,
+            "rms": 0.015439122347910157,
+            "peak": 0.05173395201563835
+          },
+          {
+            "ms": 758,
+            "rms": 0.013504359833809087,
+            "peak": 0.029648806899785995
+          },
+          {
+            "ms": 798,
+            "rms": 0.011512835623654875,
+            "peak": 0.03371424227952957
+          },
+          {
+            "ms": 839,
+            "rms": 0.012254791554606096,
+            "peak": 0.03108901157975197
+          },
+          {
+            "ms": 882,
+            "rms": 0.009461684526577321,
+            "peak": 0.025297263637185097
+          }
+        ]
+      }
+    },
+    {
+      "id": "home-tailor",
+      "via": "normal settings soundtrack preview",
+      "currentTime": 1.43093,
+      "duration": 79.66,
+      "url": "http://127.0.0.1:5181/audio/bgm/home-tailor.mp3",
+      "after": {
+        "currentTime": 2.36263,
+        "paused": false
+      },
+      "output": {
+        "state": "running",
+        "sampleRate": 48000,
+        "links": 4,
+        "maxRms": 0.03619853070719327,
+        "peak": 0.08717642724514008,
+        "points": [
+          {
+            "ms": 0,
+            "rms": 0.012829242897749721,
+            "peak": 0.034526433795690536
+          },
+          {
+            "ms": 41,
+            "rms": 0.013692027284641282,
+            "peak": 0.03711483255028725
+          },
+          {
+            "ms": 82,
+            "rms": 0.016183857033869424,
+            "peak": 0.03752635046839714
+          },
+          {
+            "ms": 123,
+            "rms": 0.01402978417124338,
+            "peak": 0.03440915048122406
+          },
+          {
+            "ms": 165,
+            "rms": 0.020391799554750407,
+            "peak": 0.07485824823379517
+          },
+          {
+            "ms": 206,
+            "rms": 0.03619853070719327,
+            "peak": 0.08717642724514008
+          },
+          {
+            "ms": 260,
+            "rms": 0.03209922421425908,
+            "peak": 0.08000926673412323
+          },
+          {
+            "ms": 300,
+            "rms": 0.021751933153312163,
+            "peak": 0.059315025806427
+          },
+          {
+            "ms": 341,
+            "rms": 0.020607050646621432,
+            "peak": 0.06652030348777771
+          },
+          {
+            "ms": 382,
+            "rms": 0.033398605517780636,
+            "peak": 0.07583624124526978
+          },
+          {
+            "ms": 422,
+            "rms": 0.025871314094434127,
+            "peak": 0.053442079573869705
+          },
+          {
+            "ms": 464,
+            "rms": 0.022069628286404762,
+            "peak": 0.048447854816913605
+          },
+          {
+            "ms": 504,
+            "rms": 0.015109401559492981,
+            "peak": 0.04234892129898071
+          },
+          {
+            "ms": 544,
+            "rms": 0.03224287225713538,
+            "peak": 0.06934812664985657
+          },
+          {
+            "ms": 586,
+            "rms": 0.021541188490395432,
+            "peak": 0.05521119385957718
+          },
+          {
+            "ms": 635,
+            "rms": 0.012337425108288867,
+            "peak": 0.03037862852215767
+          },
+          {
+            "ms": 681,
+            "rms": 0.010776887796150469,
+            "peak": 0.026209963485598564
+          },
+          {
+            "ms": 721,
+            "rms": 0.008486470161313747,
+            "peak": 0.026209963485598564
+          },
+          {
+            "ms": 762,
+            "rms": 0.00901278453509822,
+            "peak": 0.025212395936250687
+          },
+          {
+            "ms": 802,
+            "rms": 0.00894607269571509,
+            "peak": 0.026241030544042587
+          },
+          {
+            "ms": 843,
+            "rms": 0.007206031645170778,
+            "peak": 0.01799401268362999
+          },
+          {
+            "ms": 883,
+            "rms": 0.014154999196277381,
+            "peak": 0.03954274207353592
+          }
+        ]
+      }
+    },
+    {
+      "id": "home-harbor",
+      "via": "normal settings soundtrack preview",
+      "currentTime": 1.43093,
+      "duration": 94.1,
+      "url": "http://127.0.0.1:5181/audio/bgm/home-harbor.mp3",
+      "after": {
+        "currentTime": 2.369485,
+        "paused": false
+      },
+      "output": {
+        "state": "running",
+        "sampleRate": 48000,
+        "links": 4,
+        "maxRms": 0.047561413084926556,
+        "peak": 0.1024390310049057,
+        "points": [
+          {
+            "ms": 0,
+            "rms": 0.00246222837356721,
+            "peak": 0.007010557688772678
+          },
+          {
+            "ms": 41,
+            "rms": 0.047561413084926556,
+            "peak": 0.1024390310049057
+          },
+          {
+            "ms": 83,
+            "rms": 0.03037317385377182,
+            "peak": 0.06583736836910248
+          },
+          {
+            "ms": 123,
+            "rms": 0.02254838734192292,
+            "peak": 0.04422170668840408
+          },
+          {
+            "ms": 163,
+            "rms": 0.024928243993135948,
+            "peak": 0.05084860697388649
+          },
+          {
+            "ms": 204,
+            "rms": 0.027473937974463035,
+            "peak": 0.05282864719629288
+          },
+          {
+            "ms": 245,
+            "rms": 0.026818462490097266,
+            "peak": 0.05679026246070862
+          },
+          {
+            "ms": 289,
+            "rms": 0.020208468758390694,
+            "peak": 0.04858013242483139
+          },
+          {
+            "ms": 330,
+            "rms": 0.016668116478001198,
+            "peak": 0.035953499376773834
+          },
+          {
+            "ms": 370,
+            "rms": 0.016696505687534828,
+            "peak": 0.03493811562657356
+          },
+          {
+            "ms": 411,
+            "rms": 0.014613055424758128,
+            "peak": 0.03261447325348854
+          },
+          {
+            "ms": 452,
+            "rms": 0.016862887854894933,
+            "peak": 0.044355954974889755
+          },
+          {
+            "ms": 493,
+            "rms": 0.012470029724628559,
+            "peak": 0.03397837281227112
+          },
+          {
+            "ms": 534,
+            "rms": 0.009729361601322421,
+            "peak": 0.02249026857316494
+          },
+          {
+            "ms": 575,
+            "rms": 0.01008083044101798,
+            "peak": 0.02453778311610222
+          },
+          {
+            "ms": 615,
+            "rms": 0.010258655735547285,
+            "peak": 0.02165945991873741
+          },
+          {
+            "ms": 656,
+            "rms": 0.010936627507399238,
+            "peak": 0.02949053794145584
+          },
+          {
+            "ms": 696,
+            "rms": 0.008852068403319131,
+            "peak": 0.02955280803143978
+          },
+          {
+            "ms": 737,
+            "rms": 0.005380531433334612,
+            "peak": 0.014215704053640366
+          },
+          {
+            "ms": 777,
+            "rms": 0.007477464745042075,
+            "peak": 0.018215704709291458
+          },
+          {
+            "ms": 818,
+            "rms": 0.008352010711150935,
+            "peak": 0.02126038819551468
+          },
+          {
+            "ms": 878,
+            "rms": 0.04112647540803609,
+            "peak": 0.092778280377388
+          }
+        ]
+      }
+    },
+    {
+      "id": "home-photo",
+      "via": "normal settings soundtrack preview",
+      "currentTime": 1.422222,
+      "duration": 87.7,
+      "url": "http://127.0.0.1:5181/audio/bgm/home-photo.mp3",
+      "after": {
+        "currentTime": 2.371371,
+        "paused": false
+      },
+      "output": {
+        "state": "running",
+        "sampleRate": 48000,
+        "links": 4,
+        "maxRms": 0.04170761704989818,
+        "peak": 0.1071145087480545,
+        "points": [
+          {
+            "ms": 0,
+            "rms": 0.024981243811048957,
+            "peak": 0.09760510921478271
+          },
+          {
+            "ms": 40,
+            "rms": 0.04170761704989818,
+            "peak": 0.0959712564945221
+          },
+          {
+            "ms": 82,
+            "rms": 0.03237061268293595,
+            "peak": 0.07595968246459961
+          },
+          {
+            "ms": 132,
+            "rms": 0.022537475307083752,
+            "peak": 0.05324777215719223
+          },
+          {
+            "ms": 172,
+            "rms": 0.01910545649145783,
+            "peak": 0.04301008954644203
+          },
+          {
+            "ms": 213,
+            "rms": 0.018462426530113558,
+            "peak": 0.04456111043691635
+          },
+          {
+            "ms": 254,
+            "rms": 0.01966074217414497,
+            "peak": 0.05017203837633133
+          },
+          {
+            "ms": 294,
+            "rms": 0.01732991347608636,
+            "peak": 0.04144329950213432
+          },
+          {
+            "ms": 349,
+            "rms": 0.015703042826973972,
+            "peak": 0.03749502822756767
+          },
+          {
+            "ms": 390,
+            "rms": 0.014852361412867193,
+            "peak": 0.037476830184459686
+          },
+          {
+            "ms": 431,
+            "rms": 0.039319364447259995,
+            "peak": 0.1071145087480545
+          },
+          {
+            "ms": 472,
+            "rms": 0.033193654123240574,
+            "peak": 0.09773656725883484
+          },
+          {
+            "ms": 522,
+            "rms": 0.02001210175600725,
+            "peak": 0.05269762873649597
+          },
+          {
+            "ms": 562,
+            "rms": 0.015449271713734091,
+            "peak": 0.037704214453697205
+          },
+          {
+            "ms": 604,
+            "rms": 0.019009160045474535,
+            "peak": 0.04456260800361633
+          },
+          {
+            "ms": 644,
+            "rms": 0.019380674906702998,
+            "peak": 0.05097160488367081
+          },
+          {
+            "ms": 684,
+            "rms": 0.019052606704480723,
+            "peak": 0.05426906794309616
+          },
+          {
+            "ms": 726,
+            "rms": 0.017456056592941194,
+            "peak": 0.05391697585582733
+          },
+          {
+            "ms": 766,
+            "rms": 0.01344648743357661,
+            "peak": 0.03421435505151749
+          },
+          {
+            "ms": 807,
+            "rms": 0.01162273011872834,
+            "peak": 0.02781502716243267
+          },
+          {
+            "ms": 848,
+            "rms": 0.017106431813810982,
+            "peak": 0.056039370596408844
+          },
+          {
+            "ms": 888,
+            "rms": 0.017556261465221146,
+            "peak": 0.04802119359374046
+          }
+        ]
+      }
+    },
+    {
+      "id": "home-railway",
+      "via": "normal settings soundtrack preview",
+      "currentTime": 1.422222,
+      "duration": 94.35,
+      "url": "http://127.0.0.1:5181/audio/bgm/home-railway.mp3",
+      "after": {
+        "currentTime": 2.342313,
+        "paused": false
+      },
+      "output": {
+        "state": "running",
+        "sampleRate": 48000,
+        "links": 4,
+        "maxRms": 0.050937316048956585,
+        "peak": 0.11541907489299774,
+        "points": [
+          {
+            "ms": 0,
+            "rms": 0.03879723448457826,
+            "peak": 0.09124140441417694
+          },
+          {
+            "ms": 41,
+            "rms": 0.033956264458792476,
+            "peak": 0.08673686534166336
+          },
+          {
+            "ms": 83,
+            "rms": 0.03384615419127239,
+            "peak": 0.08095741271972656
+          },
+          {
+            "ms": 124,
+            "rms": 0.033416804126997594,
+            "peak": 0.08095741271972656
+          },
+          {
+            "ms": 165,
+            "rms": 0.03337874161506461,
+            "peak": 0.07169656455516815
+          },
+          {
+            "ms": 207,
+            "rms": 0.032392989823267875,
+            "peak": 0.06394373625516891
+          },
+          {
+            "ms": 247,
+            "rms": 0.029408759271256975,
+            "peak": 0.06261883676052094
+          },
+          {
+            "ms": 288,
+            "rms": 0.028624563759017417,
+            "peak": 0.058911632746458054
+          },
+          {
+            "ms": 329,
+            "rms": 0.03108330479245401,
+            "peak": 0.11130809038877487
+          },
+          {
+            "ms": 371,
+            "rms": 0.050937316048956585,
+            "peak": 0.11541907489299774
+          },
+          {
+            "ms": 411,
+            "rms": 0.037021568250533626,
+            "peak": 0.07635167986154556
+          },
+          {
+            "ms": 458,
+            "rms": 0.032687012338389033,
+            "peak": 0.07370850443840027
+          },
+          {
+            "ms": 499,
+            "rms": 0.03301682940349811,
+            "peak": 0.07547105848789215
+          },
+          {
+            "ms": 539,
+            "rms": 0.031068220601956534,
+            "peak": 0.07155773043632507
+          },
+          {
+            "ms": 580,
+            "rms": 0.031411879837946466,
+            "peak": 0.06824640929698944
+          },
+          {
+            "ms": 620,
+            "rms": 0.028783821630584624,
+            "peak": 0.06288975477218628
+          },
+          {
+            "ms": 662,
+            "rms": 0.029239567608441607,
+            "peak": 0.06491286307573318
+          },
+          {
+            "ms": 703,
+            "rms": 0.02720268463097411,
+            "peak": 0.06390539556741714
+          },
+          {
+            "ms": 744,
+            "rms": 0.024900295328193982,
+            "peak": 0.05227579176425934
+          },
+          {
+            "ms": 787,
+            "rms": 0.02498455523556957,
+            "peak": 0.05453895404934883
+          },
+          {
+            "ms": 828,
+            "rms": 0.02534624933588543,
+            "peak": 0.057435691356658936
+          },
+          {
+            "ms": 869,
+            "rms": 0.023913675914094174,
+            "peak": 0.05610715225338936
+          }
+        ]
+      }
+    }
+  ],
+  "effectPlayback": [],
+  "movies": [],
+  "errors": [],
+  "chrome": "158.0.8127.108",
+  "recording": {
+    "file": "evidence/audio/media-title-10s.webm",
+    "mime": "audio/webm;codecs=opus",
+    "elapsedMs": 10018.699999988079,
+    "bytes": 160661,
+    "sha256": "81df319011bc651e546a3124aa477131324603cca14f281fdbcaa1d3b86c8b33",
+    "output": {
+      "state": "running",
+      "sampleRate": 48000,
+      "links": 4,
+      "maxRms": 0.06070087906817873,
+      "peak": 0.17752701044082642,
+      "points": [
+        {
+          "ms": 0,
+          "rms": 0.021333708703619607,
+          "peak": 0.05769599974155426
+        },
+        {
+          "ms": 41,
+          "rms": 0.026730948139336807,
+          "peak": 0.07153848558664322
+        },
+        {
+          "ms": 82,
+          "rms": 0.03784784242890864,
+          "peak": 0.11604367941617966
+        },
+        {
+          "ms": 122,
+          "rms": 0.04628764933327268,
+          "peak": 0.13225209712982178
+        },
+        {
+          "ms": 164,
+          "rms": 0.03849230995507681,
+          "peak": 0.09178735315799713
+        },
+        {
+          "ms": 204,
+          "rms": 0.030617502328400194,
+          "peak": 0.07967306673526764
+        },
+        {
+          "ms": 245,
+          "rms": 0.024733374417295034,
+          "peak": 0.05798252671957016
+        },
+        {
+          "ms": 286,
+          "rms": 0.025814550238576834,
+          "peak": 0.059304215013980865
+        },
+        {
+          "ms": 327,
+          "rms": 0.027033160947500898,
+          "peak": 0.06750832498073578
+        },
+        {
+          "ms": 367,
+          "rms": 0.023763580281474392,
+          "peak": 0.06087374687194824
+        },
+        {
+          "ms": 413,
+          "rms": 0.020625934353362452,
+          "peak": 0.053849928081035614
+        },
+        {
+          "ms": 454,
+          "rms": 0.019400175682425063,
+          "peak": 0.058094415813684464
+        },
+        {
+          "ms": 495,
+          "rms": 0.031089477535475838,
+          "peak": 0.10188160091638565
+        },
+        {
+          "ms": 538,
+          "rms": 0.04553218175293107,
+          "peak": 0.10483911633491516
+        },
+        {
+          "ms": 578,
+          "rms": 0.037240590366820786,
+          "peak": 0.09017002582550049
+        },
+        {
+          "ms": 632,
+          "rms": 0.026286671335472557,
+          "peak": 0.07181908190250397
+        },
+        {
+          "ms": 679,
+          "rms": 0.020732915803815425,
+          "peak": 0.05238501727581024
+        },
+        {
+          "ms": 719,
+          "rms": 0.019316456799041596,
+          "peak": 0.05541905015707016
+        },
+        {
+          "ms": 759,
+          "rms": 0.01788907024561666,
+          "peak": 0.04106665402650833
+        },
+        {
+          "ms": 805,
+          "rms": 0.01969803784887036,
+          "peak": 0.04550108313560486
+        },
+        {
+          "ms": 846,
+          "rms": 0.02168681770822941,
+          "peak": 0.046530261635780334
+        },
+        {
+          "ms": 887,
+          "rms": 0.020492317464654998,
+          "peak": 0.04314330592751503
+        },
+        {
+          "ms": 929,
+          "rms": 0.03124984321683837,
+          "peak": 0.09835802018642426
+        },
+        {
+          "ms": 970,
+          "rms": 0.030738355171545807,
+          "peak": 0.07996253669261932
+        },
+        {
+          "ms": 1011,
+          "rms": 0.02526194345824647,
+          "peak": 0.06374180316925049
+        },
+        {
+          "ms": 1052,
+          "rms": 0.02132946192627098,
+          "peak": 0.05324679613113403
+        },
+        {
+          "ms": 1093,
+          "rms": 0.020352617401121015,
+          "peak": 0.0477353073656559
+        },
+        {
+          "ms": 1147,
+          "rms": 0.018004144657104402,
+          "peak": 0.042808160185813904
+        },
+        {
+          "ms": 1189,
+          "rms": 0.020952771072406437,
+          "peak": 0.06677979230880737
+        },
+        {
+          "ms": 1230,
+          "rms": 0.020483735433853553,
+          "peak": 0.05539240688085556
+        },
+        {
+          "ms": 1271,
+          "rms": 0.024220901302646716,
+          "peak": 0.06275378167629242
+        },
+        {
+          "ms": 1312,
+          "rms": 0.02613464760331688,
+          "peak": 0.07830223441123962
+        },
+        {
+          "ms": 1353,
+          "rms": 0.05089308774548102,
+          "peak": 0.14829280972480774
+        },
+        {
+          "ms": 1395,
+          "rms": 0.04661156769203003,
+          "peak": 0.106936976313591
+        },
+        {
+          "ms": 1435,
+          "rms": 0.03320629977490362,
+          "peak": 0.08820514380931854
+        },
+        {
+          "ms": 1476,
+          "rms": 0.027580339710612307,
+          "peak": 0.06660576164722443
+        },
+        {
+          "ms": 1516,
+          "rms": 0.026327102962445344,
+          "peak": 0.06271563470363617
+        },
+        {
+          "ms": 1557,
+          "rms": 0.030488976934871896,
+          "peak": 0.07939020544290543
+        },
+        {
+          "ms": 1598,
+          "rms": 0.03382480545216908,
+          "peak": 0.09071008861064911
+        },
+        {
+          "ms": 1646,
+          "rms": 0.026156869777050812,
+          "peak": 0.06871512532234192
+        },
+        {
+          "ms": 1688,
+          "rms": 0.0226996319074262,
+          "peak": 0.0562458336353302
+        },
+        {
+          "ms": 1728,
+          "rms": 0.017563677051238926,
+          "peak": 0.0487317219376564
+        },
+        {
+          "ms": 1768,
+          "rms": 0.0377319378706939,
+          "peak": 0.10636408627033234
+        },
+        {
+          "ms": 1809,
+          "rms": 0.03656074491932347,
+          "peak": 0.0968480259180069
+        },
+        {
+          "ms": 1850,
+          "rms": 0.02845463144026729,
+          "peak": 0.08496898412704468
+        },
+        {
+          "ms": 1891,
+          "rms": 0.022040864550355862,
+          "peak": 0.056333765387535095
+        },
+        {
+          "ms": 1932,
+          "rms": 0.020119856577662656,
+          "peak": 0.04775799810886383
+        },
+        {
+          "ms": 1973,
+          "rms": 0.019119400144114233,
+          "peak": 0.05613155663013458
+        },
+        {
+          "ms": 2013,
+          "rms": 0.01949804906794384,
+          "peak": 0.05596497654914856
+        },
+        {
+          "ms": 2055,
+          "rms": 0.018092301524579014,
+          "peak": 0.05052462965250015
+        },
+        {
+          "ms": 2097,
+          "rms": 0.017312719122145253,
+          "peak": 0.04295498505234718
+        },
+        {
+          "ms": 2137,
+          "rms": 0.015822985629328462,
+          "peak": 0.03711521625518799
+        },
+        {
+          "ms": 2178,
+          "rms": 0.04150139705497066,
+          "peak": 0.10224775969982147
+        },
+        {
+          "ms": 2219,
+          "rms": 0.0399477316903631,
+          "peak": 0.08835558593273163
+        },
+        {
+          "ms": 2260,
+          "rms": 0.033364177603275334,
+          "peak": 0.07376408576965332
+        },
+        {
+          "ms": 2301,
+          "rms": 0.03060321056199768,
+          "peak": 0.06472466140985489
+        },
+        {
+          "ms": 2342,
+          "rms": 0.028865499711128152,
+          "peak": 0.061099275946617126
+        },
+        {
+          "ms": 2383,
+          "rms": 0.026095206004638424,
+          "peak": 0.059249620884656906
+        },
+        {
+          "ms": 2424,
+          "rms": 0.02513942919079045,
+          "peak": 0.061256129294633865
+        },
+        {
+          "ms": 2465,
+          "rms": 0.024890222162072102,
+          "peak": 0.05887971818447113
+        },
+        {
+          "ms": 2505,
+          "rms": 0.02483332387941631,
+          "peak": 0.050258245319128036
+        },
+        {
+          "ms": 2547,
+          "rms": 0.021138250179542625,
+          "peak": 0.048303429037332535
+        },
+        {
+          "ms": 2597,
+          "rms": 0.04993029602106553,
+          "peak": 0.1458166539669037
+        },
+        {
+          "ms": 2637,
+          "rms": 0.04074689847307241,
+          "peak": 0.09306415915489197
+        },
+        {
+          "ms": 2689,
+          "rms": 0.03446181982101654,
+          "peak": 0.08381184935569763
+        },
+        {
+          "ms": 2731,
+          "rms": 0.034011293362960604,
+          "peak": 0.08831337839365005
+        },
+        {
+          "ms": 2771,
+          "rms": 0.03251678801981775,
+          "peak": 0.07118120044469833
+        },
+        {
+          "ms": 2812,
+          "rms": 0.03321479530589081,
+          "peak": 0.07691161334514618
+        },
+        {
+          "ms": 2853,
+          "rms": 0.031511933785884426,
+          "peak": 0.07627715170383453
+        },
+        {
+          "ms": 2893,
+          "rms": 0.02913008134630532,
+          "peak": 0.07577334344387054
+        },
+        {
+          "ms": 2935,
+          "rms": 0.024544645680235566,
+          "peak": 0.053735025227069855
+        },
+        {
+          "ms": 2975,
+          "rms": 0.024430909565746214,
+          "peak": 0.07056017220020294
+        },
+        {
+          "ms": 3016,
+          "rms": 0.03237043672803908,
+          "peak": 0.09373201429843903
+        },
+        {
+          "ms": 3057,
+          "rms": 0.03349667341764318,
+          "peak": 0.08928124606609344
+        },
+        {
+          "ms": 3098,
+          "rms": 0.027106605182358023,
+          "peak": 0.06195855140686035
+        },
+        {
+          "ms": 3139,
+          "rms": 0.022326927532615084,
+          "peak": 0.0616118386387825
+        },
+        {
+          "ms": 3180,
+          "rms": 0.02096250459582986,
+          "peak": 0.06587237119674683
+        },
+        {
+          "ms": 3221,
+          "rms": 0.021656253701716942,
+          "peak": 0.054925501346588135
+        },
+        {
+          "ms": 3262,
+          "rms": 0.021561564966251574,
+          "peak": 0.04966530203819275
+        },
+        {
+          "ms": 3303,
+          "rms": 0.01946878410028837,
+          "peak": 0.046723708510398865
+        },
+        {
+          "ms": 3343,
+          "rms": 0.0184939612030656,
+          "peak": 0.049298591911792755
+        },
+        {
+          "ms": 3384,
+          "rms": 0.017120783404909252,
+          "peak": 0.054787829518318176
+        },
+        {
+          "ms": 3426,
+          "rms": 0.03262228161617566,
+          "peak": 0.08235609531402588
+        },
+        {
+          "ms": 3467,
+          "rms": 0.03317815736971446,
+          "peak": 0.07418008148670197
+        },
+        {
+          "ms": 3507,
+          "rms": 0.03065372074635299,
+          "peak": 0.06648299098014832
+        },
+        {
+          "ms": 3548,
+          "rms": 0.027995468994337924,
+          "peak": 0.06739677488803864
+        },
+        {
+          "ms": 3588,
+          "rms": 0.02667725632698722,
+          "peak": 0.06470106542110443
+        },
+        {
+          "ms": 3629,
+          "rms": 0.027393599502523177,
+          "peak": 0.0807291716337204
+        },
+        {
+          "ms": 3669,
+          "rms": 0.02177526842234926,
+          "peak": 0.05558714270591736
+        },
+        {
+          "ms": 3709,
+          "rms": 0.020183903303867875,
+          "peak": 0.05333983525633812
+        },
+        {
+          "ms": 3751,
+          "rms": 0.022541197814539417,
+          "peak": 0.05584616959095001
+        },
+        {
+          "ms": 3793,
+          "rms": 0.02268585932565632,
+          "peak": 0.05521406978368759
+        },
+        {
+          "ms": 3833,
+          "rms": 0.049881476040544506,
+          "peak": 0.1069646030664444
+        },
+        {
+          "ms": 3888,
+          "rms": 0.04911735711746923,
+          "peak": 0.1036405861377716
+        },
+        {
+          "ms": 3929,
+          "rms": 0.041713878730366916,
+          "peak": 0.09311279654502869
+        },
+        {
+          "ms": 3971,
+          "rms": 0.03590619039169219,
+          "peak": 0.07405393570661545
+        },
+        {
+          "ms": 4012,
+          "rms": 0.031385954067599676,
+          "peak": 0.07434754073619843
+        },
+        {
+          "ms": 4052,
+          "rms": 0.03207647553187438,
+          "peak": 0.0818461999297142
+        },
+        {
+          "ms": 4093,
+          "rms": 0.028378805876666174,
+          "peak": 0.07597984373569489
+        },
+        {
+          "ms": 4133,
+          "rms": 0.027192083707482478,
+          "peak": 0.07721807062625885
+        },
+        {
+          "ms": 4174,
+          "rms": 0.023834742442886435,
+          "peak": 0.06857289373874664
+        },
+        {
+          "ms": 4215,
+          "rms": 0.01865450307907749,
+          "peak": 0.046360403299331665
+        },
+        {
+          "ms": 4255,
+          "rms": 0.02500008845626925,
+          "peak": 0.06338351964950562
+        },
+        {
+          "ms": 4296,
+          "rms": 0.029949164224351184,
+          "peak": 0.07961909472942352
+        },
+        {
+          "ms": 4340,
+          "rms": 0.024339119302132374,
+          "peak": 0.06654112786054611
+        },
+        {
+          "ms": 4381,
+          "rms": 0.02235375551033213,
+          "peak": 0.051921188831329346
+        },
+        {
+          "ms": 4421,
+          "rms": 0.021157063561754032,
+          "peak": 0.06011640280485153
+        },
+        {
+          "ms": 4462,
+          "rms": 0.035945219310776065,
+          "peak": 0.09313198924064636
+        },
+        {
+          "ms": 4503,
+          "rms": 0.029385397760965198,
+          "peak": 0.06490354239940643
+        },
+        {
+          "ms": 4544,
+          "rms": 0.02721350899536854,
+          "peak": 0.05762142315506935
+        },
+        {
+          "ms": 4584,
+          "rms": 0.023517365460744847,
+          "peak": 0.050846297293901443
+        },
+        {
+          "ms": 4625,
+          "rms": 0.01981502171233212,
+          "peak": 0.05386056751012802
+        },
+        {
+          "ms": 4666,
+          "rms": 0.03251389585956955,
+          "peak": 0.10322795063257217
+        },
+        {
+          "ms": 4708,
+          "rms": 0.025725028321439327,
+          "peak": 0.07517799735069275
+        },
+        {
+          "ms": 4749,
+          "rms": 0.022446890454710832,
+          "peak": 0.056392356753349304
+        },
+        {
+          "ms": 4793,
+          "rms": 0.018633886255503107,
+          "peak": 0.04657985270023346
+        },
+        {
+          "ms": 4834,
+          "rms": 0.017158551396677282,
+          "peak": 0.04586481302976608
+        },
+        {
+          "ms": 4874,
+          "rms": 0.01791701436424138,
+          "peak": 0.05750539153814316
+        },
+        {
+          "ms": 4915,
+          "rms": 0.021663429021898568,
+          "peak": 0.0540437176823616
+        },
+        {
+          "ms": 4955,
+          "rms": 0.02329852389434664,
+          "peak": 0.05817018449306488
+        },
+        {
+          "ms": 4996,
+          "rms": 0.0233427293125058,
+          "peak": 0.08427021652460098
+        },
+        {
+          "ms": 5037,
+          "rms": 0.023071308249624427,
+          "peak": 0.06106859818100929
+        },
+        {
+          "ms": 5077,
+          "rms": 0.03549680813331665,
+          "peak": 0.10557952523231506
+        },
+        {
+          "ms": 5118,
+          "rms": 0.04276381464535409,
+          "peak": 0.11116603016853333
+        },
+        {
+          "ms": 5160,
+          "rms": 0.037643003674632886,
+          "peak": 0.0994175598025322
+        },
+        {
+          "ms": 5200,
+          "rms": 0.0312066023575764,
+          "peak": 0.08759327232837677
+        },
+        {
+          "ms": 5240,
+          "rms": 0.02789842369469782,
+          "peak": 0.08021318912506104
+        },
+        {
+          "ms": 5285,
+          "rms": 0.025564314202942157,
+          "peak": 0.07627910375595093
+        },
+        {
+          "ms": 5325,
+          "rms": 0.027641488173376652,
+          "peak": 0.06897842884063721
+        },
+        {
+          "ms": 5366,
+          "rms": 0.02643474584797564,
+          "peak": 0.0703076645731926
+        },
+        {
+          "ms": 5407,
+          "rms": 0.02124423527270444,
+          "peak": 0.060842446982860565
+        },
+        {
+          "ms": 5448,
+          "rms": 0.019855351600377193,
+          "peak": 0.04554349184036255
+        },
+        {
+          "ms": 5489,
+          "rms": 0.04373096214620824,
+          "peak": 0.13084609806537628
+        },
+        {
+          "ms": 5529,
+          "rms": 0.045605675860197085,
+          "peak": 0.12067152559757233
+        },
+        {
+          "ms": 5571,
+          "rms": 0.036449255406278754,
+          "peak": 0.10838121920824051
+        },
+        {
+          "ms": 5612,
+          "rms": 0.03431477591715909,
+          "peak": 0.09498579800128937
+        },
+        {
+          "ms": 5653,
+          "rms": 0.028272058057117307,
+          "peak": 0.0680488720536232
+        },
+        {
+          "ms": 5694,
+          "rms": 0.02388520621614683,
+          "peak": 0.06742388010025024
+        },
+        {
+          "ms": 5734,
+          "rms": 0.021692867996080525,
+          "peak": 0.05802367627620697
+        },
+        {
+          "ms": 5774,
+          "rms": 0.02074035496046671,
+          "peak": 0.051957376301288605
+        },
+        {
+          "ms": 5815,
+          "rms": 0.0218521982964551,
+          "peak": 0.05407146364450455
+        },
+        {
+          "ms": 5855,
+          "rms": 0.020305241144985314,
+          "peak": 0.05365405231714249
+        },
+        {
+          "ms": 5896,
+          "rms": 0.02698030522475384,
+          "peak": 0.07721279561519623
+        },
+        {
+          "ms": 5937,
+          "rms": 0.02546146003172463,
+          "peak": 0.06911636143922806
+        },
+        {
+          "ms": 5977,
+          "rms": 0.02131010126793699,
+          "peak": 0.0684756487607956
+        },
+        {
+          "ms": 6018,
+          "rms": 0.019611112795452648,
+          "peak": 0.05789116024971008
+        },
+        {
+          "ms": 6062,
+          "rms": 0.018687701627984787,
+          "peak": 0.0454842783510685
+        },
+        {
+          "ms": 6103,
+          "rms": 0.016725365124262627,
+          "peak": 0.03938964754343033
+        },
+        {
+          "ms": 6144,
+          "rms": 0.018869169473849364,
+          "peak": 0.055044468492269516
+        },
+        {
+          "ms": 6187,
+          "rms": 0.02204248415098455,
+          "peak": 0.05161712318658829
+        },
+        {
+          "ms": 6228,
+          "rms": 0.021798523640973847,
+          "peak": 0.06383007764816284
+        },
+        {
+          "ms": 6268,
+          "rms": 0.020984265544330048,
+          "peak": 0.05664316564798355
+        },
+        {
+          "ms": 6309,
+          "rms": 0.023667387623607594,
+          "peak": 0.06374776363372803
+        },
+        {
+          "ms": 6350,
+          "rms": 0.032269683174182606,
+          "peak": 0.07310347259044647
+        },
+        {
+          "ms": 6390,
+          "rms": 0.02006235589000834,
+          "peak": 0.052445754408836365
+        },
+        {
+          "ms": 6432,
+          "rms": 0.017364799596930932,
+          "peak": 0.04340759292244911
+        },
+        {
+          "ms": 6473,
+          "rms": 0.01666142714856935,
+          "peak": 0.045150212943553925
+        },
+        {
+          "ms": 6513,
+          "rms": 0.018352131351559095,
+          "peak": 0.05487555265426636
+        },
+        {
+          "ms": 6566,
+          "rms": 0.0203246997986194,
+          "peak": 0.06772848963737488
+        },
+        {
+          "ms": 6613,
+          "rms": 0.01946029194928397,
+          "peak": 0.06246554106473923
+        },
+        {
+          "ms": 6653,
+          "rms": 0.020994672783603043,
+          "peak": 0.05832313746213913
+        },
+        {
+          "ms": 6694,
+          "rms": 0.024253947789900615,
+          "peak": 0.06106755882501602
+        },
+        {
+          "ms": 6735,
+          "rms": 0.028692511456008596,
+          "peak": 0.09684950113296509
+        },
+        {
+          "ms": 6784,
+          "rms": 0.031589340600173876,
+          "peak": 0.08098123967647552
+        },
+        {
+          "ms": 6825,
+          "rms": 0.01940534900891754,
+          "peak": 0.052270449697971344
+        },
+        {
+          "ms": 6866,
+          "rms": 0.015417766697905757,
+          "peak": 0.04962744936347008
+        },
+        {
+          "ms": 6907,
+          "rms": 0.010973895192560913,
+          "peak": 0.031912658363580704
+        },
+        {
+          "ms": 6947,
+          "rms": 0.012924132249449827,
+          "peak": 0.03363117203116417
+        },
+        {
+          "ms": 6988,
+          "rms": 0.012682004732142428,
+          "peak": 0.03363117203116417
+        },
+        {
+          "ms": 7029,
+          "rms": 0.01278183742258045,
+          "peak": 0.03387806937098503
+        },
+        {
+          "ms": 7070,
+          "rms": 0.012518089903305591,
+          "peak": 0.031483255326747894
+        },
+        {
+          "ms": 7111,
+          "rms": 0.01061756348205978,
+          "peak": 0.024080241098999977
+        },
+        {
+          "ms": 7152,
+          "rms": 0.01900222003546739,
+          "peak": 0.06229786574840546
+        },
+        {
+          "ms": 7193,
+          "rms": 0.017747670205097776,
+          "peak": 0.05679430812597275
+        },
+        {
+          "ms": 7233,
+          "rms": 0.014977766116888834,
+          "peak": 0.03965020924806595
+        },
+        {
+          "ms": 7274,
+          "rms": 0.012509739279544503,
+          "peak": 0.038479771465063095
+        },
+        {
+          "ms": 7316,
+          "rms": 0.011023421723748225,
+          "peak": 0.031585730612277985
+        },
+        {
+          "ms": 7356,
+          "rms": 0.013475192293605191,
+          "peak": 0.03417876362800598
+        },
+        {
+          "ms": 7407,
+          "rms": 0.016716188582830183,
+          "peak": 0.048041123896837234
+        },
+        {
+          "ms": 7448,
+          "rms": 0.022768831673290444,
+          "peak": 0.050008080899715424
+        },
+        {
+          "ms": 7488,
+          "rms": 0.02182267588919245,
+          "peak": 0.06749435514211655
+        },
+        {
+          "ms": 7529,
+          "rms": 0.01858306049070936,
+          "peak": 0.046546630561351776
+        },
+        {
+          "ms": 7570,
+          "rms": 0.03517040324621979,
+          "peak": 0.1287640929222107
+        },
+        {
+          "ms": 7611,
+          "rms": 0.03919312328536849,
+          "peak": 0.10232299566268921
+        },
+        {
+          "ms": 7652,
+          "rms": 0.028343059430410655,
+          "peak": 0.07422436773777008
+        },
+        {
+          "ms": 7693,
+          "rms": 0.02323047671719682,
+          "peak": 0.06236286461353302
+        },
+        {
+          "ms": 7734,
+          "rms": 0.017721855865306307,
+          "peak": 0.04044931009411812
+        },
+        {
+          "ms": 7776,
+          "rms": 0.02315407448791652,
+          "peak": 0.0634181797504425
+        },
+        {
+          "ms": 7817,
+          "rms": 0.02399679879899195,
+          "peak": 0.06148070842027664
+        },
+        {
+          "ms": 7857,
+          "rms": 0.024424888548316405,
+          "peak": 0.06734839081764221
+        },
+        {
+          "ms": 7899,
+          "rms": 0.033173106458626006,
+          "peak": 0.08223176002502441
+        },
+        {
+          "ms": 7940,
+          "rms": 0.041611091728437744,
+          "peak": 0.09292978793382645
+        },
+        {
+          "ms": 7981,
+          "rms": 0.04736059170356056,
+          "peak": 0.11832393705844879
+        },
+        {
+          "ms": 8021,
+          "rms": 0.03601269299588142,
+          "peak": 0.09049758315086365
+        },
+        {
+          "ms": 8062,
+          "rms": 0.029280928175024864,
+          "peak": 0.0806400328874588
+        },
+        {
+          "ms": 8103,
+          "rms": 0.027297197010831317,
+          "peak": 0.07177610695362091
+        },
+        {
+          "ms": 8147,
+          "rms": 0.03154699267603821,
+          "peak": 0.09559901058673859
+        },
+        {
+          "ms": 8188,
+          "rms": 0.04024031302697706,
+          "peak": 0.1242443174123764
+        },
+        {
+          "ms": 8229,
+          "rms": 0.044349702752937335,
+          "peak": 0.11942100524902344
+        },
+        {
+          "ms": 8270,
+          "rms": 0.04973946272144378,
+          "peak": 0.13740083575248718
+        },
+        {
+          "ms": 8311,
+          "rms": 0.052244066888483265,
+          "peak": 0.1380271166563034
+        },
+        {
+          "ms": 8352,
+          "rms": 0.0533514568672884,
+          "peak": 0.136736661195755
+        },
+        {
+          "ms": 8393,
+          "rms": 0.04116365602993394,
+          "peak": 0.09791596233844757
+        },
+        {
+          "ms": 8437,
+          "rms": 0.030057584077544195,
+          "peak": 0.08783182501792908
+        },
+        {
+          "ms": 8478,
+          "rms": 0.024216212168688855,
+          "peak": 0.05711353197693825
+        },
+        {
+          "ms": 8519,
+          "rms": 0.021487122442907028,
+          "peak": 0.06084883213043213
+        },
+        {
+          "ms": 8559,
+          "rms": 0.021890741208495424,
+          "peak": 0.057933371514081955
+        },
+        {
+          "ms": 8601,
+          "rms": 0.02503350419246973,
+          "peak": 0.06221231818199158
+        },
+        {
+          "ms": 8655,
+          "rms": 0.02513304644091199,
+          "peak": 0.06752985715866089
+        },
+        {
+          "ms": 8695,
+          "rms": 0.028397933575086933,
+          "peak": 0.07608471065759659
+        },
+        {
+          "ms": 8736,
+          "rms": 0.03237968784697605,
+          "peak": 0.07313697785139084
+        },
+        {
+          "ms": 8777,
+          "rms": 0.028335190310570895,
+          "peak": 0.07003816217184067
+        },
+        {
+          "ms": 8817,
+          "rms": 0.026432720163101827,
+          "peak": 0.07996112108230591
+        },
+        {
+          "ms": 8858,
+          "rms": 0.06070087906817873,
+          "peak": 0.17752701044082642
+        },
+        {
+          "ms": 8899,
+          "rms": 0.05281048906746457,
+          "peak": 0.12327742576599121
+        },
+        {
+          "ms": 8940,
+          "rms": 0.047069832659748546,
+          "peak": 0.12327742576599121
+        },
+        {
+          "ms": 8980,
+          "rms": 0.03721049526422642,
+          "peak": 0.08794571459293365
+        },
+        {
+          "ms": 9020,
+          "rms": 0.028706305052768843,
+          "peak": 0.05732597038149834
+        },
+        {
+          "ms": 9061,
+          "rms": 0.028074477882681335,
+          "peak": 0.07159783691167831
+        },
+        {
+          "ms": 9102,
+          "rms": 0.023197404714105578,
+          "peak": 0.06372115015983582
+        },
+        {
+          "ms": 9143,
+          "rms": 0.023359218895766375,
+          "peak": 0.06106697767972946
+        },
+        {
+          "ms": 9185,
+          "rms": 0.020841819523450825,
+          "peak": 0.04749000072479248
+        },
+        {
+          "ms": 9226,
+          "rms": 0.0205301789122475,
+          "peak": 0.05460672453045845
+        },
+        {
+          "ms": 9266,
+          "rms": 0.029884619439358846,
+          "peak": 0.07580223679542542
+        },
+        {
+          "ms": 9308,
+          "rms": 0.030548058910448612,
+          "peak": 0.07491421699523926
+        },
+        {
+          "ms": 9348,
+          "rms": 0.02674640993690185,
+          "peak": 0.070839524269104
+        },
+        {
+          "ms": 9389,
+          "rms": 0.022953508609630895,
+          "peak": 0.06496623158454895
+        },
+        {
+          "ms": 9430,
+          "rms": 0.020605093229084458,
+          "peak": 0.05340512841939926
+        },
+        {
+          "ms": 9471,
+          "rms": 0.022086727146881528,
+          "peak": 0.06028570234775543
+        },
+        {
+          "ms": 9513,
+          "rms": 0.02510954755103481,
+          "peak": 0.06497220695018768
+        },
+        {
+          "ms": 9557,
+          "rms": 0.022703948049629184,
+          "peak": 0.06516342610120773
+        },
+        {
+          "ms": 9598,
+          "rms": 0.02167008617893671,
+          "peak": 0.060174088925123215
+        },
+        {
+          "ms": 9639,
+          "rms": 0.02607250705687095,
+          "peak": 0.08377090841531754
+        },
+        {
+          "ms": 9679,
+          "rms": 0.03315418232340925,
+          "peak": 0.11180388927459717
+        },
+        {
+          "ms": 9719,
+          "rms": 0.02884092148844355,
+          "peak": 0.08865411579608917
+        },
+        {
+          "ms": 9761,
+          "rms": 0.02955395079524659,
+          "peak": 0.08836185932159424
+        },
+        {
+          "ms": 9801,
+          "rms": 0.027557573477540228,
+          "peak": 0.07964964210987091
+        },
+        {
+          "ms": 9842,
+          "rms": 0.021707676519018736,
+          "peak": 0.06831201910972595
+        },
+        {
+          "ms": 9882,
+          "rms": 0.02602529353351912,
+          "peak": 0.0856521874666214
+        },
+        {
+          "ms": 9923,
+          "rms": 0.03063527573359851,
+          "peak": 0.08205045759677887
+        },
+        {
+          "ms": 9964,
+          "rms": 0.03392300848138981,
+          "peak": 0.08068406581878662
+        }
+      ]
+    },
+    "source": "passive tap after production gain nodes; no synthetic samples",
+    "artifactStatus": "The first-run recording was superseded by the clean rerun; this historical measurement record is retained, while media-title-10s.webm is identified by the SHA in the final media-results.json."
+  },
+  "result": "fail",
+  "failure": "AssertionError [ERR_ASSERTION]: door actual SE playback\n    at file:///C:/%E5%88%B6%E4%BD%9C%E3%83%87%E3%83%BC%E3%82%BF/24_GAME/001/scripts/audio-media-qa.mjs:124:10",
+  "developmentReason": "Production createGameAudio.setSettings before unlock left HTMLMediaElement.volume=0. WebAudio gains were subsequently connected without restoring the native element volume, so door playback returned true and ended but had zero post-gain PCM. Reported to engine owner for explicit volume=1 on successful graph connection. Initial 32 decodes and 26 BGM output probes passed."
+}

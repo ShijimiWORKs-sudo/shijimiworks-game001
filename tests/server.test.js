@@ -14,6 +14,9 @@ async function fixture(t, host = '127.0.0.1') {
     writeFile(path.join(publicDir, 'index.html'), '<!doctype html><title>月の駅</title>', 'utf8'),
     writeFile(path.join(publicDir, 'app.js'), 'export const ready = true;', 'utf8'),
     writeFile(path.join(publicDir, 'style.css'), 'body { color: navy; }', 'utf8'),
+    writeFile(path.join(publicDir, 'music.mp3'), '0123456789', 'utf8'),
+    writeFile(path.join(publicDir, 'opening.mp4'), 'abcdefghij', 'utf8'),
+    writeFile(path.join(publicDir, 'empty.webm'), ''),
     writeFile(path.join(root, 'BRIEF.md'), '非公開の制作資料', 'utf8'),
     writeFile(path.join(root, 'station01.json'), '{"schemaVersion":1,"station":{"id":"station01"}}', 'utf8')
   ]);
@@ -27,9 +30,9 @@ async function fixture(t, host = '127.0.0.1') {
   return { root, publicDir, port: server.address().port };
 }
 
-function request(port, pathname, method = 'GET') {
+function request(port, pathname, method = 'GET', headers = {}) {
   return new Promise((resolve, reject) => {
-    const req = http.request({ host: '127.0.0.1', port, path: pathname, method }, res => {
+    const req = http.request({ host: '127.0.0.1', port, path: pathname, method, headers }, res => {
       let body = '';
       res.setEncoding('utf8');
       res.on('data', chunk => { body += chunk; });
@@ -95,4 +98,32 @@ test('既存のloopbackまたはLANサーバーがあればdev/dev:lanの両方�
 
 test('自動割当ポート0は使用中確認の対象外にする', async () => {
   await assert.doesNotReject(assertPortAvailable(0));
+});
+
+test('MP3とMP4は正しいMIMEで部分取得・末尾取得・シークできる', async t => {
+  const { port } = await fixture(t);
+  for (const [url,mime] of [['/music.mp3','audio/mpeg'],['/opening.mp4','video/mp4']]) {
+    const head = await request(port,url,'HEAD');
+    assert.equal(head.status,200); assert.equal(head.headers['content-type'],mime);
+    assert.equal(head.headers['accept-ranges'],'bytes'); assert.equal(head.headers['content-length'],'10'); assert.equal(head.body,'');
+  }
+  for (const [range,body,contentRange] of [['bytes=0-1','01','bytes 0-1/10'],['bytes=4-','456789','bytes 4-9/10'],['bytes=-3','789','bytes 7-9/10'],['bytes=8-99','89','bytes 8-9/10'],['bytes=-99','0123456789','bytes 0-9/10']]) {
+    const response=await request(port,'/music.mp3','GET',{Range:range});
+    assert.equal(response.status,206); assert.equal(response.body,body);
+    assert.equal(response.headers['content-range'],contentRange); assert.equal(Number(response.headers['content-length']),body.length);
+  }
+});
+
+test('不正範囲を416で返し、HEADと検証できないIf-Rangeは全体を扱う', async t => {
+  const { port }=await fixture(t);
+  for(const range of ['bytes=10-','bytes=8-2','bytes=-0','bytes=-','bytes=0-1,4-5','bytes=9007199254740992-','items=0-1']) {
+    const response=await request(port,'/music.mp3','GET',{Range:range});
+    assert.equal(response.status,416,range);assert.equal(response.headers['content-range'],'bytes */10');
+  }
+  const head=await request(port,'/music.mp3','HEAD',{Range:'bytes=0-1'});
+  assert.equal(head.status,200);assert.equal(head.headers['content-length'],'10');assert.equal(head.body,'');
+  const oldValidator=await request(port,'/music.mp3','GET',{Range:'bytes=0-1','If-Range':'"outdated"'});
+  assert.equal(oldValidator.status,200);assert.equal(oldValidator.body,'0123456789');
+  const empty=await request(port,'/empty.webm');assert.equal(empty.status,200);assert.equal(empty.body,'');assert.equal(empty.headers['content-type'],'video/webm');
+  assert.equal((await request(port,'/empty.webm','GET',{Range:'bytes=0-'})).status,416);
 });

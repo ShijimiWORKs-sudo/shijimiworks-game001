@@ -8,3 +8,6 @@ bk/
 evidence/**/storage-state.json
 evidence/village-npc/video/
 evidence/field-cast/preview/
+
+# Generated from the current public tree (including local, uncommitted art adjustments).
+/ゲームを開く.html
