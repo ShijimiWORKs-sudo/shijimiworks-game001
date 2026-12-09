@@ -103,6 +103,9 @@ export async function createOfflineHTML({root=projectRoot,publicDir=path.join(ro
  // Local font fetches may be rejected under opaque file origins; @font-face is
  // already embedded, so remove the redundant HTTP-oriented font preload.
  html=html.replace(/<link\b[^>]*\bas=["']font["'][^>]*>/gi,'');
+ // A local HTML file cannot install a Service Worker. These links belong to
+ // the HTTPS PWA, and must not request root-relative files from file://.
+ html=html.replace(/<link\b[^>]*\brel=["'](?:manifest|apple-touch-icon)["'][^>]*>/gi,'');
  if(/<base\b/i.test(html))throw Error('index.html に既存のbase指定があります。');
  html=html.replace(/<head\b[^>]*>/i,match=>match+'\n<base href="./public/">');
  html=html.replace(scripts[0][0],'');

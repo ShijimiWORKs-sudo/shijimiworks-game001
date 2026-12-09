@@ -1,0 +1,11 @@
+{
+  "base": "/shijimiworks-game001/",
+  "version": "moon-40752926d24be761e8454081",
+  "distributionFiles": 122,
+  "distributionBytes": 154663009.0,
+  "output": "dist/iphone",
+  "published": false,
+  "sourceCommitBefore": "29d827403c84306224fbd4d64beb24c772bdf2bb",
+  "offlineHTMLBytes": 7501387,
+  "note": "Local static package. HTTPS deployment is awaiting separate approval."
+}

@@ -1,5 +1,7 @@
 # 検証記録 — 町の探索と順序で変わる三つの物語
 
+**iPhone単体起動対応（v0.5.0）の実測は [IPHONE_PWA_REPORT.md](IPHONE_PWA_REPORT.md) です。**
+
 **横画面・設定改修（v0.4.1）の実測は [LAYOUT_SETTINGS_REPORT.md](LAYOUT_SETTINGS_REPORT.md) です。**
 
 **2026-12-09の音声・序章・直接起動の検証は [AUDIO_REPORT.md](AUDIO_REPORT.md) を参照してください。**

@@ -13,6 +13,7 @@ async function fixture(t, host = '127.0.0.1') {
   await Promise.all([
     writeFile(path.join(publicDir, 'index.html'), '<!doctype html><title>月の駅</title>', 'utf8'),
     writeFile(path.join(publicDir, 'app.js'), 'export const ready = true;', 'utf8'),
+    writeFile(path.join(publicDir, 'manifest.webmanifest'), '{"display":"standalone"}', 'utf8'),
     writeFile(path.join(publicDir, 'style.css'), 'body { color: navy; }', 'utf8'),
     writeFile(path.join(publicDir, 'music.mp3'), '0123456789', 'utf8'),
     writeFile(path.join(publicDir, 'opening.mp4'), 'abcdefghij', 'utf8'),
@@ -45,7 +46,7 @@ function request(port, pathname, method = 'GET', headers = {}) {
 
 test('publicのHTML・ESモジュール・CSS・生成JSONを適切なMIMEで配信する', async t => {
   const { port } = await fixture(t);
-  for (const [url, mime] of [['/', 'text/html'], ['/app.js', 'text/javascript'], ['/style.css', 'text/css'], ['/data/station01.json', 'application/json']]) {
+  for (const [url, mime] of [['/', 'text/html'], ['/app.js', 'text/javascript'], ['/style.css', 'text/css'], ['/data/station01.json', 'application/json'], ['/manifest.webmanifest','application/manifest+json']]) {
     const response = await request(port, url);
     assert.equal(response.status, 200);
     assert.ok(response.headers['content-type'].startsWith(mime));

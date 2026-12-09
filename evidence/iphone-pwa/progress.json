@@ -1,0 +1,191 @@
+{
+  "results": [
+    {
+      "scenario": "root-pc-complete-offline",
+      "passed": true,
+      "base": "/",
+      "viewport": {
+        "width": 1365,
+        "height": 768
+      },
+      "download": {
+        "before": {
+          "registered": false,
+          "ready": false,
+          "servingReady": false,
+          "downloading": false,
+          "doneFiles": 0,
+          "doneBytes": 0
+        },
+        "after": {
+          "requestId": "qa-status-f5d28488-c94c-44e1-b98d-957a5cc03f0f",
+          "type": "result",
+          "version": "moon-824b2b5f60c5e565d6e6feb2",
+          "servingVersion": null,
+          "ready": true,
+          "servingReady": false,
+          "downloading": false,
+          "doneFiles": 120,
+          "doneBytes": 154639464,
+          "totalFiles": 120,
+          "totalBytes": 154639464,
+          "currentUrl": null,
+          "error": null,
+          "errorCode": null
+        }
+      },
+      "assets": {
+        "files": 120,
+        "bytes": 154639464,
+        "failures": []
+      },
+      "ranges": [
+        {
+          "file": "./media/opening-kiri.mp4",
+          "range": "bytes=0-127",
+          "status": 206,
+          "contentRange": "bytes 0-127/10726876",
+          "contentType": "video/mp4",
+          "length": 128,
+          "sha256": "ac6b43338dbe86526186a370a46bd5944d5b99b62536eb7e88239478a649cb06"
+        },
+        {
+          "file": "./media/opening-kiri.mp4",
+          "range": "bytes=1024-",
+          "status": 206,
+          "contentRange": "bytes 1024-10726875/10726876",
+          "contentType": "video/mp4",
+          "length": 10725852,
+          "sha256": "a0fef9e7998fb3d260cd912e3ddda54126ddc7aa8a03e19a9901f99d0651112c"
+        },
+        {
+          "file": "./media/opening-kiri.mp4",
+          "range": "bytes=-97",
+          "status": 206,
+          "contentRange": "bytes 10726779-10726875/10726876",
+          "contentType": "video/mp4",
+          "length": 97,
+          "sha256": "81402bf7616227ad3a2ff6067072dc22102040d7b45384c9e4473e334ca8a590"
+        },
+        {
+          "file": "./media/opening-kiri.mp4",
+          "range": "bytes=10726876-",
+          "status": 416,
+          "contentRange": "bytes */10726876",
+          "contentType": "video/mp4",
+          "length": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "file": "./audio/bgm/opening.mp3",
+          "range": "bytes=0-127",
+          "status": 206,
+          "contentRange": "bytes 0-127/1057169",
+          "contentType": "audio/mpeg",
+          "length": 128,
+          "sha256": "85341aa5720adbaae95eaead98e50f829c61ce58576c158ed175e62eb00e8d43"
+        },
+        {
+          "file": "./audio/bgm/opening.mp3",
+          "range": "bytes=1024-",
+          "status": 206,
+          "contentRange": "bytes 1024-1057168/1057169",
+          "contentType": "audio/mpeg",
+          "length": 1056145,
+          "sha256": "c522e1897bd267e11cee476a0cbd618fcf9abeace5119e2b449c44db7513e7cf"
+        },
+        {
+          "file": "./audio/bgm/opening.mp3",
+          "range": "bytes=-97",
+          "status": 206,
+          "contentRange": "bytes 1057072-1057168/1057169",
+          "contentType": "audio/mpeg",
+          "length": 97,
+          "sha256": "3dda91eed5037a3aac1f0d1e416a904ac936baf6f650606093be4de22ca87002"
+        },
+        {
+          "file": "./audio/bgm/opening.mp3",
+          "range": "bytes=1057169-",
+          "status": 416,
+          "contentRange": "bytes */1057169",
+          "contentType": "audio/mpeg",
+          "length": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "chapters": {
+        "fixture": "Real completed kiri-A browser capture, explicitly relocated only to inspect offline scene assets; original QA save restored",
+        "scenes": [
+          {
+            "chapter": 1,
+            "mapId": "waiting-room",
+            "actors": [
+              "chiyo",
+              "kiri"
+            ]
+          },
+          {
+            "chapter": 2,
+            "mapId": "chapter2",
+            "actors": [
+              "yoshi",
+              "nono",
+              "fumi",
+              "kiri"
+            ]
+          },
+          {
+            "chapter": 3,
+            "mapId": "chapter3",
+            "actors": [
+              "sei",
+              "kana",
+              "nao",
+              "kiri"
+            ]
+          },
+          {
+            "chapter": 4,
+            "mapId": "chapter4",
+            "actors": [
+              "maki",
+              "en",
+              "rii",
+              "kiri"
+            ]
+          },
+          {
+            "chapter": 5,
+            "mapId": "chapter5",
+            "actors": [
+              "yui",
+              "hoto",
+              "towa",
+              "kiri"
+            ]
+          },
+          {
+            "chapter": 6,
+            "mapId": "chapter6",
+            "actors": [
+              "michi",
+              "mine",
+              "fuku",
+              "kiri"
+            ]
+          }
+        ]
+      },
+      "saves": {
+        "kiriManualSavedAt": "2026-12-09T04:07:10.748Z",
+        "asaManualSavedAt": "2026-12-09T04:07:11.197Z",
+        "kiriReturns": [
+          "bell"
+        ]
+      },
+      "freshProcessOffline": true,
+      "bellConversationAppraisalReturn": true
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,21 @@
+{
+  "command": "npm.cmd test",
+  "exitCode": 0,
+  "tests": 185,
+  "passed": 185,
+  "failed": 0,
+  "skipped": 0,
+  "cancelled": 0,
+  "durationMs": 4483.0619,
+  "observedBeforePwaImplementation": true,
+  "existingDistribution": {
+    "serviceWorker": false,
+    "webAppManifest": false,
+    "publicFiles": 147,
+    "publicBytes": 222603962,
+    "absoluteRootReferences": true,
+    "serverMp3Mp4ByteRanges": true,
+    "webmanifestMime": false
+  },
+  "scope": "Local repository baseline only. No iPhone/Home Screen installation or Safari verification. Existing user servers on 5173/5181 were not stopped."
+}

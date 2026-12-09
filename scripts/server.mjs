@@ -5,6 +5,7 @@ import { readFile, writeFile, mkdir, realpath, stat } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { networkInterfaces } from 'node:os';
+import { prepareOfflineManifest } from './build-pwa.mjs';
 
 export const projectRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 export const publicRoot = path.join(projectRoot, 'public');
@@ -15,6 +16,7 @@ const mimeTypes = {
   '.js': 'text/javascript; charset=utf-8',
   '.mjs': 'text/javascript; charset=utf-8',
   '.json': 'application/json; charset=utf-8',
+  '.webmanifest': 'application/manifest+json; charset=utf-8',
   '.svg': 'image/svg+xml',
   '.png': 'image/png',
   '.jpg': 'image/jpeg',
@@ -148,6 +150,7 @@ export async function assertPortAvailable(port) {
 export async function startServer({ lan = false, port = 5173 } = {}) {
   await assertPortAvailable(port);
   await prepareData();
+  await prepareOfflineManifest();
   const server = createGameServer();
   const host = lan ? '0.0.0.0' : '127.0.0.1';
   await new Promise((resolve, reject) => {

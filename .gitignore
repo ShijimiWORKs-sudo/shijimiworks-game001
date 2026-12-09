@@ -11,3 +11,7 @@ evidence/field-cast/preview/
 
 # Generated from the current public tree (including local, uncommitted art adjustments).
 /ゲームを開く.html
+
+# Generated, deployable PWA package and its content-hashed asset inventory.
+/dist/iphone/
+/public/offline-manifest.js

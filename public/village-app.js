@@ -8,7 +8,9 @@ import {itemDrawing} from './village-items.js';
 import {portrait,postcardArt} from './raster-art.js';
 import {createGameAudio,MUSIC_TITLES} from './game-audio.js';
 import {mountOpeningMovie} from './opening-player.js';
+import {createOfflineSupport} from './offline-client.js';
 
+const offline=createOfflineSupport({onChange:updateOfflinePanel});
 const root=document.querySelector('#app'),live=document.querySelector('#announcer');
 const storage={getItem:k=>localStorage.getItem(k),setItem:(k,v)=>localStorage.setItem(k,v),removeItem:k=>localStorage.removeItem(k)};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -172,16 +174,42 @@ function puzzleModal(){const id=ui.puzzle,w=puzzleWork();
 function visitGate(id){const i=Number(id.slice(-1));if(!hasFlag('B.permission')||(i>1&&!hasFlag('B.gate'+(i-1)))){ui.message='ひとつ前の庭門から、住民に教わった順に歩こう。';render();return;}showPuzzle(id);}
 function crossGate(id){const i=Number(id.slice(-1));if(!hasFlag('B.permission'+i)||(i>1&&!hasFlag('B.gate'+(i-1)))){ui.message='門の手前で、その家の人に通ってよい道を尋ねよう。';render();return;}apply({type:'flag',id:'B.gate'+i});ui.message=`第${i}の庭門の向こうまで歩いた。${i===6?'石段の先に、旧停車場の窓口が見える。':'次の門へ続く石道が見える。'}`;render();}
 function closeModal(){stopField();ui.previewTrack=null;ui.modal=null;ui.puzzle=null;ui.evidence=null;render();document.querySelector('#world')?.focus({preventScroll:true});}
+function offlineCopy(s){
+ if(!s.supported)return location.protocol==='file:'?'端末への保存には、Safariでゲームの公開URLを開いてください。':'端末への保存にはHTTPSの公開URLが必要です。PCのLANアドレスでは、PCを起動している間だけ遊べます。';
+ if(s.phase==='checking')return '保存できるデータを確認しています…';
+ if(s.downloading)return 'ゲームを端末に保存しています。完了まで、この画面を開いてお待ちください。';
+ if(s.ready)return '保存が完了しました。ゲームの画面をすべて閉じ、ホーム画面のアイコンから開き直せます。';
+ if(s.servingReady)return '前に保存した版で、通信なしでも遊べます。新しい版は保存が完了するまで切り替わりません。';
+ if(s.phase==='partial')return '保存は途中です。保存済みのファイルを残して、続きから再試行できます。';
+ return '初回にゲームを保存すると、PCなし・通信なしでホーム画面から起動できます。';
+}
+function offlinePanel(){
+ const s=offline.getState();
+ return `<div class="offline-install"><p id="offline-state" role="status" data-phase="${s.phase}" data-ready="${s.ready}" data-serving-ready="${s.servingReady}">${esc(offlineCopy(s))}</p><progress id="offline-progress" aria-label="ゲームの保存" max="${s.totalBytes||1}" value="${s.doneBytes}"></progress><p id="offline-size"></p><p id="offline-file" class="offline-file"></p><p id="offline-error" role="alert">${esc(s.error)}</p><div class="button-row"><button class="primary" data-cmd="offline-download">ゲームを端末に保存</button><button data-cmd="offline-cancel">保存を一時停止</button><button data-cmd="offline-check">保存と更新を確認</button></div><h3>iPhoneでの使い方</h3><ol><li>Safariでゲームの公開URLを開き、共有メニューから「ホーム画面に追加」を選びます。「Webアプリとして開く」があればオンにします。</li><li>追加したアイコンからゲームを開き、この設定画面で「ゲームを端末に保存」を押します。</li><li>保存完了後は、PCがなくてもアイコンから遊べます。横向きにしてお楽しみください。</li></ol><p>映像・音楽を含むゲーム全体を保存します。初回はWi-Fiをご利用ください。更新中は前の版も残すため、追加の空き容量を使います。</p><p>勤務札と音量はこの端末に保存されます。PCや別のURLの記録は自動で移りません。Safariのデータ削除や端末の空き容量不足で保存が失われた場合は、もう一度オンラインで開いてください。</p></div>`;
+}
+function updateOfflinePanel(){
+ const panel=document.querySelector('.offline-install');if(!panel)return;
+ const s=offline.getState(),status=panel.querySelector('#offline-state'),mb=value=>(value/1048576).toFixed(1);
+ status.textContent=offlineCopy(s);status.dataset.phase=s.phase;status.dataset.ready=String(s.ready);status.dataset.servingReady=String(s.servingReady);
+ const progress=panel.querySelector('#offline-progress');progress.max=s.totalBytes||1;progress.value=s.doneBytes;
+ panel.querySelector('#offline-size').textContent=s.totalBytes?`${mb(s.doneBytes)} / ${mb(s.totalBytes)} MB ・ ${s.doneFiles} / ${s.totalFiles}ファイル`:'必要な容量は保存開始時に表示します。';
+ panel.querySelector('#offline-file').textContent=s.downloading&&s.currentUrl?'保存中：'+s.currentUrl:'';
+ panel.querySelector('#offline-error').textContent=s.error;
+ const download=panel.querySelector('[data-cmd="offline-download"]');download.disabled=!s.supported||s.busy;download.textContent=s.ready?'保存済みデータを確認':s.doneFiles?'続きから保存する':'ゲームを端末に保存';
+ const cancel=panel.querySelector('[data-cmd="offline-cancel"]');cancel.hidden=!s.downloading;cancel.disabled=!s.downloading;
+ panel.querySelector('[data-cmd="offline-check"]').disabled=!s.supported||s.busy;
+}
 function settingsPanel(){
- const page=ui.settingsPage,title={menu:'設定メニュー',audio:'BGM・効果音の音量',controls:'操作ガイド',display:'画面と動き'}[page];
+ const page=ui.settingsPage,title={menu:'設定メニュー',audio:'BGM・効果音の音量',controls:'操作ガイド',display:'画面と動き',offline:'iPhone・オフライン起動'}[page];
  let body;
  if(page==='audio')body=soundSettings();
  else if(page==='controls')body=`<div class="controls-guide"><h3>歩く・話す</h3><p>矢印 / WASDで歩き、Enter / Spaceで近くを調べます。タッチでは歩行スティックと「話す・調べる」を使います。「近くの人・扉へ歩く」からも通れる道を進めます。</p><h3>品を調べて返す</h3><p>品を選ぶ → 観察 → 物証を留める → 仮置き → 照合。そのあと、持ち主本人へ手渡します。</p><h3>ヒントと保存</h3><p>ヒントは初期3回、最大3回。異なる2人への初回返却で1回復します。右上のセーブで途中の勤務を残せます。</p></div>`;
  else if(page==='display')body=`<h3>横画面で遊ぶ</h3><p>町を左、行先と操作を右に配置しています。スマートフォンは端末を横向きにしてください。縦向きでも設定や保存は使えます。</p><button data-cmd="motion" aria-pressed="${ui.motion}">動きを減らす：${ui.motion?'入':'切'}</button><p>入にすると、序章を全文表示にし、人物の細かな動きを抑えます。</p>`;
- else body=`<div class="settings-menu">${[['audio','音の設定','BGM・効果音の音量と消音'],['controls','操作ガイド','歩き方・鑑定・ヒント・保存'],['display','画面と動き','横画面の案内・動きを減らす']].map(([id,label,detail])=>`<button data-cmd="settings-page" data-page="${id}"><strong>${label}</strong><span>${detail}</span></button>`).join('')}</div>`;
+ else if(page==='offline')body=offlinePanel();
+ else body=`<div class="settings-menu">${[['audio','音の設定','BGM・効果音の音量と消音'],['controls','操作ガイド','歩き方・鑑定・ヒント・保存'],['display','画面と動き','横画面の案内・動きを減らす'],['offline','iPhone・オフライン起動','ホーム画面からPCなしで遊ぶ']].map(([id,label,detail])=>`<button data-cmd="settings-page" data-page="${id}"><strong>${label}</strong><span>${detail}</span></button>`).join('')}</div>`;
  return `<div class="dialog-backdrop settings-backdrop"><section class="village-modal settings-panel paper" data-settings-page="${page}" role="dialog" aria-modal="true" aria-labelledby="settings-heading"><header class="settings-heading"><h2 id="settings-heading" tabindex="-1">${title}</h2></header><div class="settings-body">${body}</div><footer class="settings-actions">${page!=='menu'?'<button data-cmd="settings-menu">設定メニューへ戻る</button>':''}<button class="primary" data-cmd="close-settings">設定を閉じる</button></footer></section></div>`;
 }
-function showSettings(page='menu'){if(ui.modal!=='settings')ui.settingsReturnModal=ui.modal;ui.modal='settings';ui.settingsPage=page;render();document.querySelector('#settings-heading')?.focus({preventScroll:true});}
+function showSettings(page='menu'){if(ui.modal!=='settings')ui.settingsReturnModal=ui.modal;ui.modal='settings';ui.settingsPage=page;render();document.querySelector('#settings-heading')?.focus({preventScroll:true});if(page==='offline')void offline.inspect();}
 function closeSettings(){stopField();ui.previewTrack=null;ui.modal=ui.settingsReturnModal;ui.settingsReturnModal=null;ui.settingsPage='menu';render();const scope=document.querySelector('.village-modal')||document.querySelector('.talk-panel')||document;scope.querySelector('[data-cmd="settings"]')?.focus({preventScroll:true});}
 function modalScreen(){if(!ui.modal)return '';if(ui.modal==='settings')return settingsPanel();let body='';if(ui.modal==='evidence')body=evidenceModal();else if(ui.modal==='puzzle')body=puzzleModal();else if(ui.modal==='route-reason')body=`<h2>卓上に並んだ、今夜の手掛かり</h2>${diagram(state.route,true)}<p>${esc(routeReason())}</p><p>${state.playerId==='asa'?'アサは人の手と道筋を、一枚の絵につなげた。':'キリは手渡された資料に、次の訪問先を書き添えた。'}</p>`;
  return `<div class="dialog-backdrop"><section class="village-modal paper" role="dialog" aria-modal="true" aria-label="調べたこと">${body}${ui.message?`<p class="feedback" role="status">${esc(ui.message)}</p>`:''}<div class="modal-actions"><button data-cmd="settings">設定</button><button data-cmd="close-modal">閉じて歩く</button></div></section></div>`;}
@@ -190,6 +218,7 @@ function render(){const active=document.activeElement,focusToken=document.queryS
  root.innerHTML=`<div class="village-shell" data-view="${ui.screen==='title'?'title':state.mode}">${header()}<p id="audio-global-notice" class="audio-global-notice" role="status">${esc(ui.audioError)}</p>${ui.saveError?`<div class="save-error" role="alert">${esc(ui.saveError)}<button data-cmd="save">保存を再試行</button><button data-cmd="reload-record">保存された勤務札を読み直す</button></div>`:''}${body}<footer>ShijimiWORKS © 2026　小さなものから、物語を。</footer></div>${ui.screen!=='title'&&state.mode==='dialogue'?talkScreen():''}${modalScreen()}`;
  if(ui.modal||state?.mode==='dialogue'&&ui.screen!=='title')document.querySelector('.village-shell').inert=true;
  if(ui.modal==='settings'){const talk=document.querySelector('.talk-backdrop');if(talk)talk.inert=true;if(focusToken)document.querySelector('.settings-panel')?.querySelector(focusToken)?.focus({preventScroll:true});}
+ updateOfflinePanel();
  if(ui.screen!=='title'&&['field','dialogue'].includes(state.mode))mountField();if(ui.screen!=='title'&&state.mode==='opening')runOpening();
 }
 function command(cmd,d={}){
@@ -201,7 +230,8 @@ function command(cmd,d={}){
  stopField();
  if(cmd==='choose'){ui.player=d.player;render();return;}if(cmd==='start'){start();return;}
  if(cmd==='title'){if(state)persist();ui.screen='title';ui.modal=null;ui.puzzle=null;ui.message='';ui.manualMessage='';refreshSlots();render();window.scrollTo(0,0);return;}
- if(cmd==='settings'){showSettings();return;}if(cmd==='settings-page'){if(['audio','controls','display'].includes(d.page))showSettings(d.page);return;}if(cmd==='settings-menu'){const page=ui.settingsPage;ui.previewTrack=null;showSettings();document.querySelector('[data-cmd="settings-page"][data-page="'+page+'"]')?.focus({preventScroll:true});return;}if(cmd==='close-settings'){closeSettings();return;}if(cmd==='motion'){ui.motion=!ui.motion;try{localStorage.setItem('moon-station:motion',JSON.stringify(ui.motion));}catch{}render();return;}
+ if(cmd==='settings'){showSettings();return;}if(cmd==='settings-page'){if(['audio','controls','display','offline'].includes(d.page))showSettings(d.page);return;}if(cmd==='settings-menu'){const page=ui.settingsPage;ui.previewTrack=null;showSettings();document.querySelector('[data-cmd="settings-page"][data-page="'+page+'"]')?.focus({preventScroll:true});return;}if(cmd==='close-settings'){closeSettings();return;}if(cmd==='motion'){ui.motion=!ui.motion;try{localStorage.setItem('moon-station:motion',JSON.stringify(ui.motion));}catch{}render();return;}
+ if(cmd==='offline-download'){void offline.download();return;}if(cmd==='offline-check'){void offline.check();return;}if(cmd==='offline-cancel'){void offline.cancel();return;}
  if(cmd==='reload-record'){location.reload();return;}
  if(cmd==='close-modal'){if(ui.modal==='settings')closeSettings();else closeModal();return;}
  if(cmd==='new-shift'){if(ui.screen==='title')state=structuredClone(ui.slots[ui.player].state);apply({type:'new-shift'});state.position={mapId:'waiting-room',...MAPS['waiting-room'].spawn};ui.screen='game';ui.modal=null;ui.message='';ui.openingFull=false;ui.openingPaused=false;ui.openingTime=0;persist();render();return;}

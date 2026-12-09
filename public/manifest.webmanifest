@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "忘れ物は、月の駅で",
+  "short_name": "月の駅で",
+  "description": "ShijimiWORKS — 18人の忘れ物を返す、歩いて尋ねる物語。",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#172d39",
+  "theme_color": "#172d39",
+  "icons": [
+    {"src": "./icons/moon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "./icons/moon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}

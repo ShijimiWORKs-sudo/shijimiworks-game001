@@ -1,0 +1,11 @@
+{
+  "temporary": "C:\\制作データ\\24_GAME\\001\\.qa\\pwa-integration-TXOciB",
+  "version": "moon-a03bf95cf63dadfa3d93481f",
+  "files": {
+    "village-app.js": "a3dc013e0a6051ce0827d5b5993b868983ff8b09f2c68a1558d3e47d229edf8c",
+    "offline-client.js": "bd2b90218b4d0686786bd4cbe01dd108951fc10e52126bce00185c90c484707b",
+    "sw.js": "860eaf3b515cab6024650be2046151dbd2fa22912d366d0e1781061617a6f079",
+    "offline-cache.js": "8e97a5d84062d4a151612d5e8b5e4ef5ce79a7ed7b9132cc1b8ffabfcf3892f5",
+    "index.html": "3fdb2bba14c05c803de4cc617c55133779d88b43aaccc6039f2afc4d81de041a"
+  }
+}

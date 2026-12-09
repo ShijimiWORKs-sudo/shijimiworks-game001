@@ -1,0 +1,11 @@
+{
+  "temporary": "C:\\制作データ\\24_GAME\\001\\.qa\\pwa-integration-oLZPlk",
+  "version": "moon-824b2b5f60c5e565d6e6feb2",
+  "files": {
+    "village-app.js": "a3dc013e0a6051ce0827d5b5993b868983ff8b09f2c68a1558d3e47d229edf8c",
+    "offline-client.js": "4609129db2fb3b0c07d68ba05c63361fa60f555adaf474c83778f80d5d90e298",
+    "sw.js": "860eaf3b515cab6024650be2046151dbd2fa22912d366d0e1781061617a6f079",
+    "offline-cache.js": "a07a5af4c00c7ce1d10bd010afcfffa5c75c00bdd538fae06b8f4cf857a922e8",
+    "index.html": "3fdb2bba14c05c803de4cc617c55133779d88b43aaccc6039f2afc4d81de041a"
+  }
+}

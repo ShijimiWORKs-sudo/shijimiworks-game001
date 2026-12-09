@@ -8,6 +8,25 @@ ShijimiWORKS制作。キリまたはアサを自分で動かし、町を歩き�
 
 フィールドの25人を専用ドット絵へ更新しました。人物ごとの原画、追加した歩行と所作、同倍率の待合室、会話画面の改修前後は [フィールド人物の検証](FIELD_CAST_REPORT.md) を参照してください。会話・主人公選択・勤務札・手帳の紹介絵は従来の参照を維持しています。
 
+## iPhoneだけで起動する
+
+ホーム画面に追加し、ゲーム全体を端末へ保存するPWAに対応しました。初回の保存にはHTTPSの公開URLと通信が必要です。保存完了後はPCも通信も不要です。公開用ファイルは生成できますが、公開サイトへの配置はまだ行っていません。[実装・検証記録](IPHONE_PWA_REPORT.md)。
+
+1. Safariで公開URLを開き、共有 → **ホーム画面に追加**。表示される場合は **Webアプリとして開く** をオンにします。
+2. 追加したアイコンから開き、**設定 → iPhone・オフライン起動 → ゲームを端末に保存**。
+3. 保存完了を待ちます。映像2本・BGM26曲・効果音6点・全章の画像を含めて約155MBです。通信が途切れた場合は続きから再試行できます。
+4. ゲーム画面を閉じ、アイコンから開き直します。横向きで遊べます。
+
+勤務札と音量はその端末のブラウザー領域に保存されます。PCや別URLからは自動同期されません。Safariのデータを削除した場合や、端末側が容量確保のため保存を削除した場合は、オンラインで保存し直す必要があります。iPhone実機の動作確認は別途必要です。
+
+公開用の静的ファイルを作る例（これだけでは公開されません）：
+
+```powershell
+npm.cmd run build:pwa -- --base /shijimiworks-game001/
+```
+
+`dist/iphone/` に配布物を出力します。ドメイン直下へ置く場合は `--base /`。制作資料は含めません。`npm.cmd run dev:lan` のHTTPアドレスはPC接続中の試遊用で、iPhoneへのオフライン保存には使えません。
+
 ## 横画面と設定
 
 町を左、目的地・行先・調査を右に配置した横画面構成です。スマートフォンは端末を横向きにすると、左下のスティックと右下の調査ボタンで遊べます。縦向きのままでも回転案内と、設定・保存を含む操作を利用できます。ブラウザーをCSSで強制回転する方式ではありません。
@@ -116,6 +135,7 @@ node scripts/village-ending-qa.mjs
 npm.cmd run test:field-cast
 npm.cmd run test:audio
 npm.cmd run test:layout
+npm.cmd run test:pwa
 node scripts/settings-context-qa.mjs
 node scripts/audio-opening-qa.mjs
 node scripts/audio-media-qa.mjs
@@ -131,6 +151,9 @@ Chromeが標準位置にない場合は `$env:CHROME_PATH = '実行ファイル�
 
 ## ファイル構成と美術
 
+- `public/manifest.webmanifest` / `icons/`：ホーム画面のアプリ名・月のアイコン・横向き表示。
+- `public/offline-client.js` / `sw.js` / `offline-cache.js`：明示保存、進捗・再試行、版別の起動データ、オフラインの音声/映像範囲配信。
+- `scripts/build-pwa.mjs`：本編に必要なファイルだけを選別し、公開先URLに合わせた配布物とSHA一覧を生成。
 - `public/landscape.css`：横画面の探索・タイトル・序章・会話・設定と、縦向き時の案内。
 - `public/game-audio.js` / `public/audio/`：採用音源の再生、クロスフェード、独立音量、消音。
 - `public/opening-player.js` / `public/media/`：66秒の映像と別音源の同期・停止・再開。

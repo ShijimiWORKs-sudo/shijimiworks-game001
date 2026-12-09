@@ -1,0 +1,2632 @@
+[
+  {
+    "stage": "root-explicit-download",
+    "path": "/",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/style.css",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/rpg.css",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/village.css",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/landscape.css",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/village-app.js",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/fonts/MochiyPopOne-Regular.ttf",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/manifest.webmanifest",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/engine.js",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/story-state.js",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/village-world.js",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/village-field.js",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/village/atlas.js",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/village-appraisal.js",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/village-items.js",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/raster-art.js",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/game-audio.js",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/opening-player.js",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/offline-client.js",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/rpg-state.js",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/village-patrol.js",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/field-cast.js",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/art.js",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/world.js",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/rpg-flow.js",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/rpg/atlas.js",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/data/village-content.json",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/data/station01.json",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/data/opening.json",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/village/places/town-panorama.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/rpg/cast.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/icons/moon-192.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/audio/bgm/title.mp3",
+    "range": "bytes=0-"
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/sw.js",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/offline-cache.js",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/offline-manifest.js",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/art.js",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/field-cast/asa.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/field-cast/atlas.json",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/field-cast/burt.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/field-cast/chiyo.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/field-cast/colin.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/field-cast/courier.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/field-cast/eda.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/field-cast/en.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/field-cast/fuku.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/field-cast/fumi.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/field-cast/haru.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/field-cast/hoto.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/field-cast/kana.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/field-cast/kiri.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/field-cast/maki.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/field-cast/may.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/field-cast/michi.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/field-cast/mine.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/field-cast/nao.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/field-cast/nell.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/field-cast/nono.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/field-cast/rii.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/field-cast/sei.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/field-cast/towa.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/field-cast/yoshi.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/field-cast/yui.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/rpg/atlas.js",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/rpg/cast.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/village/atlas.js",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/village/cast/ambient.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/village/cast/chapter-01.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/village/cast/chapter-02.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/village/cast/chapter-03.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/village/cast/chapter-04.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/village/cast/chapter-05.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/village/cast/chapter-06.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/village/ending-a-farewell.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/village/places/chapter2.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/village/places/chapter3.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/village/places/chapter4.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/village/places/chapter5.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/village/places/chapter6.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/village/places/courier-home.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/village/places/ending-a.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/village/places/ending-b-six.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/village/places/ending-c.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/village/places/haru-home.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/village/places/river-bridge.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/village/places/station-hall.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/village/places/station-platform.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/village/places/town-panorama.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/village/places/village-street.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/village/places/waiting-room.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/assets/village/postcards.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/audio/bgm/bridge.mp3",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/audio/bgm/district-1.mp3",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/audio/bgm/district-2.mp3",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/audio/bgm/district-3.mp3",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/audio/bgm/district-4.mp3",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/audio/bgm/district-5.mp3",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/audio/bgm/district-6.mp3",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/audio/bgm/ending-A.mp3",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/audio/bgm/ending-B.mp3",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/audio/bgm/ending-C.mp3",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/audio/bgm/finale.mp3",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/audio/bgm/hall.mp3",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/audio/bgm/home-bakery.mp3",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/audio/bgm/home-courier.mp3",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/audio/bgm/home-harbor.mp3",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/audio/bgm/home-photo.mp3",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/audio/bgm/home-railway.mp3",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/audio/bgm/home-tailor.mp3",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/audio/bgm/home-workshop.mp3",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/audio/bgm/home.mp3",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/audio/bgm/old-stop.mp3",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/audio/bgm/opening.mp3",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/audio/bgm/river.mp3",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/audio/bgm/station.mp3",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/audio/bgm/title.mp3",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/audio/bgm/train.mp3",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/audio/se/bell.mp3",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/audio/se/door.mp3",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/audio/se/hint.mp3",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/audio/se/paper.mp3",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/audio/se/stamp.mp3",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/audio/se/train.mp3",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/data/opening.json",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/data/station01.json",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/data/village-content.json",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/engine.js",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/field-cast.js",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/fonts/MochiyPopOne-Regular.ttf",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/fonts/OFL.txt",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/game-audio.js",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/icons/apple-touch-icon.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/icons/moon-192.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/icons/moon-512.png",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/index.html",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/landscape.css",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/manifest.webmanifest",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/media/opening-asa.mp4",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/media/opening-kiri.mp4",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/offline-cache.js",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/offline-client.js",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/opening-player.js",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/raster-art.js",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/rpg-flow.js",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/rpg-state.js",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/rpg.css",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/story-state.js",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/style.css",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/village-app.js",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/village-appraisal.js",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/village-field.js",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/village-items.js",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/village-patrol.js",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/village-world.js",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/village.css",
+    "range": null
+  },
+  {
+    "stage": "root-explicit-download",
+    "path": "/world.js",
+    "range": null
+  },
+  {
+    "stage": "root-offline-new-process",
+    "path": "/sw.js",
+    "range": null
+  },
+  {
+    "stage": "root-offline-new-process",
+    "path": "/offline-cache.js",
+    "range": null
+  },
+  {
+    "stage": "root-offline-new-process",
+    "path": "/offline-manifest.js",
+    "range": null
+  },
+  {
+    "stage": "update-waiting-worker",
+    "path": "/sw.js",
+    "range": null
+  },
+  {
+    "stage": "update-waiting-worker",
+    "path": "/offline-cache.js",
+    "range": null
+  },
+  {
+    "stage": "update-waiting-worker",
+    "path": "/offline-manifest.js",
+    "range": null
+  },
+  {
+    "stage": "update-waiting-worker",
+    "path": "/sw.js",
+    "range": null
+  },
+  {
+    "stage": "update-waiting-worker",
+    "path": "/offline-cache.js",
+    "range": null
+  },
+  {
+    "stage": "update-waiting-worker",
+    "path": "/offline-manifest.js",
+    "range": null
+  },
+  {
+    "stage": "update-expected-download-failure",
+    "path": "/sw.js",
+    "range": null
+  },
+  {
+    "stage": "update-expected-download-failure",
+    "path": "/offline-cache.js",
+    "range": null
+  },
+  {
+    "stage": "update-expected-download-failure",
+    "path": "/offline-manifest.js",
+    "range": null
+  },
+  {
+    "stage": "update-expected-download-failure",
+    "path": "/landscape.css",
+    "range": null
+  },
+  {
+    "stage": "update-retry-success",
+    "path": "/landscape.css",
+    "range": null
+  },
+  {
+    "stage": "update-retry-success",
+    "path": "/sw.js",
+    "range": null
+  },
+  {
+    "stage": "update-retry-success",
+    "path": "/offline-cache.js",
+    "range": null
+  },
+  {
+    "stage": "update-retry-success",
+    "path": "/offline-manifest.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/style.css",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/rpg.css",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/village.css",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/landscape.css",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/fonts/MochiyPopOne-Regular.ttf",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/village-app.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/manifest.webmanifest",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/engine.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/story-state.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/village-world.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/village-field.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/village/atlas.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/village-appraisal.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/village-items.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/raster-art.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/game-audio.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/opening-player.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/offline-client.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/rpg-state.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/village-patrol.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/field-cast.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/art.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/world.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/rpg-flow.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/rpg/atlas.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/data/village-content.json",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/data/station01.json",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/data/opening.json",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/village/places/town-panorama.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/rpg/cast.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/icons/moon-192.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/audio/bgm/title.mp3",
+    "range": "bytes=0-"
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/sw.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/offline-cache.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/offline-manifest.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/art.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/field-cast/asa.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/field-cast/atlas.json",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/field-cast/burt.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/field-cast/chiyo.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/field-cast/colin.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/field-cast/courier.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/field-cast/eda.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/field-cast/en.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/field-cast/fuku.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/field-cast/fumi.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/field-cast/haru.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/field-cast/hoto.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/field-cast/kana.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/field-cast/kiri.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/field-cast/maki.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/field-cast/may.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/field-cast/michi.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/field-cast/mine.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/field-cast/nao.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/field-cast/nell.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/field-cast/nono.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/field-cast/rii.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/field-cast/sei.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/field-cast/towa.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/field-cast/yoshi.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/field-cast/yui.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/rpg/atlas.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/rpg/cast.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/village/atlas.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/village/cast/ambient.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/village/cast/chapter-01.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/village/cast/chapter-02.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/village/cast/chapter-03.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/village/cast/chapter-04.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/village/cast/chapter-05.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/village/cast/chapter-06.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/village/ending-a-farewell.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/village/places/chapter2.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/village/places/chapter3.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/village/places/chapter4.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/village/places/chapter5.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-failure",
+    "path": "/repo/assets/village/places/chapter6.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/assets/village/places/chapter6.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/assets/village/places/courier-home.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/assets/village/places/ending-a.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/assets/village/places/ending-b-six.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/assets/village/places/ending-c.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/assets/village/places/haru-home.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/assets/village/places/river-bridge.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/assets/village/places/station-hall.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/assets/village/places/station-platform.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/assets/village/places/town-panorama.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/assets/village/places/village-street.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/assets/village/places/waiting-room.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/assets/village/postcards.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/audio/bgm/bridge.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/audio/bgm/district-1.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/audio/bgm/district-2.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/audio/bgm/district-3.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/audio/bgm/district-4.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/audio/bgm/district-5.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/audio/bgm/district-6.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/audio/bgm/ending-A.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/audio/bgm/ending-B.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/audio/bgm/ending-C.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/audio/bgm/finale.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/audio/bgm/hall.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/audio/bgm/home-bakery.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/audio/bgm/home-courier.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/audio/bgm/home-harbor.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/audio/bgm/home-photo.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/audio/bgm/home-railway.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/audio/bgm/home-tailor.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/audio/bgm/home-workshop.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/audio/bgm/home.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/audio/bgm/old-stop.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/audio/bgm/opening.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/audio/bgm/river.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/audio/bgm/station.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/audio/bgm/title.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/audio/bgm/train.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/audio/se/bell.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/audio/se/door.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/audio/se/hint.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/audio/se/paper.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/audio/se/stamp.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/audio/se/train.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/data/opening.json",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/data/station01.json",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/data/village-content.json",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/engine.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/field-cast.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/fonts/MochiyPopOne-Regular.ttf",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/fonts/OFL.txt",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/game-audio.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/icons/apple-touch-icon.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/icons/moon-192.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/icons/moon-512.png",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/index.html",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/landscape.css",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/manifest.webmanifest",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/media/opening-asa.mp4",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/media/opening-kiri.mp4",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/offline-cache.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/offline-client.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/opening-player.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/raster-art.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/rpg-flow.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/rpg-state.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/rpg.css",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/story-state.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/style.css",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/village-app.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/village-appraisal.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/village-field.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/village-items.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/village-patrol.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/village-world.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/village.css",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-retry",
+    "path": "/repo/world.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-offline-new-process",
+    "path": "/repo/sw.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-offline-new-process",
+    "path": "/repo/offline-cache.js",
+    "range": null
+  },
+  {
+    "stage": "repo-844x390-offline-new-process",
+    "path": "/repo/offline-manifest.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/style.css",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/rpg.css",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/village.css",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/landscape.css",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/fonts/MochiyPopOne-Regular.ttf",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/village-app.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/manifest.webmanifest",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/engine.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/story-state.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/village-world.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/village-field.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/village/atlas.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/village-appraisal.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/village-items.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/raster-art.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/game-audio.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/opening-player.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/offline-client.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/village-patrol.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/field-cast.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/art.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/rpg-state.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/world.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/rpg-flow.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/rpg/atlas.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/data/village-content.json",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/data/station01.json",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/data/opening.json",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/village/places/town-panorama.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/rpg/cast.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/icons/moon-192.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/audio/bgm/title.mp3",
+    "range": "bytes=0-"
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/sw.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/offline-cache.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/offline-manifest.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/art.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/field-cast/asa.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/field-cast/atlas.json",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/field-cast/burt.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/field-cast/chiyo.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/field-cast/colin.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/field-cast/courier.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/field-cast/eda.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/field-cast/en.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/field-cast/fuku.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/field-cast/fumi.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/field-cast/haru.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/field-cast/hoto.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/field-cast/kana.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/field-cast/kiri.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/field-cast/maki.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/field-cast/may.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/field-cast/michi.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/field-cast/mine.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/field-cast/nao.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/field-cast/nell.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/field-cast/nono.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/field-cast/rii.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/field-cast/sei.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/field-cast/towa.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/field-cast/yoshi.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/field-cast/yui.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/rpg/atlas.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/rpg/cast.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/village/atlas.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/village/cast/ambient.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/village/cast/chapter-01.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/village/cast/chapter-02.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/village/cast/chapter-03.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/village/cast/chapter-04.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/village/cast/chapter-05.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/village/cast/chapter-06.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/village/ending-a-farewell.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/village/places/chapter2.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/village/places/chapter3.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/village/places/chapter4.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/village/places/chapter5.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-cancel",
+    "path": "/repo/assets/village/places/chapter6.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-incomplete-offline",
+    "path": "/repo/",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-incomplete-offline",
+    "path": "/repo/style.css",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-incomplete-offline",
+    "path": "/repo/landscape.css",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-incomplete-offline",
+    "path": "/repo/rpg.css",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-incomplete-offline",
+    "path": "/repo/village.css",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-incomplete-offline",
+    "path": "/repo/fonts/MochiyPopOne-Regular.ttf",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-incomplete-offline",
+    "path": "/repo/village-app.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-incomplete-offline",
+    "path": "/repo/manifest.webmanifest",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-incomplete-offline",
+    "path": "/repo/engine.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-incomplete-offline",
+    "path": "/repo/story-state.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-incomplete-offline",
+    "path": "/repo/village-world.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-incomplete-offline",
+    "path": "/repo/village-field.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-incomplete-offline",
+    "path": "/repo/assets/village/atlas.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-incomplete-offline",
+    "path": "/repo/village-appraisal.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-incomplete-offline",
+    "path": "/repo/village-items.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-incomplete-offline",
+    "path": "/repo/raster-art.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-incomplete-offline",
+    "path": "/repo/game-audio.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-incomplete-offline",
+    "path": "/repo/opening-player.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-incomplete-offline",
+    "path": "/repo/offline-client.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-incomplete-offline",
+    "path": "/repo/rpg-state.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-incomplete-offline",
+    "path": "/repo/village-patrol.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-incomplete-offline",
+    "path": "/repo/field-cast.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-incomplete-offline",
+    "path": "/repo/art.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-incomplete-offline",
+    "path": "/repo/world.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-incomplete-offline",
+    "path": "/repo/rpg-flow.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-incomplete-offline",
+    "path": "/repo/assets/rpg/atlas.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-incomplete-offline",
+    "path": "/repo/data/village-content.json",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-incomplete-offline",
+    "path": "/repo/data/station01.json",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-incomplete-offline",
+    "path": "/repo/data/opening.json",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-incomplete-offline",
+    "path": "/repo/icons/moon-192.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-incomplete-offline",
+    "path": "/repo/assets/village/places/town-panorama.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-incomplete-offline",
+    "path": "/repo/assets/rpg/cast.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/audio/bgm/title.mp3",
+    "range": "bytes=0-"
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/assets/village/places/chapter6.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/assets/village/places/courier-home.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/assets/village/places/ending-a.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/assets/village/places/ending-b-six.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/assets/village/places/ending-c.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/assets/village/places/haru-home.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/assets/village/places/river-bridge.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/assets/village/places/station-hall.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/assets/village/places/station-platform.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/assets/village/places/town-panorama.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/assets/village/places/village-street.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/sw.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/offline-cache.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/offline-manifest.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/assets/village/places/waiting-room.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/assets/village/postcards.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/audio/bgm/bridge.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/audio/bgm/district-1.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/audio/bgm/district-2.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/audio/bgm/district-3.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/audio/bgm/district-4.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/audio/bgm/district-5.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/audio/bgm/district-6.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/audio/bgm/ending-A.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/audio/bgm/ending-B.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/audio/bgm/ending-C.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/audio/bgm/finale.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/audio/bgm/hall.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/audio/bgm/home-bakery.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/audio/bgm/home-courier.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/audio/bgm/home-harbor.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/audio/bgm/home-photo.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/audio/bgm/home-railway.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/audio/bgm/home-tailor.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/audio/bgm/home-workshop.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/audio/bgm/home.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/audio/bgm/old-stop.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/audio/bgm/opening.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/audio/bgm/river.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/audio/bgm/station.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/audio/bgm/title.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/audio/bgm/train.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/audio/se/bell.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/audio/se/door.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/audio/se/hint.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/audio/se/paper.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/audio/se/stamp.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/audio/se/train.mp3",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/data/opening.json",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/data/station01.json",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/data/village-content.json",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/engine.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/field-cast.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/fonts/MochiyPopOne-Regular.ttf",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/fonts/OFL.txt",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/game-audio.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/icons/apple-touch-icon.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/icons/moon-192.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/icons/moon-512.png",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/index.html",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/landscape.css",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/manifest.webmanifest",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/media/opening-asa.mp4",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/media/opening-kiri.mp4",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/offline-cache.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/offline-client.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/opening-player.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/raster-art.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/rpg-flow.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/rpg-state.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/rpg.css",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/story-state.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/style.css",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/village-app.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/village-appraisal.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/village-field.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/village-items.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/village-patrol.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/village-world.js",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/village.css",
+    "range": null
+  },
+  {
+    "stage": "repo-390x844-retry",
+    "path": "/repo/world.js",
+    "range": null
+  }
+]

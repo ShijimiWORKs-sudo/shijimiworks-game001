@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "subpathRequests": 353,
+  "escapedRequests": [],
+  "rootVersion": "moon-824b2b5f60c5e565d6e6feb2",
+  "rootFiles": 120,
+  "rootBytes": 154639464,
+  "repoVersion": "moon-27b59e0450a92383f63e8017",
+  "repoFiles": 120,
+  "repoBytes": 154639944,
+  "incompleteNavigation": {
+    "loaded": false,
+    "message": "page.goto: net::ERR_FAILED at http://127.0.0.1:49837/repo/\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:49837/repo/\", waiting until \"domcontentloaded\"\u001b[22m\n"
+  }
+}

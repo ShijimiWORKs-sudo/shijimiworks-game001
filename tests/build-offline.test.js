@@ -61,4 +61,5 @@ test('offline: current entry bundles its existing story and field renderer, not 
  assert.ok(result.jsonFiles.includes('data/station01.json'));assert.ok(result.jsonFiles.includes('data/village-content.json'));assert.ok(result.jsonFiles.includes('assets/field-cast/atlas.json'));
  assert.match(result.html,/moon-station:story:v3:/);assert.doesNotMatch(result.html,/modules\["cast-story\.js"\]/);
  assert.equal((result.html.match(/<script\b/g)||[]).length,1);assert.match(result.html,/\.\/assets\/field-cast\/atlas\.json/);
+ assert.doesNotMatch(result.html,/<link\b[^>]*rel=["'](?:manifest|apple-touch-icon)["']/);
 });
