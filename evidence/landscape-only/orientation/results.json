@@ -1,0 +1,2634 @@
+{
+  "passed": true,
+  "browser": "158.0.8127.108",
+  "base": "http://127.0.0.1:52433",
+  "sourceStart": {
+    "public/village-app.js": "c5f596212923f32e5f26b31d12627720d9f2a39680f16b871cd807fea7999952",
+    "public/landscape.css": "cf309bae9aa4c44e24790b19ce5c6cdb3860c94ac3b289b529eb23ecbfa5c754",
+    "public/village-field.js": "70fc9b46ed29e7a0ae3fe1c7119d9b7fa6e129e56be50e0fee494a512485df71",
+    "public/opening-player.js": "1467299c7f251b8010eb18bf3d14d8228f36c59fa3f2ce4672592e75206b62ff",
+    "public/game-audio.js": "bfa6e0007a5fe4cfb3c2ac0d82ad94e294221a946558fa926da35f03c101bcbd"
+  },
+  "sourceEnd": {
+    "public/village-app.js": "c5f596212923f32e5f26b31d12627720d9f2a39680f16b871cd807fea7999952",
+    "public/landscape.css": "cf309bae9aa4c44e24790b19ce5c6cdb3860c94ac3b289b529eb23ecbfa5c754",
+    "public/village-field.js": "70fc9b46ed29e7a0ae3fe1c7119d9b7fa6e129e56be50e0fee494a512485df71",
+    "public/opening-player.js": "1467299c7f251b8010eb18bf3d14d8228f36c59fa3f2ce4672592e75206b62ff",
+    "public/game-audio.js": "bfa6e0007a5fe4cfb3c2ac0d82ad94e294221a946558fa926da35f03c101bcbd"
+  },
+  "results": [
+    {
+      "scenario": "320-kiri",
+      "passed": true,
+      "entry": "Fresh normal UI; no saved-state fixture",
+      "portrait": [
+        320,
+        568
+      ],
+      "landscape": [
+        568,
+        320
+      ],
+      "hero": "kiri",
+      "movie": {
+        "src": "http://127.0.0.1:52433/media/opening-kiri.mp4",
+        "width": 1280,
+        "height": 720,
+        "time": 0.3144
+      },
+      "checks": {
+        "title": {
+          "geometry": {
+            "text": "ShijimiWORKS\n\n端末を横向きにしてください\n\nこのゲームは横画面で遊びます。\n向きを変えると、いまの画面から続けられます。\n\n回転しないときは、画面の回転ロックを解除してください。パソコンではウィンドウを横長に広げてください。",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 320,
+              "height": 568
+            },
+            "viewport": {
+              "width": 320,
+              "height": 568
+            },
+            "exposed": [],
+            "overflow": false
+          },
+          "media": {
+            "audio": [
+              {
+                "src": "",
+                "paused": true,
+                "time": 0
+              },
+              {
+                "src": "",
+                "paused": true,
+                "time": 0
+              },
+              {
+                "src": "",
+                "paused": true,
+                "time": 0
+              },
+              {
+                "src": "",
+                "paused": true,
+                "time": 0
+              }
+            ],
+            "video": [],
+            "diagnostics": {
+              "unlocked": false,
+              "disposed": false,
+              "desired": "title",
+              "currentTime": 0,
+              "loop": null,
+              "crossfading": false,
+              "suspended": [
+                "orientation"
+              ],
+              "retry": false,
+              "contextState": null,
+              "settingsError": null,
+              "errors": [],
+              "decks": [
+                {
+                  "id": null,
+                  "level": 0,
+                  "paused": true,
+                  "currentTime": 0
+                },
+                {
+                  "id": null,
+                  "level": 0,
+                  "paused": true,
+                  "currentTime": 0
+                }
+              ],
+              "effects": [
+                {
+                  "id": null,
+                  "paused": true,
+                  "level": 0
+                },
+                {
+                  "id": null,
+                  "paused": true,
+                  "level": 0
+                }
+              ]
+            }
+          },
+          "output": {
+            "monitors": 0,
+            "maxRms": 0,
+            "points": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "opening": {
+          "paused": {
+            "geometry": {
+              "text": "ShijimiWORKS\n\n端末を横向きにしてください\n\nこのゲームは横画面で遊びます。\n向きを変えると、いまの画面から続けられます。\n\n回転しないときは、画面の回転ロックを解除してください。パソコンではウィンドウを横長に広げてください。",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 320,
+                "height": 568
+              },
+              "viewport": {
+                "width": 320,
+                "height": 568
+              },
+              "exposed": [],
+              "overflow": false
+            },
+            "media": {
+              "audio": [
+                {
+                  "src": "http://127.0.0.1:52433/audio/bgm/title.mp3",
+                  "paused": true,
+                  "time": 0.547045
+                },
+                {
+                  "src": "http://127.0.0.1:52433/audio/bgm/opening.mp3",
+                  "paused": true,
+                  "time": 0.338343
+                },
+                {
+                  "src": "data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQIAAAAAAA==",
+                  "paused": true,
+                  "time": 0
+                },
+                {
+                  "src": "data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQIAAAAAAA==",
+                  "paused": true,
+                  "time": 0
+                }
+              ],
+              "video": [
+                {
+                  "src": "http://127.0.0.1:52433/media/opening-kiri.mp4",
+                  "paused": true,
+                  "time": 0
+                }
+              ],
+              "diagnostics": {
+                "unlocked": true,
+                "disposed": false,
+                "desired": "opening",
+                "currentTime": 0.338343,
+                "loop": false,
+                "crossfading": false,
+                "suspended": [
+                  "orientation"
+                ],
+                "retry": false,
+                "contextState": "running",
+                "settingsError": null,
+                "errors": [],
+                "decks": [
+                  {
+                    "id": "title",
+                    "level": 0.19262545453777985,
+                    "paused": true,
+                    "currentTime": 0.547045
+                  },
+                  {
+                    "id": "opening",
+                    "level": 0.2918181818181818,
+                    "paused": true,
+                    "currentTime": 0.338343
+                  }
+                ],
+                "effects": [
+                  {
+                    "id": null,
+                    "paused": true,
+                    "level": 0
+                  },
+                  {
+                    "id": null,
+                    "paused": true,
+                    "level": 0
+                  }
+                ]
+              }
+            },
+            "output": {
+              "monitors": 1,
+              "maxRms": 0,
+              "points": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "heldBefore": {
+            "time": 0.3405,
+            "paused": true
+          }
+        },
+        "explicitPause": {
+          "paused": {
+            "geometry": {
+              "text": "ShijimiWORKS\n\n端末を横向きにしてください\n\nこのゲームは横画面で遊びます。\n向きを変えると、いまの画面から続けられます。\n\n回転しないときは、画面の回転ロックを解除してください。パソコンではウィンドウを横長に広げてください。",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 320,
+                "height": 568
+              },
+              "viewport": {
+                "width": 320,
+                "height": 568
+              },
+              "exposed": [],
+              "overflow": false
+            },
+            "media": {
+              "audio": [
+                {
+                  "src": "http://127.0.0.1:52433/audio/bgm/title.mp3",
+                  "paused": true,
+                  "time": 1.0478
+                },
+                {
+                  "src": "http://127.0.0.1:52433/audio/bgm/opening.mp3",
+                  "paused": true,
+                  "time": 0.499729
+                },
+                {
+                  "src": "data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQIAAAAAAA==",
+                  "paused": true,
+                  "time": 0
+                },
+                {
+                  "src": "data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQIAAAAAAA==",
+                  "paused": true,
+                  "time": 0
+                }
+              ],
+              "video": [
+                {
+                  "src": "http://127.0.0.1:52433/media/opening-kiri.mp4",
+                  "paused": true,
+                  "time": 0
+                }
+              ],
+              "diagnostics": {
+                "unlocked": true,
+                "disposed": false,
+                "desired": "opening",
+                "currentTime": 0.499729,
+                "loop": false,
+                "crossfading": false,
+                "suspended": [
+                  "opening-paused",
+                  "orientation"
+                ],
+                "retry": false,
+                "contextState": "running",
+                "settingsError": null,
+                "errors": [],
+                "decks": [
+                  {
+                    "id": "title",
+                    "level": 0.10575137454228489,
+                    "paused": true,
+                    "currentTime": 1.0478
+                  },
+                  {
+                    "id": "opening",
+                    "level": 0.6112081818143444,
+                    "paused": true,
+                    "currentTime": 0.499729
+                  }
+                ],
+                "effects": [
+                  {
+                    "id": null,
+                    "paused": true,
+                    "level": 0
+                  },
+                  {
+                    "id": null,
+                    "paused": true,
+                    "level": 0
+                  }
+                ]
+              }
+            },
+            "output": {
+              "monitors": 1,
+              "maxRms": 0,
+              "points": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "heldBefore": {
+            "time": 0.5033,
+            "paused": true
+          }
+        },
+        "walking": {
+          "geometry": {
+            "text": "ShijimiWORKS\n\n端末を横向きにしてください\n\nこのゲームは横画面で遊びます。\n向きを変えると、いまの画面から続けられます。\n\n回転しないときは、画面の回転ロックを解除してください。パソコンではウィンドウを横長に広げてください。",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 320,
+              "height": 568
+            },
+            "viewport": {
+              "width": 320,
+              "height": 568
+            },
+            "exposed": [],
+            "overflow": false
+          },
+          "media": {
+            "audio": [
+              {
+                "src": "http://127.0.0.1:52433/audio/bgm/station.mp3",
+                "paused": true,
+                "time": 0.322177
+              },
+              {
+                "src": "http://127.0.0.1:52433/audio/bgm/opening.mp3",
+                "paused": true,
+                "time": 0.900273
+              },
+              {
+                "src": "data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQIAAAAAAA==",
+                "paused": true,
+                "time": 0
+              },
+              {
+                "src": "data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQIAAAAAAA==",
+                "paused": true,
+                "time": 0
+              }
+            ],
+            "video": [],
+            "diagnostics": {
+              "unlocked": true,
+              "disposed": false,
+              "desired": "station",
+              "currentTime": 0.322177,
+              "loop": true,
+              "crossfading": false,
+              "suspended": [
+                "orientation"
+              ],
+              "retry": false,
+              "contextState": "running",
+              "settingsError": null,
+              "errors": [],
+              "decks": [
+                {
+                  "id": "station",
+                  "level": 0.280363636369055,
+                  "paused": true,
+                  "currentTime": 0.322177
+                },
+                {
+                  "id": "opening",
+                  "level": 0.44765628248717126,
+                  "paused": true,
+                  "currentTime": 0.900273
+                }
+              ],
+              "effects": [
+                {
+                  "id": null,
+                  "paused": true,
+                  "level": 0
+                },
+                {
+                  "id": null,
+                  "paused": true,
+                  "level": 0
+                }
+              ]
+            }
+          },
+          "output": {
+            "monitors": 1,
+            "maxRms": 0,
+            "points": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "conversation": {
+          "paused": {
+            "geometry": {
+              "text": "ShijimiWORKS\n\n端末を横向きにしてください\n\nこのゲームは横画面で遊びます。\n向きを変えると、いまの画面から続けられます。\n\n回転しないときは、画面の回転ロックを解除してください。パソコンではウィンドウを横長に広げてください。",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 320,
+                "height": 568
+              },
+              "viewport": {
+                "width": 320,
+                "height": 568
+              },
+              "exposed": [],
+              "overflow": false
+            },
+            "media": {
+              "audio": [
+                {
+                  "src": "http://127.0.0.1:52433/audio/bgm/station.mp3",
+                  "paused": true,
+                  "time": 1.422222
+                },
+                {
+                  "src": "http://127.0.0.1:52433/audio/bgm/opening.mp3",
+                  "paused": true,
+                  "time": 1.991611
+                },
+                {
+                  "src": "data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQIAAAAAAA==",
+                  "paused": true,
+                  "time": 0
+                },
+                {
+                  "src": "data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQIAAAAAAA==",
+                  "paused": true,
+                  "time": 0
+                }
+              ],
+              "video": [],
+              "diagnostics": {
+                "unlocked": true,
+                "disposed": false,
+                "desired": "station",
+                "currentTime": 1.422222,
+                "loop": true,
+                "crossfading": false,
+                "suspended": [
+                  "orientation"
+                ],
+                "retry": false,
+                "contextState": "running",
+                "settingsError": null,
+                "errors": [],
+                "decks": [
+                  {
+                    "id": "station",
+                    "level": 0.984167999988421,
+                    "paused": true,
+                    "currentTime": 1.422222
+                  },
+                  {
+                    "id": "opening",
+                    "level": 0.009848438221994776,
+                    "paused": true,
+                    "currentTime": 1.991611
+                  }
+                ],
+                "effects": [
+                  {
+                    "id": null,
+                    "paused": true,
+                    "level": 0
+                  },
+                  {
+                    "id": null,
+                    "paused": true,
+                    "level": 0
+                  }
+                ]
+              }
+            },
+            "output": {
+              "monitors": 1,
+              "maxRms": 0,
+              "points": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "heldBefore": null
+        },
+        "appraisal": {
+          "paused": {
+            "geometry": {
+              "text": "ShijimiWORKS\n\n端末を横向きにしてください\n\nこのゲームは横画面で遊びます。\n向きを変えると、いまの画面から続けられます。\n\n回転しないときは、画面の回転ロックを解除してください。パソコンではウィンドウを横長に広げてください。",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 320,
+                "height": 568
+              },
+              "viewport": {
+                "width": 320,
+                "height": 568
+              },
+              "exposed": [],
+              "overflow": false
+            },
+            "media": {
+              "audio": [
+                {
+                  "src": "http://127.0.0.1:52433/audio/bgm/station.mp3",
+                  "paused": true,
+                  "time": 4.641088
+                },
+                {
+                  "src": "http://127.0.0.1:52433/audio/bgm/hall.mp3",
+                  "paused": true,
+                  "time": 3.741315
+                },
+                {
+                  "src": "http://127.0.0.1:52433/audio/se/door.mp3",
+                  "paused": true,
+                  "time": 1.125438
+                },
+                {
+                  "src": "data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQIAAAAAAA==",
+                  "paused": true,
+                  "time": 0
+                }
+              ],
+              "video": [],
+              "diagnostics": {
+                "unlocked": true,
+                "disposed": false,
+                "desired": "hall",
+                "currentTime": 3.741315,
+                "loop": true,
+                "crossfading": false,
+                "suspended": [
+                  "orientation"
+                ],
+                "retry": false,
+                "contextState": "running",
+                "settingsError": null,
+                "errors": [],
+                "decks": [
+                  {
+                    "id": null,
+                    "level": 0,
+                    "paused": true,
+                    "currentTime": 4.641088
+                  },
+                  {
+                    "id": "hall",
+                    "level": 1,
+                    "paused": true,
+                    "currentTime": 3.741315
+                  }
+                ],
+                "effects": [
+                  {
+                    "id": "door",
+                    "paused": true,
+                    "level": 0
+                  },
+                  {
+                    "id": null,
+                    "paused": true,
+                    "level": 0
+                  }
+                ]
+              }
+            },
+            "output": {
+              "monitors": 1,
+              "maxRms": 0,
+              "points": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "heldBefore": null
+        },
+        "settings": {
+          "paused": {
+            "geometry": {
+              "text": "ShijimiWORKS\n\n端末を横向きにしてください\n\nこのゲームは横画面で遊びます。\n向きを変えると、いまの画面から続けられます。\n\n回転しないときは、画面の回転ロックを解除してください。パソコンではウィンドウを横長に広げてください。",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 320,
+                "height": 568
+              },
+              "viewport": {
+                "width": 320,
+                "height": 568
+              },
+              "exposed": [],
+              "overflow": false
+            },
+            "media": {
+              "audio": [
+                {
+                  "src": "http://127.0.0.1:52433/audio/bgm/station.mp3",
+                  "paused": true,
+                  "time": 1.744399
+                },
+                {
+                  "src": "http://127.0.0.1:52433/audio/bgm/hall.mp3",
+                  "paused": true,
+                  "time": 9.012245
+                },
+                {
+                  "src": "http://127.0.0.1:52433/audio/se/door.mp3",
+                  "paused": true,
+                  "time": 1.125438
+                },
+                {
+                  "src": "http://127.0.0.1:52433/audio/se/bell.mp3",
+                  "paused": true,
+                  "time": 0.194467
+                }
+              ],
+              "video": [],
+              "diagnostics": {
+                "unlocked": true,
+                "disposed": false,
+                "desired": "station",
+                "currentTime": 1.744399,
+                "loop": true,
+                "crossfading": false,
+                "suspended": [
+                  "orientation"
+                ],
+                "retry": false,
+                "contextState": "running",
+                "settingsError": null,
+                "errors": [],
+                "decks": [
+                  {
+                    "id": "station",
+                    "level": 1,
+                    "paused": true,
+                    "currentTime": 1.744399
+                  },
+                  {
+                    "id": null,
+                    "level": 0,
+                    "paused": true,
+                    "currentTime": 9.012245
+                  }
+                ],
+                "effects": [
+                  {
+                    "id": "door",
+                    "paused": true,
+                    "level": 0
+                  },
+                  {
+                    "id": "bell",
+                    "paused": true,
+                    "level": 0
+                  }
+                ]
+              }
+            },
+            "output": {
+              "monitors": 1,
+              "maxRms": 0,
+              "points": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "heldBefore": null
+        },
+        "saved": {
+          "geometry": {
+            "text": "ShijimiWORKS\n\n端末を横向きにしてください\n\nこのゲームは横画面で遊びます。\n向きを変えると、いまの画面から続けられます。\n\n回転しないときは、画面の回転ロックを解除してください。パソコンではウィンドウを横長に広げてください。",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 320,
+              "height": 568
+            },
+            "viewport": {
+              "width": 320,
+              "height": 568
+            },
+            "exposed": [],
+            "overflow": false
+          },
+          "media": {
+            "audio": [
+              {
+                "src": "http://127.0.0.1:52433/audio/bgm/station.mp3",
+                "paused": true,
+                "time": 1.993273
+              },
+              {
+                "src": "http://127.0.0.1:52433/audio/bgm/hall.mp3",
+                "paused": true,
+                "time": 9.012245
+              },
+              {
+                "src": "http://127.0.0.1:52433/audio/se/stamp.mp3",
+                "paused": true,
+                "time": 0.010786
+              },
+              {
+                "src": "http://127.0.0.1:52433/audio/se/bell.mp3",
+                "paused": true,
+                "time": 0.194467
+              }
+            ],
+            "video": [],
+            "diagnostics": {
+              "unlocked": true,
+              "disposed": false,
+              "desired": "station",
+              "currentTime": 1.993273,
+              "loop": true,
+              "crossfading": false,
+              "suspended": [
+                "orientation"
+              ],
+              "retry": false,
+              "contextState": "running",
+              "settingsError": null,
+              "errors": [],
+              "decks": [
+                {
+                  "id": "station",
+                  "level": 1,
+                  "paused": true,
+                  "currentTime": 1.993273
+                },
+                {
+                  "id": null,
+                  "level": 0,
+                  "paused": true,
+                  "currentTime": 9.012245
+                }
+              ],
+              "effects": [
+                {
+                  "id": "stamp",
+                  "paused": true,
+                  "level": 0
+                },
+                {
+                  "id": "bell",
+                  "paused": true,
+                  "level": 0
+                }
+              ]
+            }
+          },
+          "output": {
+            "monitors": 1,
+            "maxRms": 0,
+            "points": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "bellPhysicalReturn": true,
+      "manualSaveReload": true
+    },
+    {
+      "scenario": "390-asa",
+      "passed": true,
+      "entry": "Fresh normal UI; no saved-state fixture",
+      "portrait": [
+        390,
+        844
+      ],
+      "landscape": [
+        844,
+        390
+      ],
+      "hero": "asa",
+      "movie": {
+        "src": "http://127.0.0.1:52433/media/opening-asa.mp4",
+        "width": 1280,
+        "height": 720,
+        "time": 0.321
+      },
+      "checks": {
+        "title": {
+          "geometry": {
+            "text": "ShijimiWORKS\n\n端末を横向きにしてください\n\nこのゲームは横画面で遊びます。\n向きを変えると、いまの画面から続けられます。\n\n回転しないときは、画面の回転ロックを解除してください。パソコンではウィンドウを横長に広げてください。",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 390,
+              "height": 844
+            },
+            "viewport": {
+              "width": 390,
+              "height": 844
+            },
+            "exposed": [],
+            "overflow": false
+          },
+          "media": {
+            "audio": [
+              {
+                "src": "",
+                "paused": true,
+                "time": 0
+              },
+              {
+                "src": "",
+                "paused": true,
+                "time": 0
+              },
+              {
+                "src": "",
+                "paused": true,
+                "time": 0
+              },
+              {
+                "src": "",
+                "paused": true,
+                "time": 0
+              }
+            ],
+            "video": [],
+            "diagnostics": {
+              "unlocked": false,
+              "disposed": false,
+              "desired": "title",
+              "currentTime": 0,
+              "loop": null,
+              "crossfading": false,
+              "suspended": [
+                "orientation"
+              ],
+              "retry": false,
+              "contextState": null,
+              "settingsError": null,
+              "errors": [],
+              "decks": [
+                {
+                  "id": null,
+                  "level": 0,
+                  "paused": true,
+                  "currentTime": 0
+                },
+                {
+                  "id": null,
+                  "level": 0,
+                  "paused": true,
+                  "currentTime": 0
+                }
+              ],
+              "effects": [
+                {
+                  "id": null,
+                  "paused": true,
+                  "level": 0
+                },
+                {
+                  "id": null,
+                  "paused": true,
+                  "level": 0
+                }
+              ]
+            }
+          },
+          "output": {
+            "monitors": 0,
+            "maxRms": 0,
+            "points": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "opening": {
+          "paused": {
+            "geometry": {
+              "text": "ShijimiWORKS\n\n端末を横向きにしてください\n\nこのゲームは横画面で遊びます。\n向きを変えると、いまの画面から続けられます。\n\n回転しないときは、画面の回転ロックを解除してください。パソコンではウィンドウを横長に広げてください。",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 390,
+                "height": 844
+              },
+              "viewport": {
+                "width": 390,
+                "height": 844
+              },
+              "exposed": [],
+              "overflow": false
+            },
+            "media": {
+              "audio": [
+                {
+                  "src": "http://127.0.0.1:52433/audio/bgm/title.mp3",
+                  "paused": true,
+                  "time": 0.644354
+                },
+                {
+                  "src": "http://127.0.0.1:52433/audio/bgm/opening.mp3",
+                  "paused": true,
+                  "time": 0.333787
+                },
+                {
+                  "src": "data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQIAAAAAAA==",
+                  "paused": true,
+                  "time": 0
+                },
+                {
+                  "src": "data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQIAAAAAAA==",
+                  "paused": true,
+                  "time": 0
+                }
+              ],
+              "video": [
+                {
+                  "src": "http://127.0.0.1:52433/media/opening-asa.mp4",
+                  "paused": true,
+                  "time": 0
+                }
+              ],
+              "diagnostics": {
+                "unlocked": true,
+                "disposed": false,
+                "desired": "opening",
+                "currentTime": 0.333787,
+                "loop": false,
+                "crossfading": false,
+                "suspended": [
+                  "orientation"
+                ],
+                "retry": false,
+                "contextState": "running",
+                "settingsError": null,
+                "errors": [],
+                "decks": [
+                  {
+                    "id": "title",
+                    "level": 0.18251776859504135,
+                    "paused": true,
+                    "currentTime": 0.644354
+                  },
+                  {
+                    "id": "opening",
+                    "level": 0.2918181818181818,
+                    "paused": true,
+                    "currentTime": 0.333787
+                  }
+                ],
+                "effects": [
+                  {
+                    "id": null,
+                    "paused": true,
+                    "level": 0
+                  },
+                  {
+                    "id": null,
+                    "paused": true,
+                    "level": 0
+                  }
+                ]
+              }
+            },
+            "output": {
+              "monitors": 1,
+              "maxRms": 0,
+              "points": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "heldBefore": {
+            "time": 0.3403,
+            "paused": true
+          }
+        },
+        "explicitPause": {
+          "paused": {
+            "geometry": {
+              "text": "ShijimiWORKS\n\n端末を横向きにしてください\n\nこのゲームは横画面で遊びます。\n向きを変えると、いまの画面から続けられます。\n\n回転しないときは、画面の回転ロックを解除してください。パソコンではウィンドウを横長に広げてください。",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 390,
+                "height": 844
+              },
+              "viewport": {
+                "width": 390,
+                "height": 844
+              },
+              "exposed": [],
+              "overflow": false
+            },
+            "media": {
+              "audio": [
+                {
+                  "src": "http://127.0.0.1:52433/audio/bgm/title.mp3",
+                  "paused": true,
+                  "time": 1.204535
+                },
+                {
+                  "src": "http://127.0.0.1:52433/audio/bgm/opening.mp3",
+                  "paused": true,
+                  "time": 0.560481
+                },
+                {
+                  "src": "data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQIAAAAAAA==",
+                  "paused": true,
+                  "time": 0
+                },
+                {
+                  "src": "data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQIAAAAAAA==",
+                  "paused": true,
+                  "time": 0
+                }
+              ],
+              "video": [
+                {
+                  "src": "http://127.0.0.1:52433/media/opening-asa.mp4",
+                  "paused": true,
+                  "time": 0
+                }
+              ],
+              "diagnostics": {
+                "unlocked": true,
+                "disposed": false,
+                "desired": "opening",
+                "currentTime": 0.560481,
+                "loop": false,
+                "crossfading": false,
+                "suspended": [
+                  "opening-paused",
+                  "orientation"
+                ],
+                "retry": false,
+                "contextState": "running",
+                "settingsError": null,
+                "errors": [],
+                "decks": [
+                  {
+                    "id": "title",
+                    "level": 0.09021355526217059,
+                    "paused": true,
+                    "currentTime": 1.204535
+                  },
+                  {
+                    "id": "opening",
+                    "level": 0.649965041310802,
+                    "paused": true,
+                    "currentTime": 0.560481
+                  }
+                ],
+                "effects": [
+                  {
+                    "id": null,
+                    "paused": true,
+                    "level": 0
+                  },
+                  {
+                    "id": null,
+                    "paused": true,
+                    "level": 0
+                  }
+                ]
+              }
+            },
+            "output": {
+              "monitors": 1,
+              "maxRms": 0,
+              "points": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "heldBefore": {
+            "time": 0.5693,
+            "paused": true
+          }
+        },
+        "walking": {
+          "geometry": {
+            "text": "ShijimiWORKS\n\n端末を横向きにしてください\n\nこのゲームは横画面で遊びます。\n向きを変えると、いまの画面から続けられます。\n\n回転しないときは、画面の回転ロックを解除してください。パソコンではウィンドウを横長に広げてください。",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 390,
+              "height": 844
+            },
+            "viewport": {
+              "width": 390,
+              "height": 844
+            },
+            "exposed": [],
+            "overflow": false
+          },
+          "media": {
+            "audio": [
+              {
+                "src": "http://127.0.0.1:52433/audio/bgm/station.mp3",
+                "paused": true,
+                "time": 0.293152
+              },
+              {
+                "src": "http://127.0.0.1:52433/audio/bgm/opening.mp3",
+                "paused": true,
+                "time": 0.920391
+              },
+              {
+                "src": "data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQIAAAAAAA==",
+                "paused": true,
+                "time": 0
+              },
+              {
+                "src": "data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQIAAAAAAA==",
+                "paused": true,
+                "time": 0
+              }
+            ],
+            "video": [],
+            "diagnostics": {
+              "unlocked": true,
+              "disposed": false,
+              "desired": "station",
+              "currentTime": 0.293152,
+              "loop": true,
+              "crossfading": false,
+              "suspended": [
+                "orientation"
+              ],
+              "retry": false,
+              "contextState": "running",
+              "settingsError": null,
+              "errors": [],
+              "decks": [
+                {
+                  "id": "station",
+                  "level": 0.25,
+                  "paused": true,
+                  "currentTime": 0.293152
+                },
+                {
+                  "id": "opening",
+                  "level": 0.49489611318099663,
+                  "paused": true,
+                  "currentTime": 0.920391
+                }
+              ],
+              "effects": [
+                {
+                  "id": null,
+                  "paused": true,
+                  "level": 0
+                },
+                {
+                  "id": null,
+                  "paused": true,
+                  "level": 0
+                }
+              ]
+            }
+          },
+          "output": {
+            "monitors": 1,
+            "maxRms": 0,
+            "points": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "conversation": {
+          "paused": {
+            "geometry": {
+              "text": "ShijimiWORKS\n\n端末を横向きにしてください\n\nこのゲームは横画面で遊びます。\n向きを変えると、いまの画面から続けられます。\n\n回転しないときは、画面の回転ロックを解除してください。パソコンではウィンドウを横長に広げてください。",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 390,
+                "height": 844
+              },
+              "viewport": {
+                "width": 390,
+                "height": 844
+              },
+              "exposed": [],
+              "overflow": false
+            },
+            "media": {
+              "audio": [
+                {
+                  "src": "http://127.0.0.1:52433/audio/bgm/station.mp3",
+                  "paused": true,
+                  "time": 2.173968
+                },
+                {
+                  "src": "http://127.0.0.1:52433/audio/bgm/opening.mp3",
+                  "paused": true,
+                  "time": 2.023339
+                },
+                {
+                  "src": "data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQIAAAAAAA==",
+                  "paused": true,
+                  "time": 0
+                },
+                {
+                  "src": "data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQIAAAAAAA==",
+                  "paused": true,
+                  "time": 0
+                }
+              ],
+              "video": [],
+              "diagnostics": {
+                "unlocked": true,
+                "disposed": false,
+                "desired": "station",
+                "currentTime": 2.173968,
+                "loop": true,
+                "crossfading": false,
+                "suspended": [
+                  "orientation"
+                ],
+                "retry": false,
+                "contextState": "running",
+                "settingsError": null,
+                "errors": [],
+                "decks": [
+                  {
+                    "id": "station",
+                    "level": 1,
+                    "paused": true,
+                    "currentTime": 2.173968
+                  },
+                  {
+                    "id": null,
+                    "level": 0,
+                    "paused": true,
+                    "currentTime": 2.023339
+                  }
+                ],
+                "effects": [
+                  {
+                    "id": null,
+                    "paused": true,
+                    "level": 0
+                  },
+                  {
+                    "id": null,
+                    "paused": true,
+                    "level": 0
+                  }
+                ]
+              }
+            },
+            "output": {
+              "monitors": 1,
+              "maxRms": 0,
+              "points": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "heldBefore": null
+        },
+        "appraisal": {
+          "paused": {
+            "geometry": {
+              "text": "ShijimiWORKS\n\n端末を横向きにしてください\n\nこのゲームは横画面で遊びます。\n向きを変えると、いまの画面から続けられます。\n\n回転しないときは、画面の回転ロックを解除してください。パソコンではウィンドウを横長に広げてください。",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 390,
+                "height": 844
+              },
+              "viewport": {
+                "width": 390,
+                "height": 844
+              },
+              "exposed": [],
+              "overflow": false
+            },
+            "media": {
+              "audio": [
+                {
+                  "src": "http://127.0.0.1:52433/audio/bgm/station.mp3",
+                  "paused": true,
+                  "time": 5.579683
+                },
+                {
+                  "src": "http://127.0.0.1:52433/audio/bgm/hall.mp3",
+                  "paused": true,
+                  "time": 3.689546
+                },
+                {
+                  "src": "http://127.0.0.1:52433/audio/se/door.mp3",
+                  "paused": true,
+                  "time": 1.125438
+                },
+                {
+                  "src": "data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQIAAAAAAA==",
+                  "paused": true,
+                  "time": 0
+                }
+              ],
+              "video": [],
+              "diagnostics": {
+                "unlocked": true,
+                "disposed": false,
+                "desired": "hall",
+                "currentTime": 3.689546,
+                "loop": true,
+                "crossfading": false,
+                "suspended": [
+                  "orientation"
+                ],
+                "retry": false,
+                "contextState": "running",
+                "settingsError": null,
+                "errors": [],
+                "decks": [
+                  {
+                    "id": null,
+                    "level": 0,
+                    "paused": true,
+                    "currentTime": 5.579683
+                  },
+                  {
+                    "id": "hall",
+                    "level": 1,
+                    "paused": true,
+                    "currentTime": 3.689546
+                  }
+                ],
+                "effects": [
+                  {
+                    "id": "door",
+                    "paused": true,
+                    "level": 0
+                  },
+                  {
+                    "id": null,
+                    "paused": true,
+                    "level": 0
+                  }
+                ]
+              }
+            },
+            "output": {
+              "monitors": 1,
+              "maxRms": 0,
+              "points": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "heldBefore": null
+        },
+        "settings": {
+          "paused": {
+            "geometry": {
+              "text": "ShijimiWORKS\n\n端末を横向きにしてください\n\nこのゲームは横画面で遊びます。\n向きを変えると、いまの画面から続けられます。\n\n回転しないときは、画面の回転ロックを解除してください。パソコンではウィンドウを横長に広げてください。",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 390,
+                "height": 844
+              },
+              "viewport": {
+                "width": 390,
+                "height": 844
+              },
+              "exposed": [],
+              "overflow": false
+            },
+            "media": {
+              "audio": [
+                {
+                  "src": "http://127.0.0.1:52433/audio/bgm/station.mp3",
+                  "paused": true,
+                  "time": 1.761814
+                },
+                {
+                  "src": "http://127.0.0.1:52433/audio/bgm/hall.mp3",
+                  "paused": true,
+                  "time": 8.794558
+                },
+                {
+                  "src": "http://127.0.0.1:52433/audio/se/door.mp3",
+                  "paused": true,
+                  "time": 1.125438
+                },
+                {
+                  "src": "http://127.0.0.1:52433/audio/se/bell.mp3",
+                  "paused": true,
+                  "time": 0.203175
+                }
+              ],
+              "video": [],
+              "diagnostics": {
+                "unlocked": true,
+                "disposed": false,
+                "desired": "station",
+                "currentTime": 1.761814,
+                "loop": true,
+                "crossfading": false,
+                "suspended": [
+                  "orientation"
+                ],
+                "retry": false,
+                "contextState": "running",
+                "settingsError": null,
+                "errors": [],
+                "decks": [
+                  {
+                    "id": "station",
+                    "level": 1,
+                    "paused": true,
+                    "currentTime": 1.761814
+                  },
+                  {
+                    "id": null,
+                    "level": 0,
+                    "paused": true,
+                    "currentTime": 8.794558
+                  }
+                ],
+                "effects": [
+                  {
+                    "id": "door",
+                    "paused": true,
+                    "level": 0
+                  },
+                  {
+                    "id": "bell",
+                    "paused": true,
+                    "level": 0
+                  }
+                ]
+              }
+            },
+            "output": {
+              "monitors": 1,
+              "maxRms": 0,
+              "points": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "heldBefore": null
+        },
+        "saved": {
+          "geometry": {
+            "text": "ShijimiWORKS\n\n端末を横向きにしてください\n\nこのゲームは横画面で遊びます。\n向きを変えると、いまの画面から続けられます。\n\n回転しないときは、画面の回転ロックを解除してください。パソコンではウィンドウを横長に広げてください。",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 390,
+              "height": 844
+            },
+            "viewport": {
+              "width": 390,
+              "height": 844
+            },
+            "exposed": [],
+            "overflow": false
+          },
+          "media": {
+            "audio": [
+              {
+                "src": "http://127.0.0.1:52433/audio/bgm/station.mp3",
+                "paused": true,
+                "time": 2.069478
+              },
+              {
+                "src": "http://127.0.0.1:52433/audio/bgm/hall.mp3",
+                "paused": true,
+                "time": 8.794558
+              },
+              {
+                "src": "http://127.0.0.1:52433/audio/se/stamp.mp3",
+                "paused": true,
+                "time": 0.01161
+              },
+              {
+                "src": "http://127.0.0.1:52433/audio/se/bell.mp3",
+                "paused": true,
+                "time": 0.203175
+              }
+            ],
+            "video": [],
+            "diagnostics": {
+              "unlocked": true,
+              "disposed": false,
+              "desired": "station",
+              "currentTime": 2.069478,
+              "loop": true,
+              "crossfading": false,
+              "suspended": [
+                "orientation"
+              ],
+              "retry": false,
+              "contextState": "running",
+              "settingsError": null,
+              "errors": [],
+              "decks": [
+                {
+                  "id": "station",
+                  "level": 1,
+                  "paused": true,
+                  "currentTime": 2.069478
+                },
+                {
+                  "id": null,
+                  "level": 0,
+                  "paused": true,
+                  "currentTime": 8.794558
+                }
+              ],
+              "effects": [
+                {
+                  "id": "stamp",
+                  "paused": true,
+                  "level": 0
+                },
+                {
+                  "id": "bell",
+                  "paused": true,
+                  "level": 0
+                }
+              ]
+            }
+          },
+          "output": {
+            "monitors": 1,
+            "maxRms": 0,
+            "points": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "bellPhysicalReturn": true,
+      "manualSaveReload": true
+    },
+    {
+      "scenario": "430-kiri",
+      "passed": true,
+      "entry": "Fresh normal UI; no saved-state fixture",
+      "portrait": [
+        430,
+        932
+      ],
+      "landscape": [
+        932,
+        430
+      ],
+      "hero": "kiri",
+      "movie": {
+        "src": "http://127.0.0.1:52433/media/opening-kiri.mp4",
+        "width": 1280,
+        "height": 720,
+        "time": 0.333
+      },
+      "checks": {
+        "title": {
+          "geometry": {
+            "text": "ShijimiWORKS\n\n端末を横向きにしてください\n\nこのゲームは横画面で遊びます。\n向きを変えると、いまの画面から続けられます。\n\n回転しないときは、画面の回転ロックを解除してください。パソコンではウィンドウを横長に広げてください。",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 430,
+              "height": 932
+            },
+            "viewport": {
+              "width": 430,
+              "height": 932
+            },
+            "exposed": [],
+            "overflow": false
+          },
+          "media": {
+            "audio": [
+              {
+                "src": "",
+                "paused": true,
+                "time": 0
+              },
+              {
+                "src": "",
+                "paused": true,
+                "time": 0
+              },
+              {
+                "src": "",
+                "paused": true,
+                "time": 0
+              },
+              {
+                "src": "",
+                "paused": true,
+                "time": 0
+              }
+            ],
+            "video": [],
+            "diagnostics": {
+              "unlocked": false,
+              "disposed": false,
+              "desired": "title",
+              "currentTime": 0,
+              "loop": null,
+              "crossfading": false,
+              "suspended": [
+                "orientation"
+              ],
+              "retry": false,
+              "contextState": null,
+              "settingsError": null,
+              "errors": [],
+              "decks": [
+                {
+                  "id": null,
+                  "level": 0,
+                  "paused": true,
+                  "currentTime": 0
+                },
+                {
+                  "id": null,
+                  "level": 0,
+                  "paused": true,
+                  "currentTime": 0
+                }
+              ],
+              "effects": [
+                {
+                  "id": null,
+                  "paused": true,
+                  "level": 0
+                },
+                {
+                  "id": null,
+                  "paused": true,
+                  "level": 0
+                }
+              ]
+            }
+          },
+          "output": {
+            "monitors": 0,
+            "maxRms": 0,
+            "points": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "opening": {
+          "paused": {
+            "geometry": {
+              "text": "ShijimiWORKS\n\n端末を横向きにしてください\n\nこのゲームは横画面で遊びます。\n向きを変えると、いまの画面から続けられます。\n\n回転しないときは、画面の回転ロックを解除してください。パソコンではウィンドウを横長に広げてください。",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 430,
+                "height": 932
+              },
+              "viewport": {
+                "width": 430,
+                "height": 932
+              },
+              "exposed": [],
+              "overflow": false
+            },
+            "media": {
+              "audio": [
+                {
+                  "src": "http://127.0.0.1:52433/audio/bgm/title.mp3",
+                  "paused": true,
+                  "time": 0.702404
+                },
+                {
+                  "src": "http://127.0.0.1:52433/audio/bgm/opening.mp3",
+                  "paused": true,
+                  "time": 0.351202
+                },
+                {
+                  "src": "data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQIAAAAAAA==",
+                  "paused": true,
+                  "time": 0
+                },
+                {
+                  "src": "data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQIAAAAAAA==",
+                  "paused": true,
+                  "time": 0
+                }
+              ],
+              "video": [
+                {
+                  "src": "http://127.0.0.1:52433/media/opening-kiri.mp4",
+                  "paused": true,
+                  "time": 0
+                }
+              ],
+              "diagnostics": {
+                "unlocked": true,
+                "disposed": false,
+                "desired": "opening",
+                "currentTime": 0.351202,
+                "loop": false,
+                "crossfading": false,
+                "suspended": [
+                  "orientation"
+                ],
+                "retry": false,
+                "contextState": "running",
+                "settingsError": null,
+                "errors": [],
+                "decks": [
+                  {
+                    "id": "title",
+                    "level": 0.21037604958793496,
+                    "paused": true,
+                    "currentTime": 0.702404
+                  },
+                  {
+                    "id": "opening",
+                    "level": 0.3052727272564715,
+                    "paused": true,
+                    "currentTime": 0.351202
+                  }
+                ],
+                "effects": [
+                  {
+                    "id": null,
+                    "paused": true,
+                    "level": 0
+                  },
+                  {
+                    "id": null,
+                    "paused": true,
+                    "level": 0
+                  }
+                ]
+              }
+            },
+            "output": {
+              "monitors": 1,
+              "maxRms": 0,
+              "points": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "heldBefore": {
+            "time": 0.356,
+            "paused": true
+          }
+        },
+        "explicitPause": {
+          "paused": {
+            "geometry": {
+              "text": "ShijimiWORKS\n\n端末を横向きにしてください\n\nこのゲームは横画面で遊びます。\n向きを変えると、いまの画面から続けられます。\n\n回転しないときは、画面の回転ロックを解除してください。パソコンではウィンドウを横長に広げてください。",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 430,
+                "height": 932
+              },
+              "viewport": {
+                "width": 430,
+                "height": 932
+              },
+              "exposed": [],
+              "overflow": false
+            },
+            "media": {
+              "audio": [
+                {
+                  "src": "http://127.0.0.1:52433/audio/bgm/title.mp3",
+                  "paused": true,
+                  "time": 1.351456
+                },
+                {
+                  "src": "http://127.0.0.1:52433/audio/bgm/opening.mp3",
+                  "paused": true,
+                  "time": 0.650575
+                },
+                {
+                  "src": "data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQIAAAAAAA==",
+                  "paused": true,
+                  "time": 0
+                },
+                {
+                  "src": "data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQIAAAAAAA==",
+                  "paused": true,
+                  "time": 0
+                }
+              ],
+              "video": [
+                {
+                  "src": "http://127.0.0.1:52433/media/opening-kiri.mp4",
+                  "paused": true,
+                  "time": 0
+                }
+              ],
+              "diagnostics": {
+                "unlocked": true,
+                "disposed": false,
+                "desired": "opening",
+                "currentTime": 0.650575,
+                "loop": false,
+                "crossfading": false,
+                "suspended": [
+                  "opening-paused",
+                  "orientation"
+                ],
+                "retry": false,
+                "contextState": "running",
+                "settingsError": null,
+                "errors": [],
+                "decks": [
+                  {
+                    "id": "title",
+                    "level": 0.08763118719880357,
+                    "paused": true,
+                    "currentTime": 1.351456
+                  },
+                  {
+                    "id": "opening",
+                    "level": 0.7106145123974519,
+                    "paused": true,
+                    "currentTime": 0.650575
+                  }
+                ],
+                "effects": [
+                  {
+                    "id": null,
+                    "paused": true,
+                    "level": 0
+                  },
+                  {
+                    "id": null,
+                    "paused": true,
+                    "level": 0
+                  }
+                ]
+              }
+            },
+            "output": {
+              "monitors": 1,
+              "maxRms": 0,
+              "points": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "heldBefore": {
+            "time": 0.6544,
+            "paused": true
+          }
+        },
+        "walking": {
+          "geometry": {
+            "text": "ShijimiWORKS\n\n端末を横向きにしてください\n\nこのゲームは横画面で遊びます。\n向きを変えると、いまの画面から続けられます。\n\n回転しないときは、画面の回転ロックを解除してください。パソコンではウィンドウを横長に広げてください。",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 430,
+              "height": 932
+            },
+            "viewport": {
+              "width": 430,
+              "height": 932
+            },
+            "exposed": [],
+            "overflow": false
+          },
+          "media": {
+            "audio": [
+              {
+                "src": "http://127.0.0.1:52433/audio/bgm/station.mp3",
+                "paused": true,
+                "time": 0.36232
+              },
+              {
+                "src": "http://127.0.0.1:52433/audio/bgm/opening.mp3",
+                "paused": true,
+                "time": 1.083671
+              },
+              {
+                "src": "data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQIAAAAAAA==",
+                "paused": true,
+                "time": 0
+              },
+              {
+                "src": "data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQIAAAAAAA==",
+                "paused": true,
+                "time": 0
+              }
+            ],
+            "video": [],
+            "diagnostics": {
+              "unlocked": true,
+              "disposed": false,
+              "desired": "station",
+              "currentTime": 0.36232,
+              "loop": true,
+              "crossfading": false,
+              "suspended": [
+                "orientation"
+              ],
+              "retry": false,
+              "contextState": "running",
+              "settingsError": null,
+              "errors": [],
+              "decks": [
+                {
+                  "id": "station",
+                  "level": 0.3090000000054186,
+                  "paused": true,
+                  "currentTime": 0.36232
+                },
+                {
+                  "id": "opening",
+                  "level": 0.49657912246635205,
+                  "paused": true,
+                  "currentTime": 1.083671
+                }
+              ],
+              "effects": [
+                {
+                  "id": null,
+                  "paused": true,
+                  "level": 0
+                },
+                {
+                  "id": null,
+                  "paused": true,
+                  "level": 0
+                }
+              ]
+            }
+          },
+          "output": {
+            "monitors": 1,
+            "maxRms": 0,
+            "points": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "conversation": {
+          "paused": {
+            "geometry": {
+              "text": "ShijimiWORKS\n\n端末を横向きにしてください\n\nこのゲームは横画面で遊びます。\n向きを変えると、いまの画面から続けられます。\n\n回転しないときは、画面の回転ロックを解除してください。パソコンではウィンドウを横長に広げてください。",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 430,
+                "height": 932
+              },
+              "viewport": {
+                "width": 430,
+                "height": 932
+              },
+              "exposed": [],
+              "overflow": false
+            },
+            "media": {
+              "audio": [
+                {
+                  "src": "http://127.0.0.1:52433/audio/bgm/station.mp3",
+                  "paused": true,
+                  "time": 1.674739
+                },
+                {
+                  "src": "http://127.0.0.1:52433/audio/bgm/opening.mp3",
+                  "paused": true,
+                  "time": 2.189981
+                },
+                {
+                  "src": "data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQIAAAAAAA==",
+                  "paused": true,
+                  "time": 0
+                },
+                {
+                  "src": "data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQIAAAAAAA==",
+                  "paused": true,
+                  "time": 0
+                }
+              ],
+              "video": [],
+              "diagnostics": {
+                "unlocked": true,
+                "disposed": false,
+                "desired": "station",
+                "currentTime": 1.674739,
+                "loop": true,
+                "crossfading": false,
+                "suspended": [
+                  "orientation"
+                ],
+                "retry": false,
+                "contextState": "running",
+                "settingsError": null,
+                "errors": [],
+                "decks": [
+                  {
+                    "id": "station",
+                    "level": 1,
+                    "paused": true,
+                    "currentTime": 1.674739
+                  },
+                  {
+                    "id": null,
+                    "level": 0,
+                    "paused": true,
+                    "currentTime": 2.189981
+                  }
+                ],
+                "effects": [
+                  {
+                    "id": null,
+                    "paused": true,
+                    "level": 0
+                  },
+                  {
+                    "id": null,
+                    "paused": true,
+                    "level": 0
+                  }
+                ]
+              }
+            },
+            "output": {
+              "monitors": 1,
+              "maxRms": 0,
+              "points": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "heldBefore": null
+        },
+        "appraisal": {
+          "paused": {
+            "geometry": {
+              "text": "ShijimiWORKS\n\n端末を横向きにしてください\n\nこのゲームは横画面で遊びます。\n向きを変えると、いまの画面から続けられます。\n\n回転しないときは、画面の回転ロックを解除してください。パソコンではウィンドウを横長に広げてください。",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 430,
+                "height": 932
+              },
+              "viewport": {
+                "width": 430,
+                "height": 932
+              },
+              "exposed": [],
+              "overflow": false
+            },
+            "media": {
+              "audio": [
+                {
+                  "src": "http://127.0.0.1:52433/audio/bgm/station.mp3",
+                  "paused": true,
+                  "time": 5.056145
+                },
+                {
+                  "src": "http://127.0.0.1:52433/audio/bgm/hall.mp3",
+                  "paused": true,
+                  "time": 3.729705
+                },
+                {
+                  "src": "http://127.0.0.1:52433/audio/se/door.mp3",
+                  "paused": true,
+                  "time": 1.125438
+                },
+                {
+                  "src": "data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQIAAAAAAA==",
+                  "paused": true,
+                  "time": 0
+                }
+              ],
+              "video": [],
+              "diagnostics": {
+                "unlocked": true,
+                "disposed": false,
+                "desired": "hall",
+                "currentTime": 3.729705,
+                "loop": true,
+                "crossfading": false,
+                "suspended": [
+                  "orientation"
+                ],
+                "retry": false,
+                "contextState": "running",
+                "settingsError": null,
+                "errors": [],
+                "decks": [
+                  {
+                    "id": null,
+                    "level": 0,
+                    "paused": true,
+                    "currentTime": 5.056145
+                  },
+                  {
+                    "id": "hall",
+                    "level": 1,
+                    "paused": true,
+                    "currentTime": 3.729705
+                  }
+                ],
+                "effects": [
+                  {
+                    "id": "door",
+                    "paused": true,
+                    "level": 0
+                  },
+                  {
+                    "id": null,
+                    "paused": true,
+                    "level": 0
+                  }
+                ]
+              }
+            },
+            "output": {
+              "monitors": 1,
+              "maxRms": 0,
+              "points": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "heldBefore": null
+        },
+        "settings": {
+          "paused": {
+            "geometry": {
+              "text": "ShijimiWORKS\n\n端末を横向きにしてください\n\nこのゲームは横画面で遊びます。\n向きを変えると、いまの画面から続けられます。\n\n回転しないときは、画面の回転ロックを解除してください。パソコンではウィンドウを横長に広げてください。",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 430,
+                "height": 932
+              },
+              "viewport": {
+                "width": 430,
+                "height": 932
+              },
+              "exposed": [],
+              "overflow": false
+            },
+            "media": {
+              "audio": [
+                {
+                  "src": "http://127.0.0.1:52433/audio/bgm/station.mp3",
+                  "paused": true,
+                  "time": 1.730699
+                },
+                {
+                  "src": "http://127.0.0.1:52433/audio/bgm/hall.mp3",
+                  "paused": true,
+                  "time": 8.90109
+                },
+                {
+                  "src": "http://127.0.0.1:52433/audio/se/door.mp3",
+                  "paused": true,
+                  "time": 1.125438
+                },
+                {
+                  "src": "http://127.0.0.1:52433/audio/se/bell.mp3",
+                  "paused": true,
+                  "time": 0.20096
+                }
+              ],
+              "video": [],
+              "diagnostics": {
+                "unlocked": true,
+                "disposed": false,
+                "desired": "station",
+                "currentTime": 1.730699,
+                "loop": true,
+                "crossfading": false,
+                "suspended": [
+                  "orientation"
+                ],
+                "retry": false,
+                "contextState": "running",
+                "settingsError": null,
+                "errors": [],
+                "decks": [
+                  {
+                    "id": "station",
+                    "level": 1,
+                    "paused": true,
+                    "currentTime": 1.730699
+                  },
+                  {
+                    "id": null,
+                    "level": 0,
+                    "paused": true,
+                    "currentTime": 8.90109
+                  }
+                ],
+                "effects": [
+                  {
+                    "id": "door",
+                    "paused": true,
+                    "level": 0
+                  },
+                  {
+                    "id": "bell",
+                    "paused": true,
+                    "level": 0
+                  }
+                ]
+              }
+            },
+            "output": {
+              "monitors": 1,
+              "maxRms": 0,
+              "points": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "heldBefore": null
+        },
+        "saved": {
+          "geometry": {
+            "text": "ShijimiWORKS\n\n端末を横向きにしてください\n\nこのゲームは横画面で遊びます。\n向きを変えると、いまの画面から続けられます。\n\n回転しないときは、画面の回転ロックを解除してください。パソコンではウィンドウを横長に広げてください。",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 430,
+              "height": 932
+            },
+            "viewport": {
+              "width": 430,
+              "height": 932
+            },
+            "exposed": [],
+            "overflow": false
+          },
+          "media": {
+            "audio": [
+              {
+                "src": "http://127.0.0.1:52433/audio/bgm/station.mp3",
+                "paused": true,
+                "time": 2.083991
+              },
+              {
+                "src": "http://127.0.0.1:52433/audio/bgm/hall.mp3",
+                "paused": true,
+                "time": 8.90109
+              },
+              {
+                "src": "http://127.0.0.1:52433/audio/se/stamp.mp3",
+                "paused": true,
+                "time": 0.01161
+              },
+              {
+                "src": "http://127.0.0.1:52433/audio/se/bell.mp3",
+                "paused": true,
+                "time": 0.20096
+              }
+            ],
+            "video": [],
+            "diagnostics": {
+              "unlocked": true,
+              "disposed": false,
+              "desired": "station",
+              "currentTime": 2.083991,
+              "loop": true,
+              "crossfading": false,
+              "suspended": [
+                "orientation"
+              ],
+              "retry": false,
+              "contextState": "running",
+              "settingsError": null,
+              "errors": [],
+              "decks": [
+                {
+                  "id": "station",
+                  "level": 1,
+                  "paused": true,
+                  "currentTime": 2.083991
+                },
+                {
+                  "id": null,
+                  "level": 0,
+                  "paused": true,
+                  "currentTime": 8.90109
+                }
+              ],
+              "effects": [
+                {
+                  "id": "stamp",
+                  "paused": true,
+                  "level": 0
+                },
+                {
+                  "id": "bell",
+                  "paused": true,
+                  "level": 0
+                }
+              ]
+            }
+          },
+          "output": {
+            "monitors": 1,
+            "maxRms": 0,
+            "points": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "bellPhysicalReturn": true,
+      "manualSaveReload": true
+    },
+    {
+      "scenario": "fumi-844",
+      "passed": true,
+      "width": 844,
+      "height": 390,
+      "portrait": "/assets/village/cast/chapter-02.png",
+      "scope": "Previously captured completed save relocated for photography; actual doors, walking and dialogue through normal UI",
+      "fixtureSource": "evidence/story/kiri-A-save.json",
+      "fixtureSha256": "35124d9e391d889f203deb2448ea2ae480d6f576e5dcabb806a7eb14a0a4c6a1"
+    },
+    {
+      "scenario": "fumi-1365",
+      "passed": true,
+      "width": 1365,
+      "height": 768,
+      "portrait": "/assets/village/cast/chapter-02.png",
+      "scope": "Previously captured completed save relocated for photography; actual doors, walking and dialogue through normal UI",
+      "fixtureSource": "evidence/story/kiri-A-save.json",
+      "fixtureSha256": "35124d9e391d889f203deb2448ea2ae480d6f576e5dcabb806a7eb14a0a4c6a1"
+    }
+  ],
+  "errors": [],
+  "cancelled": [
+    {
+      "stage": "320-kiri-title",
+      "url": "http://127.0.0.1:52433/audio/bgm/opening.mp3",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "stage": "320-kiri-appraisal",
+      "url": "http://127.0.0.1:52433/media/opening-kiri.mp4",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "stage": "390-asa-title",
+      "url": "http://127.0.0.1:52433/audio/bgm/opening.mp3",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "stage": "390-asa-opening",
+      "url": "http://127.0.0.1:52433/audio/bgm/opening.mp3",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "stage": "390-asa-appraisal",
+      "url": "http://127.0.0.1:52433/media/opening-asa.mp4",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "stage": "430-kiri-title",
+      "url": "http://127.0.0.1:52433/audio/bgm/opening.mp3",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "stage": "430-kiri-appraisal",
+      "url": "http://127.0.0.1:52433/media/opening-kiri.mp4",
+      "error": "net::ERR_ABORTED"
+    }
+  ],
+  "limitations": [
+    "Chrome viewport/touch emulation, not physical iPhone or iOS Safari",
+    "Output silence is measured from native production AudioContext, not human listening",
+    "Fumi pictures use explicitly relocated completed-save photography fixtures; fresh scenarios do not"
+  ]
+}

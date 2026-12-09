@@ -71,26 +71,51 @@ async function auditLiveAssets(){
   if(actual.length%25===0)console.log('HTTP assets checked: '+actual.length+'/'+manifest.files.length);
  }}));
  const ranges=[];
- for(const name of ['audio/bgm/title.mp3','media/opening-kiri.mp4','media/opening-asa-portrait.mp4']){
+ for(const name of ['audio/bgm/title.mp3','media/opening-kiri.mp4','media/opening-asa.mp4']){
   const r=await fetch(new URL(name,base),{headers:{Range:'bytes=0-63'}});assert.equal(r.status,206,name+' partial media support');const data=Buffer.from(await r.arrayBuffer());assert.equal(data.length,64);assert.match(r.headers.get('content-range')||'',/^bytes 0-63\/\d+$/);ranges.push({file:name,status:r.status,contentRange:r.headers.get('content-range')});
  }
  await writeFile(path.join(output,'assets.json'),JSON.stringify({passed:true,base,version:manifest.version,totalBytes:manifest.totalBytes,files:actual.sort((a,b)=>a.url.localeCompare(b.url)),ranges},null,2)+'\n');
  console.log('PASS actual HTTP content hashes: '+actual.length+' files');
 }
 async function scenario(hero,width,height){
- stage=hero+'-'+width+'x'+height;touchEnabled=width<1000;
+ const startsPortrait=height>width,initialViewport={width,height};
+ stage=hero+'-'+width+'x'+height+(startsPortrait?'-to-844x390':'');touchEnabled=width<1000;
  context=await browser.newContext({viewport:{width,height},hasTouch:touchEnabled,isMobile:touchEnabled,deviceScaleFactor:touchEnabled?2:1});
  page=await context.newPage();page.setDefaultTimeout(25000);
  page.on('pageerror',e=>errors.push({stage,type:'pageerror',message:e.message}));
  page.on('request',r=>{if(/^https?:/.test(r.url())){requests.add(r.url());if(!r.url().startsWith(base))errors.push({stage,type:'outside-game-scope',url:r.url()});}});
  page.on('response',r=>{if(r.status()>=400)errors.push({stage,type:'response',status:r.status(),url:r.url()});});
  page.on('requestfailed',r=>{const error={stage,type:'requestfailed',url:r.url(),message:r.failure()?.errorText};if(error.message==='net::ERR_ABORTED'&&/\.(?:mp3|mp4)(?:[?#]|$)/.test(error.url))cancelledMediaRequests.push(error);else errors.push(error);});
- await page.goto(base,{waitUntil:'networkidle'});await page.locator('#character-'+hero).waitFor();
+ await page.goto(base,{waitUntil:'networkidle'});
+ let orientation;
+ if(startsPortrait){
+  const gate=page.locator('#orientation-gate');await gate.waitFor();await layout(stage+' rotation notice');
+  const text=await gate.innerText();assert.match(text,/横/,'portrait view explains rotating to landscape');
+  assert.equal(await page.locator('#character-'+hero).isVisible(),false,'portrait view does not expose protagonist selection');
+  assert.equal(await page.locator('#opening-movie').isVisible(),false,'portrait view does not expose the movie');
+  assert.equal(await page.locator('#world').isVisible(),false,'portrait view does not expose the field');
+  assert.equal(await snapshot(hero),null,'rotation notice does not begin a game');await shot(stage+'-rotation-notice');
+  await page.setViewportSize({width:844,height:390});await gate.waitFor({state:'hidden'});
+  orientation={initial:initialViewport,resumed:{width:844,height:390},notice:text,portraitGameControlsHidden:true};
+ }
+ await page.locator('#character-'+hero).waitFor();
  assert.deepEqual(await context.cookies(),[],'anonymous context has no cookies');assert.equal(await snapshot(hero),null,'fresh game has no seeded state');
  await activate(page.locator('#character-'+hero));await layout(stage+' title');await shot(stage+'-title');await cmd('start');
  await page.waitForFunction(()=>document.querySelector('#opening-movie')?.currentTime>.4&&window.moonAudioDiagnostics?.().currentTime>.1);
  const video=await page.locator('#opening-movie').evaluate(v=>({src:v.currentSrc,width:v.videoWidth,height:v.videoHeight,duration:v.duration,currentTime:v.currentTime,error:v.error?.code||null}));
- const portrait=height>width;assert.equal(video.src,new URL(`media/opening-${hero}${portrait?'-portrait':''}.mp4`,base).href);assert.equal(video.width<video.height,portrait);assert.ok(video.duration>=60&&video.duration<75);assert.equal(video.error,null);
+ assert.equal(video.src,new URL(`media/opening-${hero}.mp4`,base).href);assert.ok(video.width>video.height,'all protagonists use the landscape movie');assert.ok(video.duration>=60&&video.duration<75);assert.equal(video.error,null);
+ if(startsPortrait){
+  const before=await page.locator('#opening-movie').evaluate(v=>v.currentTime);
+  await page.setViewportSize(initialViewport);await page.locator('#orientation-gate').waitFor();await page.waitForTimeout(200);
+  assert.equal(await page.locator('#opening-movie').isVisible(),false,'rotation hides the running movie');
+  const stopped=await page.locator('#opening-movie').evaluate(v=>({time:v.currentTime,paused:v.paused}));assert.equal(stopped.paused,true);
+  await page.waitForTimeout(200);assert.ok(Math.abs(await page.locator('#opening-movie').evaluate(v=>v.currentTime)-stopped.time)<.05,'portrait rotation holds the movie clock');
+  assert.ok((await page.evaluate(()=>window.moonAudioDiagnostics())).decks.every(d=>d.paused),'portrait rotation pauses music');await shot(stage+'-opening-rotation-notice');
+  await page.setViewportSize({width:844,height:390});await page.locator('#orientation-gate').waitFor({state:'hidden'});
+  await page.waitForFunction(time=>document.querySelector('#opening-movie')?.currentTime>time+.1,stopped.time);
+  const resumed=await page.locator('#opening-movie').evaluate(v=>({src:v.currentSrc,time:v.currentTime}));assert.equal(resumed.src,video.src);assert.ok(resumed.time>=before,'rotation resumes the same landscape movie');
+  orientation.opening={before,stopped,resumed,musicPaused:true};
+ }
  await shot(stage+'-opening');await cmd('pause-opening');const paused=await page.locator('#opening-movie').evaluate(v=>({time:v.currentTime,paused:v.paused}));assert.equal(paused.paused,true);await page.waitForTimeout(250);assert.ok(Math.abs(await page.locator('#opening-movie').evaluate(v=>v.currentTime)-paused.time)<.05);assert.ok((await page.evaluate(()=>window.moonAudioDiagnostics())).decks.every(d=>d.paused));
  await cmd('pause-opening');await page.waitForFunction(time=>document.querySelector('#opening-movie')?.currentTime>time+.1,paused.time);
  await cmd('full-opening');assert.equal(await page.locator('#opening-scroll p').count(),7);assert.equal(await page.locator('#opening-movie').count(),0);await layout(stage+' transcript');await shot(stage+'-transcript');await cmd('movie-opening');await page.waitForFunction(()=>document.querySelector('#opening-movie')?.currentTime>.1);await cmd('begin');await ready();
@@ -101,6 +126,14 @@ async function scenario(hero,width,height){
   await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x:r.x+r.width/2-24,y:r.y+r.height/2,id:1}]});await page.waitForTimeout(300);await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
  }else{await page.locator('#world').focus();await page.keyboard.down('ArrowLeft');await page.waitForTimeout(300);await page.keyboard.up('ArrowLeft');}
  await page.waitForTimeout(150);const after=await foot();assert.ok(after.x<before.x-20,'normal input moves player');await page.waitForTimeout(180);assert.deepEqual(await foot(),after,'input release stops movement');
+ if(startsPortrait){
+  const savedPosition=(await snapshot(hero)).position;
+  await page.setViewportSize(initialViewport);await page.locator('#orientation-gate').waitFor();assert.equal(await page.locator('#world').isVisible(),false);
+  await page.keyboard.down('ArrowLeft');await page.waitForTimeout(250);await page.keyboard.up('ArrowLeft');assert.deepEqual((await snapshot(hero)).position,savedPosition,'portrait rotation blocks field movement');
+  assert.ok((await page.evaluate(()=>window.moonAudioDiagnostics())).decks.every(d=>d.paused),'portrait field pauses music');await shot(stage+'-field-rotation-notice');
+  await page.setViewportSize({width:844,height:390});await page.locator('#orientation-gate').waitFor({state:'hidden'});await ready();
+  assert.deepEqual(await foot(),after,'landscape restores the same field position');orientation.field={position:after,movementBlocked:true,musicPaused:true,restored:true};
+ }
  await cmd('dismiss-arrival');await ready();await walk('npc-chiyo');await page.locator('.talk-panel').waitFor();await layout(stage+' first conversation');await shot(stage+'-conversation');
  const content=await (await fetch(new URL('data/village-content.json',base))).json(),conv=content.dialogue.conversations.chiyo;
  for(let n=0;!(await snapshot(hero)).heard.includes('bell');n++){
@@ -116,7 +149,7 @@ async function scenario(hero,width,height){
  await page.reload({waitUntil:'networkidle'});await activate(page.locator('#character-'+hero));await cmd('start');await ready();const resumed=await snapshot(hero);
  assert.deepEqual(resumed.heard,saved.heard);assert.deepEqual(resumed.events,saved.events);assert.equal(resumed.manualSavedAt,saved.manualSavedAt);assert.deepEqual(resumed.position,saved.position);assert.deepEqual(resumed.hints,saved.hints);assert.equal(await snapshot(other),null);
  await shot(stage+'-resumed');await layout(stage+' resumed');
- results.push({passed:true,hero,viewport:{width,height},entry:'Fresh anonymous browser context; no save fixtures; actual UI movement/conversation',video,chapterArt,notebookArt,openingPauseResume:true,openingFullText:true,openingSkip:true,input:touchEnabled?'touch':'keyboard and mouse',movement:{before,after},heard:resumed.heard,hints:resumed.hints.remaining,manualSavedAt:resumed.manualSavedAt,saveReload:true,otherSlotUntouched:true,audio:sound});
+ results.push({passed:true,hero,initialViewport,viewport:page.viewportSize(),orientation,entry:'Fresh anonymous browser context; no save fixtures; actual UI movement/conversation',video,chapterArt,notebookArt,openingPauseResume:true,openingFullText:true,openingSkip:true,input:touchEnabled?'touch':'keyboard and mouse',movement:{before,after},heard:resumed.heard,hints:resumed.hints.remaining,manualSavedAt:resumed.manualSavedAt,saveReload:true,otherSlotUntouched:true,audio:sound});
  await context.close();context=null;page=null;console.log('PASS '+stage);
 }
 try{
@@ -134,6 +167,7 @@ try{
  await auditLiveAssets();
  browser=await chromium.launch({executablePath:process.env.CHROME_PATH||'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true});
  for(const [width,height]of [[1365,768],[390,844]])for(const hero of ['kiri','asa'])await scenario(hero,width,height);
+ assert.ok([...requests].every(url=>!/-portrait\.mp4(?:[?#]|$)/.test(url)),'normal game never requests a portrait movie');
  assert.deepEqual(errors,[],'browser pages/resources have no unexpected errors');
  const end=await createPwaBuild({root,outputDir:path.join(temporary,'end'),base:scope,dryRun:true});sourceVersionAtEnd=end.version;assert.equal(end.version,audit.version,'source remained frozen throughout QA');
  await writeFile(path.join(output,'results.json'),JSON.stringify({passed:true,base,gitHead,version:audit.version,sourceVersionAtEnd,results,errors,requestedUrls:[...requests].sort(),cancelledMediaRequests,limitations:['Chromium device emulation; physical iPhone, Safari, Home Screen installation and speakers are not established','Audio checks observe real media playback and effect dispatch; physical loudness is not measured','This is a fresh-start publication smoke check; the independent six-route report establishes complete story progression']},null,2)+'\n');

@@ -16,7 +16,7 @@
 .settings-menu span{display:block;font-size:11px;line-height:1.8}
 .talk-actions,.modal-actions{display:flex;justify-content:flex-end;align-items:center;flex-wrap:wrap;gap:8px}
 .talk-actions button,.modal-actions button{min-height:44px}
-.orientation-hint{margin:6px 0;color:#d5c5a6;font-size:10px;line-height:1.7}
+.orientation-hint,#orientation-gate{display:none}
 .offline-install progress{display:block;width:100%;height:18px;accent-color:#416461}
 .offline-install p,.offline-install li{font-size:13px;line-height:1.9}
 .offline-install ol{padding-left:24px}
@@ -210,25 +210,16 @@
 }
 
 @media (orientation:portrait){
- .talk-panel{padding-bottom:16px}
- .talk-panel .talk-actions{grid-column:1/-1;width:100%;min-width:0;margin:0;padding-top:8px;border-top:1px solid #b7a37b}
- .talk-panel .talk-actions button{flex:0 1 auto;min-width:44px;min-height:44px;max-width:100%;margin:0;padding:8px 12px;font-size:11px;white-space:nowrap}
- .field-layout{display:block}
- .field-sidebar{display:flex;flex-direction:column}
- .field-sidebar .field-controls{order:-1}
- .field-sidebar .field-action{min-width:0}
- .field-sidebar-scroll{overflow:visible}
- .field-sidebar .field-heading{margin-top:10px}
- .field-view .field-stage{height:48svh;min-height:260px}
- .settings-panel{max-height:calc(100dvh - 24px)}
- .settings-heading{padding:12px 15px}
- .settings-heading h2{font-size:17px}
- .settings-body{padding:0 14px 12px}
- .settings-actions{padding:10px 14px max(10px,env(safe-area-inset-bottom));gap:7px}
- .settings-actions button{flex:1;min-width:0;padding:8px;font-size:11px}
- .settings-menu{grid-template-columns:1fr;gap:9px;padding:12px 0 0}
- .settings-menu button{min-height:80px;gap:4px}
- .movie-opening video{aspect-ratio:9/16;max-height:66svh}
+ html,body,#app{height:100%;min-height:0;overflow:hidden}
+ #app>.village-shell,#app>.talk-backdrop,#app>.dialog-backdrop{display:none!important}
+ #orientation-gate{display:flex;align-items:center;justify-content:center;width:100%;height:100vh;height:100dvh;overflow:auto;padding:max(18px,env(safe-area-inset-top)) max(18px,env(safe-area-inset-right)) max(18px,env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-left));background:#172d39;color:#f1e5c8}
+ .orientation-card{width:min(480px,100%);max-height:100%;text-align:center}
+ .orientation-card .wordmark{font-size:20px;margin:0 0 18px}
+ .orientation-card>img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border:1px solid #b7a37b;border-radius:8px}
+ .rotate-device{display:block;width:100px;height:72px;margin:18px auto 6px;stroke:#e9ca88;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+ #orientation-title{font-size:clamp(16px,4.4vw,22px);line-height:1.8;margin:8px 0 12px}
+ .orientation-card p{font-size:12px;line-height:2}
+ .orientation-card .orientation-help{margin:20px 0;font-size:10px;color:#d5c5a6}
 }
 
 /* Keep walking under the left thumb and investigation under the right thumb. */

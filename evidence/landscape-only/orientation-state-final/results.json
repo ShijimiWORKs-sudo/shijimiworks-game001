@@ -1,0 +1,60 @@
+{
+  "passed": true,
+  "base": "http://127.0.0.1:52433/",
+  "results": [
+    {
+      "scenario": "same-question-focus",
+      "passed": true,
+      "entry": "Fresh Kiri, real walk to Chiyo",
+      "playViewport": {
+        "width": 844,
+        "height": 390
+      },
+      "pausedViewport": {
+        "width": 390,
+        "height": 844
+      },
+      "focusBefore": {
+        "cmd": "question",
+        "choice": "waiting",
+        "node": "approach"
+      },
+      "focusAfter": {
+        "cmd": "question",
+        "choice": "waiting",
+        "node": "approach"
+      },
+      "portraitHoldMs": 2200,
+      "heardStillEmpty": true
+    },
+    {
+      "scenario": "reply-orientation-remaining-time",
+      "passed": true,
+      "fixture": "evidence/playtest-release/story/kiri-A-save.json",
+      "relocation": "Ending A start; A light flags and light-1/2 puzzle work cleared, in isolated storage only",
+      "playViewport": {
+        "width": 844,
+        "height": 390
+      },
+      "pausedViewport": {
+        "width": 390,
+        "height": 844
+      },
+      "portraitHoldMs": 2300,
+      "activeBeforePauseMs": 537.1999999880791,
+      "resumeToReplyMs": 1336.699999988079,
+      "totalObservedActiveMs": 1873.8999999761581
+    },
+    {
+      "scenario": "reply-settings-remaining-time",
+      "passed": true,
+      "settingsHoldMs": 2200,
+      "totalObservedActiveMs": 1871.0999999940395
+    }
+  ],
+  "errors": [],
+  "notVerified": [
+    "Physical iPhone/iOS Safari rotation",
+    "Native browser background visibility"
+  ]
+}

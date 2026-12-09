@@ -1,0 +1,155 @@
+{
+  "results": [
+    {
+      "scenario": "fresh-landscape-settings",
+      "width": 568,
+      "height": 320,
+      "entryViewport": {
+        "width": 568,
+        "height": 320
+      },
+      "playViewport": {
+        "width": 568,
+        "height": 320
+      },
+      "portraitGate": null,
+      "passed": true,
+      "input": "Chromium touch enabled (including the 1365px desktop viewport)",
+      "entry": "Fresh Kiri and Asa from normal title; portrait entries show the gate, then rotate before playing; no seeded state",
+      "screens": [
+        {
+          "screen": "title",
+          "pages": [
+            "audio",
+            "controls",
+            "display"
+          ],
+          "focusTrap": true,
+          "restoredFocus": true
+        },
+        {
+          "screen": "opening",
+          "pages": [
+            "audio",
+            "controls",
+            "display"
+          ],
+          "focusTrap": true,
+          "restoredFocus": true
+        },
+        {
+          "screen": "field",
+          "pages": [
+            "audio",
+            "controls",
+            "display"
+          ],
+          "focusTrap": true,
+          "restoredFocus": true
+        },
+        {
+          "screen": "conversation",
+          "pages": [
+            "audio",
+            "controls",
+            "display"
+          ],
+          "focusTrap": true,
+          "restoredFocus": true
+        },
+        {
+          "screen": "appraisal",
+          "pages": [
+            "audio",
+            "controls",
+            "display"
+          ],
+          "focusTrap": true,
+          "restoredFocus": true
+        },
+        {
+          "screen": "returned",
+          "pages": [
+            "audio",
+            "controls",
+            "display"
+          ],
+          "focusTrap": true,
+          "restoredFocus": true
+        },
+        {
+          "screen": "notebook",
+          "pages": [
+            "audio",
+            "controls",
+            "display"
+          ],
+          "focusTrap": true,
+          "restoredFocus": true
+        }
+      ],
+      "geometry": {
+        "css": {
+          "x": 9,
+          "y": 89,
+          "width": 352,
+          "height": 197
+        },
+        "pixels": {
+          "width": 704,
+          "height": 394
+        },
+        "stage": {
+          "x": 8,
+          "y": 87.9375,
+          "width": 354,
+          "height": 199.125
+        },
+        "sidebar": {
+          "x": 370,
+          "y": 60,
+          "width": 190,
+          "height": 255
+        },
+        "camera": {
+          "x": 0,
+          "y": 164.36363636363637,
+          "width": 1536,
+          "height": 859.6363636363636,
+          "scale": 0.22916666666666666
+        },
+        "sprites": 2,
+        "transform": "matrix(1, 0, 0, 1, 0, 0.0625)",
+        "viewport": {
+          "width": 568,
+          "height": 320
+        }
+      },
+      "kiriMovie": {
+        "src": "http://127.0.0.1:52433/media/opening-kiri.mp4",
+        "width": 1280,
+        "height": 720,
+        "duration": 66
+      },
+      "asaMovie": {
+        "src": "http://127.0.0.1:52433/media/opening-asa.mp4",
+        "width": 1280,
+        "height": 720,
+        "duration": 66
+      },
+      "conversation": {
+        "selector": ".talk-content",
+        "clientHeight": 220,
+        "scrollHeight": 263,
+        "scrollTop": 0,
+        "scrollAfter": 43
+      },
+      "settingsSavedAfterReload": true,
+      "touchMovementAndStop": true,
+      "bellPhysicalAppraisalAndReturn": true,
+      "manualSaveReload": true,
+      "independentProtagonists": true
+    }
+  ],
+  "errors": []
+}

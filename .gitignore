@@ -24,3 +24,9 @@ evidence/field-cast/preview/
 # Full capture sets remain available locally; selected review images are tracked explicitly.
 /evidence/playtest-release/**/*.png
 /evidence/playtest-release/**/development/
+
+/evidence/landscape-only/**/fixtures/
+/evidence/landscape-only/**/*-browser.json
+/evidence/landscape-only/**/*-save.json
+/evidence/landscape-only/**/*-fixture.json
+/evidence/landscape-only/**/development/

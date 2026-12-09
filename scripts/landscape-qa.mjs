@@ -7,8 +7,8 @@ import assert from 'node:assert/strict';
 import {MAPS} from '../public/village-world.js';
 import {createHash} from 'node:crypto';
 
-const base=process.env.GAME_URL||'http://127.0.0.1:5173',output=process.env.QA_OUTPUT||'evidence/layout-settings';
-const sourceFiles=['public/village-app.js','public/landscape.css','public/village-field.js'];
+const base=process.env.GAME_URL||'http://127.0.0.1:5173',output=process.env.QA_OUTPUT||`evidence/landscape-only/layout-${Date.now()}`;
+const sourceFiles=['public/village-app.js','public/landscape.css','public/village-field.js','public/active-wait.js'];
 const sourceHashes=async()=>Object.fromEntries(await Promise.all(sourceFiles.map(async file=>[file,createHash('sha256').update(await readFile(file)).digest('hex')])));
 const sourcesAtStart=await sourceHashes();
 const dimensions=(process.env.QA_SIZES?process.env.QA_SIZES.split(',').map(size=>size.split('x').map(Number)):[[1365,768],[568,320],[844,390],[932,430],[390,844]]);
@@ -31,7 +31,15 @@ async function launch(width,height,storageState,touchEnabled=true){
  page.on('pageerror',e=>errors.push({stage,type:'pageerror',message:e.message}));
  page.on('response',r=>{if(r.status()>=400)errors.push({stage,type:'response',status:r.status(),url:r.url()});});
  page.on('requestfailed',r=>{const e={stage,type:'requestfailed',url:r.url(),message:r.failure()?.errorText};if(e.message==='net::ERR_ABORTED'&&/\.(mp3|mp4)(?:[?#]|$)/.test(e.url))cancelledMediaRequests.push(e);else errors.push(e);});
- await page.goto(base,{waitUntil:'networkidle'});await page.locator('#character-kiri').waitFor();
+ await page.goto(base,{waitUntil:'networkidle'});
+ const entryViewport={width,height};let portraitGate=null;
+ if(width<height){
+  await page.locator('#orientation-gate').waitFor();await page.waitForFunction(()=>document.querySelector('#app')?.dataset.orientation==='portrait');assert.equal(await page.locator('.village-shell:visible,#world:visible,#opening-movie:visible,[data-cmd]:visible').count(),0,'portrait shows only rotation guidance');
+  assert.ok(await page.locator('.village-shell').evaluate(el=>el.inert));
+  portraitGate={viewport:entryViewport,gameplayHidden:true,gameplayInert:true};await shot(`${width}x${height}-orientation-gate`);
+  await page.setViewportSize({width:height,height:width});await page.locator('#orientation-gate').waitFor({state:'hidden'});await page.waitForFunction(()=>document.querySelector('#app')?.dataset.orientation==='landscape');
+ }
+ await page.locator('#character-kiri').waitFor();return {entryViewport,playViewport:page.viewportSize(),portraitGate};
 }
 async function layout(label){
  const value=await page.evaluate(()=>({width:innerWidth,height:innerHeight,documentWidth:document.documentElement.scrollWidth,font:document.fonts.check('16px MoonPOP')}));
@@ -108,8 +116,7 @@ async function movie(hero,label){
  await page.locator('#character-'+hero).tap();await tap('start');await page.locator('#opening-movie').waitFor();
  await page.waitForFunction(()=>document.querySelector('#opening-movie')?.currentTime>.2);
  const video=await page.locator('#opening-movie').evaluate(v=>({src:v.currentSrc,width:v.videoWidth,height:v.videoHeight,duration:v.duration}));
- const portrait=await page.evaluate(()=>matchMedia('(orientation:portrait)').matches);
- assert.ok(video.src.endsWith(`/opening-${hero}${portrait?'-portrait':''}.mp4`),label+' movie matches orientation');assert.equal(video.width<video.height,portrait,label+' movie dimensions');
+ assert.ok(video.src.endsWith(`/opening-${hero}.mp4`),label+' uses the landscape movie');assert.ok(video.width>video.height,label+' movie dimensions');
  return video;
 }
 
@@ -121,9 +128,8 @@ if(process.env.QA_TITLE_ONLY){
 try{
  if(process.env.QA_RESUME){const previous=JSON.parse(await readFile(`${output}/results.json`,'utf8'));assert.deepEqual(previous.sourcesAtStart,sourcesAtStart,'resume must use the same frozen runtime source');results.push(...previous.results.filter(result=>result.passed));}
  for(const [width,height]of dimensions.filter(([w,h])=>!results.some(r=>r.scenario==='fresh-landscape-settings'&&r.width===w&&r.height===h))){
-  const size=`${width}x${height}`,screens=[];stage=size+'-title';await launch(width,height);await layout(stage);await shot(size+'-title');
-  const portrait=width<height&&width<720;
-  assert.equal(await page.locator('.orientation-hint').isVisible(),portrait,'nonblocking portrait orientation guidance');
+  const size=`${width}x${height}`,screens=[];stage=size+'-title';const orientation=await launch(width,height);await layout(stage);await shot(size+'-title');
+  const portrait=width<height;
   screens.push(await settings('title',{edit:true,escape:true}));
   await page.reload({waitUntil:'networkidle'});await page.locator('#character-kiri').waitFor();const persistedSound=await sound();assert.equal(persistedSound.bgmVolume,.27);assert.equal(persistedSound.seVolume,.63);assert.equal(persistedSound.muted,true);
   await tap('settings');await tap('settings-page','[data-page="audio"]');assert.equal(await page.getByRole('slider',{name:'BGMの音量'}).inputValue(),'27');assert.equal(await page.getByRole('slider',{name:'効果音の音量'}).inputValue(),'63');assert.equal(await cmd('mute-audio').getAttribute('aria-pressed'),'true');await shot(size+'-settings-audio');await tap('mute-audio');await tap('close-settings');
@@ -132,7 +138,15 @@ try{
   const beforeMove=await foot(),stick=page.locator('#joystick');await stick.scrollIntoViewIfNeeded();const r=await stick.boundingBox();await touch('touchStart',{x:r.x+r.width/2-24,y:r.y+r.height/2});await page.waitForTimeout(350);await touch('touchEnd');await page.waitForTimeout(120);const moved=await foot();assert.ok(moved.x<beforeMove.x-20,'actual touch movement');await page.waitForTimeout(200);assert.deepEqual(await foot(),moved,'touch release stops');
   screens.push(await settings('field'));await ready();const afterMenu=await foot();await page.waitForTimeout(180);assert.deepEqual(await foot(),afterMenu,'settings close does not retain input');
   let rotation;
-  if(portrait){await page.setViewportSize({width:844,height:390});await page.waitForTimeout(200);rotation={landscape:await fieldGeometry('live rotate landscape')};assert.equal(await page.locator('.orientation-hint').isVisible(),false);await shot('rotate-to-844x390');await page.setViewportSize({width,height});await page.waitForTimeout(200);rotation.portrait=await fieldGeometry('live rotate back');assert.equal(await page.locator('.orientation-hint').isVisible(),true);}
+  if(portrait){
+   const before=await foot();await page.setViewportSize({width,height});await page.locator('#orientation-gate').waitFor();await page.waitForFunction(()=>document.querySelector('#app')?.dataset.orientation==='portrait');
+   assert.equal(await page.locator('#world:visible,#opening-movie:visible,.village-shell:visible').count(),0);assert.ok(await page.locator('.village-shell').evaluate(el=>el.inert));const held=await snapshot('kiri');
+   await page.waitForTimeout(300);const later=await snapshot('kiri');assert.deepEqual(facts(later),facts(held));assert.deepEqual(later.position,held.position);assert.deepEqual(later.npcRuntime,held.npcRuntime);
+   const audio=await page.evaluate(()=>moonAudioDiagnostics());assert.ok(audio.suspended.includes('orientation'));assert.ok(audio.decks.every(d=>d.paused));
+   await shot(size+'-field-paused-portrait');await page.setViewportSize(orientation.playViewport);await page.waitForFunction(()=>document.querySelector('#app')?.dataset.orientation==='landscape');await ready();
+   const resumedFoot=await foot();assert.equal(resumedFoot.mapId,before.mapId);assert.ok(Math.hypot(resumedFoot.x-before.x,resumedFoot.y-before.y)<.2);assert.equal(resumedFoot.moving,'false');
+   rotation={portrait:{viewport:{width,height},gateOnly:true,progressHeld:true,npcsHeld:true,audioPaused:true},resumed:await fieldGeometry('live rotate landscape')};
+  }
   stage=size+'-conversation';await walk('npc-chiyo');const conversation=await talkScroll();screens.push(await settings('conversation'));await page.locator('.talk-panel').waitFor();await shot(size+'-conversation');
   const conv=content.dialogue.conversations.chiyo;
   for(let n=0;!(await snapshot('kiri')).accepted.includes('bell');n++){assert.ok(n<9);const progress=(await snapshot('kiri')).dialogueProgress.chiyo;if(progress.reply){await tap('dialogue-next');continue;}const node=conv.nodes[progress.node||conv.entry.initial],choice=node.choices.find(c=>c.effects.some(e=>e==='accept:bell'||e==='heard:bell'))||node.choices.find(c=>c.effects.length&&c.next);assert.ok(choice);await tap('question',`[data-choice="${choice.id}"]`);}
@@ -142,7 +156,7 @@ try{
   stage=size+'-notebook';await tap('notebook');await page.locator('.notebook').waitFor();screens.push(await settings('notebook'));await shot(size+'-notebook');await page.locator('.notebook [data-cmd="field"]').tap();await ready();await tap('save');const saved=await snapshot('kiri');assert.ok(saved.manualSavedAt);
   await page.reload({waitUntil:'networkidle'});await page.locator('#character-kiri').tap();await tap('start');await ready();const resumed=await snapshot('kiri');assert.deepEqual(resumed.events,saved.events);assert.equal(resumed.manualSavedAt,saved.manualSavedAt);assert.deepEqual(resumed.resolved,['bell']);
   stage=size+'-asa';await tap('title');const asaMovie=await movie('asa',stage);await tap('begin');await ready();await tap('save');const asa=await snapshot('asa'),kiri=await snapshot('kiri');assert.equal(asa.playerId,'asa');assert.deepEqual(asa.resolved,[]);assert.equal(kiri.manualSavedAt,saved.manualSavedAt);assert.deepEqual(kiri.events,saved.events);assert.deepEqual(await sound(),{...persistedSound,muted:false});
-  results.push({scenario:'fresh-landscape-settings',width,height,passed:true,input:'Chromium touch enabled (including the 1365px desktop viewport)',entry:'Fresh Kiri and Asa from normal title, no seeded state',screens,geometry,kiriMovie,asaMovie,conversation,rotation,settingsSavedAfterReload:true,touchMovementAndStop:true,bellPhysicalAppraisalAndReturn:true,manualSaveReload:true,independentProtagonists:true});
+  results.push({scenario:'fresh-landscape-settings',width,height,...orientation,passed:true,input:'Chromium touch enabled (including the 1365px desktop viewport)',entry:'Fresh Kiri and Asa from normal title; portrait entries show the gate, then rotate before playing; no seeded state',screens,geometry,kiriMovie,asaMovie,conversation,rotation,settingsSavedAfterReload:true,touchMovementAndStop:true,bellPhysicalAppraisalAndReturn:true,manualSaveReload:true,independentProtagonists:true});
   await writeFile(`${output}/progress.json`,JSON.stringify({results,errors},null,2));await context.close();context=null;console.log('PASS '+size);
  }
  stage='ending-fixture';const captured=JSON.parse(await readFile('evidence/story/kiri-C-browser.json','utf8')),slot=captured.origins[0].localStorage.find(s=>s.name==='moon-station:story:v3:kiri');

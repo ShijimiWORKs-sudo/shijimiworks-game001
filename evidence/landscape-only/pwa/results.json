@@ -1,0 +1,2112 @@
+{
+  "passed": true,
+  "temporary": "C:\\制作データ\\24_GAME\\001\\.qa\\pwa-integration-cVrjt8",
+  "origin": "http://127.0.0.1:64676",
+  "builds": {
+    "root": {
+      "version": "moon-e8ecb20c808c0fb3e228ff07",
+      "files": [
+        {
+          "url": "./active-wait.js",
+          "size": 1430,
+          "sha256": "f0bd60ca85d6a538f700cb059141f4f32e7f35a92dbf6656d99671d61c667f99"
+        },
+        {
+          "url": "./art.js",
+          "size": 18828,
+          "sha256": "ae53dbde1dfeb7025b1250eed063fd7b72de2a03f4a52dbfc15118582d01e351"
+        },
+        {
+          "url": "./assets/field-cast/asa.png",
+          "size": 31375,
+          "sha256": "5c0e1a75719fc30858c068a778230739139b056060cbd32dc3a1f101cd7d5ee8"
+        },
+        {
+          "url": "./assets/field-cast/atlas.json",
+          "size": 87398,
+          "sha256": "ef1ed2043b6efba49487861dd02ca5529dbd56a4e2eb245bf5d64a19a82c8aa7"
+        },
+        {
+          "url": "./assets/field-cast/burt.png",
+          "size": 7949,
+          "sha256": "913ecfd70606f13244699e2887bb883e20819dc76398494d8cbdb6b4929556d6"
+        },
+        {
+          "url": "./assets/field-cast/chiyo.png",
+          "size": 25623,
+          "sha256": "bed38fc7730ba9b22b965e87d2a10d6c5db0c4c2ce5c94fbe5f78a70589a40ce"
+        },
+        {
+          "url": "./assets/field-cast/colin.png",
+          "size": 35956,
+          "sha256": "bab9f88cefdbf9c70b797eaedb01b788441be0e816d1096dce2e9703a2d6c486"
+        },
+        {
+          "url": "./assets/field-cast/courier.png",
+          "size": 1766,
+          "sha256": "fac71058c7dc38d136368f74b57b839121f7bc3856eaaff836247aff72f51678"
+        },
+        {
+          "url": "./assets/field-cast/eda.png",
+          "size": 5995,
+          "sha256": "ac8bf9ae396bf4dfb6d3b91ad58548d0a785d1674fbb92289d00ce467a3708f4"
+        },
+        {
+          "url": "./assets/field-cast/en.png",
+          "size": 1966,
+          "sha256": "41140de1b8509af0339ea78ce4e5c40b3051a6f8d72a6f89b063b11f7371e7e6"
+        },
+        {
+          "url": "./assets/field-cast/fuku.png",
+          "size": 1641,
+          "sha256": "5f139d1bd7c63c512838c863aff93debc996066d5505ea6ebf737a9470e4bb0e"
+        },
+        {
+          "url": "./assets/field-cast/fumi.png",
+          "size": 1963,
+          "sha256": "a79a31ce10363e9695a2f390f3c74ea3eb4dbd191972949727ce418f43f68d87"
+        },
+        {
+          "url": "./assets/field-cast/haru.png",
+          "size": 1478,
+          "sha256": "e5c0f9ea381264db5dc84e2d9d9ccf9d97911d991d199c913bfe8d222fc4b406"
+        },
+        {
+          "url": "./assets/field-cast/hoto.png",
+          "size": 1677,
+          "sha256": "a38f2a75e3d976ad014e2c8548828f4ace8a16cd93edfa41eb9a7d89499a8851"
+        },
+        {
+          "url": "./assets/field-cast/kana.png",
+          "size": 1815,
+          "sha256": "0a8bf3b284c4841b9f2ad8ce6065dd79b5ec13d783d4875df66bed1154e43074"
+        },
+        {
+          "url": "./assets/field-cast/kiri.png",
+          "size": 32444,
+          "sha256": "d0c64de37628ebc1db99b83f4a56b52b8d19f3a802b08da65c6f2a58f667ce6d"
+        },
+        {
+          "url": "./assets/field-cast/maki.png",
+          "size": 1804,
+          "sha256": "bbd00893c2030b4cbac7b995dc37008f0b813d72efbcabec365d8b93d17e98b3"
+        },
+        {
+          "url": "./assets/field-cast/may.png",
+          "size": 31527,
+          "sha256": "25964cbf886ba7003efeef9ea06f01868260b97452989e626484cdeb084981ae"
+        },
+        {
+          "url": "./assets/field-cast/michi.png",
+          "size": 1531,
+          "sha256": "cabe23e945b86205e866c0d5770b7e4d4c9b321349f4d0dd314cffa204937111"
+        },
+        {
+          "url": "./assets/field-cast/mine.png",
+          "size": 1595,
+          "sha256": "05d7d10e2ab8de56b064caf94a911efdc0db3778201cff45a2c6d7824457b2d0"
+        },
+        {
+          "url": "./assets/field-cast/nao.png",
+          "size": 1557,
+          "sha256": "54a803f3401d2ef1d20fef3f93ffca06519df1a276c4854963b2f71d29f7e3d8"
+        },
+        {
+          "url": "./assets/field-cast/nell.png",
+          "size": 37074,
+          "sha256": "a940d96fd5641594957f0af41385e912363d78ac9678399da50f988ae6cbc01c"
+        },
+        {
+          "url": "./assets/field-cast/nono.png",
+          "size": 2066,
+          "sha256": "13caeec334f1f2a485bfe069c3140fdab2c11c6ea54bf704b60312ede8df11f0"
+        },
+        {
+          "url": "./assets/field-cast/rii.png",
+          "size": 1615,
+          "sha256": "b913f22d4c1ad2957abe7541a2416d8752ecc51787bec0e948fb7c5f8e27a312"
+        },
+        {
+          "url": "./assets/field-cast/sei.png",
+          "size": 1661,
+          "sha256": "324879bde4aaf87d983b4658da430bfd20c517ad4cb6a0306abf45bc6105d8c6"
+        },
+        {
+          "url": "./assets/field-cast/towa.png",
+          "size": 1800,
+          "sha256": "e603803fffd3d592c186c59d765a7c81a93918beaa0fd6ce63d336fb45803e24"
+        },
+        {
+          "url": "./assets/field-cast/yoshi.png",
+          "size": 1547,
+          "sha256": "ab62bb3229f76dad8bffaa5dc552e8eb95cdcfc1c34d76e3041677725dcc44b4"
+        },
+        {
+          "url": "./assets/field-cast/yui.png",
+          "size": 1359,
+          "sha256": "ae926994de8e47334a00c14a024fc5c4624df2296e9217498f293e1727ef0d63"
+        },
+        {
+          "url": "./assets/rpg/atlas.js",
+          "size": 3607,
+          "sha256": "d3a21741cb1a578be555af46fe5062cde6a382fe2652097645447085fe7f0e6c"
+        },
+        {
+          "url": "./assets/rpg/cast.png",
+          "size": 2520198,
+          "sha256": "0b1b719e855220604e72a94a7f89efccafb6298821f371731c202c16480b4f05"
+        },
+        {
+          "url": "./assets/village/atlas.js",
+          "size": 19552,
+          "sha256": "8136a71831709848723cd9cc981769f8dc5d276ca481e050c17c7bc59efe2801"
+        },
+        {
+          "url": "./assets/village/cast/ambient.png",
+          "size": 3237230,
+          "sha256": "355d191bc6d9e590416bc73ed79269b0303affc20dd7658b2ca563e0f0614440"
+        },
+        {
+          "url": "./assets/village/cast/chapter-01.png",
+          "size": 3015007,
+          "sha256": "68fbdc6230ec26c68c9196c9264d93e17b34300f081fe5576da232f7c0020529"
+        },
+        {
+          "url": "./assets/village/cast/chapter-02.png",
+          "size": 3228442,
+          "sha256": "2a3ebcb0f0a437e97b7584f1824874d831e0bdbb437788b98d107ea3ed86185c"
+        },
+        {
+          "url": "./assets/village/cast/chapter-03.png",
+          "size": 3041636,
+          "sha256": "163b12b8baf7a19969f7f928f98d936be7f718f0b03b0d5f274241b55aa3e4f6"
+        },
+        {
+          "url": "./assets/village/cast/chapter-04.png",
+          "size": 3117936,
+          "sha256": "9f28b366cc8ae72caa8efbd1207a507db51e22b70866ca0cd584e77d96deb905"
+        },
+        {
+          "url": "./assets/village/cast/chapter-05.png",
+          "size": 2916773,
+          "sha256": "ea52dc6bf0fc6f903d53a7a15aba9ac6aaf172544269108ebe2a3ae8848ad01f"
+        },
+        {
+          "url": "./assets/village/cast/chapter-06.png",
+          "size": 3044600,
+          "sha256": "3cf7d24632ffd24b94c7972ff0f0dc59f1db14882b9257a2972ff16118b47a7f"
+        },
+        {
+          "url": "./assets/village/chapter-art/chapter-01.webp",
+          "size": 231582,
+          "sha256": "43653d8383f636ef4e2eeb494164817c6002e9a07a8df8b15bcbbc01426cc9f9"
+        },
+        {
+          "url": "./assets/village/chapter-art/chapter-02.webp",
+          "size": 260146,
+          "sha256": "c97a3d43dbe79f868bdc5a73eaad066b3fa7166c0e46cc286e2da608701ac2ac"
+        },
+        {
+          "url": "./assets/village/chapter-art/chapter-03.webp",
+          "size": 240956,
+          "sha256": "bc6cb1408ab08680f884ed3a06f5fc463203503fe895cd57959e4d16c69c811e"
+        },
+        {
+          "url": "./assets/village/chapter-art/chapter-04.webp",
+          "size": 225836,
+          "sha256": "c2884972737fdde6a16ec2134bb42081fcbb5394cd6b30a4bec01790fe4268d7"
+        },
+        {
+          "url": "./assets/village/chapter-art/chapter-05.webp",
+          "size": 274448,
+          "sha256": "1842689d7c3cafffcc3a09021f4a20f33becfdf53aad9106566f4fc841febe4c"
+        },
+        {
+          "url": "./assets/village/chapter-art/chapter-06.webp",
+          "size": 232094,
+          "sha256": "7d00b0901c97347481bb8d6645967e4f52111d129193425a5823b6ad939dd313"
+        },
+        {
+          "url": "./assets/village/ending-a-farewell.png",
+          "size": 3352886,
+          "sha256": "6ac5a48411eb3b238a45cc61156d385b3523509d26b8c3a6047b04fd401bade5"
+        },
+        {
+          "url": "./assets/village/ending-b-final.webp",
+          "size": 242714,
+          "sha256": "8c8fd26a8488d963193b7d7d67d8d2899cc43cbf25206229bddc59ba0b5f2f45"
+        },
+        {
+          "url": "./assets/village/ending-c-final.webp",
+          "size": 174138,
+          "sha256": "9e200af7ef77f6fc61d55c78362a9ed90c89691e43615fc05fc1b481ada3888a"
+        },
+        {
+          "url": "./assets/village/places/bakery.webp",
+          "size": 89544,
+          "sha256": "f009d5938525ba2ebcf4acebe062f6ce833aaed4c5b7ef20d518f975d98a5ce2"
+        },
+        {
+          "url": "./assets/village/places/chapter2.png",
+          "size": 3565246,
+          "sha256": "4fb1613a381404dc6a1590dbd06f5f45a9ee1a6f400b80cd27c4edebd832d66f"
+        },
+        {
+          "url": "./assets/village/places/chapter3.png",
+          "size": 3514351,
+          "sha256": "34df43789c13fde0b117ff533560db75ad6a4f368cbb78160366ba700c09de1a"
+        },
+        {
+          "url": "./assets/village/places/chapter4.png",
+          "size": 3381485,
+          "sha256": "47fda940e8fd719f329510f9aac240e9f2650fcfe9b20ecf35998d3c048b894f"
+        },
+        {
+          "url": "./assets/village/places/chapter5.png",
+          "size": 3451339,
+          "sha256": "69e6fd4ac310215e358474ba576d8401cf0a0aaef11f78426c62827191aebac9"
+        },
+        {
+          "url": "./assets/village/places/chapter6.png",
+          "size": 3486986,
+          "sha256": "9b852a587cc87fe747990a8b919f6a991db92eb37bfaf81f3b539763381e487d"
+        },
+        {
+          "url": "./assets/village/places/courier-home.png",
+          "size": 3525351,
+          "sha256": "97c0d9a1ce717159c1acf12021142ab37e7b0b0508d278ebca67dca386775ed3"
+        },
+        {
+          "url": "./assets/village/places/ending-a.png",
+          "size": 3501473,
+          "sha256": "54d8fadf808e5791fe7b35189f02d379bf0f27f42604c04b2df7aeaf0c3f7b1c"
+        },
+        {
+          "url": "./assets/village/places/ending-b-six.png",
+          "size": 3466239,
+          "sha256": "b4f40224e2c7588d04a4c0d08a579dcb55f60fe1d523a256e2f1b3d2a09008ad"
+        },
+        {
+          "url": "./assets/village/places/ending-c.png",
+          "size": 3167170,
+          "sha256": "d3b568fe2b8925866df2ea76a4e5e5e15bdb3513f3cbe59b3a5ff3ddff4c49a6"
+        },
+        {
+          "url": "./assets/village/places/harbor.webp",
+          "size": 84632,
+          "sha256": "c7d815506ffdf09abfc0db709a2a0e152c8171312f5d1221484eb79246726df0"
+        },
+        {
+          "url": "./assets/village/places/haru-home.png",
+          "size": 3507756,
+          "sha256": "ed1895a3cbce4f957f444a299b5b43f1886e92b3c1af1f9b833dadd403be23e5"
+        },
+        {
+          "url": "./assets/village/places/photo.webp",
+          "size": 83978,
+          "sha256": "9f343413675160fe98a396dd3777ebd09bda234e3ed0fe2572daf2b4fc0b5d19"
+        },
+        {
+          "url": "./assets/village/places/railway.webp",
+          "size": 85088,
+          "sha256": "288336322de5fa9ab9f689329855f6ec4e5a550214da05a8d6df2599ed462efd"
+        },
+        {
+          "url": "./assets/village/places/river-bridge.png",
+          "size": 4034401,
+          "sha256": "6e80073100ca032ce430905fb6016f7fd03a9a2651a8677975cd523200a5bc96"
+        },
+        {
+          "url": "./assets/village/places/station-hall.png",
+          "size": 3267282,
+          "sha256": "68ba84a60a52c9931ae3253aafa45e96007232a12a6b6768c7b1d562207201e3"
+        },
+        {
+          "url": "./assets/village/places/station-platform.png",
+          "size": 3571009,
+          "sha256": "5e4d5ac046c37015c0619e5d46b13b12db87c78aa39d34738e565a56324fcf0c"
+        },
+        {
+          "url": "./assets/village/places/tailor.webp",
+          "size": 89616,
+          "sha256": "a703057693cf74e3ce8f25a4c26f1660f728a23efbd2aca156814dd1e79214e4"
+        },
+        {
+          "url": "./assets/village/places/town-panorama.png",
+          "size": 3900111,
+          "sha256": "358dcbf0ca835d5b2c3864a0834384811e94538369b5167e37340a86759974ce"
+        },
+        {
+          "url": "./assets/village/places/village-street.png",
+          "size": 3464173,
+          "sha256": "e6b8eecf3a089188ea8146b3dababba72f2f20779c15da5d49b534ca11decb4d"
+        },
+        {
+          "url": "./assets/village/places/waiting-room.png",
+          "size": 3609980,
+          "sha256": "92767f1ad289722061d04cc36d46a29d7ba479a9bd1129c18176bce6c06b63ee"
+        },
+        {
+          "url": "./assets/village/places/workshop.webp",
+          "size": 88104,
+          "sha256": "532e5b307a0e6c1de916ab5a83aa91577079c40ac6ca7780a3c3ae52d5c6cd88"
+        },
+        {
+          "url": "./assets/village/postcards.png",
+          "size": 4094184,
+          "sha256": "25b2421b5bf841ed210b6a2e73ba69d40e07f7ab6dfd585ebab283d076e99d26"
+        },
+        {
+          "url": "./audio/bgm/bridge.mp3",
+          "size": 1493922,
+          "sha256": "60798b9189f77d9c7f9e0e69adf7d9cc4baabd6314236789676a49eeacfb0426"
+        },
+        {
+          "url": "./audio/bgm/district-1.mp3",
+          "size": 1531541,
+          "sha256": "865dad624667f76b96e91dc4e1ef62f51dc71eec1c16b38f5599c3eb9c629d2a"
+        },
+        {
+          "url": "./audio/bgm/district-2.mp3",
+          "size": 1529869,
+          "sha256": "46c11c48a3c410736d5ae1613c54a09b96347336c0eb48466cb30e52c4346fb2"
+        },
+        {
+          "url": "./audio/bgm/district-3.mp3",
+          "size": 1527776,
+          "sha256": "0cd8a97e535ff003335f3687ff7d38416827dc064358b7b3bf406f9f31cca332"
+        },
+        {
+          "url": "./audio/bgm/district-4.mp3",
+          "size": 1533213,
+          "sha256": "98b95c390bed1aa2ea250449080ab5eceda06245d5866da45d3f3ac3d7dc176c"
+        },
+        {
+          "url": "./audio/bgm/district-5.mp3",
+          "size": 1516494,
+          "sha256": "8dca208b32d230200f5ad2fdd80fd506af9dbd52c9aad07e0f0b01518a129d0d"
+        },
+        {
+          "url": "./audio/bgm/district-6.mp3",
+          "size": 1538643,
+          "sha256": "ab5dc2296654a370220e8329319a7c87f9f71da95c5b4eac01416a61a34f6445"
+        },
+        {
+          "url": "./audio/bgm/ending-A.mp3",
+          "size": 1501024,
+          "sha256": "c147f2084aa7886a5d7dc053c07480da03780099c572682b3daa00c4fdb30c5f"
+        },
+        {
+          "url": "./audio/bgm/ending-B.mp3",
+          "size": 1525272,
+          "sha256": "27bb3c23f5c8c5c3f638c07f4115ff3a125a49763af3f51366402a9b2507fda3"
+        },
+        {
+          "url": "./audio/bgm/ending-C.mp3",
+          "size": 1530284,
+          "sha256": "731200afe7ae4c846384375c0cff57c9226d81276b33f30c0691b3c8dc887ec6"
+        },
+        {
+          "url": "./audio/bgm/finale.mp3",
+          "size": 1505204,
+          "sha256": "51e0eabd5431a5c28e4e14006c0ce688cecbae57082af8d3b17f293a34442b8a"
+        },
+        {
+          "url": "./audio/bgm/hall.mp3",
+          "size": 1462575,
+          "sha256": "fe4ce1bfe326d508f21c9062c3739e60d7ee39fd0531db8184afe18a067cfd53"
+        },
+        {
+          "url": "./audio/bgm/home-bakery.mp3",
+          "size": 1526108,
+          "sha256": "d666f9c9026abeb06e4b5412dbe3917d97087a4a881bf682577cc73d681e6abb"
+        },
+        {
+          "url": "./audio/bgm/home-courier.mp3",
+          "size": 1525269,
+          "sha256": "49860a6b897926a55c55c4b278c683f6ce527e539898be3ffa899db7a028a5ed"
+        },
+        {
+          "url": "./audio/bgm/home-harbor.mp3",
+          "size": 1506881,
+          "sha256": "f92c7173eacdd82b85d1746063f19ab55bec2dfcf69b2d6788ad103cf874c11c"
+        },
+        {
+          "url": "./audio/bgm/home-photo.mp3",
+          "size": 1404487,
+          "sha256": "f3e36a0907f82f13fc40f960821e31ae9f36e0691a15e4e70f6cef989c0a0c3e"
+        },
+        {
+          "url": "./audio/bgm/home-railway.mp3",
+          "size": 1510637,
+          "sha256": "f8bb37a704104b151583f4628099fd4057361bfefd38eb4c7123576759c53d21"
+        },
+        {
+          "url": "./audio/bgm/home-tailor.mp3",
+          "size": 1275753,
+          "sha256": "ba8ddc2c445fdf9286e168d4e0379cb76ee05e364a890980fdccd143c5c335e8"
+        },
+        {
+          "url": "./audio/bgm/home-workshop.mp3",
+          "size": 1517333,
+          "sha256": "20749837e08ba2689a4c31f0d132fdb6b29dff5273cd16d0e01c3d36396271d1"
+        },
+        {
+          "url": "./audio/bgm/home.mp3",
+          "size": 1512309,
+          "sha256": "93ae811b1c20282eff3d5b9263ec0a81d8af23979804377e3ed637edcdc7f993"
+        },
+        {
+          "url": "./audio/bgm/old-stop.mp3",
+          "size": 1514832,
+          "sha256": "33ac0a3f837779952f10b323ce6f5ef73ce551806756163ff4d701fe18612363"
+        },
+        {
+          "url": "./audio/bgm/opening.mp3",
+          "size": 1057169,
+          "sha256": "a1fefe527feccdc1c29a65dde28ed465885ac8f5d4500a9ce907cb043a93788b"
+        },
+        {
+          "url": "./audio/bgm/river.mp3",
+          "size": 1531544,
+          "sha256": "7118a726707e87e9c71e0e803dadad5a09c0f67a816597ac4a7612204675aa08"
+        },
+        {
+          "url": "./audio/bgm/station.mp3",
+          "size": 1526102,
+          "sha256": "c744ea5117a27b56f26a5ffbfa439550752e4242183e6f99704d3ba2fc11dec7"
+        },
+        {
+          "url": "./audio/bgm/title.mp3",
+          "size": 1519426,
+          "sha256": "bfca5ac6d0a32ea15a180377f3cd6169b0e43b52242d3351d27046e4622bbf72"
+        },
+        {
+          "url": "./audio/bgm/train.mp3",
+          "size": 1500185,
+          "sha256": "6a96c9171f6892a1aa0c7c4cc224ba7f96ecd651fe08dcabc2b300825d5b9c3f"
+        },
+        {
+          "url": "./audio/se/bell.mp3",
+          "size": 63319,
+          "sha256": "bbc7947f934276d2b76a9e13a947b8e39957ad7b0b3daa81ec519e8b26d5878b"
+        },
+        {
+          "url": "./audio/se/door.mp3",
+          "size": 28224,
+          "sha256": "bbf77f44caf329fd03687050f8a432fbf98e79b2195b788c832b845b854c3043"
+        },
+        {
+          "url": "./audio/se/hint.mp3",
+          "size": 28544,
+          "sha256": "65263935572acad667eda535efae72d1c1d3157185be5aab12b67439f046741a"
+        },
+        {
+          "url": "./audio/se/paper.mp3",
+          "size": 22568,
+          "sha256": "9c919a7ffbeda4cad6cbd2c445506335a2a90d18e39e96b1a9df5d40c1430650"
+        },
+        {
+          "url": "./audio/se/stamp.mp3",
+          "size": 12537,
+          "sha256": "bf5507016f304cbc680fec2c6ffb5b345c6f12efaeb2edcc71f9ef6f9a375e10"
+        },
+        {
+          "url": "./audio/se/train.mp3",
+          "size": 190336,
+          "sha256": "c5074c49a2c60da7cd1790a8cc711cb87455095875f67c07cca737050969f9c6"
+        },
+        {
+          "url": "./chapter-art.js",
+          "size": 1136,
+          "sha256": "0fef9eae3dde59ec8284d207dbf657cb5259804f542fdfa2194a38d79c9fba47"
+        },
+        {
+          "url": "./data/opening.json",
+          "size": 1238,
+          "sha256": "e83cd8ed818a9741ab2f8fdae44e6140aa02b332d2728ee6ba816255db192dc1"
+        },
+        {
+          "url": "./data/station01.json",
+          "size": 15697,
+          "sha256": "686fc99259ccb20a56c96c735b3be268b81c112cfe15d2c68c9e89207526f908"
+        },
+        {
+          "url": "./data/village-content.json",
+          "size": 354394,
+          "sha256": "2ff7738860d3ee07d7f39898576335bdd741bf3791bb1bdfe26e18b121a6e47f"
+        },
+        {
+          "url": "./engine.js",
+          "size": 14960,
+          "sha256": "f120fb70ebc22f623da6df7fa22adcac3c30666f3f82d54e3e2e9c06889ab0f3"
+        },
+        {
+          "url": "./field-cast.js",
+          "size": 4963,
+          "sha256": "9b88aaa4c59163354d230d549d0409c0868661d43d943708c6d1358300a4fb0c"
+        },
+        {
+          "url": "./fonts/MochiyPopOne-Regular.ttf",
+          "size": 5163948,
+          "sha256": "9e009430e1316c271a5f34759c6b65fc343c4e806f193042528887e7235a92c6"
+        },
+        {
+          "url": "./fonts/OFL.txt",
+          "size": 4387,
+          "sha256": "76be26178f13ef82866cf6a5c54272191bb583c203ad7035021c7681c9043558"
+        },
+        {
+          "url": "./game-audio.js",
+          "size": 12875,
+          "sha256": "bfa6e0007a5fe4cfb3c2ac0d82ad94e294221a946558fa926da35f03c101bcbd"
+        },
+        {
+          "url": "./icons/apple-touch-icon.png",
+          "size": 4806,
+          "sha256": "596a464a23cc3e5fd95a2474ed17707ab37689c3fd444ced5b2dfa6c4646bd6d"
+        },
+        {
+          "url": "./icons/moon-192.png",
+          "size": 5240,
+          "sha256": "babcccbad571fc7b6410401e1d20114413fd86faaf70b8c706791d24db463f0e"
+        },
+        {
+          "url": "./icons/moon-512.png",
+          "size": 16322,
+          "sha256": "910cb94aa1532168ef9643c46e1dfb12d185fd3df4de5b1aaab41905d27587d5"
+        },
+        {
+          "url": "./index.html",
+          "size": 1709,
+          "sha256": "2e33ad9d5fe5a7ec17c8ef73b57b69925bf3e2dfab513826582279b537dd7911"
+        },
+        {
+          "url": "./landscape.css",
+          "size": 18710,
+          "sha256": "cf309bae9aa4c44e24790b19ce5c6cdb3860c94ac3b289b529eb23ecbfa5c754"
+        },
+        {
+          "url": "./manifest.webmanifest",
+          "size": 583,
+          "sha256": "f5963803f291a8c329728eefc75566a26d3cae58343731692f6ddb66be71fdef"
+        },
+        {
+          "url": "./media/opening-asa-portrait.mp4",
+          "size": 4087197,
+          "sha256": "0d6b804bcd14790959363de9478a776c58a82c099212acf1f37f035e73e8e905"
+        },
+        {
+          "url": "./media/opening-asa.mp4",
+          "size": 10729692,
+          "sha256": "3adc95ecf500ddb281db6a297e8b1aca519b9c38bef3a3781492485ca3f5056f"
+        },
+        {
+          "url": "./media/opening-kiri-portrait.mp4",
+          "size": 4075580,
+          "sha256": "fcd08b5e0b5aa5aaf032b410530ff9018e5aba2288c0e278f7e33bae77e18f1b"
+        },
+        {
+          "url": "./media/opening-kiri.mp4",
+          "size": 10726876,
+          "sha256": "9e3b36a164b76802868ffea8bb14963859ea7ac1db6a6a211e3735a534eb5436"
+        },
+        {
+          "url": "./offline-cache.js",
+          "size": 15726,
+          "sha256": "8e97a5d84062d4a151612d5e8b5e4ef5ce79a7ed7b9132cc1b8ffabfcf3892f5"
+        },
+        {
+          "url": "./offline-client.js",
+          "size": 5493,
+          "sha256": "bd2b90218b4d0686786bd4cbe01dd108951fc10e52126bce00185c90c484707b"
+        },
+        {
+          "url": "./opening-player.js",
+          "size": 1847,
+          "sha256": "1467299c7f251b8010eb18bf3d14d8228f36c59fa3f2ce4672592e75206b62ff"
+        },
+        {
+          "url": "./raster-art.js",
+          "size": 1612,
+          "sha256": "52d6774de5241b27cafa78b38dd1f0689419b6b1b6881277cf056841f3acee0d"
+        },
+        {
+          "url": "./rpg-flow.js",
+          "size": 7525,
+          "sha256": "1cea70f5356eb16d9458e6eec8631127f06cbcf42a84c74d315830bf2067b164"
+        },
+        {
+          "url": "./rpg-state.js",
+          "size": 9086,
+          "sha256": "75007b0c829fa48f126b55c59d368bddef2cdc872e0390e3b51b4057e0194119"
+        },
+        {
+          "url": "./rpg.css",
+          "size": 5540,
+          "sha256": "9f5844c5528f36578324bdcb8a9a4c3f2ff70ba2370bdf056438833bfe0f4fd7"
+        },
+        {
+          "url": "./story-state.js",
+          "size": 19631,
+          "sha256": "ae9386d78f37af460ef573165cfe68e6e556eec0bcf8f2bf52d4fd1b6fd12b9f"
+        },
+        {
+          "url": "./style.css",
+          "size": 20419,
+          "sha256": "7f8c881afd5a74bf206cc403ddd4593ba5c21c78da592b4be1a2b44801f82eec"
+        },
+        {
+          "url": "./village-app.js",
+          "size": 78618,
+          "sha256": "88bbc8fdbd7342109a5af6b9c86320c2042b98ec42d33a984f8b0ca9fc93bf7b"
+        },
+        {
+          "url": "./village-appraisal.js",
+          "size": 10243,
+          "sha256": "efccf89e94b5cc57e784a74b76d2317a9d9db90d48c051a9e990f19553237083"
+        },
+        {
+          "url": "./village-field.js",
+          "size": 12272,
+          "sha256": "46e93460ed085a0170608dc705fafa282c03468662bf96f53364d4389c619b3d"
+        },
+        {
+          "url": "./village-items.js",
+          "size": 8906,
+          "sha256": "6de83df8ccc8ffc12ec971b6092df3eb94e0ff75c2781bce384b3e728050ea6f"
+        },
+        {
+          "url": "./village-patrol.js",
+          "size": 3393,
+          "sha256": "5137a60af3d4098674518e1d6e6372e5f38e7f50956e9c2bf197a18c4804eb03"
+        },
+        {
+          "url": "./village-world.js",
+          "size": 23422,
+          "sha256": "f909a0e95d47fb2cdfcb52231147f2bf8546c740cab551c2517a2fe913698890"
+        },
+        {
+          "url": "./village.css",
+          "size": 14292,
+          "sha256": "565c8e647c92ccf7953dca450db1a135bcbfd4e2ecb5be14b92bfeac66bda90d"
+        },
+        {
+          "url": "./world.js",
+          "size": 10154,
+          "sha256": "0d7d55f4f8dc5fa407c299d1f1947f72fa6c14b6b0ecb1d21e75698d03edbb36"
+        }
+      ],
+      "totalBytes": 165211591
+    },
+    "repo": {
+      "version": "moon-076e2c7e3c5ce3c602787f9f",
+      "files": [
+        {
+          "url": "./active-wait.js",
+          "size": 1430,
+          "sha256": "f0bd60ca85d6a538f700cb059141f4f32e7f35a92dbf6656d99671d61c667f99"
+        },
+        {
+          "url": "./art.js",
+          "size": 18828,
+          "sha256": "ae53dbde1dfeb7025b1250eed063fd7b72de2a03f4a52dbfc15118582d01e351"
+        },
+        {
+          "url": "./assets/field-cast/asa.png",
+          "size": 31375,
+          "sha256": "5c0e1a75719fc30858c068a778230739139b056060cbd32dc3a1f101cd7d5ee8"
+        },
+        {
+          "url": "./assets/field-cast/atlas.json",
+          "size": 87523,
+          "sha256": "13929c61d26f9cdf9cf9308400cbe48f33b742a8044f4f8ceff5ff3540abfa9f"
+        },
+        {
+          "url": "./assets/field-cast/burt.png",
+          "size": 7949,
+          "sha256": "913ecfd70606f13244699e2887bb883e20819dc76398494d8cbdb6b4929556d6"
+        },
+        {
+          "url": "./assets/field-cast/chiyo.png",
+          "size": 25623,
+          "sha256": "bed38fc7730ba9b22b965e87d2a10d6c5db0c4c2ce5c94fbe5f78a70589a40ce"
+        },
+        {
+          "url": "./assets/field-cast/colin.png",
+          "size": 35956,
+          "sha256": "bab9f88cefdbf9c70b797eaedb01b788441be0e816d1096dce2e9703a2d6c486"
+        },
+        {
+          "url": "./assets/field-cast/courier.png",
+          "size": 1766,
+          "sha256": "fac71058c7dc38d136368f74b57b839121f7bc3856eaaff836247aff72f51678"
+        },
+        {
+          "url": "./assets/field-cast/eda.png",
+          "size": 5995,
+          "sha256": "ac8bf9ae396bf4dfb6d3b91ad58548d0a785d1674fbb92289d00ce467a3708f4"
+        },
+        {
+          "url": "./assets/field-cast/en.png",
+          "size": 1966,
+          "sha256": "41140de1b8509af0339ea78ce4e5c40b3051a6f8d72a6f89b063b11f7371e7e6"
+        },
+        {
+          "url": "./assets/field-cast/fuku.png",
+          "size": 1641,
+          "sha256": "5f139d1bd7c63c512838c863aff93debc996066d5505ea6ebf737a9470e4bb0e"
+        },
+        {
+          "url": "./assets/field-cast/fumi.png",
+          "size": 1963,
+          "sha256": "a79a31ce10363e9695a2f390f3c74ea3eb4dbd191972949727ce418f43f68d87"
+        },
+        {
+          "url": "./assets/field-cast/haru.png",
+          "size": 1478,
+          "sha256": "e5c0f9ea381264db5dc84e2d9d9ccf9d97911d991d199c913bfe8d222fc4b406"
+        },
+        {
+          "url": "./assets/field-cast/hoto.png",
+          "size": 1677,
+          "sha256": "a38f2a75e3d976ad014e2c8548828f4ace8a16cd93edfa41eb9a7d89499a8851"
+        },
+        {
+          "url": "./assets/field-cast/kana.png",
+          "size": 1815,
+          "sha256": "0a8bf3b284c4841b9f2ad8ce6065dd79b5ec13d783d4875df66bed1154e43074"
+        },
+        {
+          "url": "./assets/field-cast/kiri.png",
+          "size": 32444,
+          "sha256": "d0c64de37628ebc1db99b83f4a56b52b8d19f3a802b08da65c6f2a58f667ce6d"
+        },
+        {
+          "url": "./assets/field-cast/maki.png",
+          "size": 1804,
+          "sha256": "bbd00893c2030b4cbac7b995dc37008f0b813d72efbcabec365d8b93d17e98b3"
+        },
+        {
+          "url": "./assets/field-cast/may.png",
+          "size": 31527,
+          "sha256": "25964cbf886ba7003efeef9ea06f01868260b97452989e626484cdeb084981ae"
+        },
+        {
+          "url": "./assets/field-cast/michi.png",
+          "size": 1531,
+          "sha256": "cabe23e945b86205e866c0d5770b7e4d4c9b321349f4d0dd314cffa204937111"
+        },
+        {
+          "url": "./assets/field-cast/mine.png",
+          "size": 1595,
+          "sha256": "05d7d10e2ab8de56b064caf94a911efdc0db3778201cff45a2c6d7824457b2d0"
+        },
+        {
+          "url": "./assets/field-cast/nao.png",
+          "size": 1557,
+          "sha256": "54a803f3401d2ef1d20fef3f93ffca06519df1a276c4854963b2f71d29f7e3d8"
+        },
+        {
+          "url": "./assets/field-cast/nell.png",
+          "size": 37074,
+          "sha256": "a940d96fd5641594957f0af41385e912363d78ac9678399da50f988ae6cbc01c"
+        },
+        {
+          "url": "./assets/field-cast/nono.png",
+          "size": 2066,
+          "sha256": "13caeec334f1f2a485bfe069c3140fdab2c11c6ea54bf704b60312ede8df11f0"
+        },
+        {
+          "url": "./assets/field-cast/rii.png",
+          "size": 1615,
+          "sha256": "b913f22d4c1ad2957abe7541a2416d8752ecc51787bec0e948fb7c5f8e27a312"
+        },
+        {
+          "url": "./assets/field-cast/sei.png",
+          "size": 1661,
+          "sha256": "324879bde4aaf87d983b4658da430bfd20c517ad4cb6a0306abf45bc6105d8c6"
+        },
+        {
+          "url": "./assets/field-cast/towa.png",
+          "size": 1800,
+          "sha256": "e603803fffd3d592c186c59d765a7c81a93918beaa0fd6ce63d336fb45803e24"
+        },
+        {
+          "url": "./assets/field-cast/yoshi.png",
+          "size": 1547,
+          "sha256": "ab62bb3229f76dad8bffaa5dc552e8eb95cdcfc1c34d76e3041677725dcc44b4"
+        },
+        {
+          "url": "./assets/field-cast/yui.png",
+          "size": 1359,
+          "sha256": "ae926994de8e47334a00c14a024fc5c4624df2296e9217498f293e1727ef0d63"
+        },
+        {
+          "url": "./assets/rpg/atlas.js",
+          "size": 3607,
+          "sha256": "d3a21741cb1a578be555af46fe5062cde6a382fe2652097645447085fe7f0e6c"
+        },
+        {
+          "url": "./assets/rpg/cast.png",
+          "size": 2520198,
+          "sha256": "0b1b719e855220604e72a94a7f89efccafb6298821f371731c202c16480b4f05"
+        },
+        {
+          "url": "./assets/village/atlas.js",
+          "size": 19782,
+          "sha256": "929d02ba38650ef5119a3f741a8fa6578081982314d4be701c6d9c842c00e742"
+        },
+        {
+          "url": "./assets/village/cast/ambient.png",
+          "size": 3237230,
+          "sha256": "355d191bc6d9e590416bc73ed79269b0303affc20dd7658b2ca563e0f0614440"
+        },
+        {
+          "url": "./assets/village/cast/chapter-01.png",
+          "size": 3015007,
+          "sha256": "68fbdc6230ec26c68c9196c9264d93e17b34300f081fe5576da232f7c0020529"
+        },
+        {
+          "url": "./assets/village/cast/chapter-02.png",
+          "size": 3228442,
+          "sha256": "2a3ebcb0f0a437e97b7584f1824874d831e0bdbb437788b98d107ea3ed86185c"
+        },
+        {
+          "url": "./assets/village/cast/chapter-03.png",
+          "size": 3041636,
+          "sha256": "163b12b8baf7a19969f7f928f98d936be7f718f0b03b0d5f274241b55aa3e4f6"
+        },
+        {
+          "url": "./assets/village/cast/chapter-04.png",
+          "size": 3117936,
+          "sha256": "9f28b366cc8ae72caa8efbd1207a507db51e22b70866ca0cd584e77d96deb905"
+        },
+        {
+          "url": "./assets/village/cast/chapter-05.png",
+          "size": 2916773,
+          "sha256": "ea52dc6bf0fc6f903d53a7a15aba9ac6aaf172544269108ebe2a3ae8848ad01f"
+        },
+        {
+          "url": "./assets/village/cast/chapter-06.png",
+          "size": 3044600,
+          "sha256": "3cf7d24632ffd24b94c7972ff0f0dc59f1db14882b9257a2972ff16118b47a7f"
+        },
+        {
+          "url": "./assets/village/chapter-art/chapter-01.webp",
+          "size": 231582,
+          "sha256": "43653d8383f636ef4e2eeb494164817c6002e9a07a8df8b15bcbbc01426cc9f9"
+        },
+        {
+          "url": "./assets/village/chapter-art/chapter-02.webp",
+          "size": 260146,
+          "sha256": "c97a3d43dbe79f868bdc5a73eaad066b3fa7166c0e46cc286e2da608701ac2ac"
+        },
+        {
+          "url": "./assets/village/chapter-art/chapter-03.webp",
+          "size": 240956,
+          "sha256": "bc6cb1408ab08680f884ed3a06f5fc463203503fe895cd57959e4d16c69c811e"
+        },
+        {
+          "url": "./assets/village/chapter-art/chapter-04.webp",
+          "size": 225836,
+          "sha256": "c2884972737fdde6a16ec2134bb42081fcbb5394cd6b30a4bec01790fe4268d7"
+        },
+        {
+          "url": "./assets/village/chapter-art/chapter-05.webp",
+          "size": 274448,
+          "sha256": "1842689d7c3cafffcc3a09021f4a20f33becfdf53aad9106566f4fc841febe4c"
+        },
+        {
+          "url": "./assets/village/chapter-art/chapter-06.webp",
+          "size": 232094,
+          "sha256": "7d00b0901c97347481bb8d6645967e4f52111d129193425a5823b6ad939dd313"
+        },
+        {
+          "url": "./assets/village/ending-a-farewell.png",
+          "size": 3352886,
+          "sha256": "6ac5a48411eb3b238a45cc61156d385b3523509d26b8c3a6047b04fd401bade5"
+        },
+        {
+          "url": "./assets/village/ending-b-final.webp",
+          "size": 242714,
+          "sha256": "8c8fd26a8488d963193b7d7d67d8d2899cc43cbf25206229bddc59ba0b5f2f45"
+        },
+        {
+          "url": "./assets/village/ending-c-final.webp",
+          "size": 174138,
+          "sha256": "9e200af7ef77f6fc61d55c78362a9ed90c89691e43615fc05fc1b481ada3888a"
+        },
+        {
+          "url": "./assets/village/places/bakery.webp",
+          "size": 89544,
+          "sha256": "f009d5938525ba2ebcf4acebe062f6ce833aaed4c5b7ef20d518f975d98a5ce2"
+        },
+        {
+          "url": "./assets/village/places/chapter2.png",
+          "size": 3565246,
+          "sha256": "4fb1613a381404dc6a1590dbd06f5f45a9ee1a6f400b80cd27c4edebd832d66f"
+        },
+        {
+          "url": "./assets/village/places/chapter3.png",
+          "size": 3514351,
+          "sha256": "34df43789c13fde0b117ff533560db75ad6a4f368cbb78160366ba700c09de1a"
+        },
+        {
+          "url": "./assets/village/places/chapter4.png",
+          "size": 3381485,
+          "sha256": "47fda940e8fd719f329510f9aac240e9f2650fcfe9b20ecf35998d3c048b894f"
+        },
+        {
+          "url": "./assets/village/places/chapter5.png",
+          "size": 3451339,
+          "sha256": "69e6fd4ac310215e358474ba576d8401cf0a0aaef11f78426c62827191aebac9"
+        },
+        {
+          "url": "./assets/village/places/chapter6.png",
+          "size": 3486986,
+          "sha256": "9b852a587cc87fe747990a8b919f6a991db92eb37bfaf81f3b539763381e487d"
+        },
+        {
+          "url": "./assets/village/places/courier-home.png",
+          "size": 3525351,
+          "sha256": "97c0d9a1ce717159c1acf12021142ab37e7b0b0508d278ebca67dca386775ed3"
+        },
+        {
+          "url": "./assets/village/places/ending-a.png",
+          "size": 3501473,
+          "sha256": "54d8fadf808e5791fe7b35189f02d379bf0f27f42604c04b2df7aeaf0c3f7b1c"
+        },
+        {
+          "url": "./assets/village/places/ending-b-six.png",
+          "size": 3466239,
+          "sha256": "b4f40224e2c7588d04a4c0d08a579dcb55f60fe1d523a256e2f1b3d2a09008ad"
+        },
+        {
+          "url": "./assets/village/places/ending-c.png",
+          "size": 3167170,
+          "sha256": "d3b568fe2b8925866df2ea76a4e5e5e15bdb3513f3cbe59b3a5ff3ddff4c49a6"
+        },
+        {
+          "url": "./assets/village/places/harbor.webp",
+          "size": 84632,
+          "sha256": "c7d815506ffdf09abfc0db709a2a0e152c8171312f5d1221484eb79246726df0"
+        },
+        {
+          "url": "./assets/village/places/haru-home.png",
+          "size": 3507756,
+          "sha256": "ed1895a3cbce4f957f444a299b5b43f1886e92b3c1af1f9b833dadd403be23e5"
+        },
+        {
+          "url": "./assets/village/places/photo.webp",
+          "size": 83978,
+          "sha256": "9f343413675160fe98a396dd3777ebd09bda234e3ed0fe2572daf2b4fc0b5d19"
+        },
+        {
+          "url": "./assets/village/places/railway.webp",
+          "size": 85088,
+          "sha256": "288336322de5fa9ab9f689329855f6ec4e5a550214da05a8d6df2599ed462efd"
+        },
+        {
+          "url": "./assets/village/places/river-bridge.png",
+          "size": 4034401,
+          "sha256": "6e80073100ca032ce430905fb6016f7fd03a9a2651a8677975cd523200a5bc96"
+        },
+        {
+          "url": "./assets/village/places/station-hall.png",
+          "size": 3267282,
+          "sha256": "68ba84a60a52c9931ae3253aafa45e96007232a12a6b6768c7b1d562207201e3"
+        },
+        {
+          "url": "./assets/village/places/station-platform.png",
+          "size": 3571009,
+          "sha256": "5e4d5ac046c37015c0619e5d46b13b12db87c78aa39d34738e565a56324fcf0c"
+        },
+        {
+          "url": "./assets/village/places/tailor.webp",
+          "size": 89616,
+          "sha256": "a703057693cf74e3ce8f25a4c26f1660f728a23efbd2aca156814dd1e79214e4"
+        },
+        {
+          "url": "./assets/village/places/town-panorama.png",
+          "size": 3900111,
+          "sha256": "358dcbf0ca835d5b2c3864a0834384811e94538369b5167e37340a86759974ce"
+        },
+        {
+          "url": "./assets/village/places/village-street.png",
+          "size": 3464173,
+          "sha256": "e6b8eecf3a089188ea8146b3dababba72f2f20779c15da5d49b534ca11decb4d"
+        },
+        {
+          "url": "./assets/village/places/waiting-room.png",
+          "size": 3609980,
+          "sha256": "92767f1ad289722061d04cc36d46a29d7ba479a9bd1129c18176bce6c06b63ee"
+        },
+        {
+          "url": "./assets/village/places/workshop.webp",
+          "size": 88104,
+          "sha256": "532e5b307a0e6c1de916ab5a83aa91577079c40ac6ca7780a3c3ae52d5c6cd88"
+        },
+        {
+          "url": "./assets/village/postcards.png",
+          "size": 4094184,
+          "sha256": "25b2421b5bf841ed210b6a2e73ba69d40e07f7ab6dfd585ebab283d076e99d26"
+        },
+        {
+          "url": "./audio/bgm/bridge.mp3",
+          "size": 1493922,
+          "sha256": "60798b9189f77d9c7f9e0e69adf7d9cc4baabd6314236789676a49eeacfb0426"
+        },
+        {
+          "url": "./audio/bgm/district-1.mp3",
+          "size": 1531541,
+          "sha256": "865dad624667f76b96e91dc4e1ef62f51dc71eec1c16b38f5599c3eb9c629d2a"
+        },
+        {
+          "url": "./audio/bgm/district-2.mp3",
+          "size": 1529869,
+          "sha256": "46c11c48a3c410736d5ae1613c54a09b96347336c0eb48466cb30e52c4346fb2"
+        },
+        {
+          "url": "./audio/bgm/district-3.mp3",
+          "size": 1527776,
+          "sha256": "0cd8a97e535ff003335f3687ff7d38416827dc064358b7b3bf406f9f31cca332"
+        },
+        {
+          "url": "./audio/bgm/district-4.mp3",
+          "size": 1533213,
+          "sha256": "98b95c390bed1aa2ea250449080ab5eceda06245d5866da45d3f3ac3d7dc176c"
+        },
+        {
+          "url": "./audio/bgm/district-5.mp3",
+          "size": 1516494,
+          "sha256": "8dca208b32d230200f5ad2fdd80fd506af9dbd52c9aad07e0f0b01518a129d0d"
+        },
+        {
+          "url": "./audio/bgm/district-6.mp3",
+          "size": 1538643,
+          "sha256": "ab5dc2296654a370220e8329319a7c87f9f71da95c5b4eac01416a61a34f6445"
+        },
+        {
+          "url": "./audio/bgm/ending-A.mp3",
+          "size": 1501024,
+          "sha256": "c147f2084aa7886a5d7dc053c07480da03780099c572682b3daa00c4fdb30c5f"
+        },
+        {
+          "url": "./audio/bgm/ending-B.mp3",
+          "size": 1525272,
+          "sha256": "27bb3c23f5c8c5c3f638c07f4115ff3a125a49763af3f51366402a9b2507fda3"
+        },
+        {
+          "url": "./audio/bgm/ending-C.mp3",
+          "size": 1530284,
+          "sha256": "731200afe7ae4c846384375c0cff57c9226d81276b33f30c0691b3c8dc887ec6"
+        },
+        {
+          "url": "./audio/bgm/finale.mp3",
+          "size": 1505204,
+          "sha256": "51e0eabd5431a5c28e4e14006c0ce688cecbae57082af8d3b17f293a34442b8a"
+        },
+        {
+          "url": "./audio/bgm/hall.mp3",
+          "size": 1462575,
+          "sha256": "fe4ce1bfe326d508f21c9062c3739e60d7ee39fd0531db8184afe18a067cfd53"
+        },
+        {
+          "url": "./audio/bgm/home-bakery.mp3",
+          "size": 1526108,
+          "sha256": "d666f9c9026abeb06e4b5412dbe3917d97087a4a881bf682577cc73d681e6abb"
+        },
+        {
+          "url": "./audio/bgm/home-courier.mp3",
+          "size": 1525269,
+          "sha256": "49860a6b897926a55c55c4b278c683f6ce527e539898be3ffa899db7a028a5ed"
+        },
+        {
+          "url": "./audio/bgm/home-harbor.mp3",
+          "size": 1506881,
+          "sha256": "f92c7173eacdd82b85d1746063f19ab55bec2dfcf69b2d6788ad103cf874c11c"
+        },
+        {
+          "url": "./audio/bgm/home-photo.mp3",
+          "size": 1404487,
+          "sha256": "f3e36a0907f82f13fc40f960821e31ae9f36e0691a15e4e70f6cef989c0a0c3e"
+        },
+        {
+          "url": "./audio/bgm/home-railway.mp3",
+          "size": 1510637,
+          "sha256": "f8bb37a704104b151583f4628099fd4057361bfefd38eb4c7123576759c53d21"
+        },
+        {
+          "url": "./audio/bgm/home-tailor.mp3",
+          "size": 1275753,
+          "sha256": "ba8ddc2c445fdf9286e168d4e0379cb76ee05e364a890980fdccd143c5c335e8"
+        },
+        {
+          "url": "./audio/bgm/home-workshop.mp3",
+          "size": 1517333,
+          "sha256": "20749837e08ba2689a4c31f0d132fdb6b29dff5273cd16d0e01c3d36396271d1"
+        },
+        {
+          "url": "./audio/bgm/home.mp3",
+          "size": 1512309,
+          "sha256": "93ae811b1c20282eff3d5b9263ec0a81d8af23979804377e3ed637edcdc7f993"
+        },
+        {
+          "url": "./audio/bgm/old-stop.mp3",
+          "size": 1514832,
+          "sha256": "33ac0a3f837779952f10b323ce6f5ef73ce551806756163ff4d701fe18612363"
+        },
+        {
+          "url": "./audio/bgm/opening.mp3",
+          "size": 1057169,
+          "sha256": "a1fefe527feccdc1c29a65dde28ed465885ac8f5d4500a9ce907cb043a93788b"
+        },
+        {
+          "url": "./audio/bgm/river.mp3",
+          "size": 1531544,
+          "sha256": "7118a726707e87e9c71e0e803dadad5a09c0f67a816597ac4a7612204675aa08"
+        },
+        {
+          "url": "./audio/bgm/station.mp3",
+          "size": 1526102,
+          "sha256": "c744ea5117a27b56f26a5ffbfa439550752e4242183e6f99704d3ba2fc11dec7"
+        },
+        {
+          "url": "./audio/bgm/title.mp3",
+          "size": 1519426,
+          "sha256": "bfca5ac6d0a32ea15a180377f3cd6169b0e43b52242d3351d27046e4622bbf72"
+        },
+        {
+          "url": "./audio/bgm/train.mp3",
+          "size": 1500185,
+          "sha256": "6a96c9171f6892a1aa0c7c4cc224ba7f96ecd651fe08dcabc2b300825d5b9c3f"
+        },
+        {
+          "url": "./audio/se/bell.mp3",
+          "size": 63319,
+          "sha256": "bbc7947f934276d2b76a9e13a947b8e39957ad7b0b3daa81ec519e8b26d5878b"
+        },
+        {
+          "url": "./audio/se/door.mp3",
+          "size": 28224,
+          "sha256": "bbf77f44caf329fd03687050f8a432fbf98e79b2195b788c832b845b854c3043"
+        },
+        {
+          "url": "./audio/se/hint.mp3",
+          "size": 28544,
+          "sha256": "65263935572acad667eda535efae72d1c1d3157185be5aab12b67439f046741a"
+        },
+        {
+          "url": "./audio/se/paper.mp3",
+          "size": 22568,
+          "sha256": "9c919a7ffbeda4cad6cbd2c445506335a2a90d18e39e96b1a9df5d40c1430650"
+        },
+        {
+          "url": "./audio/se/stamp.mp3",
+          "size": 12537,
+          "sha256": "bf5507016f304cbc680fec2c6ffb5b345c6f12efaeb2edcc71f9ef6f9a375e10"
+        },
+        {
+          "url": "./audio/se/train.mp3",
+          "size": 190336,
+          "sha256": "c5074c49a2c60da7cd1790a8cc711cb87455095875f67c07cca737050969f9c6"
+        },
+        {
+          "url": "./chapter-art.js",
+          "size": 1156,
+          "sha256": "2045b78ee116de7776883f7dd6c65e7771e39f8e8952a718381b7138abe8fbcc"
+        },
+        {
+          "url": "./data/opening.json",
+          "size": 1238,
+          "sha256": "e83cd8ed818a9741ab2f8fdae44e6140aa02b332d2728ee6ba816255db192dc1"
+        },
+        {
+          "url": "./data/station01.json",
+          "size": 15697,
+          "sha256": "686fc99259ccb20a56c96c735b3be268b81c112cfe15d2c68c9e89207526f908"
+        },
+        {
+          "url": "./data/village-content.json",
+          "size": 354394,
+          "sha256": "2ff7738860d3ee07d7f39898576335bdd741bf3791bb1bdfe26e18b121a6e47f"
+        },
+        {
+          "url": "./engine.js",
+          "size": 14960,
+          "sha256": "f120fb70ebc22f623da6df7fa22adcac3c30666f3f82d54e3e2e9c06889ab0f3"
+        },
+        {
+          "url": "./field-cast.js",
+          "size": 4968,
+          "sha256": "f2ece45c7ab629c8bf1d3b5e5444b473367b1919390846917fb20e8c644a18fc"
+        },
+        {
+          "url": "./fonts/MochiyPopOne-Regular.ttf",
+          "size": 5163948,
+          "sha256": "9e009430e1316c271a5f34759c6b65fc343c4e806f193042528887e7235a92c6"
+        },
+        {
+          "url": "./fonts/OFL.txt",
+          "size": 4387,
+          "sha256": "76be26178f13ef82866cf6a5c54272191bb583c203ad7035021c7681c9043558"
+        },
+        {
+          "url": "./game-audio.js",
+          "size": 12885,
+          "sha256": "8db7c222cadfc3319b1c7a6d8c5022d9c5c2bd8208b42a40ba76f3f6eb5a7ce0"
+        },
+        {
+          "url": "./icons/apple-touch-icon.png",
+          "size": 4806,
+          "sha256": "596a464a23cc3e5fd95a2474ed17707ab37689c3fd444ced5b2dfa6c4646bd6d"
+        },
+        {
+          "url": "./icons/moon-192.png",
+          "size": 5240,
+          "sha256": "babcccbad571fc7b6410401e1d20114413fd86faaf70b8c706791d24db463f0e"
+        },
+        {
+          "url": "./icons/moon-512.png",
+          "size": 16322,
+          "sha256": "910cb94aa1532168ef9643c46e1dfb12d185fd3df4de5b1aaab41905d27587d5"
+        },
+        {
+          "url": "./index.html",
+          "size": 1749,
+          "sha256": "02fd1a5c0837d8756764a14532a898a1671657cc7a69b606376663aeb00993cb"
+        },
+        {
+          "url": "./landscape.css",
+          "size": 18710,
+          "sha256": "cf309bae9aa4c44e24790b19ce5c6cdb3860c94ac3b289b529eb23ecbfa5c754"
+        },
+        {
+          "url": "./manifest.webmanifest",
+          "size": 583,
+          "sha256": "f5963803f291a8c329728eefc75566a26d3cae58343731692f6ddb66be71fdef"
+        },
+        {
+          "url": "./media/opening-asa-portrait.mp4",
+          "size": 4087197,
+          "sha256": "0d6b804bcd14790959363de9478a776c58a82c099212acf1f37f035e73e8e905"
+        },
+        {
+          "url": "./media/opening-asa.mp4",
+          "size": 10729692,
+          "sha256": "3adc95ecf500ddb281db6a297e8b1aca519b9c38bef3a3781492485ca3f5056f"
+        },
+        {
+          "url": "./media/opening-kiri-portrait.mp4",
+          "size": 4075580,
+          "sha256": "fcd08b5e0b5aa5aaf032b410530ff9018e5aba2288c0e278f7e33bae77e18f1b"
+        },
+        {
+          "url": "./media/opening-kiri.mp4",
+          "size": 10726876,
+          "sha256": "9e3b36a164b76802868ffea8bb14963859ea7ac1db6a6a211e3735a534eb5436"
+        },
+        {
+          "url": "./offline-cache.js",
+          "size": 15726,
+          "sha256": "8e97a5d84062d4a151612d5e8b5e4ef5ce79a7ed7b9132cc1b8ffabfcf3892f5"
+        },
+        {
+          "url": "./offline-client.js",
+          "size": 5493,
+          "sha256": "bd2b90218b4d0686786bd4cbe01dd108951fc10e52126bce00185c90c484707b"
+        },
+        {
+          "url": "./opening-player.js",
+          "size": 1847,
+          "sha256": "1467299c7f251b8010eb18bf3d14d8228f36c59fa3f2ce4672592e75206b62ff"
+        },
+        {
+          "url": "./raster-art.js",
+          "size": 1617,
+          "sha256": "dfdcc50dfa6ecd72cb5a87333d681f67c4494bdf97ce2255c4441f10b805ccc8"
+        },
+        {
+          "url": "./rpg-flow.js",
+          "size": 7525,
+          "sha256": "1cea70f5356eb16d9458e6eec8631127f06cbcf42a84c74d315830bf2067b164"
+        },
+        {
+          "url": "./rpg-state.js",
+          "size": 9086,
+          "sha256": "75007b0c829fa48f126b55c59d368bddef2cdc872e0390e3b51b4057e0194119"
+        },
+        {
+          "url": "./rpg.css",
+          "size": 5540,
+          "sha256": "9f5844c5528f36578324bdcb8a9a4c3f2ff70ba2370bdf056438833bfe0f4fd7"
+        },
+        {
+          "url": "./story-state.js",
+          "size": 19631,
+          "sha256": "ae9386d78f37af460ef573165cfe68e6e556eec0bcf8f2bf52d4fd1b6fd12b9f"
+        },
+        {
+          "url": "./style.css",
+          "size": 20419,
+          "sha256": "7f8c881afd5a74bf206cc403ddd4593ba5c21c78da592b4be1a2b44801f82eec"
+        },
+        {
+          "url": "./village-app.js",
+          "size": 78668,
+          "sha256": "38333f7765a773e1e9d3f9a32fe353471c9d7eb70cbbc88049a60dd70dc78c97"
+        },
+        {
+          "url": "./village-appraisal.js",
+          "size": 10243,
+          "sha256": "efccf89e94b5cc57e784a74b76d2317a9d9db90d48c051a9e990f19553237083"
+        },
+        {
+          "url": "./village-field.js",
+          "size": 12272,
+          "sha256": "46e93460ed085a0170608dc705fafa282c03468662bf96f53364d4389c619b3d"
+        },
+        {
+          "url": "./village-items.js",
+          "size": 8906,
+          "sha256": "6de83df8ccc8ffc12ec971b6092df3eb94e0ff75c2781bce384b3e728050ea6f"
+        },
+        {
+          "url": "./village-patrol.js",
+          "size": 3393,
+          "sha256": "5137a60af3d4098674518e1d6e6372e5f38e7f50956e9c2bf197a18c4804eb03"
+        },
+        {
+          "url": "./village-world.js",
+          "size": 23437,
+          "sha256": "8346e7b09f6073f4419d2d7ed9c855ba98bb839bd7244b470e91d4e6f18f864d"
+        },
+        {
+          "url": "./village.css",
+          "size": 14297,
+          "sha256": "3d4df5f03275d8a0c5c4ee0f06f3bb732ebf5e4544fd6a26eb5cb016f707b5ea"
+        },
+        {
+          "url": "./world.js",
+          "size": 10154,
+          "sha256": "0d7d55f4f8dc5fa407c299d1f1947f72fa6c14b6b0ecb1d21e75698d03edbb36"
+        }
+      ],
+      "totalBytes": 165212096
+    }
+  },
+  "results": [
+    {
+      "scenario": "root-pc-complete-offline",
+      "passed": true,
+      "base": "/",
+      "viewport": {
+        "width": 1365,
+        "height": 768
+      },
+      "download": {
+        "before": {
+          "registered": false,
+          "ready": false,
+          "servingReady": false,
+          "downloading": false,
+          "doneFiles": 0,
+          "doneBytes": 0
+        },
+        "after": {
+          "requestId": "qa-status-1df912c9-f2b6-486c-9ffb-f271bc998f90",
+          "type": "result",
+          "version": "moon-e8ecb20c808c0fb3e228ff07",
+          "servingVersion": null,
+          "ready": true,
+          "servingReady": false,
+          "downloading": false,
+          "doneFiles": 138,
+          "doneBytes": 165211591,
+          "totalFiles": 138,
+          "totalBytes": 165211591,
+          "currentUrl": null,
+          "error": null,
+          "errorCode": null
+        }
+      },
+      "assets": {
+        "files": 138,
+        "bytes": 165211591,
+        "failures": []
+      },
+      "ranges": [
+        {
+          "file": "./media/opening-kiri.mp4",
+          "range": "bytes=0-127",
+          "status": 206,
+          "contentRange": "bytes 0-127/10726876",
+          "contentType": "video/mp4",
+          "length": 128,
+          "sha256": "ac6b43338dbe86526186a370a46bd5944d5b99b62536eb7e88239478a649cb06"
+        },
+        {
+          "file": "./media/opening-kiri.mp4",
+          "range": "bytes=1024-",
+          "status": 206,
+          "contentRange": "bytes 1024-10726875/10726876",
+          "contentType": "video/mp4",
+          "length": 10725852,
+          "sha256": "a0fef9e7998fb3d260cd912e3ddda54126ddc7aa8a03e19a9901f99d0651112c"
+        },
+        {
+          "file": "./media/opening-kiri.mp4",
+          "range": "bytes=-97",
+          "status": 206,
+          "contentRange": "bytes 10726779-10726875/10726876",
+          "contentType": "video/mp4",
+          "length": 97,
+          "sha256": "81402bf7616227ad3a2ff6067072dc22102040d7b45384c9e4473e334ca8a590"
+        },
+        {
+          "file": "./media/opening-kiri.mp4",
+          "range": "bytes=10726876-",
+          "status": 416,
+          "contentRange": "bytes */10726876",
+          "contentType": "video/mp4",
+          "length": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "file": "./audio/bgm/opening.mp3",
+          "range": "bytes=0-127",
+          "status": 206,
+          "contentRange": "bytes 0-127/1057169",
+          "contentType": "audio/mpeg",
+          "length": 128,
+          "sha256": "85341aa5720adbaae95eaead98e50f829c61ce58576c158ed175e62eb00e8d43"
+        },
+        {
+          "file": "./audio/bgm/opening.mp3",
+          "range": "bytes=1024-",
+          "status": 206,
+          "contentRange": "bytes 1024-1057168/1057169",
+          "contentType": "audio/mpeg",
+          "length": 1056145,
+          "sha256": "c522e1897bd267e11cee476a0cbd618fcf9abeace5119e2b449c44db7513e7cf"
+        },
+        {
+          "file": "./audio/bgm/opening.mp3",
+          "range": "bytes=-97",
+          "status": 206,
+          "contentRange": "bytes 1057072-1057168/1057169",
+          "contentType": "audio/mpeg",
+          "length": 97,
+          "sha256": "3dda91eed5037a3aac1f0d1e416a904ac936baf6f650606093be4de22ca87002"
+        },
+        {
+          "file": "./audio/bgm/opening.mp3",
+          "range": "bytes=1057169-",
+          "status": 416,
+          "contentRange": "bytes */1057169",
+          "contentType": "audio/mpeg",
+          "length": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "chapters": {
+        "fixture": "Real completed kiri-A browser capture, explicitly relocated only to inspect offline scene assets; original QA save restored",
+        "scenes": [
+          {
+            "chapter": 1,
+            "mapId": "waiting-room",
+            "actors": [
+              "chiyo",
+              "kiri"
+            ]
+          },
+          {
+            "chapter": 2,
+            "mapId": "chapter2",
+            "actors": [
+              "kiri"
+            ]
+          },
+          {
+            "chapter": 3,
+            "mapId": "chapter3",
+            "actors": [
+              "kiri"
+            ]
+          },
+          {
+            "chapter": 4,
+            "mapId": "chapter4",
+            "actors": [
+              "kiri"
+            ]
+          },
+          {
+            "chapter": 5,
+            "mapId": "chapter5",
+            "actors": [
+              "kiri"
+            ]
+          },
+          {
+            "chapter": 6,
+            "mapId": "chapter6",
+            "actors": [
+              "kiri"
+            ]
+          }
+        ]
+      },
+      "saves": {
+        "kiriManualSavedAt": "2026-12-09T05:54:20.212Z",
+        "asaManualSavedAt": "2026-12-09T05:54:20.662Z",
+        "kiriReturns": [
+          "bell"
+        ]
+      },
+      "freshProcessOffline": true,
+      "bellConversationAppraisalReturn": true
+    },
+    {
+      "scenario": "update-safe-failure-retry-promotion",
+      "passed": true,
+      "oldVersion": "moon-e8ecb20c808c0fb3e228ff07",
+      "newVersion": "moon-f5810052ed6be574c855df48",
+      "waiting": {
+        "requestId": "qa-status-5d6aff83-f64b-4f4e-97dd-cc7cc8301d4b",
+        "type": "result",
+        "version": "moon-f5810052ed6be574c855df48",
+        "servingVersion": "moon-e8ecb20c808c0fb3e228ff07",
+        "ready": false,
+        "servingReady": true,
+        "downloading": false,
+        "doneFiles": 0,
+        "doneBytes": 0,
+        "totalFiles": 138,
+        "totalBytes": 165211627,
+        "currentUrl": null,
+        "error": null,
+        "errorCode": null
+      },
+      "failedUpdate": {
+        "requestId": "qa-status-6d392087-198b-4a0c-aaf3-df36bf50b16f",
+        "type": "result",
+        "version": "moon-f5810052ed6be574c855df48",
+        "servingVersion": "moon-e8ecb20c808c0fb3e228ff07",
+        "ready": false,
+        "servingReady": true,
+        "downloading": false,
+        "doneFiles": 115,
+        "doneBytes": 135324774,
+        "totalFiles": 138,
+        "totalBytes": 165211627,
+        "currentUrl": null,
+        "error": "完全なファイルを取得できません: ./landscape.css (HTTP 503)",
+        "errorCode": "network"
+      },
+      "fallback": {
+        "requestId": "qa-status-b101dae5-445d-4606-86e5-5d79c8421087",
+        "type": "result",
+        "version": "moon-f5810052ed6be574c855df48",
+        "servingVersion": "moon-e8ecb20c808c0fb3e228ff07",
+        "ready": false,
+        "servingReady": true,
+        "downloading": false,
+        "doneFiles": 115,
+        "doneBytes": 135324774,
+        "totalFiles": 138,
+        "totalBytes": 165211627,
+        "currentUrl": null,
+        "error": "完全なファイルを取得できません: ./landscape.css (HTTP 503)",
+        "errorCode": "network"
+      },
+      "updateRetry": {
+        "before": {
+          "requestId": "qa-status-24c128ab-fc19-4779-8d74-68ae8a464296",
+          "type": "result",
+          "version": "moon-f5810052ed6be574c855df48",
+          "servingVersion": "moon-e8ecb20c808c0fb3e228ff07",
+          "ready": false,
+          "servingReady": true,
+          "downloading": false,
+          "doneFiles": 115,
+          "doneBytes": 135324774,
+          "totalFiles": 138,
+          "totalBytes": 165211627,
+          "currentUrl": null,
+          "error": "完全なファイルを取得できません: ./landscape.css (HTTP 503)",
+          "errorCode": "network"
+        },
+        "after": {
+          "requestId": "qa-status-63e45b5c-eb28-4c9a-9413-9438c5cb31b2",
+          "type": "result",
+          "version": "moon-f5810052ed6be574c855df48",
+          "servingVersion": "moon-e8ecb20c808c0fb3e228ff07",
+          "ready": true,
+          "servingReady": true,
+          "downloading": false,
+          "doneFiles": 138,
+          "doneBytes": 165211627,
+          "totalFiles": 138,
+          "totalBytes": 165211627,
+          "currentUrl": null,
+          "error": null,
+          "errorCode": null
+        }
+      },
+      "promoted": {
+        "requestId": "qa-status-f14d1501-12ca-4eeb-a273-8500b68ac8b8",
+        "type": "result",
+        "version": "moon-f5810052ed6be574c855df48",
+        "servingVersion": "moon-f5810052ed6be574c855df48",
+        "ready": true,
+        "servingReady": true,
+        "downloading": false,
+        "doneFiles": 138,
+        "doneBytes": 165211627,
+        "totalFiles": 138,
+        "totalBytes": 165211627,
+        "currentUrl": null,
+        "error": null,
+        "errorCode": null
+      },
+      "oldCacheStillPresent": true,
+      "savesPreserved": true
+    },
+    {
+      "scenario": "subpath-failure-retry-offline",
+      "passed": true,
+      "base": "/repo/",
+      "entryViewport": {
+        "width": 844,
+        "height": 390
+      },
+      "playViewport": {
+        "width": 844,
+        "height": 390
+      },
+      "incomplete": {
+        "requestId": "qa-status-15163487-f934-48e2-afcf-ded76c7af165",
+        "type": "result",
+        "version": "moon-076e2c7e3c5ce3c602787f9f",
+        "servingVersion": null,
+        "ready": false,
+        "servingReady": false,
+        "downloading": false,
+        "doneFiles": 52,
+        "doneBytes": 43726541,
+        "totalFiles": 138,
+        "totalBytes": 165212096,
+        "currentUrl": null,
+        "error": "完全なファイルを取得できません: ./assets/village/places/chapter6.png (HTTP 503)",
+        "errorCode": "network"
+      },
+      "retry": {
+        "before": {
+          "requestId": "qa-status-27eac0d3-adc9-46f2-b31e-f2287c70c65c",
+          "type": "result",
+          "version": "moon-076e2c7e3c5ce3c602787f9f",
+          "servingVersion": null,
+          "ready": false,
+          "servingReady": false,
+          "downloading": false,
+          "doneFiles": 52,
+          "doneBytes": 43726541,
+          "totalFiles": 138,
+          "totalBytes": 165212096,
+          "currentUrl": null,
+          "error": "完全なファイルを取得できません: ./assets/village/places/chapter6.png (HTTP 503)",
+          "errorCode": "network"
+        },
+        "after": {
+          "requestId": "qa-status-0d68e2ec-3e8a-4391-9833-539f7579eb8d",
+          "type": "result",
+          "version": "moon-076e2c7e3c5ce3c602787f9f",
+          "servingVersion": null,
+          "ready": true,
+          "servingReady": false,
+          "downloading": false,
+          "doneFiles": 138,
+          "doneBytes": 165212096,
+          "totalFiles": 138,
+          "totalBytes": 165212096,
+          "currentUrl": null,
+          "error": null,
+          "errorCode": null
+        }
+      },
+      "offlineStatus": {
+        "requestId": "qa-status-8f21bf1e-4804-4221-bb0f-3a5557190fab",
+        "type": "result",
+        "version": "moon-076e2c7e3c5ce3c602787f9f",
+        "servingVersion": "moon-076e2c7e3c5ce3c602787f9f",
+        "ready": true,
+        "servingReady": true,
+        "downloading": false,
+        "doneFiles": 138,
+        "doneBytes": 165212096,
+        "totalFiles": 138,
+        "totalBytes": 165212096,
+        "currentUrl": null,
+        "error": null,
+        "errorCode": null
+      },
+      "ranges": [
+        {
+          "file": "./media/opening-kiri.mp4",
+          "range": "bytes=0-127",
+          "status": 206,
+          "contentRange": "bytes 0-127/10726876",
+          "contentType": "video/mp4",
+          "length": 128,
+          "sha256": "ac6b43338dbe86526186a370a46bd5944d5b99b62536eb7e88239478a649cb06"
+        },
+        {
+          "file": "./media/opening-kiri.mp4",
+          "range": "bytes=1024-",
+          "status": 206,
+          "contentRange": "bytes 1024-10726875/10726876",
+          "contentType": "video/mp4",
+          "length": 10725852,
+          "sha256": "a0fef9e7998fb3d260cd912e3ddda54126ddc7aa8a03e19a9901f99d0651112c"
+        },
+        {
+          "file": "./media/opening-kiri.mp4",
+          "range": "bytes=-97",
+          "status": 206,
+          "contentRange": "bytes 10726779-10726875/10726876",
+          "contentType": "video/mp4",
+          "length": 97,
+          "sha256": "81402bf7616227ad3a2ff6067072dc22102040d7b45384c9e4473e334ca8a590"
+        },
+        {
+          "file": "./media/opening-kiri.mp4",
+          "range": "bytes=10726876-",
+          "status": 416,
+          "contentRange": "bytes */10726876",
+          "contentType": "video/mp4",
+          "length": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "file": "./audio/bgm/opening.mp3",
+          "range": "bytes=0-127",
+          "status": 206,
+          "contentRange": "bytes 0-127/1057169",
+          "contentType": "audio/mpeg",
+          "length": 128,
+          "sha256": "85341aa5720adbaae95eaead98e50f829c61ce58576c158ed175e62eb00e8d43"
+        },
+        {
+          "file": "./audio/bgm/opening.mp3",
+          "range": "bytes=1024-",
+          "status": 206,
+          "contentRange": "bytes 1024-1057168/1057169",
+          "contentType": "audio/mpeg",
+          "length": 1056145,
+          "sha256": "c522e1897bd267e11cee476a0cbd618fcf9abeace5119e2b449c44db7513e7cf"
+        },
+        {
+          "file": "./audio/bgm/opening.mp3",
+          "range": "bytes=-97",
+          "status": 206,
+          "contentRange": "bytes 1057072-1057168/1057169",
+          "contentType": "audio/mpeg",
+          "length": 97,
+          "sha256": "3dda91eed5037a3aac1f0d1e416a904ac936baf6f650606093be4de22ca87002"
+        },
+        {
+          "file": "./audio/bgm/opening.mp3",
+          "range": "bytes=1057169-",
+          "status": 416,
+          "contentRange": "bytes */1057169",
+          "contentType": "audio/mpeg",
+          "length": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "freshProcessOffline": true,
+      "saveResume": true,
+      "independentProtagonists": true
+    },
+    {
+      "scenario": "subpath-cancel-retry-offline",
+      "passed": true,
+      "base": "/repo/",
+      "entryViewport": {
+        "width": 390,
+        "height": 844
+      },
+      "playViewport": {
+        "width": 844,
+        "height": 390
+      },
+      "incomplete": {
+        "requestId": "qa-status-adae4d9f-0807-48fd-97e5-1e25aace231b",
+        "type": "result",
+        "version": "moon-076e2c7e3c5ce3c602787f9f",
+        "servingVersion": null,
+        "ready": false,
+        "servingReady": false,
+        "downloading": false,
+        "doneFiles": 52,
+        "doneBytes": 43726541,
+        "totalFiles": 138,
+        "totalBytes": 165212096,
+        "currentUrl": null,
+        "error": "保存を中断しました。保存済みの続きから再開できます。",
+        "errorCode": "cancelled"
+      },
+      "incompleteNavigation": {
+        "loaded": false,
+        "message": "page.goto: net::ERR_FAILED at http://127.0.0.1:64676/repo/\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:64676/repo/\", waiting until \"domcontentloaded\"\u001b[22m\n"
+      },
+      "retry": {
+        "before": {
+          "requestId": "qa-status-98f0a6ca-5998-4d56-be0e-c6a2ac27812f",
+          "type": "result",
+          "version": "moon-076e2c7e3c5ce3c602787f9f",
+          "servingVersion": null,
+          "ready": false,
+          "servingReady": false,
+          "downloading": false,
+          "doneFiles": 52,
+          "doneBytes": 43726541,
+          "totalFiles": 138,
+          "totalBytes": 165212096,
+          "currentUrl": null,
+          "error": "保存を中断しました。保存済みの続きから再開できます。",
+          "errorCode": "cancelled"
+        },
+        "after": {
+          "requestId": "qa-status-a7a85b56-413b-49fd-98bf-cbab7c6d7893",
+          "type": "result",
+          "version": "moon-076e2c7e3c5ce3c602787f9f",
+          "servingVersion": null,
+          "ready": true,
+          "servingReady": false,
+          "downloading": false,
+          "doneFiles": 138,
+          "doneBytes": 165212096,
+          "totalFiles": 138,
+          "totalBytes": 165212096,
+          "currentUrl": null,
+          "error": null,
+          "errorCode": null
+        }
+      },
+      "offlineStatus": {
+        "requestId": "qa-status-612ec362-f5d7-4165-99f8-38307846dd00",
+        "type": "result",
+        "version": "moon-076e2c7e3c5ce3c602787f9f",
+        "servingVersion": "moon-076e2c7e3c5ce3c602787f9f",
+        "ready": true,
+        "servingReady": true,
+        "downloading": false,
+        "doneFiles": 138,
+        "doneBytes": 165212096,
+        "totalFiles": 138,
+        "totalBytes": 165212096,
+        "currentUrl": null,
+        "error": null,
+        "errorCode": null
+      },
+      "ranges": [
+        {
+          "file": "./media/opening-kiri.mp4",
+          "range": "bytes=0-127",
+          "status": 206,
+          "contentRange": "bytes 0-127/10726876",
+          "contentType": "video/mp4",
+          "length": 128,
+          "sha256": "ac6b43338dbe86526186a370a46bd5944d5b99b62536eb7e88239478a649cb06"
+        },
+        {
+          "file": "./media/opening-kiri.mp4",
+          "range": "bytes=1024-",
+          "status": 206,
+          "contentRange": "bytes 1024-10726875/10726876",
+          "contentType": "video/mp4",
+          "length": 10725852,
+          "sha256": "a0fef9e7998fb3d260cd912e3ddda54126ddc7aa8a03e19a9901f99d0651112c"
+        },
+        {
+          "file": "./media/opening-kiri.mp4",
+          "range": "bytes=-97",
+          "status": 206,
+          "contentRange": "bytes 10726779-10726875/10726876",
+          "contentType": "video/mp4",
+          "length": 97,
+          "sha256": "81402bf7616227ad3a2ff6067072dc22102040d7b45384c9e4473e334ca8a590"
+        },
+        {
+          "file": "./media/opening-kiri.mp4",
+          "range": "bytes=10726876-",
+          "status": 416,
+          "contentRange": "bytes */10726876",
+          "contentType": "video/mp4",
+          "length": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "file": "./audio/bgm/opening.mp3",
+          "range": "bytes=0-127",
+          "status": 206,
+          "contentRange": "bytes 0-127/1057169",
+          "contentType": "audio/mpeg",
+          "length": 128,
+          "sha256": "85341aa5720adbaae95eaead98e50f829c61ce58576c158ed175e62eb00e8d43"
+        },
+        {
+          "file": "./audio/bgm/opening.mp3",
+          "range": "bytes=1024-",
+          "status": 206,
+          "contentRange": "bytes 1024-1057168/1057169",
+          "contentType": "audio/mpeg",
+          "length": 1056145,
+          "sha256": "c522e1897bd267e11cee476a0cbd618fcf9abeace5119e2b449c44db7513e7cf"
+        },
+        {
+          "file": "./audio/bgm/opening.mp3",
+          "range": "bytes=-97",
+          "status": 206,
+          "contentRange": "bytes 1057072-1057168/1057169",
+          "contentType": "audio/mpeg",
+          "length": 97,
+          "sha256": "3dda91eed5037a3aac1f0d1e416a904ac936baf6f650606093be4de22ca87002"
+        },
+        {
+          "file": "./audio/bgm/opening.mp3",
+          "range": "bytes=1057169-",
+          "status": 416,
+          "contentRange": "bytes */1057169",
+          "contentType": "audio/mpeg",
+          "length": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "freshProcessOffline": true,
+      "saveResume": true,
+      "independentProtagonists": true
+    }
+  ],
+  "orientationChecks": [
+    {
+      "stage": "repo-390x844-cancel",
+      "entryViewport": {
+        "width": 390,
+        "height": 844
+      },
+      "playViewport": {
+        "width": 844,
+        "height": 390
+      },
+      "gateOnly": true,
+      "gameplayInert": true
+    },
+    {
+      "stage": "repo-390x844-incomplete-offline",
+      "entryViewport": {
+        "width": 390,
+        "height": 844
+      },
+      "playViewport": {
+        "width": 844,
+        "height": 390
+      },
+      "gateOnly": true,
+      "gameplayInert": true
+    },
+    {
+      "stage": "repo-390x844-offline-new-process",
+      "entryViewport": {
+        "width": 390,
+        "height": 844
+      },
+      "playViewport": {
+        "width": 844,
+        "height": 390
+      },
+      "gateOnly": true,
+      "gameplayInert": true
+    }
+  ],
+  "errors": [],
+  "expectedNetworkFailures": [
+    {
+      "stage": "root-offline-new-process",
+      "type": "requestfailed",
+      "url": "http://127.0.0.1:64676/audio/bgm/opening.mp3",
+      "message": "net::ERR_ABORTED"
+    },
+    {
+      "stage": "root-offline-new-process",
+      "type": "requestfailed",
+      "url": "http://127.0.0.1:64676/media/opening-kiri.mp4",
+      "message": "net::ERR_ABORTED"
+    },
+    {
+      "stage": "root-offline-new-process",
+      "type": "requestfailed",
+      "url": "http://127.0.0.1:64676/audio/bgm/opening.mp3",
+      "message": "net::ERR_ABORTED"
+    },
+    {
+      "stage": "root-offline-new-process",
+      "type": "requestfailed",
+      "url": "http://127.0.0.1:64676/media/opening-asa.mp4",
+      "message": "net::ERR_ABORTED"
+    },
+    {
+      "stage": "repo-844x390-offline-new-process",
+      "type": "requestfailed",
+      "url": "http://127.0.0.1:64676/repo/audio/bgm/opening.mp3",
+      "message": "net::ERR_ABORTED"
+    },
+    {
+      "stage": "repo-844x390-offline-new-process",
+      "type": "requestfailed",
+      "url": "http://127.0.0.1:64676/repo/media/opening-kiri.mp4",
+      "message": "net::ERR_ABORTED"
+    },
+    {
+      "stage": "repo-844x390-offline-new-process",
+      "type": "requestfailed",
+      "url": "http://127.0.0.1:64676/repo/media/opening-asa.mp4",
+      "message": "net::ERR_ABORTED"
+    },
+    {
+      "stage": "repo-390x844-incomplete-offline",
+      "type": "requestfailed",
+      "url": "http://127.0.0.1:64676/repo/",
+      "message": "net::ERR_FAILED"
+    },
+    {
+      "stage": "repo-390x844-offline-new-process",
+      "type": "requestfailed",
+      "url": "http://127.0.0.1:64676/repo/audio/bgm/opening.mp3",
+      "message": "net::ERR_ABORTED"
+    },
+    {
+      "stage": "repo-390x844-offline-new-process",
+      "type": "requestfailed",
+      "url": "http://127.0.0.1:64676/repo/media/opening-asa.mp4",
+      "message": "net::ERR_ABORTED"
+    },
+    {
+      "stage": "repo-390x844-offline-new-process",
+      "type": "requestfailed",
+      "url": "http://127.0.0.1:64676/repo/media/opening-kiri.mp4",
+      "message": "net::ERR_ABORTED"
+    }
+  ],
+  "scope": "Isolated Chromium profiles and an owned loopback port 0 server. Portrait launches show only the gate and rotate to landscape before input. Explicit UI download and real offline new-browser-process launches. Completed chapter fixture is explicitly identified in scene results.",
+  "notVerified": [
+    "Physical iPhone",
+    "Safari/WebKit behavior",
+    "Add to Home Screen installation",
+    "iOS storage eviction or storage-pressure persistence",
+    "Public HTTPS deployment"
+  ]
+}

@@ -11,10 +11,10 @@ import {createGameServer} from './server.mjs';
 import {MAPS} from '../public/village-world.js';
 
 const supplemental=process.env.PWA_QA_MODE==='concurrency';
-const output=process.env.QA_OUTPUT||(supplemental?'evidence/iphone-pwa/final-concurrency':'evidence/iphone-pwa');
+const output=process.env.QA_OUTPUT||`evidence/landscape-only/pwa-${supplemental?'concurrency-':''}${Date.now()}`;
 await mkdir(output,{recursive:true});await mkdir('.qa',{recursive:true});
 const temporary=await mkdtemp(path.resolve('.qa/pwa-integration-'));
-const results=[],errors=[],network=[],expectedNetworkFailures=[];
+const results=[],errors=[],network=[],expectedNetworkFailures=[],orientationChecks=[];
 let context,page,stage='prepare',fault=null,server,origin,rootBuild,repoBuild,rootManifest,repoManifest;
 const roots=new Map(),handlers=new Map();
 const storyContent=JSON.parse(await readFile('public/data/village-content.json','utf8'));
@@ -52,7 +52,15 @@ async function launch(profile,viewport={width:1365,height:768},{offline=false}={
  await context.setOffline(offline);for(const existing of context.pages())await existing.close();await newPage();
 }
 async function newPage(){page=await context.newPage();page.setDefaultTimeout(25000);watch(page);return page;}
-async function enter(base){await page.goto(origin+base,{waitUntil:'domcontentloaded'});await page.locator('#character-kiri').waitFor();await page.evaluate(()=>document.fonts.ready);}
+async function enter(base){
+ await page.goto(origin+base,{waitUntil:'domcontentloaded'});const entryViewport=page.viewportSize();
+ if(entryViewport.width<entryViewport.height){
+  await page.locator('#orientation-gate').waitFor();await page.waitForFunction(()=>document.querySelector('#app')?.dataset.orientation==='portrait');assert.equal(await page.locator('.village-shell:visible,#world:visible,#opening-movie:visible,[data-cmd]:visible').count(),0,'portrait PWA shows only the rotation gate');assert.ok(await page.locator('.village-shell').evaluate(el=>el.inert));
+  await shot(stage+'-portrait-gate');await page.setViewportSize({width:entryViewport.height,height:entryViewport.width});
+  await page.locator('#orientation-gate').waitFor({state:'hidden'});await page.waitForFunction(()=>document.querySelector('#app')?.dataset.orientation==='landscape');orientationChecks.push({stage,entryViewport,playViewport:page.viewportSize(),gateOnly:true,gameplayInert:true});
+ }
+ await page.locator('#character-kiri').waitFor();await page.evaluate(()=>document.fonts.ready);
+}
 async function offlinePanel(){if(!await page.locator('#offline-state').count()){await click('settings');await click('settings-page','[data-page="offline"]');await page.locator('#offline-state').waitFor();}await page.waitForFunction(()=>document.querySelector('#offline-state')?.dataset.phase!=='checking');}
 async function closeSettings(){await click('close-settings');}
 async function status(which='preferred'){
@@ -93,7 +101,7 @@ async function bellOffline(label){
 }
 async function playAndSaveOffline(label,{appraisal=false}={}){
  await page.locator('#character-kiri').click();await click('start');await page.locator('#opening-movie').waitFor();await page.waitForFunction(()=>document.querySelector('#opening-movie')?.currentTime>.4&&moonAudioDiagnostics().currentTime>.2);
- const media=await page.locator('#opening-movie').evaluate(v=>({src:v.currentSrc,width:v.videoWidth,height:v.videoHeight,duration:v.duration,error:v.error?.code||null}));assert.equal(media.error,null);assert.equal(media.width<media.height,await page.evaluate(()=>matchMedia('(orientation:portrait)').matches));
+ const media=await page.locator('#opening-movie').evaluate(v=>({src:v.currentSrc,width:v.videoWidth,height:v.videoHeight,duration:v.duration,error:v.error?.code||null}));assert.equal(media.error,null);assert.ok(media.width>media.height);assert.ok(media.src.endsWith('/opening-kiri.mp4'));
  await page.locator('#opening-movie').evaluate(v=>v.currentTime=25);await page.waitForFunction(()=>document.querySelector('#opening-movie').currentTime>25.2);await shot(label+'-offline-opening-seek');await click('begin');await ready();
  await page.locator('#world').focus();await page.keyboard.down('ArrowLeft');await delay(220);await page.keyboard.up('ArrowLeft');if(appraisal)await bellOffline(label);await click('save');const kiri=await slot('kiri');assert.ok(kiri.manualSavedAt);await shot(label+'-offline-saved-field');await click('title');await page.locator('#character-asa').click();await click('start');await page.locator('#opening-movie').waitFor();await click('begin');await ready();await click('save');const asa=await slot('asa');assert.ok(asa.manualSavedAt);assert.deepEqual((await slot('kiri')).position,kiri.position);assert.equal((await slot('kiri')).manualSavedAt,kiri.manualSavedAt);return {media,kiri,asa};
 }
@@ -159,8 +167,8 @@ try{
    stage=label+'-incomplete-offline';await context.setOffline(true);for(const p of context.pages())await p.close();await newPage();try{await enter('/repo/');incompleteNavigation={loaded:true};}catch(error){incompleteNavigation={loaded:false,message:error.message.slice(0,240)};}if(incompleteNavigation.loaded){incompleteNavigation.status=await status();assert.equal(incompleteNavigation.status.ready,false);}await context.setOffline(false);await enter('/repo/');
   }
   fault=null;stage=label+'-retry';const retry=await download(label+'-retry');assert.ok(retry.before.doneFiles>=incomplete.doneFiles);await context.close();context=null;stage=label+'-offline-new-process';await launch(profile,{width,height},{offline:true});await enter('/repo/');const offlineStatus=await status();assert.equal(offlineStatus.servingVersion,repoManifest.version);assert.equal(offlineStatus.ready,true);assert.equal((await page.evaluate(()=>navigator.serviceWorker.controller.scriptURL)).startsWith(origin+'/repo/'),true);
-  const repoRanges=await byteRanges(repoManifest,'/repo/',label),records=await playAndSaveOffline(label);await page.reload({waitUntil:'domcontentloaded'});await page.locator('#character-kiri').click();await click('start');await ready();assert.equal((await slot('kiri')).manualSavedAt,records.kiri.manualSavedAt);assert.equal((await slot('asa')).manualSavedAt,records.asa.manualSavedAt);await offlinePanel();await shot(label+'-offline-ready-settings');results.push({scenario:'subpath-'+kind+'-retry-offline',passed:true,base:'/repo/',viewport:{width,height},incomplete,incompleteNavigation,retry,offlineStatus,ranges:repoRanges,freshProcessOffline:true,saveResume:true,independentProtagonists:true});console.log('PASS '+label+' '+kind+'/retry/offline');await context.close();context=null;
+  const repoRanges=await byteRanges(repoManifest,'/repo/',label),records=await playAndSaveOffline(label);await page.reload({waitUntil:'domcontentloaded'});await page.locator('#character-kiri').click();await click('start');await ready();assert.equal((await slot('kiri')).manualSavedAt,records.kiri.manualSavedAt);assert.equal((await slot('asa')).manualSavedAt,records.asa.manualSavedAt);await offlinePanel();await shot(label+'-offline-ready-settings');results.push({scenario:'subpath-'+kind+'-retry-offline',passed:true,base:'/repo/',entryViewport:{width,height},playViewport:page.viewportSize(),incomplete,incompleteNavigation,retry,offlineStatus,ranges:repoRanges,freshProcessOffline:true,saveResume:true,independentProtagonists:true});console.log('PASS '+label+' '+kind+'/retry/offline');await context.close();context=null;
  }
  }
- assert.deepEqual(errors,[]);assert.deepEqual(network.filter(record=>record.stage.startsWith('repo-')&&!record.path.startsWith('/repo/')),[],'subpath package does not escape to origin-root resources');await writeFile(`${output}/results.json`,JSON.stringify({passed:true,temporary,origin,builds:{root:rootManifest,repo:repoManifest},results,errors,expectedNetworkFailures,scope:'Isolated Chromium profiles and an owned loopback port 0 server. Explicit UI download and real offline new-browser-process launches. Completed chapter fixture is explicitly identified in scene results.',notVerified:['Physical iPhone','Safari/WebKit behavior','Add to Home Screen installation','iOS storage eviction or storage-pressure persistence','Public HTTPS deployment']},null,2));await writeFile(`${output}/network.json`,JSON.stringify(network,null,2));console.log('PASS PWA integration: '+results.length+' scenarios');
+ assert.deepEqual(errors,[]);assert.deepEqual(network.filter(record=>record.stage.startsWith('repo-')&&!record.path.startsWith('/repo/')),[],'subpath package does not escape to origin-root resources');await writeFile(`${output}/results.json`,JSON.stringify({passed:true,temporary,origin,builds:{root:rootManifest,repo:repoManifest},results,orientationChecks,errors,expectedNetworkFailures,scope:'Isolated Chromium profiles and an owned loopback port 0 server. Portrait launches show only the gate and rotate to landscape before input. Explicit UI download and real offline new-browser-process launches. Completed chapter fixture is explicitly identified in scene results.',notVerified:['Physical iPhone','Safari/WebKit behavior','Add to Home Screen installation','iOS storage eviction or storage-pressure persistence','Public HTTPS deployment']},null,2));await writeFile(`${output}/network.json`,JSON.stringify(network,null,2));console.log('PASS PWA integration: '+results.length+' scenarios');
 }catch(error){await page?.screenshot({path:`${output}/failure.png`}).catch(()=>{});await writeFile(`${output}/results.json`,JSON.stringify({passed:false,stage,error:String(error.stack||error).slice(0,18000),temporary,origin,results,errors,expectedNetworkFailures},null,2));console.error(String(error.stack||error).slice(0,5000));process.exitCode=1;}finally{await context?.close();if(server){server.closeAllConnections();await new Promise(resolve=>server.close(resolve));}}
